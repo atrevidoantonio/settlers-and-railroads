@@ -1,0 +1,415 @@
+row_id,year,month,day,date_text,place_as_printed,state_as_printed,troops_engaged,heitman_page,not_located_reason,on_priority_roster
+894,1865,1,24,Jan 24,"Little Cienega, Ariz",Ariz,"Detach F, 5 inf",425,no Geographic Names Information System candidate in the period or adjacent states,no
+923,1866,3,22,Mar 22,"Round Valley, or Cottonwood Springs, Ariz",Ariz,"Detach F, 1 batln, 14 inf",426,9 candidates and no located engagement of the same companies within 30 days,yes
+935,1866,8,,Augl7,"West Fork of Salt River, Ariz",Ariz,"B, 1 batln, 14 inf",426,no Geographic Names Information System candidate in the period or adjacent states,no
+941,1866,10,3,Oct 3,"Cedar Valley, Ariz",Ariz,"Detacha C and E, 1 cav; detachs B, D and F, 14 inf",427,no Geographic Names Information System candidate in the period or adjacent states,no
+952,1866,11,17,Nov 17,"Sierra Ancho, Ariz",Ariz,"E, 1 cav",427,no Geographic Names Information System candidate in the period or adjacent states,no
+983,1867,4,10,Apr 10,"Black Mountains, Ariz",Ariz,"Detachs B and I, 8 cav",427,"26 candidates; nearest 23 km from the itinerary anchor, next 31 km; not decisive",yes
+984,1867,4,16,Apr 16,"Black Mountains, Ariz",Ariz,"Detachs B and I, 8 cav",427,"26 candidates; nearest 23 km from the itinerary anchor, next 31 km; not decisive",yes
+1044,1867,8,1,Aug 1,"Willow Creek, Ariz",Ariz,"Detach H, 14 inf",429,19 candidates and no located engagement of the same companies within 30 days,yes
+1092,1867,11,14,Nov 14-15,"Near Tonto Creek, Ariz",Ariz,Detach Indian scouts,430,2 candidates and no located engagement of the same companies within 30 days,yes
+1116,1868,3,25,Mar 25,"Cottonwood Springs, Ariz",Ariz,"Detach B, 14 inf",430,74 candidates and no located engagement of the same companies within 30 days,yes
+1133,1868,5,1,May 1,"San Pedro River, Ariz",Ariz,"E, 1 cav",431,"1 candidates; nearest 1757 km from the itinerary anchor, next inf km; not decisive",yes
+1139,1868,5,18,May 18,"Rio Salinas, Ariz",Ariz,"B and L, 8 cav",431,no Geographic Names Information System candidate in the period or adjacent states,no
+1149,1868,6,16,June 16,"Toddy Mountain, Ariz",Ariz,"Detach E, 1 cav",431,no Geographic Names Information System candidate in the period or adjacent states,no
+1174,1868,9,4,Sept 4-6,"Tonto Creek, Ariz",Ariz,"E, 1 cav; 1, 8 cav; Indian scouts",432,"2 candidates; nearest 98 km from the itinerary anchor, next 225 km; not decisive",yes
+1175,1868,9,9,Sept 9,"Tor to Plateau, Ariz",Ariz,"Detach B, 8 cav",432,no Geographic Names Information System candidate in the period or adjacent states,no
+1177,1868,9,10,Sept 10,"Near Lower Aqua Frio, Ariz",Ariz,"Detach B, 8 cav",432,no Geographic Names Information System candidate in the period or adjacent states,no
+1207,1868,11,23,Nov 23,"Bill Williams Mountains, Ariz",Ariz,"B, 8 cav",432,"2 candidates; nearest 181 km from the itinerary anchor, next 230 km; not decisive",yes
+1214,1869,1,8,Jan 8-15,"Scout in Bill Williams Mountains, Ariz",Ariz,"B and L, 8 cav",433,"2 candidates; nearest 67 km from the itinerary anchor, next 130 km; not decisive",yes
+1219,1869,2,5,Feb 5,"Black Mesa, Ariz",Ariz,"Detach L, 8 cav",433,"20 candidates; nearest 58 km from the itinerary anchor, next 95 km; not decisive",yes
+1231,1869,4,14,Apr 14,"Cienega, Ariz",Ariz,"Detach E, 32 inf",433,no Geographic Names Information System candidate in the period or adjacent states,no
+1255,1869,6,19,June 19-July 5,"Red Rock country, Ariz",Ariz,"L, 8 cav",433,"a region (country), not a site",no
+1257,1869,6,27,June 27,"Great Mouth Canyon, Ariz",Ariz,"K, 8 cav",434,"1 candidates; nearest 492 km from the itinerary anchor, next inf km; not decisive",no
+1265,1869,7,13,July 13-Aug 19,"Scout from Camp Grant, White Mountains, Ariz",Ariz,"Detachs K and L, 1 cav; detachs B, F, and I, 32 inf",434,conflict,yes
+1284,1869,10,8,Oct 8,"Chiricahua Pass, Ariz",Ariz,"G, 1 cav",434,no Geographic Names Information System candidate in the period or adjacent states,no
+1285,1869,10,12,Oct 12,"Red Rock, Ariz",Ariz,"L, 8 cav",434,"4 candidates; nearest 86 km from the itinerary anchor, next 111 km; not decisive",yes
+1289,1869,11,6,Nov 6,"Garde, Ariz",Ariz,"K, 8 cav",434,no Geographic Names Information System candidate in the period or adjacent states,no
+1291,1869,11,10,Nov 10,"Tompkins Valley, Ariz",Ariz,"Detach L, 8 cav",434,no Geographic Names Information System candidate in the period or adjacent states,no
+1304,1870,1,13,Jan 13-Feb 3,"North of Gila River, Ariz",Ariz,"Detachs K and M, 1 cav",435,"1 candidates; nearest 123 km from the itinerary anchor, next inf km; not decisive",yes
+1315,1870,4,30,Apr 30,"j Final Mountains, near San Carlos, Ariz",Ariz,"Detach E, 1 cav; B, 3 cav; detach A, 21 inf",435,"1 candidates; nearest 239 km from the itinerary anchor, next inf km; not decisive",no
+1327,1870,6,2,June 2,"Near Copper Canyon, Ariz",Ariz,"Detach C, 21 inf",435,8 candidates and no located engagement of the same companies within 30 days,yes
+1330,1870,6,5,June 5,"Black Canyon, Ariz",Ariz,"Detach M, 3 cav",435,"16 candidates; nearest 39 km from the itinerary anchor, next 47 km; not decisive",yes
+1337,1870,6,15,June 15,"East branch of Rio Verde, Ariz",Ariz,"E, 3 cav",435,"1 candidates; nearest 185 km from the itinerary anchor, next inf km; not decisive",yes
+1348,1870,8,18,Aug 18,"Mescal Ranch, Ariz",Ariz,"Detach D, 21 inf",436,no Geographic Names Information System candidate in the period or adjacent states,no
+1362,1871,1,1,Jan 1,"Final Mountains, near Gila River, Ariz",Ariz,"Detachs G, 1 cav, and H, 3 cav",436,"1 candidates; nearest 124 km from the itinerary anchor, next inf km; not decisive",yes
+1366,1871,2,,Febl3,"Sierra Galiuro, Ariz",Ariz,"F, 3 cav",436,no Geographic Names Information System candidate in the period or adjacent states,no
+1370,1871,4,4,Apr 4,"Sierra Ancho, Ariz",Ariz,"F, 3 cav",436,no Geographic Names Information System candidate in the period or adjacent states,no
+1400,1871,10,24,Oct 24,"Horseshoe Canyon, Ariz",Ariz,"K, 3 cav",437,3 candidates and no located engagement of the same companies within 30 days,yes
+1409,1872,5,6,May 6,"Scout from Camp Hualpai, Ariz",Ariz,"Detach K, 5 cav",437,a scout or march from a post; Heitman gives no site,no
+1412,1872,5,19,May 19,"Scout from Camp Hualpai, Ariz",Ariz,"Detach K, 5 cav",437,a scout or march from a post; Heitman gives no site,no
+1423,1872,7,25,July 25,"Moore's ranch, Sonora Valley, Ariz",Ariz,"Detach F, 5 cav",437,no Geographic Names Information System candidate in the period or adjacent states,yes
+1436,1872,9,30,Sept 30,"Squaw Peak, Ariz",Ariz,"Detach A, 1 cav",438,8 candidates and no located engagement of the same companies within 30 days,yes
+1442,1872,11,25,Nov 25,"Red Rocks or Hell Canyon, Ariz",Ariz,"C, 5 cav; Piute scouts",438,12 candidates and no located engagement of the same companies within 30 days,no
+1443,1872,11,26,Nov 26,"Red Rock Country, Ariz",Ariz,"B, 5 cav",438,"a region (country), not a site",no
+1445,1872,12,7,Dec 7-8,"Red Rock Country, Ariz",Ariz,"K, 5 cav; detach G, 23 inf; Indian scouts",438,"a region (country), not a site",no
+1446,1872,12,11,Dec 11,"Bad Rock Mountain, north of Old Camp Reno, Ariz",Ariz,"DetachsLand M, 1 cav; detach I, 23 inf; Indian scouts",438,no Geographic Names Information System candidate in the period or adjacent states,no
+1448,1872,12,14,Dec 14,"Indian Run, Ariz",Ariz,"E, 5 cav",438,no Geographic Names Information System candidate in the period or adjacent states,no
+1481,1873,6,16,June 16,"Forks of Ton to Creek, Ariz",Ariz,"Detach C, 5 cav; Indian scouts",439,2 candidates and no located engagement of the same companies within 30 days,yes
+1489,1873,9,29,Sept 29,"Sierra Ancho, Ariz",Ariz,"Detachs F, I, and L, 5 cav; detach H, 23 inf; Indian scouts",439,no Geographic Names Information System candidate in the period or adjacent states,no
+1496,1873,12,4,Dec 4,"East Fork River, Ariz",Ariz,"K, 5 cav; Indian scouts",439,no Geographic Names Information System candidate in the period or adjacent states,no
+1498,1873,12,8,"Dec 8Jan 20, 1874","Scout from San Carlos, Ariz",Ariz,"Detach C, 5 cav; Indian scouts",439,a scout or march from a post; Heitman gives no site,yes
+1500,1873,12,23,Dec 23,"Cave Creek, Ariz",Ariz,"K, 5 cav; Indian scouts",439,"7 candidates; nearest 85 km from the itinerary anchor, next 100 km; not decisive",yes
+1502,1874,1,4,Jan 4,"Wild Rye Creek, Ariz",Ariz,"B, 5 cav; Indian scouts",439,no Geographic Names Information System candidate in the period or adjacent states,no
+1503,1874,1,8,Jan 8,"Pleasant Valley, headwaters of Cherry Creek, Ariz",Ariz,"B, 5 cav; Indian scouts",439,"5 candidates; nearest 50 km from the itinerary anchor, next 72 km; not decisive",yes
+1508,1874,2,20,Feb 20-Apr 21,"Scout in Bill Williams' s Mountains, Ariz",Ariz,"Detach G, 5 cav",439,"2 candidates; nearest 248 km from the itinerary anchor, next 319 km; not decisive",yes
+1519,1874,5,9,May 9,"Tonto Creek, Ariz",Ariz,"Detach K, 5 cav ; Indian scouts",440,"2 candidates; nearest 54 km from the itinerary anchor, next 102 km; not decisive",yes
+1523,1874,5,27,May 27,"Sierra Ancho, Ariz",Ariz,"Detach A, 5 cav; Indian scouts",440,no Geographic Names Information System candidate in the period or adjacent states,no
+1524,1874,6,5,June 5 .,"Sierra Ancho, Ariz",Ariz,"Detach I, 5 cav",440,no Geographic Names Information System candidate in the period or adjacent states,no
+1525,1874,6,8,June 8,"Pleasant Valley, Ariz",Ariz,"B, 5 cav; Indian scouts",440,"4 candidates; nearest 182 km from the itinerary anchor, next 291 km; not decisive",yes
+1534,1874,8,15,Aug 15,"Near San Carlos, Ariz",Ariz,Indian scouts,440,4 candidates and no located engagement of the same companies within 30 days,yes
+1535,1874,8,18,Aug 18,"Black Mesa, Ariz",Ariz,Indian scouts,440,20 candidates and no located engagement of the same companies within 30 days,yes
+1538,1874,8,22,Aug 22,"North end of Sierra Ancho, Ariz",Ariz,Indian scouts,440,no Geographic Names Information System candidate in the period or adjacent states,no
+1549,1874,9,17,Sept 17,"Head waters of CaveCreek, Ariz",Ariz,"Detach K, 5 cav; Indian scouts",440,7 candidates and no located engagement of the same companies within 30 days,yes
+1556,1874,10,23,Oct 23,"i Old Pueblo Fork of Little Colorado River, Ariz",Ariz,"Detach I, 5 cav; Indian scouts",441,no Geographic Names Information System candidate in the period or adjacent states,no
+1557,1874,10,29,Oct 29,"; Cave Creek, Ariz",Ariz,"Detach K, 5 cav",441,7 candidates and no located engagement of the same companies within 30 days,yes
+1564,1874,11,25,Nov 25,"Sno w Lake, or Jarvis Pass, Ariz",Ariz,"Detachs A and K, 5 cav",441,no Geographic Names Information System candidate in the period or adjacent states,no
+1575,1875,1,29,Jan 29,"Sierra Ancho, Ariz",Ariz,"Detach K, 5 cav",441,no Geographic Names Information System candidate in the period or adjacent states,no
+1614,1876,8,15,Aug 15,"Red Rock country, Ariz",Ariz,"Detach E, 6 cav; Indian scouts",442,"a region (country), not a site",no
+1619,1876,9,18,Sept 18,"Caves east of Verde, Ariz",Ariz,Indian scouts,442,no Geographic Names Information System candidate in the period or adjacent states,no
+3158,1878,1,7,Jan 7,"Near Tonto Creek, Ariz",Ariz,"Detach A, 6 cav and B, 8 inf; (continues)",444,2 candidates and no located engagement of the same companies within 30 days,yes
+1743,1880,5,7,May 7,"Ash Creek Valley, Ariz",Ariz,"Detach E, 6 cav; Indian scouts",446,no Geographic Names Information System candidate in the period or adjacent states,no
+1775,1881,9,30,Sept 30,"San Carlos, Ariz",Ariz,"A, B, C, and E, 6 cav",446,"4 candidates; nearest 63 km from the itinerary anchor, next 64 km; not decisive",yes
+1779,1881,11,3,Nov 3,"Canyon Creek, Ariz",Ariz,Indian scouts,447,5 candidates and no located engagement of the same companies within 30 days,yes
+1781,1882,4,23,Apr 23,"Near Stein's Pass, Ariz",Ariz,"Detach M, 4 cav; Indian scouts",447,no Geographic Names Information System candidate in the period or adjacent states,no
+1811,1886,10,18,Oct 18,"Black River Mountains, Ariz",Ariz,"H, 10 cav",448,no Geographic Names Information System candidate in the period or adjacent states,no
+1838,1896,5,16,May 16,"In mountains near Lang's ranch, Ariz",Ariz,"Detachs C, E, and I, 7 cav, Indian scouts",449,no Geographic Names Information System candidate in the period or adjacent states,no
+237,1850,5,9,May 9,"Clear Lake and Pitt River, Cal",Cal,"C, 1 dragoons; detach M, 3 art; detachs A, E, and G, 2 inf",400,stream reach midpoint within the period state; no itinerary anchor; not used: radius 85.5 km exceeds 50 km,no
+240,1850,7,5,July 5,"Pitt River, Cal",Cal,"C, 1 dragoons; detach M, 3 art; detachs A, E, and G, 2 inf",400,stream reach midpoint within the period state; no itinerary anchor; not used: radius 85.5 km exceeds 50 km,no
+327,1857,6,10,June 10,"Pitt River Canyon, Cal",Cal,"D, 4 inf",403,no Geographic Names Information System candidate in the period or adjacent states,no
+331,1857,7,2,"July 2, 26","Pitt River country, Cal",Cal,"D, 4 inf",403,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 85.8 km exceeds 50 km",no
+368,1859,1,9,Jan 9,"Mojave country, Cal",Cal,"Detachs B and K, 1 dragoons",404,"a region (country), not a site",no
+432,1861,5,8,May 8,"Redwood Creek, Cal",Cal,"Detach B, 4 inf",406,22 candidates and no located engagement of the same companies within 30 days,no
+434,1861,5,14,May 14,"Boulder Creek, Cal",Cal,"Detach B, 4 inf",406,26 candidates and no located engagement of the same companies within 30 days,yes
+437,1861,6,3,June 3,"Redwood Creek, Cal",Cal,"B, 4 inf",406,22 candidates and no located engagement of the same companies within 30 days,no
+454,1861,8,5,Aug 5,"Goose Lake, Cal",Cal,"F, 1 cav",406,6 candidates and no located engagement of the same companies within 30 days,no
+930,1866,7,29,July 29,"East of Owens Lake, Cal",Cal,"Detach D, 1 cav",426,no Geographic Names Information System candidate in the period or adjacent states,no
+956,1866,12,5,Dec 5,"Surprise Valley, Cal",Cal,"Detach A, 1 cav",427,3 candidates and no located engagement of the same companies within 30 days,yes
+975,1867,2,,Febl6,"Surprise Valley, Cal",Cal,"Detach A, 1 cav; detach C, 9 inf",427,"3 candidates; nearest 254 km from the itinerary anchor, next 328 km; not decisive",yes
+1057,1867,8,22,Aug 22,"Surprise Valley, Cal",Cal,Boise Indian scouts,429,3 candidates and no located engagement of the same companies within 30 days,yes
+1474,1873,5,10,May 10,"Lake Soras, Cal",Cal,"B and G, 1 cav; B, 4 art; Indian scouts",439,no Geographic Names Information System candidate in the period or adjacent states,no
+1479,1873,6,1,June 1,"Willow Creek, Cal",Cal,"F, 1 cav",439,68 candidates and no located engagement of the same companies within 30 days,yes
+1003,1867,6,2,June 2,"Fairview, Colo",Colo,"G, 4 inf",428,4 candidates and no located engagement of the same companies within 30 days,yes
+1183,1868,9,15,Sept 15,"Big Sandy Creek, Colo",Colo,"I, 10 cav",432,stream reach midpoint within the period state; no itinerary anchor; not used: radius 100.8 km exceeds 50 km,yes
+1260,1869,7,5,July 5,"Frenchman's Fork, Colo",Colo,"A, E, and M, 5 cav; Pawnee scouts",434,no Geographic Names Information System candidate in the period or adjacent states,yes
+1794,1884,7,15,July 15,"Wormington Canyon, Colo",Colo,"B and F, 6 cav",447,no Geographic Names Information System candidate in the period or adjacent states,no
+927,1866,7,17,July 17,"Reno Creek, Dak",Dak,"D, E, and F, 2 batln, 18 inf",426,"1 candidates; nearest 242 km from the itinerary anchor, next inf km; not decisive",no
+929,1866,7,20,July 20,"Crazy Woman's Fork, Dak",Dak,"Detach G, 2 batln, 18 inf",426,no Geographic Names Information System candidate in the period or adjacent states,yes
+996,1867,5,23,May 23,"Near Bridger's ferry, Dak",Dak,"E, 2 cav",428,no Geographic Names Information System candidate in the period or adjacent states,yes
+1026,1867,7,3,July 3,"Bad Lands, Dak",Dak,"Detach A, 4 inf",428,no Geographic Names Information System candidate in the period or adjacent states,yes
+1049,1867,8,13,Aug 13,"O'Connor's Springs, near Crazy Woman's Fork, Dak",Dak,"B and detach A, 27 inf",429,no Geographic Names Information System candidate in the period or adjacent states,yes
+1080,1867,10,20,Oct 20,"Crazy Woman's Fork, Dak",Dak,,429,no Geographic Names Information System candidate in the period or adjacent states,yes
+1082,1867,10,26,Oct 26,"Shell Creek, Dak",Dak,"D, 2 cav",429,"single in-state candidate, but a longer stream of the same name lies in an adjacent state; no itinerary anchor",yes
+1085,1867,11,4,Nov 4,"Goose Creek, Dak",Dak,"Detachs D, E, G, H, and I, 27 inf",430,10 candidates and no located engagement of the same companies within 30 days,yes
+1096,1867,11,29,Nov 29,"Shell Creek, Dak",Dak,"D, 2 cav",430,"single in-state candidate, but a longer stream of the same name lies in an adjacent state; no itinerary anchor",yes
+1114,1868,3,20,Mar 20,"Horseshoe and Twin Springs ranches, Dak",Dak,,430,no Geographic Names Information System candidate in the period or adjacent states,yes
+1417,1872,6,14,June 14,"Ponca Agency, Dak",Dak,"Detachs B, D, G, H, and K, 22 inf",437,no Geographic Names Information System candidate in the period or adjacent states,yes
+1569,1874,12,12,Dec 12,"Standing Rock Agency, Dak",Dak,"F and L, 7 cav",441,no Geographic Names Information System candidate in the period or adjacent states,yes
+1587,1875,7,6,July 6,"' Ponca Agency, Dak",Dak,"Detach G, 1 inf",441,no Geographic Names Information System candidate in the period or adjacent states,yes
+1636,1877,2,23,Feb 23,"Hay Creek, near Deadwood, Dak",Dak,"C, 3 cav",443,18 candidates and no located engagement of the same companies within 30 days,yes
+1647,1877,7,21,July 21,"Belle Fourche, Dak",Dak,"Detachs A, D, E, F, andG, 3 cav",443,2 candidates and no located engagement of the same companies within 30 days,no
+95,1836,4,12,Apr 12,"FtBarnwell(Volusia), Fla",Fla,Detachs 1 art and 4 inf,394,no Geographic Names Information System candidate in the period or adjacent states,no
+99,1836,7,19,July 19,"WelikaPond, Fla",Fla,"Detachs D, 2 dragoons; C and F, 1 art; D and F, 2 art, and C, H, and I, 3 art",394,no Geographic Names Information System candidate in the period or adjacent states,no
+105,1837,1,27,Jan 27,"Hatcheeluskee Creek, near Great Cypress Swamp, Fla",Fla,"Detach E, 4 art",395,no Geographic Names Information System candidate in the period or adjacent states,no
+107,1837,2,9,Feb 9,"Clear River, Fla",Fla,"K, 4 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+121,1839,2,28,Feb 28,"Ft Miami, Fla",Fla,"Detach I, 2 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+119,1839,2,,Febll,"New River Inlet, Fla",Fla,"K, 3 art",395,no Geographic Names Information System candidate in the period or adjacent states,no
+123,1839,5,2,May 2,"Near Ft Frank Brooke, Fla",Fla,"F, 6 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+124,1839,5,20,May 20,"Between Fts No. 3 and No. 4, Fla",Fla,"Detach K, 7 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+127,1839,8,29,Aug 29,"Near Ft Andrews, Fla",Fla,"Detach I, 6 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+131,1840,1,21,Jan 21,"Near Suwannee, Fla",Fla,"B, 1 inf",395,3 candidates and no located engagement of the same companies within 30 days,no
+133,1840,1,24,Jan 24,"Near Ft Preston, Fla",Fla,"Detach E, 2 dragoons",395,no Geographic Names Information System candidate in the period or adjacent states,no
+134,1840,2,,Febl,"Near Ft No. 5, Fla",Fla,"Detach C, 7 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+135,1840,2,,FeblO,"Near Ft No. 3, Fla",Fla,"H, 7 inf",396,no Geographic Names Information System candidate in the period or adjacent states,no
+138,1840,4,10,Apr 10,"Near Ft Wool, Fla",Fla,"I I, 2 dragoons",396,no Geographic Names Information System candidate in the period or adjacent states,no
+142,1840,4,25,Apr 25,"Near Ft Barker, Fla",Fla,"Detach I, 1 inf",396,no Geographic Names Information System candidate in the period or adjacent states,no
+146,1840,7,12,July 12,"Cow Creek Hammock, near Ft Brady, Fla",Fla,"B, 2 inf",396,no Geographic Names Information System candidate in the period or adjacent states,no
+148,1840,7,16,July 16,"Near Ft Russell, Fla",Fla,"Detach I, 2 dragoons",396,no Geographic Names Information System candidate in the period or adjacent states,no
+149,1840,7,24,July 24,"Wekiva River, Fla",Fla,"Detachs A and F, 2 dragoons",396,2 candidates and no located engagement of the same companies within 30 days,no
+150,1840,7,26,July 26,"New River Inlet, Fla",Fla,"Detach K, 3 art",396,no Geographic Names Information System candidate in the period or adjacent states,no
+151,1840,8,13,Aug 13,"Near Ft Wheelock, Fla",Fla,"Detachs A and C, 7 inf",396,no Geographic Names Information System candidate in the period or adjacent states,no
+159,1841,3,4,Mar 4,"Ocklawaha River, Fla",Fla,"G, 2 inf",396,"1 candidates; nearest 120 km from the itinerary anchor, next inf km; not decisive",no
+160,1841,7,16,July 16,"Near Ocklawaha River, Fla",Fla,"Detach C, 7 inf; D, 8 inf",396,"1 candidates; nearest 202 km from the itinerary anchor, next inf km; not decisive",no
+163,1841,12,20,Dec 20,"Big Cypress Swamp, Fla",Fla,"Detach D, 4 inf; I, 8 inf",396,6 candidates and no located engagement of the same companies within 30 days,no
+166,1842,4,19,Apr 19,"Big Hammock of Pilaklikaha, Fla",Fla,"K, 2 dragoons; C, F, and I, 2 inf; C, D, F, and I, 4 inf; B, 8 inf",396,no Geographic Names Information System candidate in the period or adjacent states,no
+321,1857,3,4,Mar 4-Apr 23,"Big Cypress Swamp, Fla",Fla,"M, 4art; A, B, D, E, F, G, H, and 1, 5 inf",403,6 candidates and no located engagement of the same companies within 30 days,no
+116,1838,8,16,Aug 16,"Near Ft Norton, Ga",Ga,"Detach F, 2 dragoons",395,no Geographic Names Information System candidate in the period or adjacent states,no
+924,1866,5,27,May 27,"South Canyon of Owyhee River, Idaho",Idaho,"A and C, 2 batln, 14 inf",426,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 138.6 km exceeds 50 km",yes
+936,1866,8,26,Aug 26,"Near South Fork, Owyhee River, Idaho",Idaho,"M, 1 cav",426,"1 candidates; nearest 795 km from the itinerary anchor, next inf km; not decisive",yes
+964,1866,12,26,Dec 26,"Owyhee Creek, Idaho",Idaho,"Detach F, 1 cav",427,no Geographic Names Information System candidate in the period or adjacent states,yes
+967,1867,1,8,Jan 8,"Owyhee River, Idaho",Idaho,"Detach M, 1 cav; Indian scouts",427,"1 candidates; nearest 106 km from the itinerary anchor, next inf km; not decisive",yes
+976,1867,2,,Febl6,"Near Warm Springs, Idaho",Idaho,"M, 1 cav",427,"21 candidates; nearest 165 km from the itinerary anchor, next 224 km; not decisive",yes
+1143,1868,5,29,May 29,"Camp Lyon, near Owyhee River, Idaho",Idaho,"Detach M, 1 cav, and Indian scouts",431,stream reach midpoint within the period state; no itinerary anchor; not used: radius 109.3 km exceeds 50 km,yes
+1150,1868,6,24,June 24,"Near Battle Creek, Idaho",Idaho,"A, 23 inf",431,"8 candidates; nearest 211 km from the itinerary anchor, next 279 km; not decisive",yes
+1158,1868,7,25,July 25,"Big Salmon River, Idaho",Idaho,"Detach H, 23 inf, and Indian scouts",431,no Geographic Names Information System candidate in the period or adjacent states,yes
+1159,1868,7,26,July 26,"Juniper Canyon, Idaho",Idaho,"Detach E, 23 inf",431,"2 candidates; nearest 104 km from the itinerary anchor, next 767 km; not decisive",yes
+1660,1878,1,16,Jan 16,"Ross Fork Agency, Idaho",Idaho,"B, F, and I, 5 cav; C, D, E, and G, 14 inf",444,not found,yes
+1677,1878,8,9,Aug 9,"Bennett Creek, Idaho",Idaho,"Detach K, 12 inf",444,not found,yes
+3159,1879,7,29,July 29,"Big Creek, Idaho",Idaho,"C and detach K, 2 inf",445,17 candidates and no located engagement of the same companies within 30 days,yes
+1704,1879,8,19,Aug 19,"Big Creek, Idaho",Idaho,Indian scouts,445,17 candidates and no located engagement of the same companies within 30 days,yes
+1705,1879,8,20,Aug 20,"Salmon River, Idaho",Idaho,"D and G, 1 cav",445,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 139.4 km exceeds 50 km",yes
+1706,1879,8,20,Aug 20,"Big Creek, Idaho",Idaho,"C and detach K, 2 inf",445,17 candidates and no located engagement of the same companies within 30 days,yes
+1711,1879,9,21,Sept 21,"Big Meadow, Idaho",Idaho,i Indian scouts,445,6 candidates and no located engagement of the same companies within 30 days,yes
+1712,1879,9,22,Sept 22,"Near Middle Fork, Salmon River, Idaho",Idaho,j Do,445,7 candidates and no located engagement of the same companies within 30 days,yes
+1718,1879,10,1,"Oct 1,6","J Chamberlain Basin, Idaho",Idaho,j Indian scouts,445,2 candidates and no located engagement of the same companies within 30 days,yes
+197,1847,6,26,June 26,"Grande Prairie, near Arkansas River, Ind. T",Ind T,"B, 1 dragoons",398,no Geographic Names Information System candidate in the period or adjacent states,yes
+1397,1871,9,19,Sept 19,"Foster Springs, Ind T",Ind T,"Detach B, 10 cav",437,no Geographic Names Information System candidate in the period or adjacent states,yes
+1420,1872,7,12,July 12,"Deep River, Ind T",Ind T,"A and L, 10 cav",437,no Geographic Names Information System candidate in the period or adjacent states,yes
+1422,1872,7,22,July 22,"Otter Creek, Ind T",Ind T,"A and L, 10 cav",437,9 candidates and no located engagement of the same companies within 30 days,yes
+1515,1874,4,,Aprl,"Bull Bear Creek, Ind T",Ind T,"Detach G, 6 cav",440,no Geographic Names Information System candidate in the period or adjacent states,yes
+1526,1874,6,19,June 19,"Buffalo Creek, Ind T",Ind T,"Detachs K, 6 cav, and D, 3 inf",440,11 candidates and no located engagement of the same companies within 30 days,yes
+1582,1875,6,3,June 3,"Hackberry Creek, Ind T",Ind T,"Detach A, 4 cav",441,8 candidates and no located engagement of the same companies within 30 days,yes
+334,1857,7,29,July 29,"Solomon's Fork, Kansas River, Kans",Kans,"A, B, D, E, G, and H, 1 cav; C, D, and G, 6 irif",403,stream reach midpoint within the period state; no itinerary anchor; not used: radius 55.6 km exceeds 50 km,yes
+411,1860,8,6,Aug 6,"Cottonwood Creek, Kans",Kans,"A, B, C, D, E, and I, 1 cav",405,62 candidates and no located engagement of the same companies within 30 days,yes
+453,1861,8,4,Aug 4-6,"Whelan or Beaver Creek, Kans",Kans,"B, D, and 1, 4 cav",406,24 candidates and no located engagement of the same companies within 30 days,yes
+3152,1867,6,24,Do [June 24],"North Fork of Republican River, Kans",Kans,"Detach A, 7 cav",428,"1 candidates; nearest 104 km from the itinerary anchor, next inf km; not decisive",no
+3154,1867,6,26,Do [June 26],"South Fork of Republican River, Kans",Kans,"Detach D, 7 cav",428,"1 candidates; nearest 148 km from the itinerary anchor, next inf km; not decisive",yes
+1032,1867,7,11,July 11,"Bluff Ranch, Kans",Kans,"Detach I, 37 inf",428,not found,yes
+1039,1867,7,22,July 22,"Beaver Creek, Kans",Kans,"Detach M, 2 cav",429,16 candidates and no located engagement of the same companies within 30 days,yes
+1055,1867,8,21,Aug 21-22,"Prairie Dog Creek, Kans",Kans,"F, 10 cav",429,"1 candidates; nearest 80 km from the itinerary anchor, next inf km; not decisive",no
+1064,1867,9,16,Sept 16,"Saline River, Kans",Kans,"Detach G, 10 cav",429,stream reach midpoint within the period state; no itinerary anchor; not used: radius 138.7 km exceeds 50 km,no
+1067,1867,9,22,Sept 22,"! Pawnee Fork Bluff, Kans",Kans,"Detach A, 3 inf",429,not found,yes
+1070,1867,9,25,Sept 25,"Bluff Ranch, Kans",Kans,"Detach I, 37 inf",429,not found,yes
+1163,1868,8,2,Aug 2,"Cimarron River, Kans",Kans,"K, 7 cav",431,no Geographic Names Information System candidate in the period or adjacent states,yes
+1166,1868,8,13,Aug 13,"Saline River, Kans",Kans,"Detachs H and M, 7 cav",431,"1 candidates; nearest 127 km from the itinerary anchor, next inf km; not decisive",no
+1190,1868,10,3,Oct 3,"Cow Creek, Kans",Kans,"Detach D, 3 inf",432,"7 candidates; nearest 57 km from the itinerary anchor, next 67 km; not decisive",yes
+1192,1868,10,12,Oct 12,"Big Bend of Arkansas River, Kans",Kans,"H, K, and M, 7 cav",432,no Geographic Names Information System candidate in the period or adjacent states,yes
+1193,1868,10,13,Oct 13-30,"White Woman's Fork, near Republican River, Kans",Kans,"H, 2 cav",432,stream reach midpoint within the period state; no itinerary anchor; not used: radius 77.0 km exceeds 50 km,no
+1206,1868,11,20,Nov 20,"Mulberry Creek, Kans",Kans,Indian scouts,432,13 candidates and no located engagement of the same companies within 30 days,yes
+1217,1869,1,29,Jan 29,"Mulberry Creek, Kans",Kans,"Detachs C, G, H, and K, 9 cav",433,13 candidates and no located engagement of the same companies within 30 days,yes
+1251,1869,6,11,June 11,"Salmon River, Kans",Kans,"K, ] art",433,not found,yes
+1263,1869,7,8,July 8,"Republican Ri v^er, Kans",Kans,,434,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 226.6 km exceeds 50 km",no
+1281,1869,9,26,Sept 26,"Prairie Dog Creek, Kans",Kans,"D, C, and M, 2 cav; B, E, F, L, and M, 5 cav; Pawnee scouts",434,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 97.2 km exceeds 50 km",no
+1324,1870,5,31,May 31,"Carlyle Station, Kans",Kans,,435,needs_source,no
+1326,1870,6,1,June 1,"Solomon River, Kans",Kans,"Detach M, 7 cav",435,"1 candidates; nearest 193 km from the itinerary anchor, next inf km; not decisive",no
+1360,1870,11,18,Nov 18,"Lowell Station, Kans",Kans,,436,not found,yes
+1572,1875,1,3,Jan 3-6,"Hackberry Creek, Kans",Kans,"Detachs F, 5 inf, and K, 19 inf",441,6 candidates and no located engagement of the same companies within 30 days,yes
+1590,1875,10,27,Oct 27,"Between Buffalo and Smoky Hill stations, Kans",Kans,"Detach H, 5 cav",441,not found,yes
+1686,1878,9,21,Sept 21-22,"Sand Creek, Kans",Kans,"F, G, H, and I, 4 cav; A, 16 inf; detach F, 19 inf",444,not found,yes
+1476,1873,5,18,May 18,"Near Remolina, Mexico",Mexico,"A, B, C, E, I, and M, 4 cav; Indian scouts",439,outside the United States,no
+1612,1876,7,30,July 30,"Near Saragossa, Mexico",Mexico,"Detach B, 10 cav; Indian scouts",442,outside the United States,no
+1635,1877,1,28,Jan 28,"Sierra Boca Grande, Mexico",Mexico,"Detach C, 9 cav",443,outside the United States,no
+1654,1877,9,29,Sept 29,"Near Saragossa, Mexico",Mexico,"Detachs A and F, 8 cav; detach C, 10 cav; Indian scouts",443,outside the United States,no
+1657,1877,11,29,Nov 29-30,"Sierra del Carmen, Mexico",Mexico,"A and K, 8cav; C, lOcav; Indian scouts",443,outside the United States,no
+1723,1879,10,27,Oct 27,"San Guzman Mountains, near Corralitos, Mexico",Mexico,"Detach A, 6 cav; detachs B, C, G, and H, 9cav; Indian scouts",445,outside the United States,no
+1760,1881,2,5,Feb 5,"Candelaria Mountains, Mexico",Mexico,"Detach K, 9 cav; Indian scouts",446,outside the United States,no
+1762,1881,5,3,May 3,"Sierra del Burro, Mexico",Mexico,Seminole negro scouts,446,outside the United States,no
+1793,1883,5,15,May 15,"Babispe River, in Sierra Madre, Mexico",Mexico,"Indian scouts, A, B, C, D, E, F, and G",447,outside the United States,no
+1796,1885,6,8,June 8,"Guadalupe Canyon, Sonora, Mexico",Mexico,"Detachs C, D, and G, 4 cav",447,outside the United States,no
+1797,1885,6,21,June 21,"Opunto, Sonora, Mexico",Mexico,Indian scouts,447,outside the United States,no
+1799,1885,7,28,July 28,"Sierra Madre, Sonora, Mexico",Mexico,"Detachs G, H, and K; Indian scouts",447,outside the United States,no
+1800,1885,8,7,Aug 7,"Sierra Madre, Sonora, Mexico",Mexico,"Detachs G, H, I, and K; Indian scouts",447,outside the United States,no
+1801,1885,9,22,Sept 22,"Torres Mountains, Mexico",Mexico,"Detachs G, H, I, and K; Indian scouts",447,outside the United States,no
+1806,1886,1,10,Jan 10-11,"Near Aros River, Sonora, Mexico",Mexico,"Indian scouts; A, B, and C",447,outside the United States,no
+1807,1886,5,3,May 3,"Near Penito Mountains, Sonora, Mexico",Mexico,"K, 10 cav",447,outside the United States,no
+1808,1886,5,15,May 15,"Pinto, or Santa Cruz Mountains, Mexico",Mexico,"D, 4 cav",448,outside the United States,no
+1809,1886,6,6,June 6,"Near Buena Vista, Patagonia Mountains, Mexico",Mexico,"B, 4 cav",448,outside the United States,no
+1810,1886,7,13,July 13,"Yaqui River, Mexico",Mexico,"Detachs D and K, 8 inf ; Indian scouts",448,outside the United States,no
+5,1794,8,20,Aug 20,"Rapids of the Miami of Lake Erie, Mich",Mich,"Corps of arts and engrs; Iht dragoons; 1, 2, 3, and 4 sublegions",391,no Geographic Names Information System candidate in the period or adjacent states,no
+3151,1866,9,28,Do [Sept 28],"La Bonte Creek, Mont",Mont,"E, 2 cav",426,no Geographic Names Information System candidate in the period or adjacent states,yes
+1091,1867,11,13,Nov 13,"Crazy Woman's Fork of Powder River, Mont",Mont,Detach recruits of 27 inf,430,no Geographic Names Information System candidate in the period or adjacent states,yes
+1125,1868,4,21,Apr 21,"Upper Yellowstone River, Mont",Mont,,430,stream reach midpoint within the period state; no itinerary anchor; not used: radius 372.7 km exceeds 50 km,yes
+1142,1868,5,24,May 24,"Near Yellowstone River, Mont",Mont,"Detach F, 13 inf, and citizens",431,"1 candidates; nearest 173 km from the itinerary anchor, next inf km; not decisive",yes
+1269,1869,8,19,Aug 19,"Eagle Creek, Mont",Mont,"Detach B, 13 inf",434,15 candidates and no located engagement of the same companies within 30 days,yes
+1427,1872,8,4,Aug 4,"Near Priors Fork, Mont",Mont,"F, G, H, and L, 2 cav; C, E, G, and I, 7 inf",437,no Geographic Names Information System candidate in the period or adjacent states,yes
+1621,1876,10,11,Oct 11,"Spring Creek, Mont",Mont,"C, 17 inf; G, H, and K, 22 inf",442,169 candidates and no located engagement of the same companies within 30 days,yes
+1623,1876,10,15,Oct 15-16,"Clear Creek, Mont",Mont,"C and G, 17 inf; G, H, and detachs I and K, 22 inf",442,18 candidates and no located engagement of the same companies within 30 days,yes
+1628,1876,12,7,Dec 7,"Bark Creek, Mont",Mont,"G, H, and I, 5 inf",443,"1 candidates; nearest 731 km from the itinerary anchor, next inf km; not decisive",yes
+1661,1878,2,5,Feb 5,"Headwaters of Sunday Creek, Mont",Mont,Indian scouts,444,4 candidates and no located engagement of the same companies within 30 days,yes
+1673,1878,7,21,July 21,"Middle Fork of Clearwater River, Mont",Mont,"Detachs B, H, and I, 3 inf",444,no Geographic Names Information System candidate in the period or adjacent states,yes
+1692,1879,3,25,Mar 25,"Box Elder Creek, Mont",Mont,"E and I, 2 cav; Indian' scouts",444,"10 candidates; nearest 78 km from the itinerary anchor, next 105 km; not decisive",yes
+1696,1879,4,22,Apr 22,"Countryman's ranch, Mont",Mont,Indian scouts,444,no Geographic Names Information System candidate in the period or adjacent states,yes
+1700,1879,6,29,June 29,"Alkali Creek, Mont",Mont,Crow Indian scouts,445,31 candidates and no located engagement of the same companies within 30 days,yes
+1701,1879,7,17,July 17,"Sioux Sioux expedition, expedition, Milk Milk River, River, Mont",Mont,"A, B, C, E, G, I, and M, 2 cav; A, B, C, G, H,I, andK,5inf; C and K, 6 inf ; Indian scouts",445,no Geographic Names Information System candidate in the period or adjacent states,yes
+1702,1879,7,19,July 19,"Near Camp Loder, Mont",Mont,"Detach I, 7 inf",445,no Geographic Names Information System candidate in the period or adjacent states,yes
+1730,1880,3,8,Mar 8,"Porcupine Creek, Mont",Mont,"I and K, 5 inf",445,16 candidates and no located engagement of the same companies within 30 days,yes
+1731,1880,3,8,Mar 8,"Rosebud Creek, Mont",Mont,"Detach E, 5 inf; Indian scouts",445,2 candidates and no located engagement of the same companies within 30 days,yes
+1752,1880,8,17,Aug 17,"Little Missouri River, Mont",Mont,"Detach F, 7 cav",446,no Geographic Names Information System candidate in the period or adjacent states,yes
+1758,1881,1,2,Jan 2,"Near Poplar River, Mont",Mont,"F, 7 cav; A, B, C, F, and G, 5 inf; detachs A"", 7 inf, and F, 11 inf",446,stream reach midpoint within the period state; no itinerary anchor; not used: radius 61.4 km exceeds 50 km,yes
+1778,1881,10,8,Oct 8,"Near Milk River, Mont",Mont,"H and L, 2 cav",447,stream reach midpoint within the period state; no itinerary anchor; not used: radius 254.1 km exceeds 50 km,yes
+1792,1883,4,19,Apr 19,"Wild Horse Lake, near British line, Mont",Mont,"Detach L, 2 cav",447,"3 candidates; nearest 88 km from the itinerary anchor, next 98 km; not decisive",yes
+1819,1890,9,13,Sept 13,"Tongue River Agency, Mont",Mont,"E and G, 1 cav",448,no Geographic Names Information System candidate in the period or adjacent states,no
+225,1849,3,13,Mar 13,"El Cerro del Oya, N Mex",N Mex,"I, 1 dragoons",400,no Geographic Names Information System candidate in the period or adjacent states,no
+247,1852,2,6,Feb 6,"Near Ft Webster, N Mex",N Mex,"K, 3 inf",400,no Geographic Names Information System candidate in the period or adjacent states,no
+256,1854,3,5,Mar 5,"Cangillon River, N Mex",N Mex,"H, 2 dragoons",401,no Geographic Names Information System candidate in the period or adjacent states,no
+269,1855,1,15,Jan 15,"White Mountains, southeast of Los Lunas, N Mex",N Mex,"H, 1 dragoons",401,"5 candidates; nearest 436 km from the itinerary anchor, next 485 km; not decisive",yes
+271,1855,2,24,Feb 24,"White Mountains, southeast of Los Lunas, N Mex",N Mex,"G, 1 dragoons",401,5 candidates and no located engagement of the same companies within 30 days,yes
+272,1855,3,19,Mar 19,"Cochotope Pass, Chowatch Valley, N Mex",N Mex,"D and F, 1 dragoons; D, 2 art",401,no Geographic Names Information System candidate in the period or adjacent states,no
+273,1855,3,21,Mar 21-23,"Headwaters fork of the Puncha Pass, Arkansas River, N Mex",N Mex,"B and F, 1 dragoons; D, 2 art",401,no Geographic Names Information System candidate in the period or adjacent states,no
+274,1855,4,29,Apr 29,"Near headwaters Arkansas River, N Mex",N Mex,"D, 1 dragoons; D, 2 art",401,no Geographic Names Information System candidate in the period or adjacent states,no
+275,1855,5,1,May 1-2,"Chowatch Valley, N Mex",N Mex,"D, 1 dragoons; D, 2 art",401,no Geographic Names Information System candidate in the period or adjacent states,no
+276,1855,6,13,June 13,"Near junction of Delaware Creek with Pecos River, N Mex",N Mex,"I, 5 inf",401,no Geographic Names Information System candidate in the period or adjacent states,no
+294,1856,3,21,Mar 21,"Almagre Mountains, N Mex",N Mex,"B and I, 3 inf",402,no Geographic Names Information System candidate in the period or adjacent states,no
+300,1856,3,29,Mar 29,"Miembres Mountains, N Mex",N Mex,"B and I, 3 inf",402,"2 candidates; nearest 37 km from the itinerary anchor, next 45 km; not decisive",no
+322,1857,3,9,Mar 9,"Northern slope of Sierra de los Meimbres, N Mex",N Mex,"Detach G, mounted riflemen",403,no Geographic Names Information System candidate in the period or adjacent states,no
+323,1857,3,11,Mar 11,"Ojo del Muerto, N Mex",N Mex,"Detach B, mounted riflemen",403,no Geographic Names Information System candidate in the period or adjacent states,no
+328,1857,6,27,June 27,"Gila River, N Mex",N Mex,"B and G, 1 dragoons; B, G, and K, mounted riflemen; C and detachs F and K, 3 inf ; B, H, and I, 8 inf",403,"1 candidates; nearest 675 km from the itinerary anchor, next inf km; not decisive",yes
+351,1858,8,29,Aug 29,"Near Bear Springs, N Mex",N Mex,"Detach I, mounted riflemen",403,50 candidates and no located engagement of the same companies within 30 days,yes
+356,1858,9,25,Sept 25,"Laguna Negro, N Mex",N Mex,"I, mounted riflemen; B, 3 inf",404,no Geographic Names Information System candidate in the period or adjacent states,no
+357,1858,9,28,"Sept 28, 29","Chusca Valley and Mountains, N Mex",N Mex,"Detach E, mounted riflemen; K, 8 inf",404,no Geographic Names Information System candidate in the period or adjacent states,no
+361,1858,10,6,Oct 6,"San Juan River, N Mex",N Mex,"B and E, 8 inf",404,"1 candidates; nearest 182 km from the itinerary anchor, next inf km; not decisive",yes
+364,1858,10,17,Oct 17,"Canyon Bonita, N Mex",N Mex,"I, mounted riflemen",404,7 candidates and no located engagement of the same companies within 30 days,yes
+365,1858,10,18,Oct 18,"Juan Chu Mountains, N Mex",N Mex,"F, H, and I, mounted riflemen",404,no Geographic Names Information System candidate in the period or adjacent states,no
+370,1859,2,8,Feb 8,"Dog Canyon (Sacramento Mountains), N Mex",N Mex,"Detach D, mounted riflemen",404,6 candidates and no located engagement of the same companies within 30 days,yes
+383,1859,11,12,Nov 12-26,"Pinal Apache expedition, N Mex",N Mex,"D and detach G, 1 dragoons; A anddetachsC andH, mounted riflemen",404,no Geographic Names Information System candidate in the period or adjacent states,no
+384,1859,11,,Novl4,"Tunicha, N Mex",N Mex,"Detachs B, C, E, and G, 3 inf",404,no Geographic Names Information System candidate in the period or adjacent states,no
+396,1860,2,7,Feb 7,"Canyon Alamosa, N Mex",N Mex,"Detach F, mounted riflemen",405,4 candidates and no located engagement of the same companies within 30 days,yes
+409,1860,7,23,July 23,"Hatch's Ranch, NMex",N Mex,"E, 8 inf",405,no Geographic Names Information System candidate in the period or adjacent states,no
+421,1860,10,3,Oct 3,"Chaparita, N Mex",N Mex,"K, 8 inf",405,no Geographic Names Information System candidate in the period or adjacent states,no
+422,1860,10,13,Oct 13-28,"Southern Base of Black Rock, near Cold Springs, Navajo country, N Mex",N Mex,"B and I, mounted riflemen; G and I, 2 dragoons; A, B, D, F, G, and I, 5 inf; K, 7 inf; A, 10 inf. B and 1, mounted riflemen. A, 5 inf; D and K, 7 inf. Detach H, 2 cav",405,"a region (country), not a site",no
+3144,1860,10,24,Oct 24,"San Jose, N Mex",N Mex,"B and I, mounted riflemen",405,7 candidates and no located engagement of the same companies within 30 days,yes
+3145,1860,11,19,Nov 19,"Los Calitas, N Mex",N Mex,"A, 5 inf; D and K, 7 inf",405,no Geographic Names Information System candidate in the period or adjacent states,no
+424,1861,1,3,Jan 3,"Chusca Valley, N Mex",N Mex,"K, 5 inf",405,no Geographic Names Information System candidate in the period or adjacent states,no
+1123,1868,4,17,Apr 17,"Nesmith's Mills, near Tulerosa, N Mex",N Mex,"Detach H, 3 cav and citizens",430,no Geographic Names Information System candidate in the period or adjacent states,no
+1234,1869,4,22,Apr 22,"Sangre Canyon, N Mex",N Mex,"A, F, and H, 3 cav; I, 37 inf",433,no Geographic Names Information System candidate in the period or adjacent states,no
+1282,1869,9,29,Sept 29-0ct 6,"Miembres Mountains, N Mex",N Mex,"Detach B, 3 cav, and A and C, 38 inf",434,2 candidates and no located engagement of the same companies within 30 days,no
+1293,1869,11,18,Nov 18,"Guadalupe Mountain, N Mex",N Mex,"F, 3 cav",434,4 candidates and no located engagement of the same companies within 30 days,yes
+1347,1870,8,10,Aug 10,"Staked Plains, N Mex",N Mex,"D, 8 cav",436,no Geographic Names Information System candidate in the period or adjacent states,no
+1632,1877,1,9,Jan 9,"Leitendorf range of mountains, N Mex",N Mex,"Detachs H and L, 6 cav; Indian scouts",443,no Geographic Names Information System candidate in the period or adjacent states,no
+1658,1877,12,13,Dec 13,"Ralston Flat, N Mex",N Mex,"Detachs C, G, H, and L, 6 cav; Indian scouts",443,no Geographic Names Information System candidate in the period or adjacent states,no
+1659,1877,12,18,Dec 18,"Las Animas Mountains, N Mex",N Mex,"Do. Detach A, 6 cav and B, 8 inf; Indian scouts",443,no Geographic Names Information System candidate in the period or adjacent states,no
+1676,1878,8,5,Aug 5,"Dog Canyon, N Mex",N Mex,"F and H, 9 cav; Indian scouts",444,5 candidates and no located engagement of the same companies within 30 days,yes
+1684,1878,9,17,Sept 17,"Bear Creek, N Mex",N Mex,Indian scouts,444,10 candidates and no located engagement of the same companies within 30 days,yes
+1689,1879,1,15,Jan 15,"Cormedos Mountains, N Mex",N Mex,"A, 9 cav",444,no Geographic Names Information System candidate in the period or adjacent states,no
+1710,1879,9,19,Sept 19,"Miembres Mountains, N Mex",N Mex,Navaho Indian scouts,445,2 candidates and no located engagement of the same companies within 30 days,no
+1713,1879,9,26,Sept 26-27,"Black Mountains, N Mex",N Mex,j Do,445,22 candidates and no located engagement of the same companies within 30 days,yes
+1724,1880,1,12,Jan 12,"Rio Puerco, N Mex",N Mex,"B, C, F, H, and M, 9 cav; Indian scouts",445,"2 candidates; nearest 153 km from the itinerary anchor, next 343 km; not decisive",yes
+1725,1880,1,17,Jan 17,"San Mateo Mountains, N Mex",N Mex,"B, C, F, H, and M, 9 cav; Indian scouts",445,"3 candidates; nearest 79 km from the itinerary anchor, next 93 km; not decisive",yes
+1739,1880,4,16,Apr 16,"Camp near South Fork, N Mex",N Mex,"Detach G, 9 cav; G, 15 inf",446,"1 candidates; nearest 264 km from the itinerary anchor, next inf km; not decisive",no
+1741,1880,4,17,Apr 17,"Near Dog Canyon, N Mex",N Mex,"H and L, 9 cav; Indian scouts",446,"5 candidates; nearest 71 km from the itinerary anchor, next 121 km; not decisive",yes
+1757,1880,12,2,Dec 2,"Camp near South Fork in White Mountains, N Mex",N Mex,"C, 15 inf",446,no Geographic Names Information System candidate in the period or adjacent states,no
+1763,1881,7,17,July 17,"Alamo Canyon, N Mex",N Mex,"Detach L, 9 cav; Indian scouts",446,"9 candidates; nearest 72 km from the itinerary anchor, next 134 km; not decisive",yes
+1764,1881,7,19,July 19,"Arena Blanca, N Mex",N Mex,"Detach L, 9 cav; Indian scouts",446,no Geographic Names Information System candidate in the period or adjacent states,no
+1783,1882,4,28,Apr 28,"Hatchett Mountain, near Mexican line, N Mex",N Mex,"G and M, 6 cav; Indian scouts",447,no Geographic Names Information System candidate in the period or adjacent states,no
+1804,1885,12,9,Dec 9,"Lillie's ranch, on Clear Creek, N Mex",N Mex,"C, 8 cav",447,"8 candidates; nearest 31 km from the itinerary anchor, next 40 km; not decisive",no
+1146,1868,6,8,June 8-13,"Apache Springs, N. Mex",N. Mex,"Detachs G and I, 3 cav",431,10 candidates and no located engagement of the same companies within 30 days,yes
+1189,1868,10,3,Oct 3,"Miembres Mountains, N. Mex",N. Mex,"Detach E, 3 cav",432,2 candidates and no located engagement of the same companies within 30 days,no
+1458,1873,1,20,Jan 20,"Lower Miembres, N. Mex",N. Mex,"I, 8 cav",438,no Geographic Names Information System candidate in the period or adjacent states,no
+1462,1873,2,26,Feb 26,"Angostura, N. Mex",N. Mex,"L, 8 cav",438,4 candidates and no located engagement of the same companies within 30 days,yes
+117,1838,11,1,Nov 1,"North Carolina Mountains, N.C",N.C,"Detach I, 4 inf",395,no Geographic Names Information System candidate in the period or adjacent states,no
+1016,1867,6,20,June 20,"Foot of Black Hills, on U P R R, Nebr",Nebr,"C, Pawnee scouts",428,no Geographic Names Information System candidate in the period or adjacent states,yes
+1054,1867,8,17,Aug 17,"Near Plum Creek, Nebr",Nebr,Pawnee scouts,429,8 candidates and no located engagement of the same companies within 30 days,yes
+1171,1868,8,28,Aug 28,"Near Platte River, Nebr",Nebr,"Pawnee scouts, A",432,stream reach midpoint within the period state; no itinerary anchor; not used: radius 221.8 km exceeds 50 km,no
+1172,1868,8,30,Aug 30,"Republican River, Nebr",Nebr,"A and B, Pawnee scouts",432,no Geographic Names Information System candidate in the period or adjacent states,no
+1266,1869,7,22,July 22-23,"North Platte, Nebr",Nebr,"K, 2 cav",434,3 candidates and no located engagement of the same companies within 30 days,yes
+1331,1870,6,8,June 8,"Red Willow Creek, Nebr",Nebr,"I, 5 cav",435,2 candidates and no located engagement of the same companies within 30 days,yes
+1338,1870,6,18,June 18,"North Platte, Nebr",Nebr,"E, 2 cav",435,3 candidates and no located engagement of the same companies within 30 days,yes
+1342,1870,6,27,June 27,"Calamus River, Nebr",Nebr,"Detach K, 2 cav",435,stream reach midpoint within the period state; no itinerary anchor; not used: radius 53.0 km exceeds 50 km,no
+1589,1875,8,28,Aug 28-Sept2,"North Platte River north of Sidney, Nebr",Nebr,"Detach G, 3 cav",441,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 242.2 km exceeds 50 km",yes
+1605,1876,6,22,June 22,"Elkhorn River, Nebr",Nebr,"K, 2 cav",442,stream reach midpoint within the period state; no itinerary anchor; not used: radius 144.8 km exceeds 50 km,no
+943,1866,10,3,Oct 3,"Long Valley, Nev",Nev,"Detach A, 1 cav",427,9 candidates and no located engagement of the same companies within 30 days,yes
+973,1867,2,7,Feb 7,"Vicksburg Mines, Nev",Nev,"B, 1 cav",427,no Geographic Names Information System candidate in the period or adjacent states,no
+974,1867,2,,Febl5,"Black Slate Mountains, Nev",Nev,"Detach A, 8 cav",427,no Geographic Names Information System candidate in the period or adjacent states,no
+244,1851,6,17,June 17,"Near Rouge River, Oreg",Oreg,"Detachs A and E, 1 dragoons",400,no Geographic Names Information System candidate in the period or adjacent states,no
+292,1856,3,20,Mar 20,"Mouth of Rogue River, Oreg",Oreg,"B, 3 art",402,2 candidates and no located engagement of the same companies within 30 days,no
+297,1856,3,26,Mar 26,"Mackanootney Village, Oreg",Oreg,"B, 3 art; F, 4 inf",402,no Geographic Names Information System candidate in the period or adjacent states,no
+921,1866,2,16,Feb 16,"Near Jordan Creek, Oreg",Oreg,"C, 2 batln, 14 inf",426,11 candidates and no located engagement of the same companies within 30 days,yes
+922,1866,2,23,Feb 23,"Jordan Creek, Oreg",Oreg,"Detachs C and D, 2 batln, 14 inf",426,11 candidates and no located engagement of the same companies within 30 days,yes
+926,1866,7,17,July 17,"Canyon in Stein's Mtn., Oreg",Oreg,"Detach C, 2 batln, 14 inf",426,no Geographic Names Information System candidate in the period or adjacent states,yes
+945,1866,10,14,Oct 14,"Harney Lake Valley, Oreg",Oreg,"Detach I, 1 cav",427,no Geographic Names Information System candidate in the period or adjacent states,yes
+949,1866,10,26,Oct 26,"Near Lake Albert, Oreg",Oreg,"Detach A, 1 cav",427,"1 candidates; nearest 312 km from the itinerary anchor, next inf km; not decisive",yes
+951,1866,10,31,Oct 31,"Trout Creek Canyon, Oreg",Oreg,"Detach H, 1 cav; detach C 23 inf",427,no Geographic Names Information System candidate in the period or adjacent states,yes
+966,1867,1,6,Jan 6,"Crooked River, Oreg",Oreg,Indian scouts,427,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 55.2 km exceeds 50 km",no
+968,1867,1,9,Jan 9,"Malheur River, Oreg",Oreg,"F, 1 cav",427,"1 candidates; nearest 147 km from the itinerary anchor, next inf km; not decisive",yes
+1033,1867,7,13,July 13,"South Fork Malheur River, Ores",Oreg,"Detach K, 23 inf; Snake Indians",429,"1 candidates; nearest 96 km from the itinerary anchor, next inf km; not decisive",yes
+1060,1867,9,6,Sept 6,"Near Silver River, Oreg",Oreg,"A, 1 cav",429,no Geographic Names Information System candidate in the period or adjacent states,yes
+1061,1867,9,8,Sept 8,"Near Silver River, Oreg",Oreg,"A, 1 cav",429,no Geographic Names Information System candidate in the period or adjacent states,yes
+1108,1868,2,16,Feb 16,"Near Kenny's ranch, Malheur River, Oreg",Oreg,"D, 8 cav",430,"1 candidates; nearest 282 km from the itinerary anchor, next inf km; not decisive",yes
+1120,1868,4,5,Apr 5,"Malheur River, Oreg",Oreg,"F, 1 cav; C, 8 cav; Indian scouts",430,"1 candidates; nearest 282 km from the itinerary anchor, next inf km; not decisive",yes
+1131,1868,4,29,Apr 29,"South of Otseos Lodge, Warner Mountains, Oreg",Oreg,"Detach D, 23 inf",431,no Geographic Names Information System candidate in the period or adjacent states,yes
+1475,1873,5,17,May 17,"Near Butte Creek, Oreg",Oreg,"B and G, 1 cav; B, 4 art; Indian scouts",439,16 candidates and no located engagement of the same companies within 30 days,yes
+1798,1885,6,23,June 23,"Babispe Mountains, Mexico (Sonora.)",Sonora,Indian scouts,447,outside the United States,no
+234,1850,3,3,Mar 3,"Chacon Creek, Tex",Tex,"Detach C, 2 dragoons",400,3 candidates and no located engagement of the same companies within 30 days,yes
+267,1854,10,11,Oct 11,"Live Oak Creek, Tex",Tex,"F, 1 inf",401,36 candidates and no located engagement of the same companies within 30 days,yes
+268,1855,1,7,Jan 7,"Pecos River, Tex",Tex,"A and detach G, mounted riflemen",401,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,yes
+313,1856,11,26,Nov 26,"Concho River, Tex",Tex,"Detach G, 2 cav",402,"1 candidates; nearest 239 km from the itinerary anchor, next inf km; not decisive",yes
+319,1857,2,,Febl2,"On North Branch of Concho River, Tex",Tex,"Detach B, 2 cav",402,no Geographic Names Information System candidate in the period or adjacent states,no
+337,1857,9,24,Sept 24,"Headwaters of the Brazos, Tex",Tex,"H, 2 cav",403,"2 candidates; nearest 669 km from the itinerary anchor, next 748 km; not decisive",yes
+340,1857,10,30,Oct 30,"Verde River, Tex",Tex,"D, 2 cav",403,no Geographic Names Information System candidate in the period or adjacent states,no
+339,1857,10,,Octl2,"Salamonana, Tex",Tex,"I, 2 cav",403,no Geographic Names Information System candidate in the period or adjacent states,no
+375,1859,5,2,May 2,"Great Comanche Trail (Presidio de San Vicente), Tex",Tex,"I, 2 cav",404,no Geographic Names Information System candidate in the period or adjacent states,no
+394,1860,1,26,Jan 26,"Kickapop Creek, Tex",Tex,"Detach A, 2 cav",405,"16 candidates; nearest 105 km from the itinerary anchor, next 151 km; not decisive",no
+395,1860,1,30,Jan 30,"Aqua Frio, Tex",Tex,"Detach C, 2 cav",405,no Geographic Names Information System candidate in the period or adjacent states,no
+970,1867,1,19,Jan 19,"Nueces River, Tex",Tex,"Detach C, 4 cav",427,"1 candidates; nearest 78 km from the itinerary anchor, next inf km; not decisive",yes
+981,1867,3,12,Mar 12,"Pecos River, Tex",Tex,"Detach C, 4 cav",427,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,yes
+1058,1867,8,23,Aug 23,"Near North Concho River, Tex",Tex,"Detach A, 4 cav",429,"1 candidates; nearest 102 km from the itinerary anchor, next inf km; not decisive",yes
+1066,1867,9,20,Sept 20,"Near Devil's River, Tex",Tex,"Detach C, 4 cav",429,"2 candidates; nearest 95 km from the itinerary anchor, next 152 km; not decisive",no
+1078,1867,10,17,Oct 17,"Deep Creek, Tex",Tex,"Detachs F, I, K, and L, 6 cav",429,16 candidates and no located engagement of the same companies within 30 days,yes
+1109,1868,3,6,Mar 6,"Paint Creek, Tex",Tex,"F, I, and K, 6 cav",430,7 candidates and no located engagement of the same companies within 30 days,yes
+1182,1868,9,14,Sept 14,"Horse Head Hills, Tex",Tex,"Detachs C, F, and K, 9 cav",432,no Geographic Names Information System candidate in the period or adjacent states,no
+1250,1869,6,7,June 7,"Johnson's River and Pecos River, Tex",Tex,"Detachs G, L, and M, 9 cav",433,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,yes
+1278,1869,9,16,Sept 16,"Salt Fork of Brazos River, Tex",Tex,"B, E, F, and M, 9 cav",434,stream reach midpoint within the period state; no itinerary anchor; not used: radius 66.3 km exceeds 50 km,yes
+1279,1869,9,20,Sept 20-21,"Brazos River, Tex",Tex,"Detachs B and E, 9 cav",434,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 329.0 km exceeds 50 km",yes
+1298,1869,12,25,Dec 25,"Johnson's mail station, Tex",Tex,"Detach E, 9 cav",434,no Geographic Names Information System candidate in the period or adjacent states,no
+1302,1870,1,3,Jan 3-Feb 6,"Scoxit on Rio Grand and Pecos Rivers, Tex",Tex,"G and detach L, 9 cav; detachs L and K, 24 inf",435,no Geographic Names Information System candidate in the period or adjacent states,no
+1313,1870,4,6,Apr 6,"Near Clear Creek, Tex",Tex,"Detach M, 10 cav",435,38 candidates and no located engagement of the same companies within 30 days,yes
+1317,1870,5,14,May 14,"Mount Adams, Tex",Tex,"Detach M, 4 cav",435,no Geographic Names Information System candidate in the period or adjacent states,no
+1344,1870,7,14,July 14,"Near Mount Paso, Tex",Tex,"Detach D and F, 4 cav",435,no Geographic Names Information System candidate in the period or adjacent states,no
+1376,1871,5,12,May 12,"Near Red River, Tex",Tex,"Detach L, 10 cav",436,"single in-state candidate, but a longer stream of the same name lies in an adjacent state; no itinerary anchor",yes
+1381,1871,5,28,May 28,"Canadian Mountains, Tex",Tex,"D, 8 cav",436,no Geographic Names Information System candidate in the period or adjacent states,no
+1401,1872,2,9,Feb 9,"North Concho River, Tex",Tex,"Detach B, 4 cav",437,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 61.3 km exceeds 50 km",yes
+1411,1872,5,12,May 12,"Between Big and Little Wichita rivers, Tex",Tex,"Detach C, 4 cav",437,no Geographic Names Information System candidate in the period or adjacent states,no
+1413,1872,5,20,May 20,"On La Pendencia, Tex",Tex,"Detach C, 9 cav; detach K, 24 inf; Indian scouts. Detach E, 6 cav",437,no Geographic Names Information System candidate in the period or adjacent states,no
+1415,1872,5,24,May 24,"Lost Creek, Tex",Tex,"Detachs A and K, 4 cav",437,14 candidates and no located engagement of the same companies within 30 days,yes
+1426,1872,7,,July L'S,"Central Station, Tex",Tex,"Detach K, 25 inf",437,needs_source,no
+1483,1873,7,14,July 14,"Lipan Creek, Tex",Tex,"L, 4 cav",439,3 candidates and no located engagement of the same companies within 30 days,yes
+1486,1873,8,31,Aug 31,"Near Pease River, Tex",Tex,"E and I, 10 cav",439,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 50.4 km exceeds 50 km",yes
+1490,1873,10,,Octl,"Central Station, Tex",Tex,"Detach K, 25 inf",439,needs_source,no
+1497,1873,12,5,Dec 5,"Elm Creek, Tex",Tex,"Detachs D, 10 cav",439,80 candidates and no located engagement of the same companies within 30 days,yes
+1499,1873,12,10,Dec 10,"Kickapoo Springs, Tex",Tex,"Detachs A, B, C, and I, 4 cav; Indian scouts",439,2 candidates and no located engagement of the same companies within 30 days,yes
+1505,1874,2,2,Feb 2,"Home Creek, Tex",Tex,"Detach A, 10 cav",439,2 candidates and no located engagement of the same companies within 30 days,yes
+1518,1874,5,2,May 2,"Between Red River and Big Wichita River, Tex",Tex,"Detach K, 10 cav",440,between two features; only one found,yes
+1537,1874,8,20,Aug 20,"Chicken Creek, Tex",Tex,Detach 6 cav; Indian scouts,440,"8 candidates; nearest 116 km from the itinerary anchor, next 156 km; not decisive",yes
+1544,1874,9,9,Sept 9,"Sweetwater Creek, Tex",Tex,"Detach H, 6 cav",440,"7 candidates; nearest 60 km from the itinerary anchor, next 60 km; not decisive",yes
+1548,1874,9,12,Sept 12,"Between Sweetwater and Dry Fork of Wichita River, Tex",Tex,"C, K, and L, 8 cav",440,no Geographic Names Information System candidate in the period or adjacent states,no
+1552,1874,10,9,Oct 9,"Salt Fork of Red River, Tex",Tex,"A, E, F, H, and I, 11 inf; Indian scouts",440,"1 candidates; nearest 80 km from the itinerary anchor, next inf km; not decisive",yes
+1565,1874,11,28,Nov 28,"Near Muster Creek, Tex",Tex,"C, H, K, and L, 8 cav",441,no Geographic Names Information System candidate in the period or adjacent states,no
+1580,1875,5,5,May 5,"Battle Point, Tex",Tex,"Detachs A, F, G, I, and L, 10 cav; Indian scouts",441,no Geographic Names Information System candidate in the period or adjacent states,no
+1585,1875,6,29,June 29,"Near Reynolds's ranch, Tex",Tex,"A, 4 cav",441,2 candidates and no located engagement of the same companies within 30 days,yes
+1591,1875,11,2,Nov 2,"Near Pecos River, Tex",Tex,"G and L, 10 cav; Indian scouts",441,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,yes
+1637,1877,4,,Aprl,"Rio Grande, near Devil' s River, Tex",Tex,Seminole negro scouts,443,stream reach midpoint within the period state; no itinerary anchor; not used: radius 669.4 km exceeds 50 km,yes
+1638,1877,5,4,May 4,"Lake Quemada, Tex",Tex,"G, 10 cav; Indian scouts",443,no Geographic Names Information System candidate in the period or adjacent states,no
+1656,1877,11,1,Nov 1,"Big Bend of Rio Grande, Tex",Tex,Seminole negro scouts,443,no Geographic Names Information System candidate in the period or adjacent states,no
+1703,1879,7,25,July 25,"Near Salt Lake or Sulphur, Tex",Tex,"Detachs H, 10 cav, and H, 25 inf. C and detach K, 2 inf. I, 2 cav; A, B, C, G, H, I, and K, 5 inf",445,"10 candidates; nearest 1907 km from the itinerary anchor, next 1912 km; not decisive",yes
+1733,1880,4,3,Apr 3,"Near Pecos Falls, Tex",Tex,"F and L, 10 cav",445,no Geographic Names Information System candidate in the period or adjacent states,no
+1738,1880,4,9,Apr 9,"| Shake Hand Springs, Tex",Tex,"K, lO.cav",446,no Geographic Names Information System candidate in the period or adjacent states,no
+1747,1880,6,11,June 11-12,"Ojo Viejo, Tex",Tex,Pueblo scouts,446,no Geographic Names Information System candidate in the period or adjacent states,no
+1829,1891,12,21,Dec 21-22,"Retamal, Tex",Tex,"Detach C, 3 cav and E, 18 inf",448,no Geographic Names Information System candidate in the period or adjacent states,no
+1832,1892,1,24,Jan 24,"Rancho Grominito, Tex",Tex,"Detach C, 3 cav",448,no Geographic Names Information System candidate in the period or adjacent states,no
+1833,1892,2,6,Feb 6-15,"Near Grande, Tex",Tex,Do. ',448,no Geographic Names Information System candidate in the period or adjacent states,no
+415,1860,9,6,Sept 6,"Deep Creek, Utah",Utah,"Detach B, 4 art",405,"49 candidates; nearest 83 km from the itinerary anchor, next 211 km; not decisive",yes
+282,1855,11,4,Nov 4-5,"White River, Wash T",Wash T,"A and C, 4 inf",401,not found,yes
+283,1855,11,6,Nov 6-7,"Puyallup River, Wash T",Wash T,"A and C, 4 inf",401,not found,yes
+285,1855,12,4,Dec 4,"Brannon's Prairie (fork of Green and White rivers), Wash T",Wash T,"Detach M, 3 art; C and detach A, 4 inf",402,no Geographic Names Information System candidate in the period or adjacent states,no
+303,1856,4,25,Apr 25,"Cedar Creek, Wash T",Wash T,"K, 9 inf",402,"98 candidates; nearest 28 km from the itinerary anchor, next 42 km; not decisive",yes
+347,1858,5,17,May 17,"To-ho-to-nim-me, near Spokane Lake, Wash T",Wash T,"C, E, and H, 1 dragoons; detach E, 9 inf",403,no Geographic Names Information System candidate in the period or adjacent states,no
+350,1858,8,15,Aug 15,"Yakima River, Wash T",Wash T,"C, G, and I, 9 inf",403,"1 candidates; nearest 198 km from the itinerary anchor, next inf km; not decisive",no
+354,1858,9,10,Sept 10,"Okanogan River, Wash T",Wash T,"C, G, and I 9 inf",404,"1 candidates; nearest 172 km from the itinerary anchor, next inf km; not decisive",yes
+1119,1868,4,3,Apr 3,"Rock Creek, Wyo",Wyo,,430,25 candidates and no located engagement of the same companies within 30 days,yes
+1276,1869,9,14,Sept 14,"Little Wind River, Wyo",Wyo,"K, 7 inf (1 man)",434,"1 candidates; nearest 108 km from the itinerary anchor, next inf km; not decisive",yes
+1341,1870,6,27,June 27,"Pine Grove Meadow, Wyo",Wyo,"Detach A, 2 cav",435,no Geographic Names Information System candidate in the period or adjacent states,yes
+1433,1872,9,10,Sept 10-13,"Between Beaver Creek and Sweet Water River, Wyo",Wyo,"B, 2 cav",438,between two features; only one found,yes
+1597,1876,3,5,Mar 5,"Dry Forks of Powder River, Wyo",Wyo,"C and I, 4 inf",442,no Geographic Names Information System candidate in the period or adjacent states,yes
+1681,1878,9,12,Sept 12,"Near Big Winder Snake River, Wyo",Wyo,"Detach G, 5 cav; Indian scouts",444,no Geographic Names Information System candidate in the period or adjacent states,yes
+1690,1879,1,20,Jan 20,"Near Bluff Station, Wyo",Wyo,"B and D, 3 cav",444,no Geographic Names Information System candidate in the period or adjacent states,yes
+0,1790,10,,Octl9,"Near Old Chillicotha, on Miami River, Ohio (Miami expedition)",,30 men 1 inf,391,3 candidates and no located engagement of the same companies within 30 days,no
+3,1793,10,17,Oct 17,"7 miles beyond Ft^St Clair, Ohio ( while escorting a train of provision wagons)",,1 and 2 sublegions,391,no Geographic Names Information System candidate in the period or adjacent states,no
+15,1812,10,,Oct,"Pimartam's Town, 111 (head of Peoria Lake)",,3 cos rangers,391,no Geographic Names Information System candidate in the period or adjacent states,no
+86,1823,8,9,Aug 9-11,"Arickaree Towns, Missouri River (700 miles above Council Bluffs)",,"A, B, D, E, F, G, 6 inf",394,no Geographic Names Information System candidate in the period or adjacent states,no
+94,1836,3,31,Mar 31,"Oloklikaha, on Withlacoochie River, Fla. •",,"Detach 2 dragoons; C, H, and I, 3 art; A, B, D, E, G, H, I, and K, 4 inf",394,no Geographic Names Information System candidate in the period or adjacent states,no
+100,1836,7,27,July 27,"Ridgley's Mills, Fla (near mouth of Black Creek, St Johns River)",,"Detachs A and D, 1 art",394,no Geographic Names Information System candidate in the period or adjacent states,no
+106,1837,2,8,Feb 8,"Attack on Camp Monroe, Fla (head of Monroe Lake, St Johns River)",,"E, G, and H, 2 dragoons; C, 2 art, and B, 3 art",395,no Geographic Names Information System candidate in the period or adjacent states,no
+162,1841,9,29,Sept 29,"Ft Russell, Fla. , 12 miles north of",,"Detach B, 2 dragoons",396,no Geographic Names Information System candidate in the period or adjacent states,no
+164,1842,1,25,Jan 25,"Haw Creek, Fla., branches of",,"B, K, and detach G, 2 inf",396,no Geographic Names Information System candidate in the period or adjacent states,no
+335,1857,8,5,Aug 5-12,"Ft Crook, Cal., scout from",,"Detachs A, 1 dragoons, and D, 4 inf",403,a scout or march from a post; Heitman gives no site,no
+353,1858,9,9,Sept 9-1 5,"Operations from Ft Defiance, N Mex (near LagunaChusca)",,"A, F, H, and I, mounted riflemen; B and C, 3 inf. •",403,a scout or march from a post; Heitman gives no site,no
+366,1858,10,19,Oct 19-Nov 18,"Navajo expedition, N Mex, operations by 2 columns of",,"E and G, mounted riflemen; D, 3 inf; B, E, and I, 8 inf",404,no Geographic Names Information System candidate in the period or adjacent states,no
+408,1860,7,15,July 15,"Canada de los Penav'etitos, N Mex (Canadian River expedition)",,"A, C, D, F, H, and K, mounted riflemen",405,no Geographic Names Information System candidate in the period or adjacent states,no
+1028,1867,7,8,July 8,"Near Malheur River, Oreg^",,"I, 1 cav",428,"1 candidates; nearest 99 km from the itinerary anchor, next inf km; not decisive",yes
+1424,1872,7,26,July 26-0ct 15,Yellowstone expedition,,"A, B, C, F, H, and K, 8 inf; A, C, and F, 17 inf; D, F, and G, 22 inf; Indian scouts",437,no Geographic Names Information System candidate in the period or adjacent states,no
+1429,1872,8,15,Aug 15,"Palo Duro Creek, N",,"B, 8 cav",437,no Geographic Names Information System candidate in the period or adjacent states,no
+1600,1876,4,10,Apr 10,"San Jose Mountains, Ariz, near Sonora line",,"Detach H, 6 cav",442,no Geographic Names Information System candidate in the period or adjacent states,no
+1615,1876,8,23,Aug 23,"Near mouth of Yellowstone River, Mont (attack on steamers Josephnie and Ben ton",,"G, 6 inf",442,no Geographic Names Information System candidate in the period or adjacent states,no
+1633,1877,1,12,Jan 12,"Near Elkhorn Creek, Wyo .'",,"Detach A, 3 cav",443,7 candidates and no located engagement of the same companies within 30 days,yes
+1669,1878,7,8,July 8,Upper Columbia.River,,10 men of ord dept; 10 men of 21 inf,444,no Geographic Names Information System candidate in the period or adjacent states,no
+1691,1879,3,8,Mar 8,"Ojo Caliente, N Mex """,,"I, 9 cav",444,4 candidates and no located engagement of the same companies within 30 days,yes

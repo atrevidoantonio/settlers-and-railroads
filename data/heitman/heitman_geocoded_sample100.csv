@@ -1,0 +1,101 @@
+row_id,year,place,state_or_territory,query_name,generic,matched_name,name_type,feature_class,gnis_feature_id,gnis_state,gnis_county,latitude,longitude,same_name_features,same_name_spread_km,stream_mouth_to_source_km,fort_name_proxy,fuzzy_spelling_match,outside_listed_state,precision,distance_qualifier_in_source
+304,1856,"Chetco River, Oreg",Oreg,Chetco River,stream,Chetco River,official,Stream,1139619,OR,Curry,42.045389,-124.2706473,1.0,0.0,33.8,False,False,False,stream_short,False
+1557,1874,"; Cave Creek, Ariz",Ariz,Cave Creek,,,,,,,,,,7.0,503.7,,,,,ambiguous,False
+1516,1874,"Near Ft A Lincoln, Dak",Dak,Fort A Lincoln,,,,,,,,,,,,,,,,unmatched,False
+1216,1869,"Kirkland's Creek, Juniper Mountains, Ariz",Ariz,Juniper Mountains,terrain,Juniper Mountains,official,Range,30666,AZ,Yavapai,35.0655692,-112.9176848,1.0,0.0,,False,False,False,area_feature,False
+311,1856,"Vicinity of Ft Kearny, Nebr",Nebr,Fort Kearny,military,Fort Kearny (historical),official,Military,1884214,NE,Otoe,40.6777778,-95.8458333,1.0,0.0,,False,False,False,site,False
+15,1812,"Pimartam's Town, 111 (head of Peoria Lake)",,Pimartam's Town,,,,,,,,,,,,,,,,unmatched,False
+316,1856,"Near Ft Clark, on the Rio Grande, Tex",Tex,Fort Clark,military,Fort Clark Historic District,official,Locale,2032124,TX,Kinney,29.3057905,-100.4136894,1.0,0.0,,True,False,False,site,False
+891,1865,"Sycamore Springs, Ariz",Ariz,Sycamore Springs,spring,Sycamore Springs,official,Spring,12091,AZ,Graham,33.17256,-109.56125,1.0,0.0,,False,False,False,site,False
+83,1818,"Escambia River, Ala",Ala,Escambia River,,,,,,,,,,3.0,50.5,,,,,ambiguous,False
+427,1861,"Apache Pass, Ariz T",Ariz,Apache Pass,,,,,,,,,,2.0,177.0,,,,,ambiguous,False
+1640,1877,"Near Camp Bowie, Ariz",Ariz,Camp Bowie,military,Camp Bowie (historical),official,Military,4746,AZ,Cochise,32.149804,-109.4525624,1.0,0.0,,False,False,False,site,False
+1162,1868,"On Republican River, Nebr (on line of U P R R)",,Republican River,,,,,,,,,,,,,,,,unmatched,False
+1226,1869,"Near Ft Fred Steele, Wyo",Wyo,Fort Fred Steele,military,Fort Fred Steele,official,Locale,1588638,WY,Carbon,41.7774599,-106.9386522,1.0,0.0,,False,False,False,site,False
+1472,1873,"Lava Beds, Cal",Cal,Lava Beds,lava,Lava Beds National Monument,official,Park,262358,CA,Siskiyou,41.7593561,-121.5168614,1.0,0.0,,False,True,False,area_feature,False
+1175,1868,"Tor to Plateau, Ariz",Ariz,Tor to Plateau,,,,,,,,,,,,,,,,unmatched,False
+1088,1867,"Toll Gate, Ariz",Ariz,Toll Gate,bare,Tollgate,official,Locale,12565,AZ,Graham,32.8411765,-109.3970159,1.0,0.0,,False,True,False,site,False
+1431,1872,"Davidsons Canyon, Ariz",Ariz,Davidsons Canyon,,,,,,,,,,2.0,247.2,,,,,ambiguous,False
+382,1859,"Headwaters of the Llano, Tex",Tex,Llano River,stream,Llano River,official,Stream,1374638,TX,Llano,30.6551851,-98.4294734,1.0,0.0,128.3,False,False,False,stream_long,False
+1596,1876,"Carrizo Mountains, Tex",Tex,Carrizo Mountains,terrain,Carrizo Mountains,official,Range,1372952,TX,Hudspeth,31.0129119,-104.9313281,1.0,0.0,,False,False,False,area_feature,False
+1831,1891,"Rancho Rendado Zapata, Tex",Tex,Rancho Rendado Zapata,,,,,,,,,,,,,,,,unmatched,False
+280,1855,"Between Grave and Cow creeks, Oreg",Oreg,Cow creeks,bare,Cow Creek,official,Populated Place,1119420,OR,Douglas,42.8565039,-123.597574,2.0,19.5,,False,True,False,site,False
+1030,1867,"Near Ft Stevenson, Dak",Dak,Fort Stevenson,,,,,,,,,,,,,,,,unmatched,False
+1231,1869,"Cienega, Ariz",Ariz,Cienega,bare,Cienega (historical),official,Populated Place,920447,NM,Otero,32.0515005,-105.1002338,1.0,0.0,,False,False,True,site,False
+342,1857,"I^adrone Mountains, near Ft Craig, N Mex",N Mex,Fort Craig,military,Fort Craig (historical),official,Military,1680749,NM,Socorro,33.6355556,-107.0141667,1.0,0.0,,False,False,False,site,False
+1323,1870,"Holiday Creek, Tex",Tex,Holiday Creek,stream,Holiday Creek,variant,Stream,1372160,TX,Kendall,29.9574373,-98.8741993,1.0,0.0,6.6,False,False,False,stream_short,False
+1458,1873,"Lower Miembres, N. Mex",N. Mex,Miembres,,,,,,,,,,,,,,,,unmatched,False
+1529,1874,"Castle Dome Mountains, Ariz",Ariz,Castle Dome Mountains,terrain,Castle Dome Mountains,official,Range,2528,AZ,Yuma,33.0844831,-114.14355,1.0,0.0,,False,False,False,area_feature,False
+82,1817,"Apalachicola River, Fla (30 miles below Ft Scott, Ga)",Ga,Apalachicola River,stream,Apalachicola River,variant,Stream,354236,GA,Decatur,30.7088028,-84.8638097,1.0,0.0,466.7,False,False,False,offset_from_reference,True
+1368,1871,"Gila River, near Gila Mountain, Ariz",Ariz,Gila River,stream,Gila River,official,Stream,42838,AZ,Yuma,32.7197692,-114.5552281,1.0,0.0,594.5,False,False,False,stream_long,False
+1375,1871,"Whetstone Mountains, Ariz",Ariz,Whetstone Mountains,terrain,Whetstone Mountains,official,Summit,36047,AZ,Cochise,31.7947589,-110.4252148,1.0,0.0,,False,False,False,area_feature,False
+406,1860,"Near Harney Lake, Oreg",Oreg,Harney Lake,lake,Harney Lake,official,Lake,1121607,OR,Harney,43.240775,-119.1259114,1.0,0.0,,False,False,False,site,False
+981,1867,"Pecos River, Tex",Tex,Pecos River,stream,Pecos River,official,Stream,1384150,TX,Val Verde,29.6996539,-101.3714976,1.0,0.0,799.8,False,False,False,stream_long,False
+1423,1872,"Moore's ranch, Sonora Valley, Ariz",Ariz,Moore's ranch,,,,,,,,,,3.0,292.2,,,,,ambiguous,False
+312,1856,"Junction of Rio Grande and Pecos rivers, Tex",Tex,Rio Grande,stream,Rio Grande,official,Stream,1385432,TX,Cameron,25.9561917,-97.1452477,1.0,0.0,1639.7,False,False,False,stream_long,False
+1388,1871,"Ft Larned, Kans",Kans,Fort Larned,military,Fort Larned National Historic Site,official,Park,475845,KS,Pawnee,38.1804697,-99.2183678,1.0,0.0,,True,False,False,site,False
+1644,1877,"Cottonwood Ranch, on Clearwater River, Idaho",Idaho,Clearwater River,stream,Clearwater River,official,Stream,379406,ID,Nez Perce,46.4248838,-117.0371024,1.0,0.0,86.8,False,False,False,stream_short,False
+1772,1881,"Cibicu Creek, Ariz",Ariz,Cibicu Creek,stream,Cibecue Creek,official,Stream,27628,AZ,Gila,33.8378276,-110.5567757,1.0,0.0,43.0,False,True,False,stream_short,False
+1602,1876,"Grace Creek, Nebr",Nebr,Grace Creek,stream,Gracie Creek,official,Stream,829611,NE,Loup,41.9222264,-99.3217746,1.0,0.0,18.3,False,True,False,stream_short,False
+90,1835,"Ford of the Withlacoochie River, Fla",Fla,Withlacoochie River,,,,,,,,,,2.0,160.0,,,,,ambiguous,False
+395,1860,"Aqua Frio, Tex",Tex,Aqua Frio,,,,,,,,,,,,,,,,unmatched,False
+1181,1868,"Dragoon Fork, Verde River, Ariz",Ariz,Verde River,stream,Verde River,official,Stream,35768,AZ,Maricopa,33.5469892,-111.660693,1.0,0.0,163.9,False,False,False,stream_long,False
+1706,1879,"Big Creek, Idaho",Idaho,Big Creek,,,,,,,,,,24.0,866.7,,,,,ambiguous,False
+1224,1869,"Near Ft Randall, Dak",Dak,Fort Randall,military,Fort Randall,official,Populated Place,1255114,SD,Gregory,43.0244399,-98.6242505,1.0,0.0,,False,False,True,site,False
+1422,1872,"Otter Creek, Ind T",Ind T,Otter Creek,,,,,,,,,,9.0,531.0,,,,,ambiguous,False
+1178,1868,"Rio Verde, Ariz",Ariz,Rio Verde,stream,Verde River,official,Stream,35768,AZ,Maricopa,33.5469892,-111.660693,1.0,0.0,163.9,False,False,False,stream_long,False
+1531,1874,"Crow Agency, Mont",Mont,Crow Agency,,,,,,,,,,2.0,228.5,,,,,ambiguous,False
+1739,1880,"Camp near South Fork, N Mex",N Mex,Fork,,,,,,,,,,,,,,,,unmatched,False
+1779,1881,"Canyon Creek, Ariz",Ariz,Canyon Creek,,,,,,,,,,5.0,238.1,,,,,ambiguous,False
+1244,1869,"Near Ft Fred Steele, Wyo",Wyo,Fort Fred Steele,military,Fort Fred Steele,official,Locale,1588638,WY,Carbon,41.7774599,-106.9386522,1.0,0.0,,False,False,False,site,False
+1802,1885,"Near Lang's ranch, N Mex",N Mex,Lang's ranch,settlement,Lang Ranch,official,Locale,890927,NM,Socorro,31.3353854,-108.8106024,1.0,0.0,,False,False,False,site,False
+1541,1874,"Elm Fork of Red River, Ind T",Ind T,Elm Fork of Red River,stream,Elm Fork of Red River,variant,Stream,1092583,OK,Greer,34.8714498,-99.3170286,1.0,0.0,53.2,False,False,False,stream_short,False
+145,1840,"Levy's Prairie, 8 miles from Micanopy, Fla",Fla,Micanopy,bare,Micanopy,official,Populated Place,286767,FL,Alachua,29.504692,-82.2798227,1.0,0.0,,False,False,False,offset_from_reference,True
+1691,1879,"Ojo Caliente, N Mex """,,Ojo Caliente,,,,,,,,,,,,,,,,unmatched,False
+1547,1874,"McClellan Creek, near Wichita River, Tex",Tex,McClellan Creek,stream,McClellan Creek,official,Stream,1382251,TX,Gray,35.3736591,-100.5598547,1.0,0.0,83.7,False,False,False,stream_short,False
+1049,1867,"O'Connor's Springs, near Crazy Woman's Fork, Dak",Dak,O'Connor's Springs; Crazy Woman's Fork,,,,,,,,,,,,,,,,unmatched,False
+232,1850,"Jornado del Muerto, N Mex",N Mex,Jornado del Muerto,bare,Jornada del Muerto,official,Area,890565,NM,Socorro,33.5667375,-106.7839072,1.0,0.0,,False,True,False,site,False
+1568,1874,"Muchaquay Vallev, Staked Plains, Tex",Tex,Staked Plains,valley,Staked Plains,variant,Plain,1377740,TX,Yoakum,33.0003814,-103.0007739,1.0,0.0,,False,False,False,area_feature,False
+1253,1869,"Ft Wallace, Kans",Kans,Fort Wallace,military,Fort Wallace Cemetery,official,Cemetery,471176,KS,Wallace,38.9049541,-101.5595001,2.0,2.1,,True,False,False,site,False
+1765,1881,"White Sands, N Mex",N Mex,White Sands,bare,White Sands,official,Populated Place,899989,NM,Doña Ana,32.3809255,-106.4794377,1.0,0.0,,False,False,False,site,False
+1382,1871,"Kiowa Springs, N Mex",N Mex,Kiowa Springs,spring,Kiowa Springs,official,Spring,890721,NM,Colfax,36.6466931,-104.0960869,1.0,0.0,,False,False,False,site,False
+104,1836,"Wahoo Swamp (east bank of the Withlacoochie River), Fla",Fla,Wahoo Swamp,,,,,,,,,,,,,,,,unmatched,False
+1804,1885,"Lillie's ranch, on Clear Creek, N Mex",N Mex,Clear Creek,,,,,,,,,,4.0,458.6,,,,,ambiguous,False
+1009,1867,"Near Grinnell Springs, Kans",Kans,Grinnell Springs,,,,,,,,,,,,,,,,unmatched,False
+989,1867,"Near Ft Reno, Dak",Dak,Fort Reno,military,Fort Reno,official,Locale,1588646,WY,Johnson,43.8271987,-106.2369699,1.0,0.0,,False,False,True,site,False
+1405,1872,"Tierra Amarilla, N Mex",N Mex,Tierra Amarilla,bare,Tierra Amarilla,official,Populated Place,923704,NM,Rio Arriba,36.7002922,-106.5497566,1.0,0.0,,False,False,False,site,False
+120,1839,"Near Ft Lauderdale, Fla",Fla,Fort Lauderdale,military,Fort Lauderdale,official,Populated Place,282693,FL,Broward,26.1223084,-80.1433786,1.0,0.0,,False,False,False,site,False
+1586,1875,"Little Popo Agie River, Wyo",Wyo,Little Popo Agie River,stream,Little Popo Agie River,official,Stream,1601021,WY,Fremont,42.9055153,-108.5890011,1.0,0.0,46.6,False,False,False,stream_short,False
+1584,1875,"Tonto Basin, Ariz",Ariz,Tonto Basin,valley,Tonto Basin,official,Basin,35371,AZ,Gila,33.9303201,-111.3087432,1.0,0.0,,False,False,False,area_feature,False
+1535,1874,"Black Mesa, Ariz",Ariz,Black Mesa,,,,,,,,,,22.0,549.2,,,,,ambiguous,False
+1427,1872,"Near Priors Fork, Mont",Mont,Priors Fork,,,,,,,,,,,,,,,,unmatched,False
+1467,1873,"Diamond Butte, Ariz",Ariz,Diamond Butte,,,,,,,,,,3.0,450.3,,,,,ambiguous,False
+1188,1868,"Between Fts Larned and Dodge, Kans",Kans,Fort Larned,military,Fort Larned National Historic Site,official,Park,475845,KS,Pawnee,38.1804697,-99.2183678,1.0,0.0,,True,False,False,site,False
+945,1866,"Harney Lake Valley, Oreg",Oreg,Harney Lake Valley,,,,,,,,,,,,,,,,unmatched,False
+1293,1869,"Guadalupe Mountain, N Mex",N Mex,Guadalupe Mountain,,,,,,,,,,2.0,665.0,,,,,ambiguous,False
+1168,1868,"Santa Maria River, Ariz",Ariz,Santa Maria River,stream,Santa Maria River,official,Stream,34074,AZ,Mohave,34.3105753,-113.5263172,1.0,0.0,54.8,False,False,False,stream_short,False
+1794,1884,"Wormington Canyon, Colo",Colo,Wormington Canyon,,,,,,,,,,,,,,,,unmatched,False
+1627,1876,"Bates Creek, near North Fork of Powder River, Wyo",Wyo,Powder River,stream,Powder River,variant,Stream,1596863,WY,Johnson,43.6999735,-106.5589298,1.0,0.0,59.6,False,False,False,stream_short,False
+1748,1880,"Rock Bridge or Eagle Pass, Tex",Tex,Rock Bridge; Eagle Pass,,,,,,,,,,,,,,,,unmatched,False
+1013,1867,"Cimarron Crossing, Kans",Kans,Cimarron Crossing,,,,,,,,,,,,,,,,unmatched,False
+1417,1872,"Ponca Agency, Dak",Dak,Ponca Agency,,,,,,,,,,,,,,,,unmatched,False
+1398,1871,"Freshwater Fork of Brazos River, Tex",Tex,Freshwater Fork of Brazos River,,,,,,,,,,,,,,,,unmatched,False
+339,1857,"Salamonana, Tex",Tex,Salamonana,,,,,,,,,,,,,,,,unmatched,False
+156,1840,"Martin's Point Hammock, near Micanopy, Fla",Fla,Micanopy,bare,Micanopy,official,Populated Place,286767,FL,Alachua,29.504692,-82.2798227,1.0,0.0,,False,False,False,site,False
+1594,1876,"Cimarron River, 125 miles east of Camp Supply, Ind T",Ind T,Camp Supply,military,Fort Supply,official,Populated Place,1092967,OK,Woodward,36.573646,-99.5723367,1.0,0.0,,False,False,False,offset_from_reference,True
+1818,1890,"Near mouth of Cherry Creek, Salt River, Ariz",Ariz,Cherry Creek,,,,,,,,,,5.0,375.5,,,,,ambiguous,False
+1774,1881,"Ft Apache, Ariz",Ariz,Fort Apache,military,Fort Apache,official,Populated Place,4740,AZ,Navajo,33.7906068,-109.98871,1.0,0.0,,False,False,False,site,False
+1490,1873,"Central Station, Tex",Tex,Central Station,,,,,,,,,,,,,,,,unmatched,False
+1283,1869,"Dragoon Springs, Ariz",Ariz,Dragoon Springs,,,,,,,,,,,,,,,,unmatched,False
+1288,1869,"Chiricahua Mountains, Ariz",Ariz,Chiricahua Mountains,terrain,Chiricahua Mountains,official,Range,2876,AZ,Cochise,31.8840663,-109.302496,1.0,0.0,,False,False,False,area_feature,False
+344,1858,"South Branch of Llano River, Tex",Tex,Llano River,stream,Llano River,official,Stream,1374638,TX,Llano,30.6551851,-98.4294734,1.0,0.0,128.3,False,False,False,stream_long,False
+1576,1875,"Near Cheyenne Agency, Ind T",Ind T,Cheyenne Agency,,,,,,,,,,,,,,,,unmatched,False
+1344,1870,"Near Mount Paso, Tex",Tex,Mount Paso,,,,,,,,,,,,,,,,unmatched,False
+1488,1873,"Hardscrabble Creek, or Mescal Range, Ariz",Ariz,Mescal Range,terrain,Mescal Range,variant,Ridge,7916,AZ,Gila,33.1695057,-110.713161,1.0,0.0,,False,False,False,area_feature,False
+1481,1873,"Forks of Ton to Creek, Ariz",Ariz,Ton to Creek,,,,,,,,,,2.0,119.9,,,,,ambiguous,False
+1122,1868,"Camp Three Forks, Owyhee, Idaho",Idaho,Camp Three Forks,military,Camp Three Forks (historical),official,Military,399461,ID,Owyhee,42.7158333,-117.0244444,1.0,0.0,,False,False,False,site,False
+1690,1879,"Near Bluff Station, Wyo",Wyo,Bluff Station,,,,,,,,,,,,,,,,unmatched,False
+259,1854,"Grande Canyon of the Ojo Caliente, N Mex",N Mex,Ojo Caliente,spring,Ojo Caliente,official,Spring,902637,NM,Socorro,33.5320116,-107.5936501,2.0,4.7,,False,False,False,site,False
+1533,1874,"Rattlesnake Hills, Wyo",Wyo,Rattlesnake Hills,terrain,Rattlesnake Hills,official,Range,1593199,WY,Natrona,42.8205157,-107.3525655,1.0,0.0,,False,False,False,area_feature,False
+1591,1875,"Near Pecos River, Tex",Tex,Pecos River,stream,Pecos River,official,Stream,1384150,TX,Val Verde,29.6996539,-101.3714976,1.0,0.0,799.8,False,False,False,stream_long,False
+81,1817,"Apalachicola River, Fla",Fla,Apalachicola River,stream,Apalachicola River,official,Stream,305219,FL,Franklin,29.7266008,-84.9774101,1.0,0.0,109.8,False,False,False,stream_long,False

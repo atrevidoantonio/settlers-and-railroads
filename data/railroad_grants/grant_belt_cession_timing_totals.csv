@@ -1,0 +1,21 @@
+,value
+belts,69.0
+acres_within_place_limits_union,339138799.1655546
+acres_title_outstanding_at_grant_union,157868282.61132962
+acres_outstanding_in_polygons_with_statutory_point_union,540812.5936839532
+acres_title_outstanding_at_grant_excluding_royce_684_689_union,114727753.12379685
+area_weighted_median_years_from_grant_to_last_cession,12.361396303901437
+share_title_outstanding_at_grant,0.4654975573416015
+"share_of_outstanding_acres_piece: grant, cession, then track",0.5700346896072805
+"share_of_outstanding_acres_piece: grant, then cession and track in the same year",0.010972089504587714
+"share_of_outstanding_acres_piece: grant, track, then cession",0.38742277081631976
+share_of_outstanding_acres_piece: no track in piece through 1916,0.03157045007181175
+"share_of_outstanding_acres_polygon: grant, cession, then track",0.5494245959291749
+"share_of_outstanding_acres_polygon: grant, then cession and track in the same year",0.010972089504587714
+"share_of_outstanding_acres_polygon: grant, track, then cession",0.4144059881833934
+share_of_outstanding_acres_polygon: no track in polygon through 1916,0.02519732638284374
+"share_of_outstanding_acres_piece_excluding_royce_684_689: grant, cession, then track",0.7751258930841656
+"share_of_outstanding_acres_piece_excluding_royce_684_689: grant, then cession and track in the same year",0.015167459385860269
+"share_of_outstanding_acres_piece_excluding_royce_684_689: grant, track, then cession",0.16619928673952558
+share_of_outstanding_acres_piece_excluding_royce_684_689: no track in piece through 1916,0.04350736079044855
+area_weighted_median_years_from_last_cession_to_track_in_piece,1.0

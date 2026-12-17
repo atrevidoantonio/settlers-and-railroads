@@ -1,0 +1,92 @@
+2|a|nocasualty|settlers on Bluff Creek, Kansas, attacked and driven from their houses; no details
+4|b|nodate|four citizens murdered within twelve miles of Fort Sumner before June 6
+10|d|theft|camp of R. M. Wright robbed of two horses near Fort Dodge
+10|e|theft|132 horses and mules run off from a Mexican train at Pawnee Fork
+12|c|theft|
+15|a|theft|stock run off from the town of Sheridan
+16|b|nofight|stage to Cheyenne Wells chased four miles
+16|c|nocasualty|Denver stage attacked between Pond Creek and Lake Station
+16|e|theft|Bent's Fort stock run off
+17|a|nocasualty|three stages and a wagon train attacked near Bent's Fort
+19|e|nofight|train of Captain Butler threatened
+20|c|nocasualty|employees driven into Lake Station; station keeper at Reed's Spring driven off
+22|a|nocasualty|train of thirteen wagons destroyed eighteen miles from the Arkansas; men escaped
+22|b|theft|Kiowa Creek station stock
+26|a|nocasualty|stock driven off from Hugo Springs; Willow Springs station burned
+28|b|theft|Clark's train on Turkey Creek
+31|b|nocasualty|stage fired into four miles east of Lake Station
+32|a|theft|
+33|b|theft|stock near Bent's old fort and at Point of Rocks
+39|a|nocasualty|Mexican ranch fired into four miles east of Big Timber
+41|d|theft|ranch eight miles from Fort Zarah
+42|c|theft|Asher Creek settlement
+43|a|theft|
+47|a|nocasualty|house at Brown's Creek attacked
+55|a|nocasualty|stage attacked on Coon Creek, horse captured
+57|a|theft|train near Fort Harker
+70|b|nodate|mail carriers between Dodge and Larned, a hunter at Dodge and two expressmen killed before November 26
+76|a|nofight|Kiowa camps reached December 16; chiefs Satanta and Lone Wolf held
+80|a|nofight|Cheyennes found on the headwaters of Red River; no fight
+87|a|nofight|pursuit from Fort Selden did not overtake
+97|a|nofight|village destroyed near Fort Bayard after stock theft; no contact stated
+101|b|nocasualty|three government teamsters driven into Fort Hays
+105|c|theft|Asher Creek settlements raided, stock run off (fight recorded as 105 b)
+107|b|nofight|cavalry on the Solomon did not overtake
+107|c|nofight|Edinburg stock pursued and recovered
+131|a|nofight|pursuit from Fort Bascom; Indians escaped
+132|a|nofight|pursuit from Fort Cummings; stolen horses recaptured
+136|a|nofight|pursuit to the Mogollon Mountains; stolen horses recaptured
+81|a|duplicate|Carr fight of May 13, 1869, recorded at 96 a
+152|a|nofight|Lake Station, Colorado attacked; pursuit unsuccessful; no casualties
+157|d|nofight|Captain Armes chased, escaped
+158|b|nofight|surveying party near Fort Selden attacked, two mules captured, no casualties
+173|a|theft|
+177|a|nocasualty|hunter's camp near Grinnell burned
+179|a|tally|twenty persons killed in Colorado by Apaches (see tallies)
+180|a|nofight|
+184|a|theft|
+187|a|nofight|cavalry recaptured stolen animals, locality not stated
+188|a|theft|
+218|a|notindigenous|Mexican cattle thieves near the Rio Grande
+221|a|notindigenous|Mexican thieves near Fort Sill
+235|a|notindigenous|cattle thieves near Little Cabin Creek
+236|a|notindigenous|cattle thieves on Elm Creek
+267|a|narrative|
+269|a|nofight|surrenders at Fort Sill
+284|a|notindigenous|cattle thieves, found to be Mexicans, near Ringgold Barracks
+285|a|nofight|Kiowas under Lone Wolf captured or surrendered on Salt Fork of Red River; no fight stated
+286|a|duplicate|outbreak at the Cheyenne and Arapahoe Agency, recorded at 282 a
+358|a|nofight|couriers to General Crook
+372|b|duplicate|later fights at Slim Buttes the same day included in 371 a
+394|a|nofight|Red Cloud's and Red Leaf's bands surrendered without a shot, October 23, 1876
+406|b|nofight|three lodges burned in Canon Resecata, May 6
+413|a|nofight|Brisbin's pursuit without a fight
+416|a|nofight|Nez Perces passed around Captain Rawn at the Lo-Lo Pass
+441|a|nofight|surrender at Bear Paw
+462|b|nofight|pursuit to the Carrizo Mountains of Mescaleros who stole mules
+467|a|nofight|surrender at Fort Peck
+470|a|nofight|
+493|b|byindians|ten fugitives captured by Red Cloud's Indians
+496|a|byindians|seven Bannocks arrested by Ten Doy
+502|a|nofight|Victorio's surrender and escape from Ojo Caliente
+504|a|nofight|Little Wolf persuaded to surrender
+506|c|theft|thefts at McDonald and Dillon's ranch, Countryman's ranch, Pease's Bottom and the Crow Agency
+507|b|byindians|Sioux and Nez Perces raided the Crows on the Stillwater
+508|b|nofight|attempt to steal stock at Young's Point driven off; horses stolen on Pryor's Fork
+511|a|nofight|
+516|a|nofight|Texans recaptured stolen horses
+518|b|theft|seven head stolen near Fort Custer
+529|a|nofight|camps of half-breed traders arrested, August 4 to 8
+577|a|nofight|Nolan's troops and Texas rangers pursued Victorio to the Rio Grande
+578|b|nofight|twenty lodges surrendered near Poplar Creek Agency
+582|a|nofight|
+583|a|nofight|
+589|b|nofight|captures and surrenders of January 9 and 29, 1881
+590|a|nofight|
+591|a|nofight|arrests in the Yanktonnais camp
+592|a|nofight|
+593|a|nofight|
+594|a|nofight|
+595|a|nofight|
+596|a|nofight|Sitting Bull's surrender
+609|a|notus|Mexican troops under Colonel Garcia destroyed the band in Mexico, April 30, 1882

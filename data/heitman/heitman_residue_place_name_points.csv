@@ -1,0 +1,498 @@
+row_id,place,status_before,candidate_count,latitude,longitude,uncertainty_km,method,location_source_citation
+0,"Near Old Chillicotha, on Miami River, Ohio (Miami expedition)",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+3,"7 miles beyond Ft^St Clair, Ohio ( while escorting a train of provision wagons)",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+5,"Rapids of the Miami of Lake Erie, Mich",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+15,"Pimartam's Town, 111 (head of Peoria Lake)",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+83,"Escambia River, Ala",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+86,"Arickaree Towns, Missouri River (700 miles above Council Bluffs)",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+92,"Camp Izard, Ford of Withlacoochie River, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+94,"Oloklikaha, on Withlacoochie River, Fla. •",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+95,"FtBarnwell(Volusia), Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+96,"Thlonotosassa Creek, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+99,"WelikaPond, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+100,"Ridgley's Mills, Fla (near mouth of Black Creek, St Johns River)",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+105,"Hatcheeluskee Creek, near Great Cypress Swamp, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+106,"Attack on Camp Monroe, Fla (head of Monroe Lake, St Johns River)",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+107,"Clear River, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+111,"Indian Crossing of the Lochahatchie, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+113,"Tuscawilla Pond (near Micanopy), Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+115,"Kenahapa Prairie, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+116,"Near Ft Norton, Ga",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+117,"North Carolina Mountains, N.C",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+118,"Econfina River, Fla",stream line only,1,30.166877149999998,-83.73584819999999,23.5,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 293999 (Econfina River, Taylor County, FL), the only candidate, midpoint of the mouth-to-source line, radius half its length"
+121,"Ft Miami, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+119,"New River Inlet, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+122,"Etonia Scrub, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+123,"Near Ft Frank Brooke, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+124,"Between Fts No. 3 and No. 4, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+127,"Near Ft Andrews, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+131,"Near Suwannee, Fla",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+132,"Ft New Smyrna, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+133,"Near Ft Preston, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+134,"Near Ft No. 5, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+135,"Near Ft No. 3, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+138,"Near Ft Wool, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+142,"Near Ft Barker, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+146,"Cow Creek Hammock, near Ft Brady, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+147,"Near Econflna River, Fla",unmatched,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+148,"Near Ft Russell, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+149,"Wekiva River, Fla",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+150,"New River Inlet, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+151,"Near Ft Wheelock, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+152,"Near Ft Micanopy, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+159,"Ocklawaha River, Fla",stream line only,1,,,,"1 candidates; nearest 120 km from the itinerary anchor, next inf km; not decisive",not found
+160,"Near Ocklawaha River, Fla",stream line only,1,,,,"1 candidates; nearest 202 km from the itinerary anchor, next inf km; not decisive",not found
+162,"Ft Russell, Fla. , 12 miles north of",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+163,"Big Cypress Swamp, Fla",ambiguous,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+164,"Haw Creek, Fla., branches of",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+165,"Wahoo Swamp, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+166,"Big Hammock of Pilaklikaha, Fla",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+197,"Grande Prairie, near Arkansas River, Ind. T",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+225,"El Cerro del Oya, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+234,"Chacon Creek, Tex",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+237,"Clear Lake and Pitt River, Cal",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 85.5 km exceeds 50 km,not found
+240,"Pitt River, Cal",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 85.5 km exceeds 50 km,not found
+244,"Near Rouge River, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+247,"Near Ft Webster, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+249,"Headwaters San Joaquin River, Cal",unmatched,1,37.5321627,-119.1829049,15.0,single candidate; no itinerary anchor; source point (Heitman: head or headwaters),"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 273488 (San Joaquin River, Contra Costa County, CA), the only candidate, source point (Heitman: head or headwaters)"
+254,"Near Illinois River, Oreg",stream line only,1,42.355107,-123.862147,27.4,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1143993, midpoint of the reach in the period state, radius half the reach"
+256,"Cangillon River, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+267,"Live Oak Creek, Tex",ambiguous,36,,,,36 candidates and no located engagement of the same companies within 30 days,not found
+268,"Pecos River, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,not found
+269,"White Mountains, southeast of Los Lunas, N Mex",ambiguous,5,,,,"5 candidates; nearest 436 km from the itinerary anchor, next 485 km; not decisive",not found
+271,"White Mountains, southeast of Los Lunas, N Mex",ambiguous,5,,,,5 candidates and no located engagement of the same companies within 30 days,not found
+272,"Cochotope Pass, Chowatch Valley, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+273,"Headwaters fork of the Puncha Pass, Arkansas River, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+274,"Near headwaters Arkansas River, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+275,"Chowatch Valley, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+276,"Near junction of Delaware Creek with Pecos River, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+285,"Brannon's Prairie (fork of Green and White rivers), Wash T",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+287,"Near Ft Deynaud, Fla",unmatched,1,26.733678,-81.516467,5.0,"nearest of 1 candidates to the itinerary anchor (same regiment in the same state), 37 km; next inf km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 294498 (Fort Denaud (historical), Hendry County, FL), primary point; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 286)"
+288,"Headwaters of the Nueces, Tex",ambiguous,3,,,,"3 candidates; nearest 171 km from the itinerary anchor, next 203 km; not decisive",not found
+292,"Mouth of Rogue River, Oreg",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+293,"Near Ft Mclntosh, Tex",unmatched,1,27.5077958,-99.5217091,5.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1378313 (Fort McIntosh, Webb County, TX), the only candidate, primary point"
+294,"Almagre Mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+295,"Illinois River (near Big Bend of Rogue River), Oreg",stream line only,1,42.355107,-123.862147,27.4,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1143993, midpoint of the reach in the period state, radius half the reach"
+297,"Mackanootney Village, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+300,"Miembres Mountains, N Mex",unmatched,2,,,,"2 candidates; nearest 37 km from the itinerary anchor, next 45 km; not decisive",not found
+301,"Big Cypress Swamp, near Billy's Town, Fla",partially_matched,6,26.167033,-81.416467,20.0,"nearest of 6 candidates to the itinerary anchor (same regiment in the same state), 40 km; next 289 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1930535 (Big Cypress Swamp, Collier County, FL), primary point; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 299)"
+302,"Turkey Branch (headwaters of the Nueces), Tex",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+303,"Cedar Creek, Wash T",ambiguous,98,,,,"98 candidates; nearest 28 km from the itinerary anchor, next 42 km; not decisive",not found
+312,"Junction of Rio Grande and Pecos rivers, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 669.4 km exceeds 50 km,not found
+313,"Concho River, Tex",stream line only,1,,,,"1 candidates; nearest 239 km from the itinerary anchor, next inf km; not decisive",not found
+317,"Headwaters of the Main Concho River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+319,"On North Branch of Concho River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+321,"Big Cypress Swamp, Fla",ambiguous,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+322,"Northern slope of Sierra de los Meimbres, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+323,"Ojo del Muerto, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+324,"Headwaters North Branch of Nueces River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+327,"Pitt River Canyon, Cal",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+328,"Gila River, N Mex",stream line only,1,,,,"1 candidates; nearest 675 km from the itinerary anchor, next inf km; not decisive",not found
+329,"Headwaters Rio Frio, Tex",unmatched,3,,,,"3 candidates; nearest 112 km from the itinerary anchor, next 121 km; not decisive",not found
+331,"Pitt River country, Cal",unmatched,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 85.8 km exceeds 50 km",not found
+334,"Solomon's Fork, Kansas River, Kans",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 55.6 km exceeds 50 km,not found
+335,"Ft Crook, Cal., scout from",no_state,0,,,,a scout or march from a post; Heitman gives no site,not found
+337,"Headwaters of the Brazos, Tex",ambiguous,2,,,,"2 candidates; nearest 669 km from the itinerary anchor, next 748 km; not decisive",not found
+340,"Verde River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+339,"Salamonana, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+341,"Head of West Branch of Nueces River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+343,"Dragoons Springs, N Mex",unmatched,1,31.9848212,-110.0155338,5.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 4094 (Dragoon Spring, Cochise County, AZ), the only candidate, primary point"
+347,"To-ho-to-nim-me, near Spokane Lake, Wash T",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+350,"Yakima River, Wash T",stream line only,1,,,,"1 candidates; nearest 198 km from the itinerary anchor, next inf km; not decisive",not found
+351,"Near Bear Springs, N Mex",ambiguous,50,,,,50 candidates and no located engagement of the same companies within 30 days,not found
+353,"Operations from Ft Defiance, N Mex (near LagunaChusca)",unmatched,0,,,,a scout or march from a post; Heitman gives no site,not found
+354,"Okanogan River, Wash T",stream line only,1,,,,"1 candidates; nearest 172 km from the itinerary anchor, next inf km; not decisive",not found
+356,"Laguna Negro, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+357,"Chusca Valley and Mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+358,"Bear Springs, N Mex",ambiguous,50,36.287528,-105.527511,5.0,"nearest of 50 candidates to the itinerary anchor (same companies), 28 km; next 100 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 903672 (Bear Spring, Taos County, NM), primary point; chosen as nearest to the located engagements of the same companies within 30 days (rows 363)"
+361,"San Juan River, N Mex",stream line only,1,,,,"1 candidates; nearest 182 km from the itinerary anchor, next inf km; not decisive",not found
+364,"Canyon Bonita, N Mex",ambiguous,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+365,"Juan Chu Mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+366,"Navajo expedition, N Mex, operations by 2 columns of",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+368,"Mojave country, Cal",unmatched,0,,,,"a region (country), not a site",not found
+370,"Dog Canyon (Sacramento Mountains), N Mex",ambiguous,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+375,"Great Comanche Trail (Presidio de San Vicente), Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+376,"Nescutunga Valley, 15 miles south of Old Ft Atkinson, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+383,"Pinal Apache expedition, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+384,"Tunicha, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+394,"Kickapop Creek, Tex",unmatched,16,,,,"16 candidates; nearest 105 km from the itinerary anchor, next 151 km; not decisive",not found
+395,"Aqua Frio, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+396,"Canyon Alamosa, N Mex",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+401,"Near Camp Cady, on Mojave River, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+403,"Near Providence Mountains, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+407,"Blackwater Springs, near Bent's Ford, Nebr",partially_matched,1,37.8254456,-102.480478,5.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 195762 (Blackwater Spring, Prowers County, CO), the only candidate, primary point"
+408,"Canada de los Penav'etitos, N Mex (Canadian River expedition)",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+409,"Hatch's Ranch, NMex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+411,"Cottonwood Creek, Kans",ambiguous,62,,,,62 candidates and no located engagement of the same companies within 30 days,not found
+414,"Near the head of Clear Fork of the Brazos River, Tex",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+415,"Deep Creek, Utah",ambiguous,49,,,,"49 candidates; nearest 83 km from the itinerary anchor, next 211 km; not decisive",not found
+420,"Tunicha Mountains, near Sierra de los Estrellos, N Mex",partially_matched,1,36.3498945,-109.0884973,20.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 920722 (Tunitcha Mountains, Apache County, AZ), the only candidate, primary point"
+421,"Chaparita, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+422,"Southern Base of Black Rock, near Cold Springs, Navajo country, N Mex",ambiguous,0,,,,"a region (country), not a site",not found
+3144,"San Jose, N Mex",ambiguous,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+3145,"Los Calitas, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+424,"Chusca Valley, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+432,"Redwood Creek, Cal",ambiguous,22,,,,22 candidates and no located engagement of the same companies within 30 days,not found
+434,"Boulder Creek, Cal",ambiguous,26,,,,26 candidates and no located engagement of the same companies within 30 days,not found
+437,"Redwood Creek, Cal",ambiguous,22,,,,22 candidates and no located engagement of the same companies within 30 days,not found
+453,"Whelan or Beaver Creek, Kans",ambiguous,24,,,,24 candidates and no located engagement of the same companies within 30 days,not found
+454,"Goose Lake, Cal",ambiguous,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+894,"Little Cienega, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+921,"Near Jordan Creek, Oreg",ambiguous,11,,,,11 candidates and no located engagement of the same companies within 30 days,not found
+922,"Jordan Creek, Oreg",ambiguous,11,,,,11 candidates and no located engagement of the same companies within 30 days,not found
+923,"Round Valley, or Cottonwood Springs, Ariz",ambiguous,9,,,,9 candidates and no located engagement of the same companies within 30 days,not found
+924,"South Canyon of Owyhee River, Idaho",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 138.6 km exceeds 50 km",not found
+926,"Canyon in Stein's Mtn., Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+927,"Reno Creek, Dak",stream line only,1,,,,"1 candidates; nearest 242 km from the itinerary anchor, next inf km; not decisive",not found
+929,"Crazy Woman's Fork, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+930,"East of Owens Lake, Cal",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+936,"Near South Fork, Owyhee River, Idaho",stream line only,1,,,,"1 candidates; nearest 795 km from the itinerary anchor, next inf km; not decisive",not found
+935,"West Fork of Salt River, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+3151,"La Bonte Creek, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+941,"Cedar Valley, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+943,"Long Valley, Nev",ambiguous,9,,,,9 candidates and no located engagement of the same companies within 30 days,not found
+945,"Harney Lake Valley, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+949,"Near Lake Albert, Oreg",unmatched,1,,,,"1 candidates; nearest 312 km from the itinerary anchor, next inf km; not decisive",not found
+951,"Trout Creek Canyon, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+952,"Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+956,"Surprise Valley, Cal",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+957,"Goose Creek, Dak",ambiguous,10,44.804138,-106.956179,5.0,"nearest of 10 candidates to the itinerary anchor (same companies), 28 km; next 206 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1584657 (Goose Creek, Sheridan County, WY), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 961)"
+964,"Owyhee Creek, Idaho",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+966,"Crooked River, Oreg",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 55.2 km exceeds 50 km",not found
+967,"Owyhee River, Idaho",stream line only,1,,,,"1 candidates; nearest 106 km from the itinerary anchor, next inf km; not decisive",not found
+968,"Malheur River, Oreg",stream line only,1,,,,"1 candidates; nearest 147 km from the itinerary anchor, next inf km; not decisive",not found
+970,"Nueces River, Tex",stream line only,1,,,,"1 candidates; nearest 78 km from the itinerary anchor, next inf km; not decisive",not found
+973,"Vicksburg Mines, Nev",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+974,"Black Slate Mountains, Nev",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+975,"Surprise Valley, Cal",ambiguous,3,,,,"3 candidates; nearest 254 km from the itinerary anchor, next 328 km; not decisive",not found
+976,"Near Warm Springs, Idaho",ambiguous,21,,,,"21 candidates; nearest 165 km from the itinerary anchor, next 224 km; not decisive",not found
+979,"Date Creek, Ariz",stream line only,1,34.279939,-113.1929,25.6,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 3711, midpoint of the reach in the period state, radius half the reach"
+981,"Pecos River, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,not found
+983,"Black Mountains, Ariz",ambiguous,26,,,,"26 candidates; nearest 23 km from the itinerary anchor, next 31 km; not decisive",not found
+984,"Black Mountains, Ariz",ambiguous,26,,,,"26 candidates; nearest 23 km from the itinerary anchor, next 31 km; not decisive",not found
+996,"Near Bridger's ferry, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1000,"Near Beale Station, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1001,"Beale Station, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1003,"Fairview, Colo",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1016,"Foot of Black Hills, on U P R R, Nebr",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1021,"North Fork of Republican River, Kans",stream line only,1,39.309596,-98.136875,25.0,"nearest of 1 candidates to the itinerary anchor (same companies), 25 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 485443 (Republican River, nan County, KS), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 3153; 1035)"
+3152,"North Fork of Republican River, Kans",stream line only,1,,,,"1 candidates; nearest 104 km from the itinerary anchor, next inf km; not decisive",not found
+3154,"South Fork of Republican River, Kans",stream line only,1,,,,"1 candidates; nearest 148 km from the itinerary anchor, next inf km; not decisive",not found
+1026,"Bad Lands, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1027,"Beale' s Springs, Ariz",ambiguous,2,,,,"2 candidates; nearest 203 km from the itinerary anchor, next 331 km; not decisive",not found
+1028,"Near Malheur River, Oreg^",stream line only,1,,,,"1 candidates; nearest 99 km from the itinerary anchor, next inf km; not decisive",not found
+1033,"South Fork Malheur River, Ores",stream line only,1,,,,"1 candidates; nearest 96 km from the itinerary anchor, next inf km; not decisive",not found
+1037,"Buffalo Springs, Tex",ambiguous,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+1039,"Beaver Creek, Kans",ambiguous,16,,,,16 candidates and no located engagement of the same companies within 30 days,not found
+1044,"Willow Creek, Ariz",ambiguous,19,,,,19 candidates and no located engagement of the same companies within 30 days,not found
+1049,"O'Connor's Springs, near Crazy Woman's Fork, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1054,"Near Plum Creek, Nebr",ambiguous,8,,,,8 candidates and no located engagement of the same companies within 30 days,not found
+1055,"Prairie Dog Creek, Kans",stream line only,1,,,,"1 candidates; nearest 80 km from the itinerary anchor, next inf km; not decisive",not found
+1057,"Surprise Valley, Cal",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+1058,"Near North Concho River, Tex",stream line only,1,,,,"1 candidates; nearest 102 km from the itinerary anchor, next inf km; not decisive",not found
+1060,"Near Silver River, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1061,"Near Silver River, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1062,"Live Oak Creek, Tex",ambiguous,36,29.122222,-99.825556,5.0,"nearest of 36 candidates to the itinerary anchor (same companies), 9 km; next 45 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1361529 (Live Oak Creek, Uvalde County, TX), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1063)"
+1064,"Saline River, Kans",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 138.7 km exceeds 50 km,not found
+1066,"Near Devil's River, Tex",unmatched,2,,,,"2 candidates; nearest 95 km from the itinerary anchor, next 152 km; not decisive",not found
+1073,"Howard's Well, Tex",unmatched,1,30.4707341,-101.4703937,5.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1374166 (Howards Well, Crockett County, TX), the only candidate, primary point"
+1075,"Trout Creek, Ariz",ambiguous,2,35.131174,-113.319371,11.4,"nearest of 2 candidates to the itinerary anchor (same companies), 44 km; next 380 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 12733 (Trout Creek, Mohave County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1081)"
+1078,"Deep Creek, Tex",ambiguous,16,,,,16 candidates and no located engagement of the same companies within 30 days,not found
+1080,"Crazy Woman's Fork, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1082,"Shell Creek, Dak",stream line only,1,,,,"single in-state candidate, but a longer stream of the same name lies in an adjacent state; no itinerary anchor",not found
+1084,"Willow Grove, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1085,"Goose Creek, Dak",ambiguous,10,,,,10 candidates and no located engagement of the same companies within 30 days,not found
+1091,"Crazy Woman's Fork of Powder River, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1092,"Near Tonto Creek, Ariz",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1094,"Willow Grove, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1096,"Shell Creek, Dak",stream line only,1,,,,"single in-state candidate, but a longer stream of the same name lies in an adjacent state; no itinerary anchor",not found
+1097,"Crazy Woman's Creek, Dak",stream line only,1,44.27386645,-106.36628535,29.8,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1587205 (Crazy Woman Creek, Johnson County, WY), the only candidate, midpoint of the mouth-to-source line, radius half its length"
+1106,"Difficult Canyon, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1107,"Beale's Spring, Ariz",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1108,"Near Kenny's ranch, Malheur River, Oreg",stream line only,1,,,,"1 candidates; nearest 282 km from the itinerary anchor, next inf km; not decisive",not found
+1109,"Paint Creek, Tex",ambiguous,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+1114,"Horseshoe and Twin Springs ranches, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1115,"Near Camp Willow Grove, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1116,"Cottonwood Springs, Ariz",ambiguous,74,,,,74 candidates and no located engagement of the same companies within 30 days,not found
+1119,"Rock Creek, Wyo",ambiguous,25,,,,25 candidates and no located engagement of the same companies within 30 days,not found
+1120,"Malheur River, Oreg",stream line only,1,,,,"1 candidates; nearest 282 km from the itinerary anchor, next inf km; not decisive",not found
+1123,"Nesmith's Mills, near Tulerosa, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1125,"Upper Yellowstone River, Mont",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 372.7 km exceeds 50 km,not found
+1131,"South of Otseos Lodge, Warner Mountains, Oreg",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1133,"San Pedro River, Ariz",stream line only,1,,,,"1 candidates; nearest 1757 km from the itinerary anchor, next inf km; not decisive",not found
+1139,"Rio Salinas, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1142,"Near Yellowstone River, Mont",stream line only,1,,,,"1 candidates; nearest 173 km from the itinerary anchor, next inf km; not decisive",not found
+1143,"Camp Lyon, near Owyhee River, Idaho",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 109.3 km exceeds 50 km,not found
+1146,"Apache Springs, N. Mex",ambiguous,10,,,,10 candidates and no located engagement of the same companies within 30 days,not found
+1149,"Toddy Mountain, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1150,"Near Battle Creek, Idaho",ambiguous,8,,,,"8 candidates; nearest 211 km from the itinerary anchor, next 279 km; not decisive",not found
+1158,"Big Salmon River, Idaho",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1159,"Juniper Canyon, Idaho",unmatched,2,,,,"2 candidates; nearest 104 km from the itinerary anchor, next 767 km; not decisive",not found
+1163,"Cimarron River, Kans",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1166,"Saline River, Kans",stream line only,1,,,,"1 candidates; nearest 127 km from the itinerary anchor, next inf km; not decisive",not found
+1168,"Santa Maria River, Ariz",stream line only,1,,,,"1 candidates; nearest 114 km from the itinerary anchor, next inf km; not decisive",not found
+1171,"Near Platte River, Nebr",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 221.8 km exceeds 50 km,not found
+1172,"Republican River, Nebr",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1174,"Tonto Creek, Ariz",ambiguous,2,,,,"2 candidates; nearest 98 km from the itinerary anchor, next 225 km; not decisive",not found
+1175,"Tor to Plateau, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1177,"Near Lower Aqua Frio, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1178,"Rio Verde, Ariz",stream line only,1,34.19228,-112.05271,25.0,"nearest of 1 candidates to the itinerary anchor (same companies), 28 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 35768 (Verde River, Maricopa County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1181)"
+1182,"Horse Head Hills, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1183,"Big Sandy Creek, Colo",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 100.8 km exceeds 50 km,not found
+1189,"Miembres Mountains, N. Mex",unmatched,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1190,"Cow Creek, Kans",ambiguous,7,,,,"7 candidates; nearest 57 km from the itinerary anchor, next 67 km; not decisive",not found
+1192,"Big Bend of Arkansas River, Kans",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1193,"White Woman's Fork, near Republican River, Kans",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 77.0 km exceeds 50 km,not found
+1194,"Prairie Dog Creek, Kans",stream line only,1,39.574617,-100.587693,25.0,"nearest of 1 candidates to the itinerary anchor (same companies), 41 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 471909 (Prairie Dog Creek, Harlan County, NE), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1198)"
+1196,"Dragoon Fork of Verde River, Ariz",stream line only,1,34.302253,-111.784038,6.6,"nearest of 1 candidates to the itinerary anchor (same regiment in the same state), 26 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 35033 (Sycamore Creek, Yavapai County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 1191; 1197)"
+1201,"Big Coon Creek, Kans",stream line only,1,37.905333,-99.573638,34.3,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 473890, midpoint of the reach in the period state, radius half the reach"
+1202,"Willow Grove, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1203,"Tonto Plateau, near Squaw Peak, Ariz",ambiguous,11,,,,"11 candidates; nearest 33 km from the itinerary anchor, next 54 km; not decisive",not found
+1206,"Mulberry Creek, Kans",ambiguous,13,,,,13 candidates and no located engagement of the same companies within 30 days,not found
+1207,"Bill Williams Mountains, Ariz",ambiguous,2,,,,"2 candidates; nearest 181 km from the itinerary anchor, next 230 km; not decisive",not found
+1210,"Walker Springs, Ariz",ambiguous,2,,,,"2 candidates; nearest 125 km from the itinerary anchor, next 287 km; not decisive",not found
+1211,"Willow Grove, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1212,"Walker Springs, Ariz",ambiguous,2,,,,"2 candidates; nearest 125 km from the itinerary anchor, next 287 km; not decisive",not found
+1214,"Scout in Bill Williams Mountains, Ariz",ambiguous,2,,,,"2 candidates; nearest 67 km from the itinerary anchor, next 130 km; not decisive",not found
+1217,"Mulberry Creek, Kans",ambiguous,13,,,,13 candidates and no located engagement of the same companies within 30 days,not found
+1219,"Black Mesa, Ariz",ambiguous,20,,,,"20 candidates; nearest 58 km from the itinerary anchor, next 95 km; not decisive",not found
+1229,"Near La Bonte Creek, Wyo",stream line only,1,42.485236,-105.549091,25.1,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1600768, midpoint of the reach in the period state, radius half the reach"
+1230,"Musselshell River, Mont",stream line only,1,46.479671,-110.272411,25.0,"nearest of 1 candidates to the itinerary anchor (same companies), 59 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 774527 (Musselshell River, Garfield County, MT), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1223)"
+1231,"Cienega, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1234,"Sangre Canyon, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+3155,"Paint Creek, near Double Mountain, Tex",ambiguous,7,,,,"7 candidates; nearest 558 km from the itinerary anchor, next 614 km; not decisive",not found
+1242,"Spring Creek, Nebr",ambiguous,42,40.030282,-100.717652,5.0,"nearest of 42 candidates to the itinerary anchor (same companies), 27 km; next 65 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 833696 (Spring Creek, Red Willow County, NE), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1241)"
+1246,"Near Camp Toll Gate, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1247,"Buffalo Creek, Kans",ambiguous,9,39.630718,-97.918478,9.4,"nearest of 9 candidates to the itinerary anchor (same companies), 26 km; next 63 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 473306 (Buffalo Creek, Cloud County, KS), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1248)"
+1250,"Johnson's River and Pecos River, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,not found
+1255,"Red Rock country, Ariz",unmatched,0,,,,"a region (country), not a site",not found
+1257,"Great Mouth Canyon, Ariz",unmatched,1,,,,"1 candidates; nearest 492 km from the itinerary anchor, next inf km; not decisive",not found
+1260,"Frenchman's Fork, Colo",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1261,"Hae-qua-halla water, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1263,"Republican Ri v^er, Kans",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 226.6 km exceeds 50 km",not found
+1266,"North Platte, Nebr",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+1269,"Eagle Creek, Mont",ambiguous,15,,,,15 candidates and no located engagement of the same companies within 30 days,not found
+1270,"Santa Maria River, Ariz",stream line only,1,34.500647,-113.07415,13.7,"nearest of 1 candidates to the itinerary anchor (same companies), 30 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 34074 (Santa Maria River, Mohave County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1273)"
+1275,"Popo Agie, Wyo",stream line only,1,42.9040384,-108.59476430000001,10.2,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1609142 (Popo Agie River, Fremont County, WY), the only candidate, midpoint of the mouth-to-source line, radius half its length"
+1276,"Little Wind River, Wyo",stream line only,1,,,,"1 candidates; nearest 108 km from the itinerary anchor, next inf km; not decisive",not found
+1278,"Salt Fork of Brazos River, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 66.3 km exceeds 50 km,not found
+1279,"Brazos River, Tex",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 329.0 km exceeds 50 km",not found
+1281,"Prairie Dog Creek, Kans",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 97.2 km exceeds 50 km",not found
+1282,"Miembres Mountains, N Mex",unmatched,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1284,"Chiricahua Pass, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1285,"Red Rock, Ariz",ambiguous,4,,,,"4 candidates; nearest 86 km from the itinerary anchor, next 111 km; not decisive",not found
+1289,"Garde, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1291,"Tompkins Valley, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1292,"Santa Maria River, Ariz",stream line only,1,,,,"1 candidates; nearest 452 km from the itinerary anchor, next inf km; not decisive",not found
+1293,"Guadalupe Mountain, N Mex",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1298,"Johnson's mail station, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1302,"Scoxit on Rio Grand and Pecos Rivers, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1304,"North of Gila River, Ariz",stream line only,1,,,,"1 candidates; nearest 123 km from the itinerary anchor, next inf km; not decisive",not found
+1313,"Near Clear Creek, Tex",ambiguous,38,,,,38 candidates and no located engagement of the same companies within 30 days,not found
+1315,"j Final Mountains, near San Carlos, Ariz",ambiguous,1,,,,"1 candidates; nearest 239 km from the itinerary anchor, next inf km; not decisive",not found
+1317,"Mount Adams, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1326,"Solomon River, Kans",stream line only,1,,,,"1 candidates; nearest 193 km from the itinerary anchor, next inf km; not decisive",not found
+1327,"Near Copper Canyon, Ariz",ambiguous,8,,,,8 candidates and no located engagement of the same companies within 30 days,not found
+1330,"Black Canyon, Ariz",ambiguous,16,,,,"16 candidates; nearest 39 km from the itinerary anchor, next 47 km; not decisive",not found
+1331,"Red Willow Creek, Nebr",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1333,"Snake Creek, Ind T",ambiguous,10,36.89642,-99.760403,5.7,"nearest of 10 candidates to the itinerary anchor (same companies), 40 km; next 205 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 470820 (Snake Creek, Clark County, KS), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1332; 1334)"
+1337,"East branch of Rio Verde, Ariz",stream line only,1,,,,"1 candidates; nearest 185 km from the itinerary anchor, next inf km; not decisive",not found
+1338,"North Platte, Nebr",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+1339,"White Mountains, Ariz",ambiguous,5,34.270306,-111.402755,5.0,"nearest of 5 candidates to the itinerary anchor (same companies), 20 km; next 79 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 36089 (White Mountain, Gila County, AZ), primary point; chosen as nearest to the located engagements of the same companies within 30 days (rows 1322; 1328)"
+1341,"Pine Grove Meadow, Wyo",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1342,"Calamus River, Nebr",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 53.0 km exceeds 50 km,not found
+1344,"Near Mount Paso, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1347,"Staked Plains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1348,"Mescal Ranch, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1351,"Yellowstone River, Dak",stream line only,1,47.845312,-103.941402,17.3,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1035255, midpoint of the reach in the period state, radius half the reach"
+1362,"Final Mountains, near Gila River, Ariz",stream line only,1,,,,"1 candidates; nearest 124 km from the itinerary anchor, next inf km; not decisive",not found
+1366,"Sierra Galiuro, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1370,"Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1376,"Near Red River, Tex",stream line only,1,,,,"single in-state candidate, but a longer stream of the same name lies in an adjacent state; no itinerary anchor",not found
+1379,"Camp Melvin Station, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1380,"Birdwood Creek, Nebr",stream line only,1,41.28652,-101.074035,8.8,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 827452, midpoint of the reach in the period state, radius half the reach"
+1381,"Canadian Mountains, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1391,"Double Mountain, near Salt Fork of Brazos River, Tex",stream line only,1,,,,"1 candidates; nearest 388 km from the itinerary anchor, next inf km; not decisive",not found
+1397,"Foster Springs, Ind T",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1399,"Freshwater Fork of Brazos River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1400,"Horseshoe Canyon, Ariz",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+1398,"Freshwater Fork of Brazos River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1401,"North Concho River, Tex",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 61.3 km exceeds 50 km",not found
+1404,"Near Howard's Well, Tex",unmatched,1,30.4707341,-101.4703937,5.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1374166 (Howards Well, Crockett County, TX), the only candidate, primary point"
+1407,"South Fork of Loupe River, Nebr",stream line only,1,41.336148,-97.861798,45.4,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 830922, midpoint of the reach in the period state, radius half the reach; engagement identified by date, state, company and regiment in the Wikipedia List of Medal of Honor recipients for the Indian Wars (John H. Foley, place of action: Loupe Fork, Platte River, Nebraska)"
+1408,"Near La Bonte Creek, Wyo",stream line only,1,42.485236,-105.549091,25.1,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1600768, midpoint of the reach in the period state, radius half the reach"
+1409,"Scout from Camp Hualpai, Ariz",unmatched,0,,,,a scout or march from a post; Heitman gives no site,not found
+1411,"Between Big and Little Wichita rivers, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1412,"Scout from Camp Hualpai, Ariz",unmatched,0,,,,a scout or march from a post; Heitman gives no site,not found
+1413,"On La Pendencia, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1414,"Sycamore Canyon, Ariz",ambiguous,25,34.863808,-112.076515,20.0,"nearest of 25 candidates to the itinerary anchor (same companies), 39 km; next 92 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 45636 (Sycamore Canyon, Yavapai County, AZ), primary point; chosen as nearest to the located engagements of the same companies within 30 days (rows 1416); engagement identified by date, state, company and regiment in the Wikipedia List of Medal of Honor recipients for the Indian Wars (Richard Barrett, place of action: Sycamore Canyon, Arizona Territory)"
+1415,"Lost Creek, Tex",ambiguous,14,,,,14 candidates and no located engagement of the same companies within 30 days,not found
+1417,"Ponca Agency, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1420,"Deep River, Ind T",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1422,"Otter Creek, Ind T",ambiguous,9,,,,9 candidates and no located engagement of the same companies within 30 days,not found
+1423,"Moore's ranch, Sonora Valley, Ariz",partially_matched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1424,Yellowstone expedition,no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1427,"Near Priors Fork, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1429,"Palo Duro Creek, N",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1433,"Between Beaver Creek and Sweet Water River, Wyo",stream line only,1,,,,between two features; only one found,not found
+1434,"Muchos Canyon, Santo Maria River, Ariz",stream line only,1,34.534188,-112.994355,13.7,"nearest of 1 candidates to the itinerary anchor (same companies), 36 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 34074 (Santa Maria River, Mohave County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1440)"
+1436,"Squaw Peak, Ariz",ambiguous,8,,,,8 candidates and no located engagement of the same companies within 30 days,not found
+1442,"Red Rocks or Hell Canyon, Ariz",ambiguous,12,,,,12 candidates and no located engagement of the same companies within 30 days,not found
+1443,"Red Rock Country, Ariz",unmatched,0,,,,"a region (country), not a site",not found
+1445,"Red Rock Country, Ariz",unmatched,0,,,,"a region (country), not a site",not found
+1446,"Bad Rock Mountain, north of Old Camp Reno, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1448,"Indian Run, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1449,"Land's Ranch or Tule Lake, Cal",ambiguous,11,41.890068,-121.505786,20.0,"nearest of 11 candidates to the itinerary anchor (same companies), 3 km; next 159 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 268456 (Tule Lake, Siskiyou County, CA), primary point; chosen as nearest to the located engagements of the same companies within 30 days (rows 1456)"
+1454,"Tule Lake, Cal",ambiguous,8,41.890068,-121.505786,20.0,"nearest of 8 candidates to the itinerary anchor (same companies), 3 km; next 159 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 268456 (Tule Lake, Siskiyou County, CA), primary point; chosen as nearest to the located engagements of the same companies within 30 days (rows 1456)"
+1457,"East Fork, Verde River, Ariz",stream line only,1,34.231788,-112.076711,25.0,"nearest of 1 candidates to the itinerary anchor (same companies), 1 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 35768 (Verde River, Maricopa County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1452)"
+1458,"Lower Miembres, N. Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1459,"Tonto Creek, Ariz",ambiguous,2,,,,"2 candidates; nearest 91 km from the itinerary anchor, next 209 km; not decisive",not found
+1460,"Hell Canyon, Ariz",ambiguous,2,34.031149,-111.745702,20.0,"nearest of 2 candidates to the itinerary anchor (same regiment in the same state), 40 km; next 87 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 29857 (Hell Canyon, Yavapai County, AZ), primary point; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 1461)"
+1462,"Angostura, N. Mex",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1467,"Diamond Butte, Ariz",ambiguous,3,34.15754,-111.109296,5.0,"nearest of 3 candidates to the itinerary anchor (same companies), 70 km; next 208 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 28456 (Diamond Butte, Gila County, AZ), primary point; chosen as nearest to the located engagements of the same companies within 30 days (rows 1465)"
+1468,"Near Canyon Creek, Ariz",ambiguous,5,34.195589,-111.692646,5.0,"nearest of 5 candidates to the itinerary anchor (same companies), 17 km; next 46 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 27270 (Canyon Creek, Gila County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1465)"
+1471,"Santa Maria River, Ariz",stream line only,1,34.422693,-113.26072,27.3,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 34074, midpoint of the reach in the period state, radius half the reach"
+1474,"Lake Soras, Cal",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1475,"Near Butte Creek, Oreg",ambiguous,16,,,,16 candidates and no located engagement of the same companies within 30 days,not found
+1477,"Tularosa River, N. Mex",stream line only,1,33.793387550000006,-108.60089525,20.9,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 923710 (Tularosa River, Catron County, NM), the only candidate, midpoint of the mouth-to-source line, radius half its length"
+1478,"Langell' s Valley, Cal",unmatched,1,42.1977437,-121.3846542,20.0,single candidate; no itinerary anchor; primary point,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1122951 (Langell Valley, Klamath County, OR), the only candidate, primary point"
+1479,"Willow Creek, Cal",ambiguous,68,,,,68 candidates and no located engagement of the same companies within 30 days,not found
+1481,"Forks of Ton to Creek, Ariz",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1483,"Lipan Creek, Tex",ambiguous,3,,,,3 candidates and no located engagement of the same companies within 30 days,not found
+1486,"Near Pease River, Tex",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 50.4 km exceeds 50 km",not found
+1489,"Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1496,"East Fork River, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1497,"Elm Creek, Tex",ambiguous,80,,,,80 candidates and no located engagement of the same companies within 30 days,not found
+1498,"Scout from San Carlos, Ariz",ambiguous,0,,,,a scout or march from a post; Heitman gives no site,not found
+1499,"Kickapoo Springs, Tex",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1500,"Cave Creek, Ariz",ambiguous,7,,,,"7 candidates; nearest 85 km from the itinerary anchor, next 100 km; not decisive",not found
+1502,"Wild Rye Creek, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1503,"Pleasant Valley, headwaters of Cherry Creek, Ariz",ambiguous,5,,,,"5 candidates; nearest 50 km from the itinerary anchor, next 72 km; not decisive",not found
+1504,"Canyon Creek, Ariz",ambiguous,5,33.889722,-111.545833,5.0,"nearest of 5 candidates to the itinerary anchor (same regiment in the same state), 7 km; next 40 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 27267 (Canyon Creek, Maricopa County, AZ), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 1501)"
+1505,"Home Creek, Tex",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1506,"Double Mountains, Tex",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1508,"Scout in Bill Williams' s Mountains, Ariz",ambiguous,2,,,,"2 candidates; nearest 248 km from the itinerary anchor, next 319 km; not decisive",not found
+1512,"Final Creek, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1515,"Bull Bear Creek, Ind T",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1518,"Between Red River and Big Wichita River, Tex",stream line only,1,,,,between two features; only one found,not found
+1519,"Tonto Creek, Ariz",ambiguous,2,,,,"2 candidates; nearest 54 km from the itinerary anchor, next 102 km; not decisive",not found
+1522,"Near Diamond Butte, Ariz",ambiguous,3,,,,"3 candidates; nearest 103 km from the itinerary anchor, next 133 km; not decisive",not found
+1523,"Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1524,"Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1525,"Pleasant Valley, Ariz",ambiguous,4,,,,"4 candidates; nearest 182 km from the itinerary anchor, next 291 km; not decisive",not found
+1526,"Buffalo Creek, Ind T",ambiguous,11,,,,11 candidates and no located engagement of the same companies within 30 days,not found
+1527,"Buffalo Creek, Ind T",ambiguous,11,36.744524,-99.739825,11.6,"nearest of 11 candidates to the itinerary anchor (same companies), 29 km; next 164 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1090648 (Buffalo Creek, Woodward County, OK), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1528)"
+1534,"Near San Carlos, Ariz",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1535,"Black Mesa, Ariz",ambiguous,20,,,,20 candidates and no located engagement of the same companies within 30 days,not found
+1537,"Chicken Creek, Tex",ambiguous,8,,,,"8 candidates; nearest 116 km from the itinerary anchor, next 156 km; not decisive",not found
+1538,"North end of Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1541,"Elm Fork of Red River, Ind T",stream line only,1,34.942197,-99.595949,26.5,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1092583, midpoint of the reach in the period state, radius half the reach"
+1544,"Sweetwater Creek, Tex",ambiguous,7,,,,"7 candidates; nearest 60 km from the itinerary anchor, next 60 km; not decisive",not found
+1547,"McClellan Creek, near Wichita River, Tex",stream line only,1,35.373659,-100.559855,20.9,"nearest of 1 candidates to the itinerary anchor (same companies), 54 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1382251 (McClellan Creek, Gray County, TX), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1540; 1543; 1545); engagement identified by date, state, company and regiment in the Wikipedia List of Medal of Honor recipients for the Indian Wars (Josiah Pennsyl, place of action: Upper Washita, Texas)"
+1548,"Between Sweetwater and Dry Fork of Wichita River, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1549,"Head waters of CaveCreek, Ariz",ambiguous,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+1552,"Salt Fork of Red River, Tex",stream line only,1,,,,"1 candidates; nearest 80 km from the itinerary anchor, next inf km; not decisive",not found
+1553,"Near Gageby Creek, Ind T",unmatched,1,35.623101,-100.504577,8.4,"nearest of 1 candidates to the itinerary anchor (same companies), 35 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1381164 (Gageby Creek, Hemphill County, TX), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1560)"
+1554,"i Near Washita River, Ind T",stream line only,1,34.734407,-98.506785,25.0,"nearest of 1 candidates to the itinerary anchor (same regiment in the same state), 6 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1101723 (Washita River, Bryan County, OK), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 1555)"
+1556,"i Old Pueblo Fork of Little Colorado River, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1557,"; Cave Creek, Ariz",ambiguous,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+1559,"Laguna Curato, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1561,"Near Laguna Tahoka, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1564,"Sno w Lake, or Jarvis Pass, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1565,"Near Muster Creek, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1567,"Gageby Creek, Ind T",unmatched,1,35.672267250000004,-100.32901584999999,16.8,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1381164 (Gageby Creek, Hemphill County, TX), the only candidate, midpoint of the mouth-to-source line, radius half its length; engagement identified by date, state, company and regiment in the Wikipedia List of Medal of Honor recipients for the Indian Wars (Dennis Ryan, place of action: Gageby Creek, Indian Territory)"
+1569,"Standing Rock Agency, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1570,"Kingfisher Creek on North Fork of Canadian River, IndT",stream line only,1,35.903041,-98.107507,20.8,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1094392, midpoint of the reach in the period state, radius half the reach"
+1572,"Hackberry Creek, Kans",ambiguous,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+1575,"Sierra Ancho, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1580,"Battle Point, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1582,"Hackberry Creek, Ind T",ambiguous,8,,,,8 candidates and no located engagement of the same companies within 30 days,not found
+1585,"Near Reynolds's ranch, Tex",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1586,"Little Popo Agie River, Wyo",stream line only,1,42.748617,-108.778825,23.4,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1601021, midpoint of the reach in the period state, radius half the reach"
+1587,"' Ponca Agency, Dak",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1589,"North Platte River north of Sidney, Nebr",unmatched,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 242.2 km exceeds 50 km",not found
+1591,"Near Pecos River, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 234.3 km exceeds 50 km,not found
+1597,"Dry Forks of Powder River, Wyo",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1600,"San Jose Mountains, Ariz, near Sonora line",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1605,"Elkhorn River, Nebr",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 144.8 km exceeds 50 km,not found
+1608,"Head of Tongue River, Mont",stream line only,1,44.818298,-107.455641,15.0,"nearest of 1 candidates to the itinerary anchor (same companies), 53 km; next inf km; source point (Heitman: head or headwaters)","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 792265 (Tongue River, Custer County, MT), source point (Heitman: head or headwaters); chosen as nearest to the located engagements of the same companies within 30 days (rows 1603; 1604)"
+1611,"Mouth of Powder River, Mont",stream line only,1,46.7333395,-105.4338799,10.0,single candidate; no itinerary anchor; mouth (Heitman: mouth),"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 789156 (Powder River, Prairie County, MT), the only candidate, mouth (Heitman: mouth)"
+1614,"Red Rock country, Ariz",unmatched,0,,,,"a region (country), not a site",not found
+1615,"Near mouth of Yellowstone River, Mont (attack on steamers Josephnie and Ben ton",no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1619,"Caves east of Verde, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1621,"Spring Creek, Mont",ambiguous,169,,,,169 candidates and no located engagement of the same companies within 30 days,not found
+1623,"Clear Creek, Mont",ambiguous,18,,,,18 candidates and no located engagement of the same companies within 30 days,not found
+1628,"Bark Creek, Mont",unmatched,1,,,,"1 candidates; nearest 731 km from the itinerary anchor, next inf km; not decisive",not found
+1632,"Leitendorf range of mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1633,"Near Elkhorn Creek, Wyo .'",ambiguous,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+1636,"Hay Creek, near Deadwood, Dak",ambiguous,18,,,,18 candidates and no located engagement of the same companies within 30 days,not found
+1637,"Rio Grande, near Devil' s River, Tex",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 669.4 km exceeds 50 km,not found
+1638,"Lake Quemada, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1647,"Belle Fourche, Dak",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1656,"Big Bend of Rio Grande, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1658,"Ralston Flat, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1659,"Las Animas Mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+3158,"Near Tonto Creek, Ariz",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1661,"Headwaters of Sunday Creek, Mont",ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1669,Upper Columbia.River,no_state,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1673,"Middle Fork of Clearwater River, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1676,"Dog Canyon, N Mex",ambiguous,5,,,,5 candidates and no located engagement of the same companies within 30 days,not found
+1681,"Near Big Winder Snake River, Wyo",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1684,"Bear Creek, N Mex",ambiguous,10,,,,10 candidates and no located engagement of the same companies within 30 days,not found
+1689,"Cormedos Mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1690,"Near Bluff Station, Wyo",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1691,"Ojo Caliente, N Mex """,ambiguous,4,,,,4 candidates and no located engagement of the same companies within 30 days,not found
+1692,"Box Elder Creek, Mont",ambiguous,10,,,,"10 candidates; nearest 78 km from the itinerary anchor, next 105 km; not decisive",not found
+1693,"Mizpah Creek, Mont",ambiguous,2,46.244025,-105.297948,24.8,"nearest of 2 candidates to the itinerary anchor (same regiment in the same state), 47 km; next 372 km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 774308 (Mizpah Creek, Custer County, MT), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 1694)"
+1695,"1 Near Careless Creek, Musselshell River, Mont",stream line only,1,46.539367,-109.289955,26.4,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 774527, midpoint of the reach in the period state, radius half the reach"
+1696,"Countryman's ranch, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1700,"Alkali Creek, Mont",ambiguous,31,,,,31 candidates and no located engagement of the same companies within 30 days,not found
+1701,"Sioux Sioux expedition, expedition, Milk Milk River, River, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1702,"Near Camp Loder, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1703,"Near Salt Lake or Sulphur, Tex",ambiguous,10,,,,"10 candidates; nearest 1907 km from the itinerary anchor, next 1912 km; not decisive",not found
+3159,"Big Creek, Idaho",ambiguous,17,,,,17 candidates and no located engagement of the same companies within 30 days,not found
+1704,"Big Creek, Idaho",ambiguous,17,,,,17 candidates and no located engagement of the same companies within 30 days,not found
+1705,"Salmon River, Idaho",stream line only,1,,,,"single candidate; no itinerary anchor; midpoint of the mouth-to-source line, radius half its length; not used: radius 139.4 km exceeds 50 km",not found
+1706,"Big Creek, Idaho",ambiguous,17,,,,17 candidates and no located engagement of the same companies within 30 days,not found
+1710,"Miembres Mountains, N Mex",unmatched,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1711,"Big Meadow, Idaho",unmatched,6,,,,6 candidates and no located engagement of the same companies within 30 days,not found
+1712,"Near Middle Fork, Salmon River, Idaho",unmatched,7,,,,7 candidates and no located engagement of the same companies within 30 days,not found
+1713,"Black Mountains, N Mex",ambiguous,22,,,,22 candidates and no located engagement of the same companies within 30 days,not found
+1718,"J Chamberlain Basin, Idaho",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1721,"White River, Colo",stream line only,1,39.977226,-107.740443,25.0,"nearest of 1 candidates to the itinerary anchor (same companies), 13 km; next inf km; point on the mouth-to-source line nearest the anchor","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 204653 (White River, Uintah County, UT), point on the mouth-to-source line nearest the anchor; chosen as nearest to the located engagements of the same companies within 30 days (rows 1715; 1719; 1720; 1722)"
+1724,"Rio Puerco, N Mex",ambiguous,2,,,,"2 candidates; nearest 153 km from the itinerary anchor, next 343 km; not decisive",not found
+1725,"San Mateo Mountains, N Mex",ambiguous,3,,,,"3 candidates; nearest 79 km from the itinerary anchor, next 93 km; not decisive",not found
+1730,"Porcupine Creek, Mont",ambiguous,16,,,,16 candidates and no located engagement of the same companies within 30 days,not found
+1731,"Rosebud Creek, Mont",ambiguous,2,,,,2 candidates and no located engagement of the same companies within 30 days,not found
+1733,"Near Pecos Falls, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1738,"| Shake Hand Springs, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1739,"Camp near South Fork, N Mex",unmatched,1,,,,"1 candidates; nearest 264 km from the itinerary anchor, next inf km; not decisive",not found
+1741,"Near Dog Canyon, N Mex",ambiguous,5,,,,"5 candidates; nearest 71 km from the itinerary anchor, next 121 km; not decisive",not found
+1743,"Ash Creek Valley, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1747,"Ojo Viejo, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1748,"Rock Bridge or Eagle Pass, Tex",unmatched,1,,,,"1 candidates; nearest 375 km from the itinerary anchor, next inf km; not decisive",not found
+1752,"Little Missouri River, Mont",stream line only,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1755,"Ojo Caliente, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1757,"Camp near South Fork in White Mountains, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1758,"Near Poplar River, Mont",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 61.4 km exceeds 50 km,not found
+1763,"Alamo Canyon, N Mex",ambiguous,9,,,,"9 candidates; nearest 72 km from the itinerary anchor, next 134 km; not decisive",not found
+1764,"Arena Blanca, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1768,"Carrizo Canyon, N Mex",ambiguous,6,32.677632,-107.829801,20.0,"nearest of 6 candidates to the itinerary anchor (same regiment in the same state), 61 km; next 182 km; primary point","Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 904800 (Carrizo Canyon, Grant County, NM), primary point; chosen as nearest to the located engagements of the same regiment in the same state within 30 days (rows 1765; 1766; 1767; 1769; 1770; 1771); engagement identified by date, state, company and regiment in the Wikipedia List of Medal of Honor recipients for the Indian Wars (Thomas Shaw, place of action: Carrizo Canyon, New Mexico Territory)"
+1775,"San Carlos, Ariz",ambiguous,4,,,,"4 candidates; nearest 63 km from the itinerary anchor, next 64 km; not decisive",not found
+1778,"Near Milk River, Mont",stream line only,1,,,,stream reach midpoint within the period state; no itinerary anchor; not used: radius 254.1 km exceeds 50 km,not found
+1779,"Canyon Creek, Ariz",ambiguous,5,,,,5 candidates and no located engagement of the same companies within 30 days,not found
+1781,"Near Stein's Pass, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1783,"Hatchett Mountain, near Mexican line, N Mex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1790,"Near Tullock's Fork, Mont",stream line only,1,45.934539,-107.368376,24.6,stream reach midpoint within the period state; no itinerary anchor,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 777799, midpoint of the reach in the period state, radius half the reach"
+1792,"Wild Horse Lake, near British line, Mont",partially_matched,3,,,,"3 candidates; nearest 88 km from the itinerary anchor, next 98 km; not decisive",not found
+1794,"Wormington Canyon, Colo",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1804,"Lillie's ranch, on Clear Creek, N Mex",ambiguous,8,,,,"8 candidates; nearest 31 km from the itinerary anchor, next 40 km; not decisive",not found
+1811,"Black River Mountains, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1817,"North bank of Missouri River, 15 miles from mouth of Little Missouri River, N Dak",stream line only,1,47.6105703,-102.873245,24.1,single candidate; no itinerary anchor; mouth (Heitman: mouth); radius widened to the distance Heitman states,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1034981 (Little Missouri River, Dunn County, ND), the only candidate, mouth (Heitman: mouth)"
+1819,"Tongue River Agency, Mont",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1829,"Retamal, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1830,"Charco Renondo, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1832,"Rancho Grominito, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1833,"Near Grande, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1834,"Northeast of Palito Blanco, Tex",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found
+1838,"In mountains near Lang's ranch, Ariz",unmatched,0,,,,no Geographic Names Information System candidate in the period or adjacent states,not found

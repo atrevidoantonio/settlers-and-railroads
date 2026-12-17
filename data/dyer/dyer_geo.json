@@ -1,0 +1,1061 @@
+{
+"d-018": null,
+"d-019": {
+"lat": 33.8616,
+"lon": -117.7767,
+"u": 10,
+"c": "GNIS feature 273536, Santa Ana Canyon"
+},
+"d-023": {
+"lat": 40.6832,
+"lon": -124.2345,
+"u": 3,
+"c": "GNIS feature 235952, Table Bluff"
+},
+"d-024": {
+"lat": 40.904,
+"lon": -123.817,
+"u": 10.0,
+"c": "Fort Anderson, Civil War post of the 2d California Infantry on Redwood Creek on the Arcata to Fort Gaston trail, Humboldt County (California State Military Museum)",
+"m": "d"
+},
+"d-026": {
+"lat": 40.8665,
+"lon": -124.0828,
+"u": 5,
+"c": "GNIS feature 277471, Arcata"
+},
+"d-031": {
+"lat": 41.0818,
+"lon": -123.4692,
+"u": 10,
+"c": "GNIS feature 252344, Crogan Hole"
+},
+"d-033": {
+"lat": 40.5485,
+"lon": -124.1612,
+"u": 8,
+"c": "GNIS feature 268665, Van Duzen River, mouth"
+},
+"d-034": {
+"lat": 40.8665,
+"lon": -124.0828,
+"u": 10,
+"c": "GNIS feature 277471, Arcata"
+},
+"d-036": {
+"lat": 40.9585,
+"lon": -123.8978,
+"u": 3,
+"c": "GNIS feature 223416, Fawn Prairie"
+},
+"d-039": {
+"lat": 40.4014,
+"lon": -123.78,
+"u": 36.2,
+"c": "GNIS feature 268665, Van Duzen River, midpoint of mouth and source"
+},
+"d-041": {
+"lat": 40.904,
+"lon": -123.817,
+"u": 15.0,
+"c": "Ranch near Fort Anderson on the Redwood Creek and Bald Hills trail, Humboldt County",
+"m": "d"
+},
+"d-042": {
+"lat": 40.3521,
+"lon": -124.0064,
+"u": 8,
+"c": "GNIS feature 218067, Albee Creek, mouth"
+},
+"d-043": {
+"lat": 41.2,
+"lon": -123.92,
+"u": 10.0,
+"c": "Elk Camp on the Bald Hills, on the trail from Trinidad and Orick to the Klamath, Humboldt County",
+"m": "d"
+},
+"d-044": {
+"lat": 41.0503,
+"lon": -123.674,
+"u": 2,
+"c": "Army posts gazetteer, Fort Gaston"
+},
+"d-047": {
+"lat": 40.9992,
+"lon": -123.898,
+"u": 36.4,
+"c": "GNIS feature 265348, Redwood Creek, midpoint of mouth and source"
+},
+"d-048": {
+"lat": 41.0886,
+"lon": -121.5144,
+"u": 15.0,
+"c": "Fort Crook, Fall River Valley, Shasta County",
+"m": "d"
+},
+"d-049": {
+"lat": 40.5476,
+"lon": -124.0973,
+"u": 8,
+"c": "GNIS feature 1658804, Hydesville"
+},
+"d-057": {
+"lat": 40.9,
+"lon": -123.9,
+"u": 15.0,
+"c": "Oak Camp way station on the Arcata to Fort Gaston trail between Blue Lake and Redwood Creek, Humboldt County",
+"m": "d"
+},
+"d-058": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"d-059": {
+"lat": 40.0243,
+"lon": -124.0636,
+"u": 3,
+"c": "GNIS feature 232947, Shelter Cove"
+},
+"d-060": {
+"lat": 40.9,
+"lon": -123.9,
+"u": 10.0,
+"c": "Oak Camp way station on the Arcata to Fort Gaston trail, Humboldt County",
+"m": "d"
+},
+"d-063": {
+"lat": 41.1056,
+"lon": -123.6895,
+"u": 5,
+"c": "GNIS feature 261445, Hoopa Valley"
+},
+"d-064": {
+"lat": 40.741,
+"lon": -123.2559,
+"u": 15,
+"c": "GNIS feature 1658047, Big Bar"
+},
+"d-067": {
+"lat": 41.0503,
+"lon": -123.674,
+"u": 2,
+"c": "Army posts gazetteer, Fort Gaston"
+},
+"d-070": {
+"lat": 40.93,
+"lon": -123.77,
+"u": 15.0,
+"c": "Ridge between Redwood Creek and Hoopa Valley, Humboldt County",
+"m": "d"
+},
+"d-071": {
+"lat": 40.3776,
+"lon": -123.578,
+"u": 5,
+"c": "GNIS feature 1656250, Red Mountain"
+},
+"d-072": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"d-073": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"d-076": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"d-078": {
+"lat": 40.7612,
+"lon": -123.9948,
+"u": 5,
+"c": "GNIS feature 226647, Kneeland"
+},
+"d-079": {
+"lat": 40.85,
+"lon": -123.88,
+"u": 20.0,
+"c": "Redwood Creek and Mad River country, Humboldt County",
+"m": "d"
+},
+"d-080": {
+"lat": 40.6796,
+"lon": -123.5885,
+"u": 7.0,
+"c": "GNIS feature 224657, Grouse Creek, midpoint of mouth and source"
+},
+"d-081": {
+"lat": 40.8,
+"lon": -123.45,
+"u": 15.0,
+"c": "Trinity River between Grouse Creek and Big Flat, Humboldt and Trinity counties",
+"m": "d"
+},
+"d-082": {
+"lat": 33.3255,
+"lon": -110.3004,
+"u": 17.4,
+"c": "GNIS feature 10815, San Carlos River, midpoint of mouth and source"
+},
+"d-083": {
+"lat": 40.766,
+"lon": -123.337,
+"u": 5.0,
+"c": "Big Flat on the Trinity River west of Big Bar, Trinity County",
+"m": "d"
+},
+"d-087": {
+"lat": 40.904,
+"lon": -123.817,
+"u": 5.0,
+"c": "Fort Anderson on Redwood Creek, Humboldt County (California State Military Museum)",
+"m": "d"
+},
+"d-112": {
+"lat": 38.6666,
+"lon": -97.6923,
+"u": 40,
+"c": "GNIS feature 476944, Smoky Hills"
+},
+"d-118": {
+"lat": 38.6666,
+"lon": -97.6923,
+"u": 40,
+"c": "GNIS feature 476944, Smoky Hills"
+},
+"d-120": {
+"lat": 38.6611,
+"lon": -96.4919,
+"u": 15,
+"c": "GNIS feature 477021, Council Grove"
+},
+"d-121": {
+"lat": 38.3545,
+"lon": -98.6823,
+"u": 15,
+"c": "GNIS feature 475655, Walnut Creek, mouth"
+},
+"d-128": {
+"lat": 38.2547,
+"lon": -98.944,
+"u": 10,
+"c": "GNIS feature 475725, Ash Creek, mouth"
+},
+"d-129": {
+"lat": 38.3117,
+"lon": -98.2465,
+"u": 51.2,
+"c": "GNIS feature 473659, Cow Creek, midpoint of mouth and source"
+},
+"d-130": {
+"lat": 38.4028,
+"lon": -98.7306,
+"u": 2,
+"c": "Army posts gazetteer, Fort Zarah"
+},
+"d-131": {
+"lat": 38.1686,
+"lon": -99.0957,
+"u": 10,
+"c": "GNIS feature 485313, Pawnee River, mouth"
+},
+"d-132": {
+"lat": 38.3117,
+"lon": -98.2465,
+"u": 51.2,
+"c": "GNIS feature 473659, Cow Creek, midpoint of mouth and source"
+},
+"d-133": {
+"lat": 38.3117,
+"lon": -98.2465,
+"u": 51.2,
+"c": "GNIS feature 473659, Cow Creek, midpoint of mouth and source"
+},
+"d-136": {
+"lat": 38.1805,
+"lon": -99.2184,
+"u": 15,
+"c": "Army posts gazetteer, Fort Larned"
+},
+"d-138": {
+"lat": 38.4028,
+"lon": -98.7306,
+"u": 2,
+"c": "Army posts gazetteer, Fort Zarah"
+},
+"d-142": {
+"lat": 38.1805,
+"lon": -99.2184,
+"u": 15,
+"c": "Army posts gazetteer, Fort Larned"
+},
+"d-144": {
+"lat": 38.4028,
+"lon": -98.7306,
+"u": 10,
+"c": "Army posts gazetteer, Fort Zarah"
+},
+"d-145": {
+"lat": 38.2653,
+"lon": -98.9809,
+"u": 5,
+"c": "GNIS feature 484937, Pawnee Rock"
+},
+"d-146": {
+"lat": 37.7306,
+"lon": -99.9347,
+"u": 2,
+"c": "GNIS feature 485192, Fort Dodge (historical)"
+},
+"d-147": {
+"lat": 38.3117,
+"lon": -98.2465,
+"u": 51.2,
+"c": "GNIS feature 473659, Cow Creek, midpoint of mouth and source"
+},
+"d-148": {
+"lat": 38.3117,
+"lon": -98.2465,
+"u": 51.2,
+"c": "GNIS feature 473659, Cow Creek, midpoint of mouth and source"
+},
+"d-149": {
+"lat": 37.7306,
+"lon": -99.9347,
+"u": 2,
+"c": "GNIS feature 485192, Fort Dodge (historical)"
+},
+"d-150": {
+"lat": 38.397,
+"lon": -98.334,
+"u": 5.0,
+"c": "Plum Buttes on the Santa Fe Trail north of Chase, Rice County, Kansas",
+"m": "d"
+},
+"d-151": {
+"lat": 38.2653,
+"lon": -98.9809,
+"u": 3,
+"c": "GNIS feature 484937, Pawnee Rock"
+},
+"d-153": {
+"lat": 37.7306,
+"lon": -99.9347,
+"u": 2,
+"c": "GNIS feature 485192, Fort Dodge (historical)"
+},
+"d-161": {
+"lat": 45.7375,
+"lon": -94.9525,
+"u": 3,
+"c": "GNIS feature 651233, Sauk Centre"
+},
+"d-163": {
+"lat": 44.1636,
+"lon": -93.9994,
+"u": 2,
+"c": "GNIS feature 647438, Mankato"
+},
+"d-164": {
+"lat": 44.0508,
+"lon": -94.4183,
+"u": 8,
+"c": "GNIS feature 647358, Madelia"
+},
+"d-165": {
+"lat": 43.4776,
+"lon": -95.0956,
+"u": 8,
+"c": "GNIS feature 461850, Spirit Lake"
+},
+"d-166": {
+"lat": 44.08,
+"lon": -94.04,
+"u": 10.0,
+"c": "Blue Earth River in Rapidan Township south of Mankato, Blue Earth County, Minnesota",
+"m": "d"
+},
+"d-167": {
+"lat": 44.4,
+"lon": -96.35,
+"u": 60.0,
+"c": "Coteau des Prairies, southwestern Minnesota",
+"m": "d"
+},
+"d-170": {
+"lat": 31.0,
+"lon": -102.2,
+"u": 60.0,
+"c": "Pecos River between Fort Lancaster and Horsehead Crossing, Texas (Dyer prints Peosi River)",
+"m": "d"
+},
+"d-171": {
+"lat": 35.0726,
+"lon": -98.2437,
+"u": 15,
+"c": "location of the Wikipedia entry “Tonkawa massacre”"
+},
+"d-172": {
+"lat": 33.1673,
+"lon": -99.0395,
+"u": 19.9,
+"c": "GNIS feature 1356971, Elm Creek, midpoint of mouth and source"
+},
+"d-178": {
+"lat": 32.0929,
+"lon": -110.4958,
+"u": 102.8,
+"c": "GNIS feature 34025, San Pedro River, midpoint of mouth and source"
+},
+"d-179": {
+"lat": 32.1498,
+"lon": -109.4526,
+"u": 15,
+"c": "Army posts gazetteer, Fort Bowie"
+},
+"d-180": {
+"lat": 32.0929,
+"lon": -110.4958,
+"u": 102.8,
+"c": "GNIS feature 34025, San Pedro River, midpoint of mouth and source"
+},
+"d-181": {
+"lat": 32.1498,
+"lon": -109.4526,
+"u": 3,
+"c": "Army posts gazetteer, Fort Bowie"
+},
+"d-182": {
+"lat": 31.9298,
+"lon": -109.3823,
+"u": 25,
+"c": "GNIS feature 2876, Chiricahua Mountains"
+},
+"d-183": {
+"lat": 32.8634,
+"lon": -108.2214,
+"u": 5,
+"c": "GNIS feature 920663, Pinos Altos"
+},
+"d-185": {
+"lat": 33.3255,
+"lon": -110.3004,
+"u": 17.4,
+"c": "GNIS feature 10815, San Carlos River, midpoint of mouth and source"
+},
+"d-190": {
+"lat": 33.8724,
+"lon": -112.5561,
+"u": 62.8,
+"c": "GNIS feature 29784, Hassayampa River, midpoint of mouth and source"
+},
+"d-195": null,
+"d-196": null,
+"d-198": {
+"lat": 38.72,
+"lon": -104.43,
+"u": 20.0,
+"c": "Squirrel Creek crossing on the road from Colorado City to Fort Lyon, El Paso County, Colorado",
+"m": "d"
+},
+"d-201": {
+"lat": 40.335,
+"lon": -104.06,
+"u": 8.0,
+"c": "Fremont's Orchard on the South Platte River, Morgan County, Colorado",
+"m": "d"
+},
+"d-203": {
+"lat": 40.78,
+"lon": -103.32,
+"u": 15.0,
+"c": "Cedar Canyon (Cedar Bluffs) on Cedar Creek north of Sterling, Logan County, Colorado",
+"m": "d"
+},
+"d-206": {
+"lat": 38.0958,
+"lon": -102.7727,
+"u": 15,
+"c": "GNIS feature 195555, Old Fort Lyons"
+},
+"d-207": {
+"lat": 39.2169,
+"lon": -103.0183,
+"u": 22.1,
+"c": "GNIS feature 203759, Sand Creek, midpoint of mouth and source"
+},
+"d-209": null,
+"d-210": {
+"lat": 40.58,
+"lon": -103.24,
+"u": 10.0,
+"c": "Valley Station on the Overland Trail, Logan County, Colorado",
+"m": "d"
+},
+"d-211": {
+"lat": 38.0958,
+"lon": -102.7727,
+"u": 15,
+"c": "GNIS feature 195555, Old Fort Lyons"
+},
+"d-213": {
+"lat": 40.58,
+"lon": -103.24,
+"u": 5.0,
+"c": "Valley Station on the Overland Trail, Logan County, Colorado",
+"m": "d"
+},
+"d-216": {
+"lat": 40.58,
+"lon": -103.24,
+"u": 5.0,
+"c": "Valley Station on the Overland Trail, Logan County, Colorado",
+"m": "d"
+},
+"d-219": {
+"lat": 40.42,
+"lon": -103.42,
+"u": 20.0,
+"c": "South Platte ranch on the Overland Trail near Merino, Logan and Morgan counties, Colorado",
+"m": "d"
+},
+"d-220": {
+"lat": 40.5,
+"lon": -103.32,
+"u": 20.0,
+"c": "South Platte ranch on the Overland Trail between Valley Station and Godfrey's Ranch, Logan County, Colorado",
+"m": "d"
+},
+"d-221": {
+"lat": 40.76,
+"lon": -103.06,
+"u": 15.0,
+"c": "South Platte ranch on the Overland Trail east of Valley Station, Logan County, Colorado",
+"m": "d"
+},
+"d-222": {
+"lat": 40.8,
+"lon": -102.95,
+"u": 15.0,
+"c": "South Platte ranch on the Overland Trail near Iliff, Logan County, Colorado",
+"m": "d"
+},
+"d-223": {
+"lat": 40.58,
+"lon": -103.24,
+"u": 10.0,
+"c": "Valley Station on the Overland Trail, Logan County, Colorado",
+"m": "d"
+},
+"d-224": {
+"lat": 40.9389,
+"lon": -102.3783,
+"u": 5,
+"c": "location of the Wikipedia entry “Battle of Julesburg”"
+},
+"d-226": {
+"lat": 37.4242,
+"lon": -105.4278,
+"u": 3,
+"c": "Army posts gazetteer, Fort Garland"
+},
+"d-227": {
+"lat": 40.9389,
+"lon": -102.3783,
+"u": 15,
+"c": "location of the Wikipedia entry “Battle of Julesburg”"
+},
+"d-229": {
+"lat": 41.613,
+"lon": -107.228,
+"u": 5.0,
+"c": "Sage Creek stage station on the Overland Trail south of Rawlins, Carbon County, Wyoming",
+"m": "d"
+},
+"d-230": {
+"lat": 46.4447,
+"lon": -96.7186,
+"u": 2,
+"c": "Army posts gazetteer, Fort Abercrombie"
+},
+"d-231": {
+"lat": 46.4447,
+"lon": -96.7186,
+"u": 2,
+"c": "Army posts gazetteer, Fort Abercrombie"
+},
+"d-232": {
+"lat": 46.4447,
+"lon": -96.7186,
+"u": 2,
+"c": "Army posts gazetteer, Fort Abercrombie"
+},
+"d-233": {
+"lat": 46.4447,
+"lon": -96.7186,
+"u": 2,
+"c": "Army posts gazetteer, Fort Abercrombie"
+},
+"d-234": {
+"lat": 41.6856,
+"lon": -106.4892,
+"u": 5.0,
+"c": "Fort Halleck, at the foot of Elk Mountain, Carbon County, Wyoming",
+"m": "d"
+},
+"d-239": {
+"lat": 46.722,
+"lon": -100.785,
+"u": 8.0,
+"c": "Missouri River crossing at the mouth of Apple Creek, south of Bismarck, Burleigh County, North Dakota",
+"m": "d"
+},
+"d-242": {
+"lat": 42.76,
+"lon": -98.05,
+"u": 15.0,
+"c": "Ponca Agency near Niobrara, Knox County, Nebraska",
+"m": "d"
+},
+"d-247": {
+"lat": 40.0722,
+"lon": -97.8102,
+"u": 105.0,
+"c": "GNIS feature 473167, Little Blue River, midpoint of mouth and source"
+},
+"d-249": {
+"lat": 46.5261,
+"lon": -100.5843,
+"u": 3,
+"c": "GNIS feature 1029017, Fort Rice"
+},
+"d-251": {
+"lat": 46.5261,
+"lon": -100.5843,
+"u": 3,
+"c": "GNIS feature 1029017, Fort Rice"
+},
+"d-253": {
+"lat": 42.8697,
+"lon": -105.8667,
+"u": 5,
+"c": "GNIS feature 1604384, Deer Creek, mouth"
+},
+"d-257": {
+"lat": 42.4564,
+"lon": -108.5325,
+"u": 3.0,
+"c": "St. Mary's Station on the Sweetwater River, Fremont County, Wyoming",
+"m": "d"
+},
+"d-259": {
+"lat": 42.8383,
+"lon": -106.3689,
+"u": 10,
+"c": "location of the Wikipedia entry “Battle of Platte Bridge”"
+},
+"d-260": {
+"lat": 41.9425,
+"lon": -103.9605,
+"u": 10,
+"c": "GNIS feature 830140, Horse Creek, mouth"
+},
+"d-261": {
+"lat": 42.65,
+"lon": -103.52,
+"u": 15.0,
+"c": "Deadman Creek near Crawford, Dawes County, Nebraska",
+"m": "d"
+},
+"d-265": {
+"lat": 41.8416,
+"lon": -105.8661,
+"u": 10,
+"c": "GNIS feature 1597477, Rock Creek (historical)"
+},
+"d-269": {
+"lat": 45.2042,
+"lon": -105.9732,
+"u": 175.2,
+"c": "GNIS feature 789156, Powder River, midpoint of mouth and source"
+},
+"d-272": {
+"lat": 41.6856,
+"lon": -106.4892,
+"u": 15.0,
+"c": "Grand Pass near Fort Halleck, Carbon County, Wyoming",
+"m": "d"
+},
+"d-277": {
+"lat": 42.9235,
+"lon": -115.9013,
+"u": 10,
+"c": "GNIS feature 394741, Bruneau Valley"
+},
+"d-278": null,
+"d-280": {
+"lat": 44.0968,
+"lon": -117.7978,
+"u": 65.8,
+"c": "GNIS feature 1145769, Malheur River, midpoint of mouth and source"
+},
+"d-281": {
+"lat": 42.6586,
+"lon": -116.3836,
+"u": 138.6,
+"c": "GNIS feature 1147319, Owyhee River, midpoint of mouth and source"
+},
+"d-283": null,
+"d-284": {
+"lat": 43.25,
+"lon": -105.0,
+"u": 40.0,
+"c": "South Fork of the Cheyenne River, Converse and Niobrara counties, Wyoming",
+"m": "d"
+},
+"d-285": {
+"lat": 42.8697,
+"lon": -105.8667,
+"u": 5,
+"c": "GNIS feature 1604384, Deer Creek, mouth"
+},
+"d-286": {
+"lat": 42.6569,
+"lon": -105.3514,
+"u": 10,
+"c": "GNIS feature 1600768, La Bonte Creek, mouth"
+},
+"d-288": {
+"lat": 38.0958,
+"lon": -102.7727,
+"u": 5,
+"c": "GNIS feature 195555, Old Fort Lyons"
+},
+"d-289": {
+"lat": 42.5422,
+"lon": -108.1837,
+"u": 15,
+"c": "GNIS feature 1595249, Sweetwater Station"
+},
+"d-290": {
+"lat": 41.4481,
+"lon": -97.7317,
+"u": 5.0,
+"c": "Pawnee Agency at Genoa, Nance County, Nebraska",
+"m": "d"
+},
+"d-291": {
+"lat": 42.7547,
+"lon": -98.0287,
+"u": 10,
+"c": "GNIS feature 831636, Niobrara"
+},
+"d-292": null,
+"d-294": {
+"lat": 41.0161,
+"lon": -100.5175,
+"u": 3.0,
+"c": "Fort Cottonwood, later Fort McPherson, Lincoln County, Nebraska (Army posts gazetteer)",
+"m": "d"
+},
+"d-295": {
+"lat": 41.0161,
+"lon": -100.5175,
+"u": 3.0,
+"c": "Fort Cottonwood, later Fort McPherson, Lincoln County, Nebraska (Army posts gazetteer)",
+"m": "d"
+},
+"d-297": {
+"lat": 40.6753,
+"lon": -99.5901,
+"u": 15,
+"c": "GNIS feature 832275, Plum Creek, mouth"
+},
+"d-304": null,
+"d-307": {
+"lat": 40.65,
+"lon": -99.0,
+"u": 15,
+"c": "Army posts gazetteer, Fort Kearny"
+},
+"d-310": {
+"lat": 42.5422,
+"lon": -108.1837,
+"u": 15,
+"c": "GNIS feature 1595249, Sweetwater Station"
+},
+"d-313": {
+"lat": 42.5422,
+"lon": -108.1837,
+"u": 15,
+"c": "GNIS feature 1595249, Sweetwater Station"
+},
+"d-314": {
+"lat": 42.5422,
+"lon": -108.1837,
+"u": 15,
+"c": "GNIS feature 1595249, Sweetwater Station"
+},
+"d-317": {
+"lat": 40.5541,
+"lon": -116.7845,
+"u": 165.9,
+"c": "GNIS feature 860071, Humboldt River, midpoint of mouth and source"
+},
+"d-318": {
+"lat": 40.5541,
+"lon": -116.7845,
+"u": 165.9,
+"c": "GNIS feature 860071, Humboldt River, midpoint of mouth and source"
+},
+"d-321": {
+"lat": 42.8383,
+"lon": -106.3689,
+"u": 5,
+"c": "location of the Wikipedia entry “Battle of Platte Bridge”"
+},
+"d-322": {
+"lat": 39.958,
+"lon": -113.867,
+"u": 3.0,
+"c": "Canyon Station in Overland Canyon, Tooele County, Utah (National Park Service, Pony Express National Historic Trail)",
+"m": "d"
+},
+"d-324": null,
+"d-327": {
+"lat": 38.6955,
+"lon": -118.7178,
+"u": 10,
+"c": "GNIS feature 844615, Walker Lake"
+},
+"d-329": {
+"lat": 39.4933,
+"lon": -117.0695,
+"u": 5,
+"c": "GNIS feature 858766, Austin"
+},
+"d-353": {
+"lat": 34.72,
+"lon": -106.43,
+"u": 15.0,
+"c": "Comanche Canyon, Manzano Mountains, Torrance County, New Mexico",
+"m": "d"
+},
+"d-360": {
+"lat": 35.5493,
+"lon": -105.8238,
+"u": 5,
+"c": "GNIS feature 928681, Apache Canyon"
+},
+"d-362": {
+"lat": 32.8634,
+"lon": -108.2214,
+"u": 5,
+"c": "GNIS feature 920663, Pinos Altos"
+},
+"d-363": {
+"lat": 33.4187,
+"lon": -105.5118,
+"u": 22.7,
+"c": "GNIS feature 923660, Rio Bonito, midpoint of mouth and source"
+},
+"d-364": {
+"lat": 32.1517,
+"lon": -109.4817,
+"u": 3,
+"c": "GNIS feature 732, Apache Pass"
+},
+"d-365": {
+"lat": 32.8462,
+"lon": -110.6377,
+"u": 25,
+"c": "GNIS feature 42854, Aravaipa Canyon"
+},
+"d-366": {
+"lat": 33.5667,
+"lon": -106.7839,
+"u": 40,
+"c": "GNIS feature 890565, Jornada del Muerto"
+},
+"d-367": {
+"lat": 33.1911,
+"lon": -107.1439,
+"u": 5,
+"c": "GNIS feature 918187, Fort McRae (historical)"
+},
+"d-368": {
+"lat": 33.6356,
+"lon": -107.0142,
+"u": 15,
+"c": "Army posts gazetteer, Fort Craig"
+},
+"d-370": {
+"lat": 32.4191,
+"lon": -107.6004,
+"u": 5,
+"c": "GNIS feature 898291, Cookes Canyon"
+},
+"d-371": {
+"lat": 33.37,
+"lon": -105.05,
+"u": 40.0,
+"c": "Rio Hondo east of Fort Stanton, Lincoln and Chaves counties, New Mexico",
+"m": "d"
+},
+"d-372": {
+"lat": 32.97,
+"lon": -107.5,
+"u": 25.0,
+"c": "Las Animas Creek, Sierra County, New Mexico",
+"m": "d"
+},
+"d-373": {
+"lat": 32.4191,
+"lon": -107.6004,
+"u": 5,
+"c": "GNIS feature 898291, Cookes Canyon"
+},
+"d-374": {
+"lat": 35.38,
+"lon": -104.42,
+"u": 15.0,
+"c": "Conchas Springs (Ojo de las Conchas) on the Conchas River, San Miguel County, New Mexico",
+"m": "d"
+},
+"d-375": {
+"lat": 35.5046,
+"lon": -109.8205,
+"u": 39.3,
+"c": "GNIS feature 9799, Pueblo Colorado Wash, midpoint of mouth and source"
+},
+"d-378": {
+"lat": 32.87,
+"lon": -108.67,
+"u": 40.0,
+"c": "Upper Gila River near Fort West, Grant County, New Mexico",
+"m": "d"
+},
+"d-379": null,
+"d-381": {
+"lat": 34.4019,
+"lon": -104.1947,
+"u": 15,
+"c": "Army posts gazetteer, Fort Sumner"
+},
+"d-382": {
+"lat": 33.2984,
+"lon": -106.5314,
+"u": 40,
+"c": "GNIS feature 923524, San Andres Mountains"
+},
+"d-386": {
+"lat": 29.5607,
+"lon": -104.3721,
+"u": 10,
+"c": "GNIS feature 1344545, Presidio"
+},
+"d-393": {
+"lat": 33.2984,
+"lon": -106.5314,
+"u": 40,
+"c": "GNIS feature 923524, San Andres Mountains"
+},
+"d-394": {
+"lat": 33.1265,
+"lon": -105.7519,
+"u": 40,
+"c": "GNIS feature 920683, Sacramento Mountains"
+},
+"d-400": null,
+"d-408": {
+"lat": 36.25,
+"lon": -104.5,
+"u": 70.0,
+"c": "Santa Fe Trail in northeastern New Mexico, Colfax and Mora counties",
+"m": "d"
+},
+"d-410": {
+"lat": 32.345,
+"lon": -106.555,
+"u": 20.0,
+"c": "Organ Mountains, Doña Ana County, New Mexico (Dyer prints Oregon Mountains)",
+"m": "d"
+},
+"d-412": {
+"lat": 43.5332,
+"lon": -118.8677,
+"u": 20,
+"c": "GNIS feature 1132040, Harney Valley"
+},
+"d-415": {
+"lat": 44.3376,
+"lon": -120.6615,
+"u": 55.2,
+"c": "GNIS feature 1140473, Crooked River, midpoint of mouth and source"
+},
+"d-416": {
+"lat": 42.6936,
+"lon": -121.9694,
+"u": 25,
+"c": "Army posts gazetteer, Fort Klamath"
+},
+"d-417": {
+"lat": 43.5332,
+"lon": -118.8677,
+"u": 20,
+"c": "GNIS feature 1132040, Harney Valley"
+},
+"d-420": {
+"lat": 41.7495,
+"lon": -111.9445,
+"u": 20,
+"c": "GNIS feature 1451135, Cache Valley"
+},
+"d-424": {
+"lat": 40.3272,
+"lon": -112.1044,
+"u": 5,
+"c": "GNIS feature 1455091, Cedar Fort"
+},
+"d-426": {
+"lat": 40.0841,
+"lon": -111.5962,
+"u": 10,
+"c": "GNIS feature 1445947, Spanish Fork Canyon"
+},
+"d-428": {
+"lat": 40.3641,
+"lon": -111.7385,
+"u": 5,
+"c": "GNIS feature 1444479, Pleasant Grove"
+},
+"d-429": {
+"lat": 40.0841,
+"lon": -111.5962,
+"u": 10,
+"c": "GNIS feature 1445947, Spanish Fork Canyon"
+},
+"d-431": {
+"lat": 40.07,
+"lon": -112.75,
+"u": 15.0,
+"c": "Government Creek and Simpson Springs on the Overland Mail route, Tooele County, Utah",
+"m": "d"
+},
+"d-434": {
+"lat": 45.3185,
+"lon": -117.9444,
+"u": 15,
+"c": "GNIS feature 1164099, Grande Ronde Valley"
+}
+}

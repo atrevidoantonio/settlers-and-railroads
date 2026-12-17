@@ -1,0 +1,52 @@
+post_name,itemLabel,item,latitude,longitude,lat,lon,distance_km,coordinate_sources,gnis_sourced
+Fort Laramie,Fort Laramie,http://www.wikidata.org/entity/Q3077927,42.21056,-104.52389,42.2092,-104.536,1.0087889709736333,English Wikipedia,False
+Fort Gibson,Fort Gibson,http://www.wikidata.org/entity/Q5471221,35.79306,-95.25361,35.8039,-95.2572,1.2480808663523904,English Wikipedia,False
+Fort Buford,Fort Buford,http://www.wikidata.org/entity/Q13634816,48.0,-104.0,47.9864,-104.001,1.514080743568082,English Wikipedia,False
+Fort Mcpherson,Fort McPherson,http://www.wikidata.org/entity/Q5471659,41.0,-100.5,41.016419,-100.517794,2.3584986260600886,,False
+Fort Fetterman,Fort Fetterman,http://www.wikidata.org/entity/Q5471141,42.81889,-105.45083,42.8403,-105.48,3.3654315709019618,English Wikipedia,False
+Fort Sill,Fort Sill,http://www.wikidata.org/entity/Q1018681,34.66667,-98.5,34.704166666667,-98.508333333333,4.238489665316741,English Wikipedia,False
+Fort Ripley,Fort Ripley,http://www.wikidata.org/entity/Q65090255,46.175,-94.3125,46.175556,-94.373056,4.663066191893749,,False
+Fort Klamath,Fort Klamath,http://www.wikidata.org/entity/Q4804996,42.72806,-121.91667,42.69152,-121.97335,6.160800827905853,Cebuano Wikipedia,False
+Fort Lyon,Fort Lyon,http://www.wikidata.org/entity/Q3077930,38.09333,-103.05833,38.074167,-103.1325,6.8323277041172865,English Wikipedia,False
+Fort Totten,Fort Totten,http://www.wikidata.org/entity/Q61833160,47.985,-98.9,47.9775,-98.993056,6.976273943320586,English Wikipedia,False
+Fort Bliss,Fort Bliss,http://www.wikidata.org/entity/Q707110,31.76819,-106.35,31.8298759,-106.3696437,7.105938994069488,Geographic Names Information System,True
+Fort Snelling,Fort Snelling,http://www.wikidata.org/entity/Q480993,44.87917,-93.08167,44.892778,-93.180556,7.936122813537206,English Wikipedia,False
+Fort Stevenson,Fort Stevenson,http://www.wikidata.org/entity/Q5472119,47.5,-101.5,47.5672,-101.431,9.092239402402582,English Wikipedia,False
+Fort Riley,Fort Riley,http://www.wikidata.org/entity/Q1438701,39.07222,-96.71667,39.1,-96.816666666667,9.166791975180882,English Wikipedia,False
+Fort Reynolds,Fort Reynolds,http://www.wikidata.org/entity/Q55611920,38.25,-104.2,38.23064722,-104.30328333,9.27337490259485,English Wikipedia,False
+Fort Sanders,Fort Sanders,http://www.wikidata.org/entity/Q5471978,41.21778,-105.50611,41.268333,-105.598056,9.523501177889807,English Wikipedia,False
+Camp Supply,Fort Supply,http://www.wikidata.org/entity/Q5472153,36.5,-99.5,36.576389,-99.56,10.044079581464382,English Wikipedia,False
+Fort D. A. Russell,Fort D.A. Russell,http://www.wikidata.org/entity/Q5471010,41.13333,-104.75,41.1664,-104.863,10.150816602901369,English Wikipedia,False
+Fort Selden,Fort Selden,http://www.wikidata.org/entity/Q5472007,32.5,-106.80917,32.483611,-106.919444,10.501856725417058,English Wikipedia,False
+Camp Mcdermit,Fort McDermit,http://www.wikidata.org/entity/Q5471620,41.9675,-117.75,41.972183,-117.622318,10.56870007213846,English Wikipedia,False
+Fort Stanton,Fort Stanton,http://www.wikidata.org/entity/Q5472089,33.49361,-105.63861,33.496083,-105.5239,10.640541918327145,English Wikipedia,False
+Fort Zarah,Fort Zarah,http://www.wikidata.org/entity/Q5472436,38.5,-98.75,38.4028,-98.7306,10.939378202886735,English Wikipedia,False
+Fort Garland,Fort Garland,http://www.wikidata.org/entity/Q5471193,37.33333,-105.38333,37.424,-105.432,10.960919039644555,English Wikipedia,False
+Camp Crittenden,Fort Crittenden,http://www.wikidata.org/entity/Q5470990,31.59583,-110.6,31.6575,-110.707,12.233452345012283,English Wikipedia,False
+Fort Arbuckle,Fort Arbuckle,http://www.wikidata.org/entity/Q5470742,34.45,-97.15,34.5275,-97.25,12.580230373478772,English Wikipedia,False
+Fort Bridger,Fort Bridger,http://www.wikidata.org/entity/Q3748473,41.30333,-110.54389,41.317778,-110.391944,12.79230187943625,English Wikipedia,False
+Fort Ellis,Fort Ellis,http://www.wikidata.org/entity/Q5471125,45.75,-110.88333,45.6544,-110.976,12.837107227436734,English Wikipedia,False
+Fort Duncan,Fort Duncan,http://www.wikidata.org/entity/Q3077859,28.83333,-100.5,28.70722222,-100.49916667,14.022780581965751,English Wikipedia,False
+Fort Richardson,Fort Richardson,http://www.wikidata.org/entity/Q5471915,33.3,-98.05,33.20686171,-98.15731356,14.381696223176919,Texas Historic Sites Atlas,False
+Fort Colville,Fort Colville,http://www.wikidata.org/entity/Q18150255,48.63333,-118.05833,48.5719,-117.879,14.850451435215339,English Wikipedia,False
+Fort Leavenworth,Fort Leavenworth,http://www.wikidata.org/entity/Q590879,39.35,-94.73333,39.355,-94.921111111111,16.155462637657553,,False
+Fort Rice,Fort Rice,http://www.wikidata.org/entity/Q5471913,46.66667,-100.5,46.5128,-100.584,18.273996233882816,English Wikipedia,False
+Fort Mcrae,Fort McRae,http://www.wikidata.org/entity/Q65054502,33.03333,-107.08333,33.191111111111,-107.14388888889,18.428802456902467,,False
+Fort Mckavett,Fort McKavett,http://www.wikidata.org/entity/Q5471634,30.83333,-100.33333,30.82725646,-100.11106915,21.232620307558516,Texas Historic Sites Atlas,False
+Fort Bascom,Fort Bascom,http://www.wikidata.org/entity/Q5470776,35.38889,-103.45556,35.3178,-103.703,23.792021074244712,English Wikipedia,False
+Fort Craig,Fort Craig,http://www.wikidata.org/entity/Q5470984,33.43333,-107.13333,33.6356,-107.014,25.06379102115244,English Wikipedia,False
+Fort Dodge,Fort Dodge,http://www.wikidata.org/entity/Q2817296,37.5,-100.0,37.7306,-99.9347,26.27870803200179,English Wikipedia,False
+Fort Davis,Fort Davis,http://www.wikidata.org/entity/Q104828437,30.60639,-103.6125,30.598527131538,-103.89234581152,26.797663573096603,,False
+Fort Bayard,Fort Bayard,http://www.wikidata.org/entity/Q5470781,32.91667,-108.41667,32.796389,-108.148889,28.363969876892952,English Wikipedia,False
+Fort Stockton,Fort Stockton,http://www.wikidata.org/entity/Q107322778,30.83333,-102.58333,30.8872900255,-102.876959891,28.662597677564545,Buildings of Texas collection,False
+Camp Harney,Fort Harney,http://www.wikidata.org/entity/Q5471298,43.5,-118.5,43.6675,-118.808,31.02158622805694,English Wikipedia,False
+Fort Hays,Fort Hays,http://www.wikidata.org/entity/Q5471315,38.75,-99.0,38.8617,-99.3422,32.14828343843473,English Wikipedia,False
+Fort Randall,Fort Randall,http://www.wikidata.org/entity/Q3077995,43.18333,-98.2,43.024444,-98.624167,38.703645837365585,English Wikipedia,False
+Fort Mcintosh,Fort McIntosh,http://www.wikidata.org/entity/Q5471628,27.75,-99.83333,27.50829002,-99.52233569,40.75574999165052,Texas Historic Sites Atlas,False
+Fort Vancouver,Fort Vancouver,http://www.wikidata.org/entity/Q1438804,45.16667,-122.66667,45.6225,-122.6625,50.687029232913304,,False
+Camp Bowie,Fort Bowie,http://www.wikidata.org/entity/Q3077790,32.68056,-109.425,32.1461,-109.436,59.438210225869625,English Wikipedia,False
+Camp Independence,Fort Independence,http://www.wikidata.org/entity/Q5471382,36.83333,-117.5,36.82527778,-118.37166667,77.58600971189625,English Wikipedia,False
+Camp Date Creek,Fort Date Creek,http://www.wikidata.org/entity/Q8564722,34.75,-112.3,34.2641906,-112.9251849,78.73858194603862,English Wikipedia,False
+Fort Wingate,Fort Wingate,http://www.wikidata.org/entity/Q1438820,35.16667,-107.75,35.467777777778,-108.54055555556,79.15718527021588,,False
+Fort Hall,Fort Hall,http://www.wikidata.org/entity/Q5471267,45.0,-112.0,43.020277777778,-112.63472222222,225.90954112033108,Geographic Names Information System,True
+Camp Grant,Fort Grant,http://www.wikidata.org/entity/Q5471244,32.79306,-113.62083,32.6228,-109.946,344.33300011528326,English Wikipedia,False

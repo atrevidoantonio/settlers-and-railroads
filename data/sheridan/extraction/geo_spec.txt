@@ -1,0 +1,208 @@
+5a|P:Fort Hays|10
+7a|P:Fort Harker|30|settlements on the Saline north of Fort Harker; distance not given
+8a|H:1163|50|SRC:Cimarron River in Kansas, as placed for Heitman’s Cimarron River entry of August 2, 1868
+9a|N||place not stated beyond Sully's column in southern Kansas
+10a|GM:Solomon River;KS|50
+10b|GM:Republican River;KS|80
+11a|N||southern Kansas only
+12a|LL:39.5950,-97.8039|8|SRC:1903 Cloud County Kansas History ('Granny Creek' renamed Whites Creek after Benjamin White's killing & Sarah White's capture, Aug 1868); GNIS Whites Creek, Cloud County, KS
+12b|P:Fort Zarah|10
+13a|GM:Pawnee River;KS|40
+14a|GM:Twin Butte Creek;KS|30
+16a|LL:38.8800,-101.6000|15|SRC:Historical Statistics of the United States, Table Ed212-222 ('Comstock's Ranch, Kansas', Aug 20, 1868); scout William Comstock's ranch on Rose Creek near Fort Wallace, Wallace County, KS
+18a|P:Fort Dodge|10
+19a|MID:P:Fort Lyon/H:1254|60|between Fort Lyon and Sheridan; Sheridan as placed for Heitman row 1254
+19b|LL:39.2400,-103.6500|10|SRC:the U.S. Geological Survey, Historic Trail Map of the Denver 1x2 Quadrangle (Hedinger's Lake Station, NE 1/4 sec. 27 / SW cor. sec. 29, T9S R56W, Lincoln County, CO, ~3 mi SE of Limon)
+19c|G:Cheyenne Wells;CO;Populated Place|10
+19d|LL:39.2500,-100.7500|50|SRC:Sheridan (1882), p. 11 (scouts Comstock and Grover); ambush of William Comstock and Abner Grover returning from Turkey Leg's camp on the Solomon River toward Fort Wallace / Kansas Pacific Railroad (Aug 16, 1868)
+20a|LL:39.3472,-104.4644|10|SRC:Butterfield Overland Despatch / Smoky Hill South stage station at Kiowa, Elbert County, CO (Quincy Whig Sept 5, 1868 & Custer My Life on the Plains table)
+20b|LL:39.3472,-104.4644|10|SRC:Butterfield Overland Despatch / Smoky Hill South stage station at Kiowa, Elbert County, CO
+23a|LL:39.2400,-103.6500|15|SRC:the U.S. Geological Survey, Historic Trail Map of the Denver 1x2 Quadrangle (Lake Station, Lincoln County, CO; Custer My Life on the Plains prints 'West of Lake Station'; Historical Statistics of the United States, Table Ed212-222 confirms Colorado)
+23b|N||not located
+23c|G:Spanish Fort;TX;Populated Place|5
+25a|G:Colorado City;CO;Populated Place|10
+25b|G:Hugo;CO;Populated Place|5
+28a|H:1254|15|near Sheridan, as placed for Heitman row 1254
+29a|G:Cimarron;KS;Populated Place|15|Cimmaron crossing of the Arkansas
+29b|G:Cimarron;KS;Populated Place@5@west|10
+30a|MID:P:Fort Wallace/H:1254|20|between Fort Wallace and Sheridan
+36a|G:Ellis;KS;Populated Place|5
+36b|GM:Saline River;KS|50
+36c|P:Fort Bascom@3|5
+40a|GM:Sharps Creek;KS|20
+41b|P:Fort Zarah|10
+42a|LL:37.7306,-99.9347|15|SRC:Historical Statistics of the United States, Table Ed212-222 assigns Oct 4, 1868 (1 wounded + 2 killed) to Fort Dodge, KS; Fort Dodge lime kiln vicinity, Ford County, KS
+42b|LL:37.7306,-99.9347|25|SRC:Historical Statistics of the United States, Table Ed212-222 assigns Oct 4, 1868 wagon train attack to Fort Dodge, KS (Santa Fe Trail / Fort Dodge road)
+44a|GM:Purgatoire River;CO|60
+45a|G:Ellsworth;KS;Populated Place|10
+48b|LL:38.1200,-102.7800|40|SRC:Sheridan (1882), p. 15 ('Sand Creek', Colorado, Kiowa attack on train); lower Big Sandy (Sand) Creek near Santa Fe Trail / Arkansas Valley crossing, Bent/Prowers/Kiowa Counties, CO
+49a|LL:39.3600,-97.8400|15|SRC:Historical Statistics of the United States, Table Ed212-222 (Kansas) & 1903 Cloud County History (Fisher Creek enters Solomon River 0.5 mi W of Glasco, Cloud County, KS)
+51a|P:Fort Zarah|5
+53a|ID:2038776|5|Central, near Fort Bayard
+54a|G:Grinnell;KS;Populated Place|5
+56a|LL:37.1500,-99.7500|40|SRC:Sheridan (1882), p. 15 ('140 miles from Fort Harker', Squadron 7th Cavalry); 7th Cav march from Fort Dodge to Camp Supply (Nov 12-18, 1868) intersects 140-mi radius from Fort Harker near Bluff/Bear Creek & Cimarron River, Clark County, KS
+59a|GM:Little Coon Creek;KS|15
+62a|N||not located
+85a|GM:Solomon River;KS|50
+88a|P:Fort Harker|10
+89a|ID:919967|30|village pursued from near Fort Bayard
+92a|N||not located
+94a|ID:920689|10|San Augustine Pass
+98a|ID:485009|30|Jewell County
+99a|H:1254|15|near the town of Sheridan
+100a|ID:2694911|5|Fossil Station, now Russell
+101a|LL:39.1500,-98.0500|20|SRC:Sheridan (1882), p. 23 ('Salt Creek', Kansas, May 30, 1869); Salt Creek, Lincoln/Mitchell County, KS (scene of May 30, 1869 Lincoln County raid)
+103b|GM:Solomon River;KS|50
+104a|G:Grinnell;KS;Populated Place|5
+105a|GM:Solomon River;KS|50
+105b|ID:475971@10|20|ten miles from the Asher Creek settlements
+107a|GM:Solomon River;KS|50
+109a|LL:39.7969,-97.7839|5|SRC:Kansapedia & Wikipedia ('Scandia, Kansas': founded 1868 as New Scandinavia, renamed Scandia 1876); GNIS 2396549, Republic County, KS
+110a|H:1254|5|town of Sheridan
+116a|N||not located
+117a|P:Fort Stanton|40|village pursued from near Fort Stanton
+118a|N||not located
+119a|P:Fort Sedgwick@25@south|25|one day's march south of Fort Sedgwick
+121a|G:Grinnell;KS;Populated Place|5
+123b|G:Helena;MT;Populated Place|15
+124a|LL:39.0389,-100.1168|5|SRC:KSGenWeb Trego County & Kansas History (Hayward Journal, 1872): Coyote Station on the Kansas Pacific Railroad just west of Collyer, 12 mi W of WaKeeney, Trego County, KS
+125a|P:Fort Stanton|60|place not stated; troops from Fort Stanton
+129a|H:1316|20|Twin Creek near Miner's Delight, as placed for Heitman row 1316
+129b|P:Fort Stanton|40|village pursued from near Fort Stanton
+130a|LL:41.6811,-108.7597|5|SRC:WyoHistory.org & Wikipedia ('Point of Rocks, Wyoming', GNIS 2409083): Point of Rocks / Almond Stage Station, Sweetwater County, WY, terminus of the South Pass/Twin Creek stage line
+130b|H:1316|20|Twin Creek near Miner's Delight, as placed for Heitman row 1316
+133a|ID:919967|30|village in the mountains near Fort Bayard
+134a|ID:40491|30|San Francisco Mountains
+134c|LL:40.0361,-100.4050|15|SRC:the Nebraska State Historical Society & HMDB ('The Nelson Buck Massacre', near Danbury/Marion on Beaver Creek just N of Prairie Dog Creek, Red Willow County, NE)
+134d|N||not located
+137a|ID:908774|20|Mimbres Mountains
+138a|P:Fort Sill|10
+141a|G:Bunker Hill;KS;Populated Place|5
+144a|G:Helena;MT;Populated Place|15
+146a|ID:471157|5|Eagle Tail Station
+147a|LL:37.3300,-99.7700|15|SRC:the Oklahoma Historical Society ('Redoubts on the Fort Dodge-Camp Supply Trail'): Bluff Creek campground 27 mi S of Fort Dodge on the military road, Clark County, KS
+148a|N||not located
+150a|LL:38.9500,-103.1300|40|SRC:Quincy Whig & Quincy Daily Herald, May 16, 1870 (simultaneous attack along Kansas Pacific Railroad between Kit Carson and Denver, CO); midpoint between Kit Carson and Hugo, Cheyenne/Lincoln Counties, CO
+153a|G:Hugo;CO;Populated Place|5
+154a|P:Fort Supply|10|Camp Supply
+154b|P:Fort Supply|10|Camp Supply
+157a|H:1325|15|Bear Creek station, as placed for Heitman row 1325
+157b|N||not located
+157c|N||not located
+158a|P:Fort Supply|10|Camp Supply
+159a|P:Fort Supply|15|Camp Supply
+159b|P:Fort Supply|25|road near Camp Supply
+160a|G:Bunker Hill;KS;Populated Place|5
+160c|G:Grinnell;KS;Populated Place|10
+162a|GM:Republican River;KS|80
+163a|P:Fort Bascom|10
+164a|H:1217|20|Mulberry Creek, as placed for Heitman row 1217
+165a|G:Kit Carson;CO;Populated Place|10
+169a|GM:Washita River;OK|100
+176a|ID:919967|30|ranches near Fort Bayard
+178a|P:Fort Dodge|15
+181a|G:Cimarron;NM;Populated Place|15
+182a|N||not located
+185a|LL:33.2151,-98.4819|3|SRC:Wikipedia ('Warren Wagon Train raid', May 17-18, 1871; 7 teamsters killed, 1 wounded) & the Texas Historical Commission marker: Salt Creek Prairie, Young County, TX
+190a|P:Fort Stanton@12|20
+192a|P:Fort Sill|10
+197a|N||not located
+201a|ID:1357579@25|40|twenty-five miles from Fort Belknap
+206a|GP:Pryor Creek;MT|20|near Pryor's Fork
+208a|LL:46.7406,-105.4347|30|SRC:Sheridan (1882), p. 36 (Col. D. S. Stanley's 1872 Yellowstone expedition reaching the Yellowstone River, two days before it reached the mouth of Powder River, Prairie County, MT)
+209a|LL:46.0200,-107.8500|35|SRC:Sheridan (1882), p. 36 (Capt. L. Thompson, Troop L 2d Cav, with Maj. Baker's column moving down the Yellowstone River from Pryor's Fork toward Bighorn River, Yellowstone/Treasure County, MT)
+209b|ID:1715645|5|Powder River Station (historical), mouth of Powder River
+209c|GP:O'Fallon Creek;MT|20
+212a|G:Jones County;TX;Civil|30
+215a|G:Jones County;TX;Civil|30
+216a|LL:46.8100,-101.0000|20|SRC:Sheridan (1882), p. 37 (Lts. Crosby & Adair killed on Heart River returning with Stanley's 1872 expedition); lower Heart River W of Fort McKeen/Abraham Lincoln, Morton County, ND
+231a|LL:33.5000,-99.5000|80|SRC:Sheridan (1882), p. 40 ('Mesquit Flats', Troops E & I 10th Cav, Capt. Baldwin); NW Texas operating area between Fort Griffin and Pease River
+233a|ID:923682|40|San Mateo Mountains, Socorro County
+234c|ID:1372886|5|Camp Colorado
+237a|GM:West Nueces River;TX|40
+239a|GM:Deep Red Creek;OK|30
+240a|LL:30.9915,-105.0955|5|SRC:GNIS Eagle Spring (1356542, Hudspeth County, TX)
+255a|G:Palo Pinto County;TX;Civil|30
+270a|LL:35.8000,-101.3000|80|SRC:Sheridan (1882), p. 48 ('Near the Canadian River, in the Pan Handle', Capt. A. E. Hooker, 9th Cav); midpoint of Canadian River reach across the Texas Panhandle
+277a|GM:Kingfisher Creek;OK|30|Sheridan prints Texas; Kingfisher Creek is in the Indian Territory
+279a|LL:36.1500,-99.0000|40|SRC:Sheridan (1882), p. 49 & Mooney Calendar History of the Kiowa Indians (Capt. Keyes, 10th Cav, pursued Cheyennes 80 mi up North Canadian River; Historical Statistics of the United States, Table Ed212-222 confirms Indian Territory); Dewey/Woodward County, OK
+283a|P:Fort Wallace|30|Smoky Hill River south east of Fort Wallace; distance not given
+308a|ID:794941|2|Fort Pease
+367a|ID:775948|10|near the mouth of Rosebud Creek
+368a|P:Fort Buford|10
+401a|GM:Tongue River;MT|60
+401b|GM:Tongue River;MT|60
+401c|GM:Tongue River;MT|60
+408a|P:Fort Robinson|2|Camp Robinson
+412a|G:Sentinel Butte;ND;Summit|20
+435a|LL:47.7328,-109.6500|25|SRC:Wikipedia ('Camp Cooke (Montana)') & HMDB ('Claggett Hill Trail'): Fort Claggett / Judith Landing at mouth of Judith River, Fergus County, MT (Maj. Ilges's Sept 25-26 skirmish NE on Cow Creek / Cow Island Trail)
+448a|LL:30.9915,-105.0955|5|SRC:GNIS Eagle Spring (1356542, Hudspeth County, TX); Eagle Springs mail station on San Antonio-El Paso road
+450a|LL:33.0004,-103.0008|150|SRC:Sheridan (1882), p. 85 ('Near the Staked Plains'); Historical Statistics of the United States, Table Ed212-222 confirms Texas; Llano Estacado regional point
+451a|P:Fort Davis@4|6
+453a|P:Fort Davis@4|6
+454a|ID:1356871|5|El Muerto Spring
+454b|ID:1356871@4|7|four miles from El Muerto
+455a|G:Uvalde;TX;Populated Place|10
+455b|ID:2032124|10|near Fort Clark
+456a|ID:1351576|10|Bass Canyon
+457a|ID:1344545@60@northwest|30|Presidio del Norte, opposite present Presidio
+459a|LL:29.7500,-104.5500|25|SRC:History of the Tenth Cavalry (1921) & the National Park Service, Fort Davis Historic Resource Study: Russell's Ranch on the Rio Grande upriver (NW) of Presidio del Norte toward Capote Canyon, Presidio County, TX
+459b|ID:1352814|10|Brady
+459c|G:Mason County;TX;Civil|30
+460a|ID:1374532|15|Limpia Canyon
+461a|P:Fort Duncan@23@south east|15|on the Laredo road below Fort Duncan
+462a|LL:30.8375,-102.4558|10|SRC:the U.S. Geological Survey, Escondido Ranch / Escondido Springs (Pecos County, TX), stage station on San Antonio-El Paso road ~25 mi E of Fort Stockton
+463a|ID:1379791@9|15
+463b|G:McMullen County;TX;Civil|30|San Ygnacio in McMullen County not found
+463c|LL:27.6813,-98.5089|30|SRC:Frontier Times (July 1939 frontier casualty list: 'Vicente Robeldo, a shepherd, killed near Brown's ranch, Duval county, Apr. 17, 1878'); GNIS Duval County (1383851), TX
+463d|GM:Nueces River;TX|80
+464a|G:Duval County;TX;Civil|30|Rancho Soledad not found
+464b|G:Duval County;TX;Civil|30
+464c|G:Duval County;TX;Civil|30|Charco Escondido, Duval County, not found
+465a|G:Duval County;TX;Civil|30
+465b|LL:28.3400,-99.1000|35|SRC:the University of Texas at Arlington, Mapping Texas Borderlands Violence ('Quijotes Gordes, in present-day La Salle County', Apr 19, 1878); La Salle County centroid near Cotulla, TX
+466a|P:Fort Davis@18@north east|5|Point of Rocks
+468a|ID:1332024@12@west|10|Colson's ranch west of Camp Wood
+472a|ID:1356871|5|El Muerto Spring
+491a|LL:42.1500,-103.0500|35|SRC:Northern Cheyenne Exodus (Oct 1878); Snake Creek in Box Butte / Morrill County, western Nebraska, south of Fort Robinson
+493a|P:Fort Robinson|40|Sand Hills near Camp Robinson
+494a|GM:Johnson Fork;TX|20
+495a|LL:47.8208,-110.6636|60|SRC:Sheridan (1882), p. 94 (detachment from Fort Benton under Maj. G. Ilges, 7th Inf) & Historical Statistics of the United States, Table Ed212-222 ('Fort Benton'); Fort Benton operating vicinity, Chouteau County, MT
+495b|N||not located
+503a|ID:2028307@50|60|fifty miles from Fort Ewell
+506a|GP:Bighorn River;MT|10|near the mouth of the Big Horn
+506b|LL:46.2300,-107.1500|25|SRC:Helena Independent, Apr 4, 1879 (hunter Dave Hunsdon killed on trail from Buffalo Station to Junction City / mouth of Bighorn River); Yellowstone Valley, Treasure/Rosebud County, MT
+507a|LL:46.2000,-105.4500|80|SRC:Sheridan (1882), p. 97 ('Ranch of Sebezzo and Peterson, near Powder River'); Historical Statistics of the United States, Table Ed212-222 confirms Montana; lower/middle Powder River valley, SE Montana
+512a|MID:ID:2028307/G:Corpus Christi;TX;Populated Place|80|between Fort Ewell and Corpus Christi
+513a|LL:30.8871,-104.7909|10|SRC:the Texas Historical Commission marker ('Van Horn Wells', 12 mi S of Van Horn, Culberson County, TX)
+514b|ID:40491|40|near the San Francisco settlement
+515a|ID:1332024|10|near Camp Wood
+517a|P:Fort Benton@11|15
+519a|GS:North Concho River;TX|20|head waters of the North Concho
+520a|ID:2032124@4@northeast|3
+531a|ID:173415|3|White River Agency, site recorded as Meeker Massacre
+541a|ID:173307|15|road to the White River Agency near Thornburgh; entrenchment site not in GNIS
+545a|ID:173415|3|White River Agency, site recorded as Meeker Massacre
+550a|G:Hillsboro;NM;Populated Place|10
+552c|N||Victorio's camp not located
+555a|LL:46.2000,-105.4500|80|SRC:Sheridan (1882), p. 105 ('Powder River', Montana); lower/middle Powder River reach, Custer/Prairie/Powder River Counties, MT
+556a|LL:46.2700,-106.6600|35|SRC:Sheridan (1882), p. 105 ('Near Porcupine Creek', Crow Indian scouts); Porcupine Creek, Rosebud County, MT
+558a|LL:45.8000,-108.4800|30|SRC:Sheridan (1882), p. 105 ('Alkali Creek', Montana); Alkali Creek, Yellowstone County, MT
+560a|IDM:773475|30|Little Porcupine Creek, Rosebud County
+561a|LL:29.7500,-104.5500|25|SRC:History of the Tenth Cavalry (1921) & the National Park Service, Fort Davis Historic Resource Study: Russell's Ranch on the Rio Grande upriver (NW) of Presidio del Norte, Presidio County, TX
+562a|P:Fort Custer@65|60|65 miles from Fort Custer, direction not given
+568a|ID:1351576|10|Bass Canyon
+571a|LL:30.9915,-105.2305|10|SRC:Sheridan (1882), p. 109 ('Eight miles west of Eagle Springs'); offset 8 mi (12.9 km) W of GNIS Eagle Spring (1356542, 30.9915, -105.0955), Hudspeth County, TX
+573b|ID:1376115|20|Sierra Diablo
+576a|ID:1379791|10|near old Fort Quitman
+578a|LL:47.5000,-106.9000|60|SRC:Sheridan (1882), p. 109 ('Toward the Missouri River from Willow Creek', Troop E 2d Cav); NE Montana corridor between Willow Creek and Missouri River
+580a|GP:O'Fallon Creek;MT|20|north of the mouth of O'Fallon Creek
+598c|LL:32.7872,-106.3257|30|SRC:Sheridan (1882), p. 114 ('Near the Arena Blanca', July 19, 1881), Arena Blanca and White Sands locality, Otero/Dona Ana County, NM
+598e|LL:33.3490,-107.1750|8|SRC:six miles down the Rio Grande from San José, at the mouth of San José Arroyo on the west bank (Wilson, “How the Settlers Farmed,” New Mexico Historical Review 63, no. 4, 1988, p. 341); GNIS feature 923679, San Jose Arroyo
+599a|ID:923682|30|foot hills of the San Mateo Mountains
+599b|ID:923682|20|Red Canon of the San Mateo Mountains
+599d|LL:34.7624,-107.9299|15|SRC:La Cebolla Ranch in Cebolla Canyon, Cibola County, New Mexico, where Nana's band killed Domingo Gallegos and José María Vargas and carried off Plácida Romero and her daughter (Roland, The Ballad of Plácida Romero, Museum of New Mexico Press, 2022; Red River Chronicle, June 24 and July 1, 1882)
+604a|ID:1375677|10|Quitman Canyon
+605a|GM:Frio River;TX|60
+606a|LL:31.0271,-105.3397|20|SRC:Sheridan (1882), p. 116 ('Water hole between Quitman and Eagle Springs'); Quitman Canyon / Tinaja de las Palmas corridor midway between Fort Quitman and Eagle Spring, Hudspeth County, TX
+611a|G:Mescalero;NM;Populated Place|5|Mescalero Agency

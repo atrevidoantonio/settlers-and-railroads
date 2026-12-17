@@ -1,0 +1,15 @@
+post_name,heitman_years_used,gazetteer_location_source,check_source,check_source_url,verdict
+Fort Apache,1870-1882,GNIS Fort Apache (4740),"Wikipedia, Fort Apache, Arizona: community at 33 47 22 N 109 59 52 W incorporates the original cavalry post",https://en.wikipedia.org/wiki/Fort_Apache,_Arizona,consistent (about 1 km)
+Fort Brooke,1835-1841,GNIS Fort Brooke (historical) (294547),"Wikipedia, Fort Brooke: established 1824 at the mouth of the Hillsborough River; decommissioned 1883",https://en.wikipedia.org/wiki/Fort_Brooke,consistent (Tampa; source gives no coordinates)
+Fort Concho,see ground truth,Wikidata Q5470969 (Texas Historic Sites Atlas),Texas Historic Sites Atlas via Wikidata,https://www.wikidata.org/wiki/Q5470969,coordinate sourced
+Fort Cummings,see ground truth,"Wikipedia 32 27 56 N 107 38 45 W",Wikipedia,https://en.wikipedia.org/wiki/Fort_Cummings,coordinate sourced
+Fort Fetterman,1868,GNIS Site of Old Fort Fetterman (1594389),Army 1871 figure,https://archive.org/details/outlinedescripti00unitrich,confirmed within 30 km of the 1871 figure
+Fort Harker,see ground truth,"Wikipedia 38 42 35 N 98 9 25 W",Wikipedia,https://en.wikipedia.org/wiki/Fort_Harker,coordinate sourced
+Fort Keogh,see ground truth,Wikidata Q2326790 (English Wikipedia),English Wikipedia via Wikidata,https://www.wikidata.org/wiki/Q2326790,coordinate sourced
+Fort Lowell,1869,GNIS populated place Tucson,"Wikipedia, Fort Lowell: Post of Tucson 1862, Camp Lowell 1866, on the east side of Sixth Avenue between Twelfth and Fourteenth Streets; moved 1873-03-31 to about 7 miles east of town; decommissioned 1891",https://en.wikipedia.org/wiki/Fort_Lowell,consistent for 1869 (Tucson site); any use after 1873-03-31 needs the later site
+Fort Myers,1855,GNIS Fort Myers (282700),"Wikipedia, Fort Myers, Florida: post built 1850 on the Caloosahatchee on the ruins of Fort Harvie; abandoned 1858; Union troops returned January 1864",https://en.wikipedia.org/wiki/Fort_Myers,_Florida,consistent (city on the fort site; source gives no fort coordinates)
+Fort Robinson,see ground truth,Wikidata Q5471939 (English Wikipedia),English Wikipedia via Wikidata,https://www.wikidata.org/wiki/Q5471939,coordinate sourced
+Fort Sumner,see ground truth,Wikidata Q1514927 (English Wikipedia),English Wikipedia via Wikidata; distinct from the village item Q2683042,https://www.wikidata.org/wiki/Q1514927,coordinate sourced (fort item; the village is a separate item)
+Fort Thomas,1882,GNIS Old Fort Thomas Cemetery (8946),"Wikipedia, Fort Thomas, Arizona: 33 01 05 N 109 59 00 W; new post on the Gila 1876, Fort Thomas by 1882, transferred 1891",https://en.wikipedia.org/wiki/Fort_Thomas,_Arizona,consistent (about 2 km)
+Fort Wallace,see ground truth,Wikidata Q5472234 (English Wikipedia),English Wikipedia via Wikidata,https://www.wikidata.org/wiki/Q5472234,coordinate sourced
+Fort Washakie,1882,Wikidata Q1438805 (English Wikipedia),"Wikipedia, Fort Washakie, Wyoming: 42 59 57 N 108 54 42 W; post established 1869, named for Washakie 1878",https://en.wikipedia.org/wiki/Fort_Washakie,_Wyoming,consistent for 1882 (about 3 km); an earlier site is not described in this source

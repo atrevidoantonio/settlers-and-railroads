@@ -1,0 +1,431 @@
+id,source,year,month,day,place,state_as_printed,present_state,troops,force,indian_scouts,nations,nation_attribution,indigenous_casualties,army_casualties,civilian_casualties,non_indigenous_casualties_side_not_stated,casualty_source,latitude,longitude,uncertainty_km,location_source,campaign,nearest_post,nearest_post_km,heitman_page,sheridan_pages,heitman_row_id,wikipedia_articles,madley_appendix,madley_pages
+w-sacramento-river-massacre,wikipedia; madley,1846,4,5,Sacramento River massacre (Close to Reading's Ranch),,California,Frémont Expedition,regular,,Wintu,named in the Wikipedia article,"120–1,000 killed",,,,Madley (2016),40.585,-122.374,5.0,"Wikipedia, “Sacramento River massacre”, https://en.wikipedia.org/wiki/Sacramento_River_massacre (article coordinates)",,,,,,,https://en.wikipedia.org/wiki/Sacramento_River_massacre,3; 7,427; 534
+m-001,madley,1846,5,10,"Between Lassen's Ranch and Oregon (After May 10, 1846)",Cal,California,Frémont Expedition,regular,,,,"2+ killed (""an occasional indian... spar[ing] none of the bucks"")",,,,Madley (2016),,,,,,,,,,,,1; 7,363; 534
+w-sutter-buttes-massacre,wikipedia; madley,1846,6,1,"Sutter Buttes Massacre (Before July 11, 1846)",,California,Frémont Expedition,regular,,,,"3 killed (""several"")",,,,Madley (2016),39.2057,-121.8202,15.0,"Wikipedia, “Sutter Buttes Massacre”, https://en.wikipedia.org/wiki/Sutter_Buttes_Massacre (place: Sacramento River near Sutter Buttes, California); GNIS feature 1659929, Sutter Buttes",,,,,,,https://en.wikipedia.org/wiki/Sutter_Buttes_Massacre,1; 7,363; 534
+m-002,madley,1846,8,8,San Juan region,Cal,California,Soldiers and sailors,regular,,,,3–4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,375; 534
+m-003,madley,1846,9,1,"""Indian country"" (September 1–14, 1846)",Cal,California,Watmough's force,regular,,,,"3 killed (""several"")",,,,Madley (2016),,,,,,,,,,,,1; 7,363; 534
+w-kern-and-sutter-massacres,wikipedia; madley,1847,3,23,"Kern and Sutter massacres (Near ""Snowy Butes"", late March or early April 1847)",,California,Kern's soldiers,regular,,,,10–20 killed,,,,Madley (2016),40.036,-122.1172,20.0,"Wikipedia ('sixteen Mill Creek men petitioned US Army captain Edward Kern') & Madley (2016, p. 62: Mill Creek, Tehama County); USGS Los Molinos 7.5' quad lower Mill Creek point, radius covers valley/foothill villages",,,,,,,https://en.wikipedia.org/wiki/Kern_and_Sutter_massacres,3; 7,427; 535
+w-konkow-maidu-slaver-massacre,wikipedia; madley,1847,6,29,"Konkow Maidu slaver massacre (""sixty miles above"" New Helvetia / Sacramento)",,California,,not stated,,Maidu (Konkow),named in the Wikipedia article,10–14+ killed,,,,Madley (2016),39.7285,-121.8375,15.0,"Wikipedia, “Konkow Maidu slaver massacre”, https://en.wikipedia.org/wiki/Konkow_Maidu_slaver_massacre (place: near Chico, California); GNIS feature 1655890, Chico",,,,,,,https://en.wikipedia.org/wiki/Konkow_Maidu_slaver_massacre,3,427
+m-004,madley,1847,9,,Sierra Nevada Mountains,Cal,California,Naglee's force,regular,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,375; 535
+m-005,madley,1848,1,,San Joaquin County,Cal,California,Weber's force,regular,,,,"3 killed (""most of the bucks"")",,,,Madley (2016),,,,,,,,,,,,1; 7,363; 535
+m-006,madley,1848,4,,"""near the peak of San Luis Gonzaga, near a lake""",Cal,California,,not stated,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,427
+m-007,madley,1849,3,,Sutter's Mill,Cal,California,,not stated,,,,30 killed,,,,Madley (2016),,,,,,,,,,,,3,428
+m-008,madley,1849,4,16,"""at the mouth of"" Weber's Creek, near Coloma",Cal,California,,not stated,,,,14–30 killed,,,,Madley (2016),,,,,,,,,,,,3,428
+m-009,madley,1849,4,19,Coloma,Cal,California,,not stated,,,,4–7 killed,,,,Madley (2016),,,,,,,,,,,,3,428
+m-010,madley,1849,4,,"Near Coloma and Goff's Cabin (A few days after April 19, 1849)",Cal,California,,not stated,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-011,madley,1849,4,26,"Daylor's Ranch on the Cosumnes River and vicinity, twenty miles from Sacramento (About April 26–27, 1849)",Cal,California,,not stated,,,,15–83+ killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-012,madley,1849,5,4,"Multiple locations in Northern California (Before May 4, 1849; possibly refers to Daylor's Ranch)",Cal,California,,not stated,,,,30–40 killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-013,madley,1849,10,30,"East of the confluence of Rock Creek and the Sacramento River (Between Oct 30 and Dec 21, 1849)",Cal,California,,not stated,,,,23+ killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-014,madley,1849,11,,Somewhere generally east of Stockton (Nov or Dec 1849?),Cal,California,,not stated,,,,9+ killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-015,madley,1849,12,,Near Volcano,Cal,California,,not stated,,,,~7 killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-016,madley,1849,12,4,"Upper Sacramento River Valley, about twelve miles north of Clear Creek",Cal,California,,not stated,,,,~20 killed,,,,Madley (2016),,,,,,,,,,,,3,429
+m-017,madley,1849,12,25,"Three miles south of Calistoga (Dec 25–28, 1849)",Cal,California,Davidson's 1st Dragoons,regular,,,,~35 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,429; 535
+m-018,madley,1849,12,25,"Cyrus Ranch, Upper Napa Valley (After Dec 25, 1849)",Cal,California,Davidson's 1st Dragoons,regular,,,,"3 killed (""some"")",,,,Madley (2016),,,,,,,,,,,,1; 7,364; 535
+m-019,madley,1849,12,28,"Big Valley Ranch (After Dec 28, 1849)",Cal,California,Davidson's 1st Dragoons and citizens,regular; civilian,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,377; 535
+m-020,madley,1850,,,"""sixteen miles east of where Redding now stands"" (""early days,"" 1850?)",Cal,California,,not stated,,,,0–93+ killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-021,madley,1850,,,Calistoga (Early 1850),Cal,California,,not stated,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-022,madley,1850,,,Sonoma? (Early 1850),Cal,California,,not stated,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-023,madley,1850,1,1,"""east side Sacramento"" (Jan 1 or 2, 1850)",Cal,California,,not stated,,,,17 killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-024,madley,1850,2,27,"""at and about the ranch of Henry Fowler and William Hargrave""",Cal,California,,not stated,,,,3–15 killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-025,madley,1850,3,5,"Six miles above Harbins' Mills, Napa County (Before March 5, 1850)",Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-026,madley,1850,3,,Deer Creek (Late March or early April 1850),Cal,California,,not stated,,,,"5–6 killed (""four or five men and one squaw"")",,,,Madley (2016),,,,,,,,,,,,3,430
+m-027,madley,1850,3,,Deer Creek (Late March or early April 1850),Cal,California,,not stated,,,,18 killed (including a woman),,,,Madley (2016),,,,,,,,,,,,3,430
+m-028,madley,1850,4,,"Near Illinoistown, Placer County",Cal,California,,not stated,,,,20+ killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-029,madley,1850,4,12,"""vicinity of Rough & Ready Diggings,"" west of Grass Valley and Nevada City (Before April 12, 1850)",Cal,California,,not stated,,,,25 killed,,,,Madley (2016),,,,,,,,,,,,3,430
+m-030,madley,1850,4,14,"Multiple locations, North Fork of the North Fork, Yuba River (Before April 14, 1850)",Cal,California,,not stated,,,,70–80 killed,,,,Madley (2016),,,,,,,,,,,,3,431
+m-031,madley,1850,4,,North Fork of the American River near Barnes's Bar and Kelly's Bar (Late April or early May 1850),Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,431
+m-032,madley,1850,5,4,"""near Illinoistown, about a mile and a half from the North Fork, and some twenty miles above Auburn""",Cal,California,,not stated,,,,25+ killed,,,,Madley (2016),,,,,,,,,,,,3,431
+m-033,madley,1850,5,14,"Sierra Foothills near Deer Creek (Before May 14, 1850)",Cal,California,Day's soldiers,regular,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,378; 535
+m-034,madley,1850,5,14,Near Clear Lake,Cal,California,Lyon's Expedition,regular,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,378; 535
+m-035,madley,1850,5,14,"Near Clear Lake (May 14 or 15, 1850)",Cal,California,Lyon's Expedition,regular,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,378; 535
+237,heitman; wikipedia; madley,1850,5,15,"Clear Lake and Pitt River, Cal (Bloody Island in upper Clear Lake)",Cal,California,"C, 1 dragoons; detach M, 3 art; detachs A, E, and G, 2 inf (Lyon's Expedition)",regular,,Pomo,research note,"60–800 killed (mostly women, children, elderly)","0 killed, 0 wounded",,,research note; Madley (2016),39.149,-122.888,2.0,"Heitman (1903), vol. 2, p. 400, 9-May, Clear Lake and Pitt River, Cal; California Historical Landmark No. 427; Capt. Nathaniel Lyon 1850 expedition records; USGS GNIS",,,,400,,237,https://en.wikipedia.org/wiki/Bloody_Island_Massacre,3; 5; 7,431; 523; 536
+m-036,madley,1850,5,16,"Emerson Island and near Emerson Hill near Clear Lake (After May 15, probably May 16, 1850)",Cal,California,Lyon's Expedition,regular,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,378; 536
+m-037,madley,1850,5,16,"""on Deer Creek"" (Before May 16, 1850)",Cal,California,Green's Expedition,militia,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,431
+m-038,madley,1850,5,17,Near Bear River,Cal,California,Green's Expedition,militia,,,,4–5 killed,,,,Madley (2016),,,,,,,,,,,,3,431
+m-039,madley,1850,5,19,"Cokadjal, south of Ukiah on the Russian River",Cal,California,Lyon's Expedition,regular,,Pomo,Madley (2016),75–~150 killed,,,,Madley (2016),,,,,,,,,,,,3; 5; 7,432; 524; 536
+m-040,madley,1850,5,19,"On Russian River, several hours ride north of Feliz's Ranch (On or after May 19, 1850; may be report of Cokadjal)",Cal,California,Davidson's 1st Dragoons,regular,,,,"10 killed (""rancheria... exterminated"")",,,,Madley (2016),,,,,,,,,,,,1; 7,366; 536
+m-041,madley,1850,5,19,"Shanel on Feliz's Ranch (After May 19, 1850)",Cal,California,Davidson's 1st Dragoons,regular,,,,"2 killed (""few"")",,,,Madley (2016),,,,,,,,,,,,1; 7,366; 537
+m-042,madley,1850,5,20,Bear River,Cal,California,Green's Expedition,militia,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-043,madley,1850,5,22,"Between Feliz's Ranch and Sonoma (Before May 22, 1850)",Cal,California,Davidson's 1st Dragoons,regular,,,,"5 killed (""many"")",,,,Madley (2016),,,,,,,,,,,,1; 7,366; 537
+240,heitman; madley,1850,7,5,"Pitt River, Cal (""Goose Lake country"", between May 22 and Aug 26, 1850)",Cal,California,"C, 1 dragoons; detach M, 3 art; detachs A, E, and G, 2 inf (Lyon's Goose Lake Expedition)",regular,,Achomawi (Pit River),campaign and region,15+ killed,,,,Madley (2016),41.0058,-121.4408,25.0,"Heitman (1903), vol. 2, p. 400, 5-Jul, Pitt River, Cal; 2nd U.S. Infantry Regimental History; Nathaniel Lyon 1850 reports; USGS GNIS (Pit River / Fall River Mills)",,,,400,,240,,3; 7,432; 537
+m-044,madley,1850,5,23,"Near ""Strafford Bar, North Fork""",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-045,madley,1850,6,,Southwest shore of Big Lagoon,Cal,California,,not stated,,,,5+ killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-046,madley,1850,6,5,"""twenty-five miles up into the Mountains"" from Big Oak Flat (After June 5, 1850)",Cal,California,,not stated,,,,"6+ killed (""Old Men, Squaws, and Children"")",,,,Madley (2016),,,,,,,,,,,,3,432
+m-047,madley,1850,6,6,"Near ""Rattlesnake Creek, formerly Savage's Camp""",Cal,California,,not stated,,,,5–11 killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-048,madley,1850,7,,Near mouth of Shasta River,Cal,California,,not stated,,,,5+ killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-049,madley,1850,,,Osagen? North of Gold Bluffs (Summer 1850),Cal,California,,not stated,,,,7–8 killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-050,madley,1850,,,"Burnt Ranch on Trinity River, ""twenty-five kilometers down below Big Bar"" (Summer 1850)",Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,432
+m-051,madley,1850,8,10,"""headwaters of the Trinity and [Shasta] rivers"" (Before Aug 10, 1850)",Cal,California,,not stated,,,,9 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-052,madley,1850,8,13,"Junction of Klamath and Trinity Rivers (Before Aug 13, 1850)",Cal,California,,not stated,,,,50–60 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-053,madley,1850,8,,"""mouth of the Salmon River on the Klamath"" River (Somes Bar, ~Mid-Aug 1850)",Cal,California,,not stated,,,,24 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-054,madley,1850,8,,"Colorado River, ferry crossing (Aug or Sept 1850)",Cal,California,Gila Expedition,militia,,,,~12 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-055,madley,1850,10,8,"East of the Sierra Nevadas near Lake Tahoe? (Two days travel west of Mormon Station, Carson Valley, Nevada?)",Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-056,madley,1850,10,17,"Near ""West Branch of Feather river"" about ""two or three miles"" from ""Kellen's old trading post""",Cal,California,,not stated,,,,"7–8 killed (""including two or three"" females)",,,,Madley (2016),,,,,,,,,,,,3,433
+m-057,madley,1850,11,4,Mokelumne Hill,Cal,California,First El Dorado Expedition,militia,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-058,madley,1850,11,11,"Eel River Valley (Before Nov 11, 1850)",Cal,California,,not stated,,,,15–20 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-059,madley,1850,12,,Near Savage's store (Dec 1850 or Jan 1851),Cal,California,,not stated,,,,30 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-060,madley,1851,1,,About twenty-five miles from Columbia,Cal,California,,not stated,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3,433
+m-061,madley,1851,1,3,"""Pleasant Valley . . . about five miles north-east of Johnson's ranch, in El Dorado county""",Cal,California,,not stated,,,,9 killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-062,madley,1851,1,8,Near Agua Fria,Cal,California,,militia,,,,40–60+ killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-063,madley,1851,1,12,"Near Sonora (Just before Jan 12, 1851)",Cal,California,,not stated,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-064,madley,1851,1,," ""near the North Fork of the San Joaquin river"" (Between Jan 11 and Jan 24, 1851)",Cal,California,,militia,,,,23 killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-065,madley,1851,1,20,"""four or five miles"" from the ""Middle Fork of the Cosumnes"" River (Before Jan 20, 1851)",Cal,California,,not stated,,,,10+ killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-066,madley,1851,1,23,"""two miles on the north of the South Fork of the American River""",Cal,California,,not stated,,,,6+ killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-067,madley,1851,1,27,"""Tejon Rancho"" (Before Jan 27, 1851)",Cal,California,,not stated,,,,~40 killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-068,madley,1851,2,4,"Near ""Agua Frio"" (Before Feb 4, 1851)",Cal,California,,not stated,,,,10+ killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-069,madley,1851,3,,"""about fifteen miles above Mosquito Canon"" (Early March 1851)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,434
+m-070,madley,1851,3,16,"Unreported (Before March 16, 1851; Mariposa Indian War)",Cal,California,Mariposa Battalion,militia,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-071,madley,1851,,,"""Four Creeks country"" (Spring 1851)",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-072,madley,1851,4,4,"Yosemite region (Before April 4, 1851)",Cal,California,Mariposa Battalion,militia,,,,15–20 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-073,madley,1851,4,17,"""near Cottonwood"" (Before April 17, 1851)",Cal,California,,not stated,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-074,madley,1851,4,28,"""on the Coast Range . . . about thirty-five miles"" west of the Sacramento River and ""Leonard's Rancho"" (Before April 28, 1851)",Cal,California,,not stated,,,,40 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-075,madley,1851,4,,"""Butte Valley 60 miles east from Yreka"" (Probably April or May 1851)",Cal,California,,not stated,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-076,madley,1851,5,2,"Between Big Bar and the Sacramento River (Before May 2, 1851)",Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-077,madley,1851,5,25,"""south fork of the American river""",Cal,California,,not stated,,,,12–15 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-078,madley,1851,6,16,"""eastern side of the Sacramento River,"" probably near Churn Creek",Cal,California,,not stated,,,,14–15 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-079,madley,1851,6,29,About thirty miles west of Sears and Swift's upper Sacramento ranch,Cal,California,,not stated,,,,~20 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-080,madley,1851,,,Los Angeles Basin (Summer 1851),Cal,California,,not stated,,,,5–6 killed,,,,Madley (2016),,,,,,,,,,,,3,435
+m-081,madley,1851,7,6,"West side of Sacramento River, ""some twenty miles from"" Shasta",Cal,California,,not stated,,,,60–80+ killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-082,madley,1851,7,6,"Near Shasta? (Between July 6 and 15, 1851)",Cal,California,,not stated,,,,~50+ killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-083,madley,1851,7,16,"Near Shasta (Before July 16, 1851)",Cal,California,,not stated,,,,~20+ killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-084,madley,1851,7,21,"Near Sly Park, Stringtown, and Coloma (Before July 21, 1851)",Cal,California,Second El Dorado Expedition,militia,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-085,madley,1851,,,"""the east side of Tule Lake"" or on Lost River (Fall 1851)",Cal,California,,not stated,,,,15–16 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-086,madley,1851,,,"""in the tules near the mouth of Lost river"" (Fall 1851)",Cal,California,,not stated,,,,15–20 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-087,madley,1851,11,1,Los Angeles,Cal,California,,not stated,,,,3–8 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-088,madley,1851,11,11,Four miles west of the Colorado River,Cal,California,,not stated,,,,12 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-089,madley,1851,12,20,"Los Coyotes, Southern California",Cal,California,Heintzelman's soldiers,regular,,,,4–8 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,436; 537
+m-090,madley,1851,12,25,"Los Coyotes, Southern California",Cal,California,Army court martial,regular,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,382; 537
+m-091,madley,1851,,,"In the vicinity of Natchez, Yuba County (Winter 1851–1852)",Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-092,madley,1852,,,"The coast ""near the southern boundary of Oregon,"" likely Crescent City Harbor (Probably 1852 or 1853)",Cal,California,,not stated,,,,~28 killed,,,,Madley (2016),,,,,,,,,,,,3,436
+m-093,madley,1852,2,,The mouth of Eel River and up Eel River,Cal,California,,not stated,,,,"18–23 killed (""several"" + 15–20)",,,,Madley (2016),,,,,,,,,,,,3,436
+m-094,madley,1852,2,17,"Multiple locations on Pit River (Before Feb 17, 1852)",Cal,California,,not stated,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+m-095,madley,1852,2,19,"Near ""Nelson's Creek and Barker's Ranch"" in ""Feather River country"" (Before Feb 19, 1852)",Cal,California,,not stated,,,,6–8 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+m-096,madley,1852,2,21,"""Cottonwood Indians""",Cal,California,,not stated,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+m-097,madley,1852,3,12,Downriver from junction of the Scott and Klamath Rivers,Cal,California,,not stated,,,,30–40 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+m-098,madley,1852,,,Thirty-five miles from Yreka toward Salmon River (Spring 1852),Cal,California,,not stated,,,,40 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+m-099,madley,1852,4,13,"Trinity County (Before April 13, 1852)",Cal,California,,not stated,,,,40 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+w-bridge-gulch-massacre,wikipedia; madley,1852,4,23,Bridge Gulch massacre (near Hayfork on South Fork of the Trinity River),,California,,not stated,,Wintu,named in the Wikipedia article,140–300 killed,,,,Madley (2016),40.492,-123.104,5.0,"Wikipedia, “Bridge Gulch massacre”, https://en.wikipedia.org/wiki/Bridge_Gulch_massacre (article coordinates)",,,,,,,https://en.wikipedia.org/wiki/Bridge_Gulch_massacre,3; 5,437; 524
+m-100,madley,1852,5,,Yosemite Valley (After early May 1852),Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,437
+m-101,madley,1852,5,10,"""on the Klamath"" River (Before May 10, 1852)",Cal,California,,not stated,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-102,madley,1852,5,10,"""on the Trinity"" River (Before May 10, 1852)",Cal,California,,not stated,,,,~70 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-103,madley,1852,6,21,"Pit River (June 21–28, 1852)",Cal,California,,not stated,,,,10–15 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-104,madley,1852,6,29,Head of Chico Creek,Cal,California,,not stated,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-105,madley,1852,7,4,Merced River,Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-106,madley,1852,7,12,"Scott Valley, near Yreka",Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-107,madley,1852,8,31,Modoc territory (Bloody Point Massacre),Cal,California,Siskiyou Volunteer Rangers Expedition,militia,,Modoc,Madley (2016),15–64 killed,,,,Madley (2016),,,,,,,,,,,,3; 5,438; 524
+m-108,madley,1852,9,,Clear Creek and Cottonwood Creek region? (Late Sept 1852),Cal,California,,not stated,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,438
+m-109,madley,1852,,,A lake in Modoc territory (Probably during Wright's Aug 24–Nov 24 Modoc Campaign; uncorroborated),Cal,California,Siskiyou Volunteer Rangers Expedition,militia,,Modoc,Madley (2016),0–~550 killed,,,,Madley (2016),,,,,,,,,,,,3,439
+m-110,madley,1852,11,8,"""mouth of Lost river,"" probably just inside Oregon (Lost River Massacre)",Cal,Oregon,Siskiyou Volunteer Rangers Expedition,militia,,Modoc,Madley (2016),31–90 killed,,,,Madley (2016),,,,,,,,,,,,3; 5,439; 525
+m-111,madley,1852,12,,Near Lyon's Ranch (Late Dec 1852 or early Jan 1853),Cal,California,,not stated,,,,18–20 killed,,,,Madley (2016),,,,,,,,,,,,3,439
+m-112,madley,1853,,,An unspecified mining region (Several years before 1856; poisoning),Cal,California,,not stated,,,,8–10 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-113,madley,1853,,,"Near ""the east side of Tule Lake"" (""about the year 1853"")",Cal,California,,not stated,,Modoc,Madley (2016),11 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-114,madley,1853,,,"Perhaps near Clark's Ranch or Dogtown, Butte County",Cal,California,,not stated,,,,25 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-115,madley,1853,,,Hayfork,Cal,California,,not stated,,,,7–8 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-116,madley,1853,1,,"""near the Chowchilla""",Cal,California,,not stated,,,,10–12 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-117,madley,1853,3,1,"Cave near Oak Grove, Butte County",Cal,California,,not stated,,,,13 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-118,madley,1853,3,11,Near Red Bank Creek,Cal,California,,not stated,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-119,madley,1853,,,"Near ""Squaw Valley Mountain,"" Pit River region (Spring 1853)",Cal,California,,not stated,,,,10+ killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-120,madley,1853,,,"Battery Point, Crescent City (Spring 1853)",Cal,California,,not stated,,Tolowa,Madley (2016),9 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-121,madley,1853,4,23,"Near Cottonwood (The week prior to April 23, 1853)",Cal,California,,not stated,,,,10–15 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-122,madley,1853,5,6,"""about five miles distant from Kelly's Bar,"" on ""middle fork of the American River"" near Auburn",Cal,California,,not stated,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-123,madley,1853,7,20,"McCloud or Pit River Valley, ""about 120 miles distant from Yreka"" (Between July 20 and 30, 1853)",Cal,California,,not stated,,,,20–25 killed,,,,Madley (2016),,,,,,,,,,,,3,440
+m-124,madley,1853,7,,"""near the Mountain House"" in Scott Valley (Late July or early Aug 1853)",Cal,California,,not stated,,,,5–6 killed,,,,Madley (2016),,,,,,,,,,,,3,441
+m-125,madley,1853,8,11,"Unreported, but possibly in Southern Oregon (Before Aug 11, 1853)",Cal,Oregon,,not stated,,,,25 killed,,,,Madley (2016),,,,,,,,,,,,3,441
+m-126,madley,1853,8,18,"""not . . . above four miles from"" Yreka (Before Aug 18, 1853)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,441
+m-127,madley,1853,8,,Near Arcata (Late Aug or Sept 1853),Cal,California,,not stated,,,,15–20 killed,,,,Madley (2016),,,,,,,,,,,,3,441
+m-128,madley,1853,,,"Howonquet, near the mouth of Smith River (Fall 1853?)",Cal,California,,not stated,,Tolowa,Madley (2016),70 killed,,,,Madley (2016),,,,,,,,,,,,3,441
+m-129,madley,1853,,,Near West Branch of Feather River (Fall 1853),Cal,California,,not stated,,,,40–60 killed,,,,Madley (2016),,,,,,,,,,,,3,441
+254,heitman; madley,1853,10,24,"Near Illinois River, Oreg (""Illinois Valley (the extreme south)"")",Oreg,Oregon,"Detachs A, C, and E, 1 dragoons (""U.S. troops"")",regular,,,,8–15 killed,,,,Madley (2016),42.3551,-123.8621,27.4,"Heitman (1903), vol. 2, entry as printed; the Geographic Names Information System feature 1143993, midpoint of the reach in the period state, radius half the reach",,Fort Orford,68,401,,254,,3; 7,441; 537
+m-130,madley,1853,10,,"""Deer Creek, some 25 miles from Fort Lane"" (Late Oct 1853; possibly Southern Oregon)",Cal,Oregon,,not stated,,,,10+ killed,,,,Madley (2016),,,,,,,,,,,,3,441
+w-yontoket-massacre,wikipedia; madley,1853,,,"Yontoket massacre (Yontocket, thirteen miles north of Crescent City, late fall 1853)",,California,,not stated,,Tolowa,named in the Wikipedia article,20–600 killed,,,,Madley (2016),41.9076,-124.199,3.0,"Wikipedia, “Yontoket massacre”, https://en.wikipedia.org/wiki/Yontoket_Massacre (place: Yontocket, Del Norte County, California); GNIS feature 1660216, Yontocket",,Fort Orford,96,,,,https://en.wikipedia.org/wiki/Yontoket_Massacre,3; 5,442; 525
+m-131,madley,1853,12,,"""Four Creeks"" (Late Dec 1853)",Cal,California,Soldiers,regular,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,389; 537
+m-132,madley,1854,,,Yreka,Cal,California,,not stated,,,,"11 killed (""mostly women and children"")",,,,Madley (2016),,,,,,,,,,,,3,442
+m-133,madley,1854,1,,"""about ten miles up"" Smith River",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-134,madley,1854,1,,"Near ""the mouth of Smith's River""",Cal,California,,not stated,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-135,madley,1854,1,,"""Burnt Ranch, Trinity River"" (Early Jan 1854)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-136,madley,1854,2,11,"Klamath River region (Before Feb 11, 1854)",Cal,California,Judah's soldiers and volunteers,regular; volunteer,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,7,537
+m-137,madley,1854,2,17,Near Clover Creek and Oak Run,Cal,California,,not stated,,,,9 killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-138,madley,1854,2,24,"McCloud River (Feb 24 or 25, 1854)",Cal,California,Shasta Expedition,militia,,,,21–22+ killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-139,madley,1854,3,3,Unreported,Cal,California,Shasta Expedition,militia,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-140,madley,1854,3,4,"Near the headwaters of Thomes Creek (Between March 4 and March 7, 1854)",Cal,California,,not stated,,,,1–22 killed,,,,Madley (2016),,,,,,,,,,,,3,442
+m-141,madley,1854,3,8,"Dry Creek Canyon (Between March 8 and March 11, 1854)",Cal,California,,not stated,,,,21–23 killed,,,,Madley (2016),,,,,,,,,,,,3,443
+m-142,madley,1854,3,8,"""coast range at the head of Toms' and Stony Creeks, in Colus[a] county"" (After March 8, 1854; may be same as Dry Creek Canyon)",Cal,California,,not stated,,,,21 killed (including 3 women),,,,Madley (2016),,,,,,,,,,,,3,443
+m-143,madley,1854,3,,"""between the Sacramento and McCloud rivers"" (Middle or late March 1854)",Cal,California,,not stated,,,,14–17 killed,,,,Madley (2016),,,,,,,,,,,,3,443
+m-144,madley,1854,3,25,Yreka Pass,Cal,California,Willer's soldiers,regular,,,,60–70 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,443; 538
+w-asbill-massacre,wikipedia; madley,1854,5,15,Asbill massacre (Round Valley),,California,,not stated,,Yuki,named in the Wikipedia article,1–40 killed,,,,Madley (2016),39.7784,-123.2286,5.0,"Wikipedia, “Asbill massacre”, https://en.wikipedia.org/wiki/Asbill_massacre (article coordinates)",,,,,,,https://en.wikipedia.org/wiki/Asbill_massacre,3,443
+m-145,madley,1854,,,"Village at mouth of Hayfork Creek and between the mouth of Hayfork Creek and Burnt Ranch (""latter part of 1854"")",Cal,California,,not stated,,,,12 killed,,,,Madley (2016),,,,,,,,,,,,3,443
+m-146,madley,1854,8,18,Between Lost River/Tule Lake and the areas northeast of Goose Lake (Between Aug 18 and early Nov 1854),Cal,California,Captain Jesse Walker's Oregon territorial militiamen,militia,,,,30–40 killed,,,,Madley (2016),,,,,,,,,,,,3,443
+m-147,madley,1854,,,Between the South and Main Forks of the Trinity River (Winter 1854–1855),Cal,California,,not stated,,,,11–12 killed,,,,Madley (2016),,,,,,,,,,,,3,444
+w-achulet-massacre,wikipedia; madley,1854,12,31,"Achulet massacre (Etchulet, four miles north of Crescent City)",,California,Coast Rangers and Klamath Mounted Rangers,militia,,Klamath; Takelma and Rogue River peoples; Tolowa,named in the Wikipedia article,30–200+ killed,,,,Madley (2016),41.8275,-124.189,5.0,"Wikipedia, “Achulet massacre”, https://en.wikipedia.org/wiki/Achulet_Massacre (place: Achulet village near Lake Earl, Del Norte County, California); GNIS feature 222843, Lake Earl",,Fort Orford,105,,,,https://en.wikipedia.org/wiki/Achulet_Massacre,3; 5,444; 526
+m-148,madley,1855,,,"""near Danaville (now Dana)""",Cal,California,,not stated,,,,50–60 killed,,,,Madley (2016),,,,,,,,,,,,3,444
+m-149,madley,1855,1,18,"""at the mouth of Redwood creek, and . . . at the Lagoon"" (Before Jan 18, 1855)",Cal,California,Klamath and Humboldt Expedition,militia,,,,7+ killed,,,,Madley (2016),,,,,,,,,,,,3,444
+m-150,madley,1855,1,19,"Smith River (Before Jan 19, 1855)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,444
+m-151,madley,1855,2,5,Morro/Moreo Ranch,Cal,California,Klamath and Humboldt Expedition,militia,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3,444
+m-152,madley,1855,2,5,Cappel Ranch,Cal,California,Klamath and Humboldt Expedition,militia,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-153,madley,1855,5,,Main Cow Creek,Cal,California,,not stated,,,,13+ killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-154,madley,1855,6,,"""Salt Creek, in the mountains about ten miles west of . . . Elk Creek""",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-155,madley,1855,7,,"""Hamburgh Bar""",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-156,madley,1855,7,11,"""Weeott river""",Cal,California,,not stated,,,,3–15 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-157,madley,1855,7,31,Humbug,Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-158,madley,1855,8,,Unreported,Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-159,madley,1855,10,21,"Twenty-five miles from Red Bluff (Before Oct 21, 1855)",Cal,California,,not stated,,,,~25 killed,,,,Madley (2016),,,,,,,,,,,,3,445
+m-160,madley,1855,12,26,"Bidwell's Ranch, Butte County",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-161,madley,1856,1,12,"""Trinity River, near Robinson's . . . on the road leading from Shasta to Yreka"" (Week before Jan 12, 1856)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-162,madley,1856,3,,"""near Shingletown""",Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-163,madley,1856,3,,"Near ""Cold Spring Valley . . . about sixteen miles east of Red Bluffs""",Cal,California,,not stated,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-164,madley,1856,4,4,"""on the borders of Mendocino County"" (Before April 4, 1856)",Cal,California,,not stated,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-165,madley,1856,4,5,"""towards the head of Yager Creek"" (Before April 5, 1856)",Cal,California,,not stated,,,,5+ killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-166,madley,1856,4,15,"""Harrill's mill, on Cow Creek""",Cal,California,,not stated,,,,~20 killed,,,,Madley (2016),,,,,,,,,,,,3,446
+m-167,madley,1856,4,17,"""Clover Creek"" (April 17 or 18, 1856)",Cal,California,,not stated,,,,13 killed,,,,Madley (2016),,,,,,,,,,,,3,447
+m-168,madley,1856,4,20,"""Indian Creek"" near Happy Camp",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,447
+m-169,madley,1856,4,22,"""the north fork of the Tule river, about twenty-five miles from Packwood's settlement"" (Between April 22 and May 5, 1856)",Cal,California,Tulare Expedition,militia,,,,6+ killed,,,,Madley (2016),,,,,,,,,,,,3,447
+m-170,madley,1856,5,6,"""on White or Quartz river"" (Before May 6, 1856)",Cal,California,Tulare Expedition,militia,,,,5–6 killed,,,,Madley (2016),,,,,,,,,,,,3,447
+m-171,madley,1856,5,13,A Yokuts village,Cal,California,Livingston's soldiers and militiamen,regular; militia,,Yokuts,Madley (2016),8–40 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,447; 538
+m-172,madley,1856,7,,Two villages on or near Smith River,Cal,California,,not stated,,,,20–30 killed,,,,Madley (2016),,,,,,,,,,,,3,447
+m-173,madley,1856,7,29,"Near Tule Lake and Bloody Point (A few days after July 29 or 30, 1856)",Cal,California,,not stated,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-174,madley,1856,8,,"""Pine Creek, twenty-seven miles from [Arcata]""",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-175,madley,1856,8,7,Pit River region,Cal,California,,not stated,,,,9–10 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-176,madley,1856,8,27,"Kings River region (Before Aug 27, 1856)",Cal,California,,not stated,,,,5–6 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-177,madley,1856,9,,On Pit River (Early Sept 1856),Cal,California,Judah's soldiers,regular,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,448; 538
+m-178,madley,1856,9,20,"""near the headquarters of the chief of the Modocs, Old Lalakes, on Clear Lake""",Cal,California,,not stated,,Modoc,Madley (2016),8–10 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-179,madley,1856,9,30,"Near Bald Mountain and Redwood Creek, east of Hempfield's Ranch",Cal,California,,not stated,,,,3–15 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-180,madley,1856,10,3,"Tule Lake (On or before Oct 3, 1856)",Cal,California,,not stated,,,,26 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-181,madley,1856,10,8,"Clinton Valley, Mendocino County",Cal,California,,not stated,,,,55 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-182,madley,1856,10,9,Lower Klamath Lake,Cal,California,,not stated,,,,5–5+ killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-183,madley,1856,10,16,"Pit River region (On or before Oct 16, 1856)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-184,madley,1856,11,15,"Grizzly Bluff, ""toward Bear River"" (Before Nov 15, 1856)",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-185,madley,1857,,,"""Trinity river"" (1857?)",Cal,California,,not stated,,,,40 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-186,madley,1857,1,,"Lockhart's Ferry, Pit River (Late Jan or early Feb 1857)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,448
+m-187,madley,1857,3,23,"""On the Hay Fork of Trinity River""",Cal,California,,not stated,,,,0–15 killed,,,,Madley (2016),,,,,,,,,,,,3,449
+m-188,madley,1857,4,,"""on the rim of a canon near Dixie valley"" (Likely April 1857; may be April 7 massacre)",Cal,California,,not stated,,,,"10–12 killed (""women and children"")",,,,Madley (2016),,,,,,,,,,,,3,449
+m-189,madley,1857,4,7,Pit River,Cal,California,Mounted Volunteers of Siskiyou County,militia,,,,16 killed,,,,Madley (2016),,,,,,,,,,,,3,449
+m-190,madley,1857,5,27,"Pit River region (After May 27, 1857)",Cal,California,Crook's Pit River Campaign,regular,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,397; 538
+327,heitman; madley,1857,6,10,"Pitt River Canyon, Cal (""some twenty-five miles above the ferry on Pitt River"", June 7, 1857)",Cal,California,"D, 4 inf (Crook's Pit River Campaign)",regular,,Achomawi (Pit River),campaign and region,3–5 killed,,,,Madley (2016),41.005,-121.55,10.0,"Heitman (1903), vol. 2, p. 403, 10-Jun, Pitt River Canyon, Cal; General George Crook: His Autobiography (1946); 4th U.S. Infantry Regimental History; USGS GNIS",,Fort Humboldt,223,403,,327,,3; 7,449; 538
+m-191,madley,1857,6,15,"""about four miles above Lassen's cabin . . . in Mill creek canon"" and down-canyon",Cal,California,,not stated,,,,2–50+ killed,,,,Madley (2016),,,,,,,,,,,,3,449
+m-192,madley,1857,6,26,Pit River region,Cal,California,Crook's Pit River Campaign,regular,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,397; 538
+m-193,madley,1857,6,27,"Pit River region (After June 27, 1857)",Cal,California,Crook's Pit River Campaign,regular,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,397; 538
+331,heitman; madley,1857,7,2,"Pitt River country, Cal (""about twenty-five miles from"" Fort Crook)",Cal,California,"D, 4 inf (Crook's Pit River Campaign)",regular,,Achomawi (Pit River),campaign and region,35+ killed,,,,Madley (2016),41.0886,-121.5144,50.0,"Heitman (1903), vol. 2, p. 403, 2-Jul-26, Pitt River country, Cal; California Historical Landmark No. 355 (Fort Crook); 4th U.S. Infantry Regimental History; USGS GNIS",,Fort Humboldt,227,403,,331,,3; 7,449; 538
+m-194,madley,1857,7,4,Pit River region,Cal,California,Crook's Pit River Campaign,regular,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,397; 538
+m-195,madley,1857,7,7,Pit River region,Cal,California,Crook's Pit River Campaign,regular,,,,21 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,449; 538
+m-196,madley,1857,7,7,"Pit River region (Between July 7 and 11, 1857)",Cal,California,Crook's Pit River Campaign,regular,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,397; 539
+m-197,madley,1857,7,25,"Sixty miles east of Fort Crook or ""forty miles above Fort Crook""",Cal,California,Crook's Pit River Campaign,regular,,,,23–30 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,450; 539
+m-198,madley,1857,7,25,"""Hat Creek country"" (After July 25, 1857)",Cal,California,Crook's Pit River Campaign,regular,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,398; 539
+m-199,madley,1857,10,17,Southern end of Honey Lake Valley,Cal,California,,not stated,,,,7–11 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-200,madley,1857,11,17,"Klamath Reservation, California",Cal,California,Soldiers,regular,,,,10–20 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,450; 539
+m-201,madley,1858,,,"""Hee-oo-um'-nee about four miles south of Waukena"" (1858?)",Cal,California,,not stated,,,,12 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-202,madley,1858,,,Near Round Valley (Early 1858),Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-203,madley,1858,2,2,"Likely between a point ""a few miles south of Smith's Ranch on the Yreka road, Shasta County"" and Antelope Creek (""several days"" before Feb 2, 1858)",Cal,California,,not stated,,,,10–12 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-204,madley,1858,2,4,"Todd's Valley (Multiple incidents before Feb 4, 1858)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-205,madley,1858,5,3,"""near 'Lassen's Peak'"" (Before May 3, 1858)",Cal,California,,not stated,,,,40–50 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-206,madley,1858,4,28,"Battle Creek (Between April 28 and May 5, 1858)",Cal,California,,not stated,,,,~15 killed,,,,Madley (2016),,,,,,,,,,,,3,450
+m-207,madley,1858,5,6,Goose Lake,Cal,California,,not stated,,,,17–50 killed,,,,Madley (2016),,,,,,,,,,,,3; 5,451; 526
+m-208,madley,1858,6,,Mattole Valley (Early June 1858),Cal,California,,not stated,,,,15–20 killed,,,,Madley (2016),,,,,,,,,,,,3,451
+m-209,madley,1858,7,10,"Mad River (Before July 10, 1858)",Cal,California,,not stated,,,,12 killed,,,,Madley (2016),,,,,,,,,,,,3,451
+m-210,madley,1858,7,15,"""on Grouse Creek"" or ""on Upper Grouse Creek,"" Humboldt County",Cal,California,,not stated,,,,"10–257 killed (reportedly including ""83 women, and 67 children"")",,,,Madley (2016),,,,,,,,,,,,3; 5,451; 526
+m-211,madley,1858,7,21,"Redwood or Upper Mad River (Before July 21, 1858)",Cal,California,,not stated,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,451
+m-212,madley,1858,7,31,"Upper Sacramento River Valley and its tributaries (Before July 31, 1858)",Cal,California,,not stated,,,,~20–30 killed,,,,Madley (2016),,,,,,,,,,,,3,451
+m-213,madley,1858,10,25,"""Hoopa Valley Indians"" located ""20 miles from Humboldt""",Cal,California,,not stated,,Hupa,Madley (2016),8 killed,,,,Madley (2016),,,,,,,,,,,,3,451
+m-214,madley,1858,10,23,"Near Pardee's Ranch (near Maple Creek) ""about eight miles above Mad River"" (Oct 23 or 26, 1858)",Cal,California,Second Klamath and Humboldt Expedition,militia,,,,8–10 killed,,,,Madley (2016),,,,,,,,,,,,3,452
+m-215,madley,1858,11,13,"""near Showers' Pass, in the Yager Creek country"" (Nov 13–14, 1858)",Cal,California,Second Klamath and Humboldt Expedition,militia,,,,5–6 killed,,,,Madley (2016),,,,,,,,,,,,3,452
+m-216,madley,1858,12,4,"Two incidents in Round Valley (Before Dec 4, 1858)",Cal,California,,not stated,,,,23 killed,,,,Madley (2016),,,,,,,,,,,,3,452
+m-217,madley,1858,12,,Eden Valley,Cal,California,,not stated,,,,9–11 killed,,,,Madley (2016),,,,,,,,,,,,3,453
+m-218,madley,1858,12,31,Eden Valley,Cal,California,,not stated,,,,14–15 killed,,,,Madley (2016),,,,,,,,,,,,3,453
+m-219,madley,1859,1,1,Round Valley,Cal,California,,not stated,,,,40 killed,,,,Madley (2016),,,,,,,,,,,,3,454
+m-220,madley,1859,1,2,Two incidents at Round Valley Reservation,Cal,California,,not stated,,,,12–14 killed,,,,Madley (2016),,,,,,,,,,,,3,454
+m-221,madley,1859,1,21,"""about seventeen miles east of Dow's Prairie"" (On or before Jan 21, 1859)",Cal,California,Second Klamath and Humboldt Expedition,militia,,,,~20 killed,,,,Madley (2016),,,,,,,,,,,,3,454
+m-222,madley,1859,1,21,"A village of redwood houses (Jan 21, 22, and 23, 1859)",Cal,California,Second Klamath and Humboldt Expedition,militia,,,,35–40 killed,,,,Madley (2016),,,,,,,,,,,,3,455
+m-223,madley,1859,1,23,"""Shasta county""",Cal,California,,not stated,,,,10–12 killed,,,,Madley (2016),,,,,,,,,,,,3,455
+m-224,madley,1859,1,28,Near Dow's Prairie,Cal,California,,not stated,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,455
+m-225,madley,1859,2,1,"""near the head of the Russian River Valley""",Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,455
+m-226,madley,1859,3,,"""Grapevine"" on the edge of Mill Creek",Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,455
+m-227,madley,1859,4,,In or near Eden Valley (Before April 1859),Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,455
+m-228,madley,1859,4,21,Near Antelope,Cal,California,,not stated,,,,14 killed,,,,Madley (2016),,,,,,,,,,,,3,456
+m-229,madley,1859,6,1,Near Yager Creek,Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,456
+m-230,madley,1859,6,5,"""redwoods near Yager"" Creek, not far from Fort Humboldt (On or before June 5, 1859)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,456
+m-231,madley,1859,6,15,"South of Chico Creek (After June 15, 1859)",Cal,California,,not stated,,,,41 killed,,,,Madley (2016),,,,,,,,,,,,3,456
+m-232,madley,1859,7,24,"""between the headwaters of Butte and Deer Creeks"" (Between July 24 and 31, 1859)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,457
+m-233,madley,1859,7,24,"At or near the area ""between the headwaters of Butte and Deer Creeks"" (Between July 24 and 31, 1859)",Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,457
+m-234,madley,1859,7,28,"~2 miles from ""Forks of Butte""",Cal,California,,not stated,,,,9+ killed,,,,Madley (2016),,,,,,,,,,,,3,457
+378,heitman; madley,1859,8,5,"Near Ft Mojave, N Mex (""about fifteen miles below Fort Mojave"")",N Mex,Arizona,"Detachs F and I, 6 inf (Armistead's soldiers)",regular,,Mojave,Madley (2016),50–60 killed,,,,Madley (2016),35.0437,-114.622,15.0,"Heitman (1903), vol. 2, entry as printed; army post gazetteer Fort Mojave (AZ; GNIS Fort Mojave Post Cemetery (historical) (2576315); confirmed against the Army 1871 figure; active 1859 to 1890); unique in the period territory; period territory: New Mexico Territory included present Arizona until the Arizona Organic Act, Feb. 24, 1863, ch. 56, 12 Stat. 664",,Fort Mojave,0,404,,378,,3; 7,457; 539
+m-235,madley,1859,8,10,"""near Round Valley""",Cal,California,,not stated,,,,16 killed,,,,Madley (2016),,,,,,,,,,,,3,457
+m-236,madley,1859,8,18,"Eel River, near Round Valley",Cal,California,,not stated,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,458
+m-237,madley,1859,8,24,"""on the headwaters of Deer Creek"" (Before Aug 24, 1859)",Cal,California,,not stated,,,,~12 killed,,,,Madley (2016),,,,,,,,,,,,3,458
+m-238,madley,1859,8,27,"Fort Crook region (Before Aug 27, 1859)",Cal,California,Fort Crook soldiers,regular,,,,13 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,458; 539
+m-239,madley,1859,8,30,"Pit River region? (Before Aug 30, 1859)",Cal,California,,not stated,,,,21 killed,,,,Madley (2016),,,,,,,,,,,,3,458
+m-240,madley,1859,9,3,"Rolf's Ranch, Beaver Creek, Pit River Valley",Cal,California,Pit River Expedition,militia,,Achomawi (Pit River),Madley (2016),62–160 killed,,,,Madley (2016),,,,,,,,,,,,3; 5,458–459; 527
+m-241,madley,1859,9,3,"Region near ""the north side of Pit river at the mouth of Fall river"" (Multiple incidents after Sept 3, 1859)",Cal,California,,not stated,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3,459
+m-242,madley,1859,9,7,"""on Van Duzen Fork, east of the Redwood"" (Between Sept 7 and 10, 1859)",Cal,California,Fort Humboldt soldiers,regular,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,459; 540
+m-243,madley,1859,9,10,"Hat Creek and Pit River regions (Before Sept 10, 1859)",Cal,California,Fort Crook soldiers,regular,,,,1–2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,405; 539
+m-244,madley,1859,9,,"""near the forks of Eel river"" (Last week of Sept 1859)",Cal,California,,not stated,,,,25 killed,,,,Madley (2016),,,,,,,,,,,,3,459
+m-245,madley,1859,10,5,Northeast shores of Eagle Lake,Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,460
+m-246,madley,1859,10,12,About twenty-five miles north of Round Valley,Cal,California,Mendocino Expedition (Jarboe),militia,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3,460
+m-247,madley,1859,11,18,"""Eel River country""",Cal,California,Mendocino Expedition (Jarboe),militia,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,460
+m-248,madley,1859,12,,Between Round and Long Valleys,Cal,California,,not stated,,,,38 killed (20 + 3 + 15; included women and children),,,,Madley (2016),,,,,,,,,,,,3,461
+m-249,madley,1859,12,9,"On or near ""South Eel river""",Cal,California,,not stated,,,,~30–88 killed,,,,Madley (2016),,,,,,,,,,,,3,461
+m-250,madley,1859,12,12,"Round Valley region (Before Dec 12, 1859)",Cal,California,,not stated,,,,17 killed,,,,Madley (2016),,,,,,,,,,,,3,461
+m-251,madley,1859,12,13,"""near Round Valley""",Cal,California,Mendocino Expedition (Jarboe's company),militia,,,,~30 killed,,,,Madley (2016),,,,,,,,,,,,3,461
+m-252,madley,1859,12,15,"Coast south of Mattole Valley (Dec 15 or 16, 1859)",Cal,California,,not stated,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,462
+m-253,madley,1859,12,19,Long Valley or nearby in Mendocino County,Cal,California,,not stated,,,,32 killed,,,,Madley (2016),,,,,,,,,,,,3,462
+m-254,madley,1859,12,,Round Valley (Late Dec 1859),Cal,California,,not stated,,,,30 killed,,,,Madley (2016),,,,,,,,,,,,3,462
+m-255,madley,1859,12,31,South Eel River,Cal,California,,not stated,,,,60 killed,,,,Madley (2016),,,,,,,,,,,,3,463
+m-256,madley,1860,1,,"""the house belonging to Isaac Minor on Redwood Creek""",Cal,California,,not stated,,,,7–8 killed,,,,Madley (2016),,,,,,,,,,,,3,463
+m-257,madley,1860,1,21,"""on the Colorado"" (Before Jan 21, 1860)",Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,463
+m-258,madley,1860,2,,Round Valley and environs (Before Feb 1860),Cal,California,,not stated,,,,17 killed,,,,Madley (2016),,,,,,,,,,,,3,463
+m-259,madley,1860,2,,"Black Rock, Mill Creek Canyon",Cal,California,,not stated,,,,3–17 killed,,,,Madley (2016),,,,,,,,,,,,3,464
+m-260,madley,1860,2,,Van Duzen River,Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,464
+m-261,madley,1860,2,,"""South fork of Eel river""",Cal,California,,not stated,,,,40 killed,,,,Madley (2016),,,,,,,,,,,,3,464
+w-1860-wiyot-massacre,wikipedia; madley,1860,2,26,"1860 Wiyot massacre (The three Humboldt Bay massacres at Tuluwat or Indian Island, South Beach, and Eel River)",,California,,not stated,,Wiyot,named in the Wikipedia article,80–250+ killed,,,,Madley (2016),40.815,-124.161,5.0,"Wikipedia, “1860 Wiyot massacre”, https://en.wikipedia.org/wiki/1860_Wiyot_massacre (article coordinates)",,Camp Lincoln,112,,,,https://en.wikipedia.org/wiki/1860_Wiyot_massacre,3; 5,464; 527
+m-262,madley,1860,2,29,"At or ""above Eagle Prairie on Eel River""",Cal,California,,not stated,,,,26–35 killed,,,,Madley (2016),,,,,,,,,,,,3,464
+m-263,madley,1860,4,14,"Shelter Cove, Southern Humboldt Coast (Before April 14, 1860)",Cal,California,,not stated,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,464
+m-264,madley,1860,4,27,"Mojave Desert (Between April 27 and May 12, 1860)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,464
+403,heitman; madley,1860,5,2,"Near Providence Mountains, Ariz (""near Soda lake"" and another location in ""Mojave Country"")",Ariz,California,"Detachs B and K, 1 dragoons (Carlton's dragoons)",regular,,,,"6 killed (3 + ""several"")",,,,Madley (2016),35.101,-115.8613,10.0,"Wikipedia, 'Bitter Spring Expedition', https://en.wikipedia.org/wiki/Bitter_Spring_Expedition (a May 2 engagement at Old Dad Mountain, three natives killed; patrols sent out from Camp Cady by Company K, 1st Dragoons); Wikipedia, 'Second Battle of Fort Defiance', https://en.wikipedia.org/wiki/Second_Battle_of_Fort_Defiance (patrols from Camp Cady into the vicinity of Old Dad Mountain and the Providence Mountains; three Paiute men killed May 2); identification supplied by the user; point: the Geographic Names Information System feature 246841 (Old Dad Mountain, San Bernardino County, CA)",,Fort Mojave,113,405,,403,,2; 7,407; 540
+m-265,madley,1860,5,24,"Butte Valley, ""about twenty-five miles east of Yreka""",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-266,madley,1860,6,2,"""a short distance above Big Bend, on Mad River""",Cal,California,,not stated,,,,12 killed (including two women),,,,Madley (2016),,,,,,,,,,,,3,465
+m-267,madley,1860,6,8,"""Resting Springs, on the old road, some seventy miles [west of Las] Vegas"" (Before June 8, 1860)",Cal,California,Carlton's dragoons,regular,,,,~40 killed (including women and children),,,,Madley (2016),,,,,,,,,,,,3; 7,465; 540
+m-268,madley,1860,7,20,"""on Jackass Gulch"" in the Tuolumne region",Cal,California,,not stated,,,,8–10 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-269,madley,1860,12,2,"South Eel River (On or about Dec 2, 1860)",Cal,California,,not stated,,,,7+ killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-270,madley,1860,12,5,"Near ""Van Dussen Fork"" (On or just after Dec 5, 1860)",Cal,California,,not stated,,,,~6 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-271,madley,1861,1,18,"Round Valley Reservation (Before Jan 18, 1861)",Cal,California,,not stated,,,,18 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-272,madley,1861,1,28,"""Inqua Ranch, Middle Yager, Bald Hills""",Cal,California,,not stated,,,,13+ killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-273,madley,1861,2,2,"Eel River's South Fork (Before Feb 2, 1861)",Cal,California,Soldiers,regular,,,,"3 killed (""several"")",,,,Madley (2016),,,,,,,,,,,,1; 7,371; 540
+m-274,madley,1861,2,2,"""on main Eel river, above the crossing of the old Sonoma trail"" (On or about Feb 2, 1861)",Cal,California,,not stated,,,,39 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-275,madley,1861,2,2,Upper Mattole,Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+m-276,madley,1861,3,,"""above Big Bend, Mad River"" (March, April, or May 1861)",Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,465
+429,heitman; madley,1861,4,14,"Mad River, Cal (about twenty miles from Neil's Ranch)",Cal,California,"Detach B, 6 inf (Collins's company in Lovell's Campaign)",regular,,Chilula; Hupa; Whilkut; Wiyot; Yurok,campaign and region,15–20 killed,,,,Madley (2016),40.5814,-123.6393,58.6,"Heitman (1903), vol. 2, entry as printed; stream: midpoint of the GNIS mouth-to-source straight line within the state Heitman names; uncertainty half that length",,Fort Bragg,127,406,,429,,3; 7,466; 540
+m-277,madley,1861,4,15,"Near Mad River, about twenty miles from Neil's Ranch",Cal,California,Collins's company in Lovell's Campaign,regular,,,,5+ killed,,,,Madley (2016),,,,,,,,,,,,3; 7,466; 540
+m-278,madley,1861,4,19,"Two incidents in Larabee Creek region (April 19–May 9, 1861)",Cal,California,Collins's company in Lovell's Campaign,regular,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,466; 540
+434,heitman; madley,1861,5,14,"Boulder Creek, Cal (about seven miles from Blue Slide on Mad River)",Cal,California,"Detach B, 4 inf (Collins's company in Lovell's Campaign)",regular,,Chilula; Hupa; Whilkut; Wiyot; Yurok,campaign and region,6–14+ killed,,,,Madley (2016),40.77,-123.86,10.0,"Heitman (1903), vol. 2, p. 406, 14-May, Boulder Creek, Cal; War of the Rebellion Official Records Ser. I Vol. L; Fort Humboldt/Fort Gaston reports; USGS GNIS (Boulder Creek, Humboldt County)",,Camp Lincoln,119,406,,434,,3; 7,466; 540
+m-279,madley,1861,5,14,"Redwood Creek and Mad River area (Between May 14 and June 1, 1861)",Cal,California,Lovell's Campaign,regular,,,,5–8 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,467; 541
+m-280,madley,1861,5,18,"Larabee Creek (Main Eel River) (Before May 18, 1861)",Cal,California,Collins's company in Lovell's Campaign,regular,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,466; 540
+m-281,madley,1861,5,23,"""between the head of Larabee's Creek and Main Eel River""",Cal,California,Collins's company in Lovell's Campaign,regular,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,466; 541
+m-282,madley,1861,5,25,"South Fork Eel River (Before May 25, 1861)",Cal,California,,not stated,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,467
+m-283,madley,1861,5,26,Larabee Creek or Eel River,Cal,California,Collins's company in Lovell's Campaign,regular,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,409; 541
+m-284,madley,1861,5,28,"A South Fork Eel River village ""about one mile above its mouth""",Cal,California,Martin's company in Lovell's Campaign,regular,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,467; 541
+m-285,madley,1861,5,28,"South Fork Eel River (Between May 28 and June 16, 1861)",Cal,California,Martin's company in Lovell's Campaign,regular,,,,"1 killed (a ""child"")",,,,Madley (2016),,,,,,,,,,,,2; 7,409; 541
+m-286,madley,1861,5,30,"""near Keatuck"" or Kentuck Creek and Eel River",Cal,California,Collins's company in Lovell's Campaign,regular,,,,25 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,467; 541
+m-287,madley,1861,6,2,"""Larrabee Creek"" region",Cal,California,Collins's company in Lovell's Campaign,regular,,,,20–23 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,467; 541
+m-288,madley,1861,6,4,"""about opposite Bell Springs""",Cal,California,Martin's company in Lovell's Campaign,regular,,,,16 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,467; 541
+m-289,madley,1861,6,8,"""Larrabee Creek"" region",Cal,California,Collins's company in Lovell's Campaign,regular,,,,4–7 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,468; 542
+m-290,madley,1861,6,14,Above the mouth of the South Fork of Eel River,Cal,California,Martin's company in Lovell's Campaign,regular,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,468; 542
+m-291,madley,1861,6,16,South Fork Eel River region (Three incidents),Cal,California,Martin's company in Lovell's Campaign,regular,,,,9–10 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,468; 542
+m-292,madley,1861,6,16,"""near Kettenshaw Valley""",Cal,California,Collins's company in Lovell's Campaign,regular,,,,"4 killed (""spies"")",,,,Madley (2016),,,,,,,,,,,,2; 7,409; 542
+m-293,madley,1861,6,17,"""a rancheria on the trail leading from Kettenshaw to Round Valley""",Cal,California,Collins's company in Lovell's Campaign,regular,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,468; 542
+m-294,madley,1861,6,21,Mad River,Cal,California,,not stated,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,468
+m-295,madley,1861,7,21,Twenty-five miles up the South Fork of Eel River,Cal,California,Martin's company in Lovell's Campaign,regular,,,,12 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,468; 542
+454,heitman; madley,1861,8,5,"Goose Lake, Cal (""Upper Pitt River Valley"")",Cal,California,"F, 1 cav (Kellogg's 1st Dragoons)",regular,,Modoc; Northern Paiute,campaign and region,1 killed,,,,Madley (2016),41.9167,-120.4167,25.0,"Heitman (1903), vol. 2, p. 406, 5-Aug, Goose Lake, Cal; California Indian History / Oregon Superintendency Records; USGS GNIS (Goose Lake)",,,,406,,454,,2; 7,410; 542
+m-296,madley,1861,8,13,"Ketcupomene (Before Aug 13, 1861)",Cal,California,,not stated,,,,1–29 killed,,,,Madley (2016),,,,,,,,,,,,3,468
+m-297,madley,1861,8,20,"Near Hayfork? (Before Aug 20, 1861)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,468
+m-298,madley,1861,10,11,"Horse Canyon, north of Round Valley, three miles northwest of Nome Cult Farm (After Oct 11, 1861)",Cal,California,,not stated,,,,~100–240 killed,,,,Madley (2016),,,,,,,,,,,,3; 5,469; 527
+m-299,madley,1861,10,11,"Horse Canyon, North of Round Valley, three miles northwest of Nome Cult Farm (A few days after Oct 11, 1861)",Cal,California,,not stated,,,,~40 killed,,,,Madley (2016),,,,,,,,,,,,3,469
+m-300,madley,1861,11,17,Humboldt region,Cal,California,Humboldt Home Guard Expedition,militia,,,,~20 killed,,,,Madley (2016),,,,,,,,,,,,3,469
+m-301,madley,1861,11,17,"Humboldt region (Between Nov 17 and 23, 1861)",Cal,California,Humboldt Home Guard Expedition,militia,,,,15 killed,,,,Madley (2016),,,,,,,,,,,,3,470
+m-302,madley,1862,1,31,"Near Benton (After Jan 31, 1862)",Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,470
+m-303,madley,1862,1,31,"Mono Lake (After Jan 31, 1862)",Cal,California,,not stated,,,,15–30 killed,,,,Madley (2016),,,,,,,,,,,,3,470
+m-304,madley,1862,2,9,"Near Big Bend, Mad River",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,470
+m-305,madley,1862,3,23,Lone Pine,Cal,California,,not stated,,,,11–37 killed,,,,Madley (2016),,,,,,,,,,,,3,470
+m-306,madley,1862,4,3,"Eel River/Fort Seward (Before April 3, 1862)",Cal,California,,not stated,,,,17 killed,,,,Madley (2016),,,,,,,,,,,,3,470
+m-307,madley,1862,4,7,Yager Creek,Cal,California,Akey's California Cavalry,volunteer,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,412; 542
+m-308,madley,1862,4,9,"Little Pine Creek area, Owens Valley",Cal,California,"Evans's Second California Cavalry, Nevada Dragoons, and vigilantes",volunteer; civilian,,,,5–15+ killed,,,,Madley (2016),,,,,,,,,,,,3; 7,470; 543
+m-309,madley,1862,4,26,"""near Eel river""",Cal,California,California Volunteers,volunteer,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,471
+m-310,madley,1862,4,26,"""near Jack Henderson's, about six miles west of Nome Lackee Reservation""",Cal,California,,not stated,,,,13–17 killed,,,,Madley (2016),,,,,,,,,,,,3,471
+m-311,madley,1862,4,26,South of Fort Baker,Cal,California,California Volunteers,volunteer,,,,15–16 killed,,,,Madley (2016),,,,,,,,,,,,3,471
+m-312,madley,1862,4,,"""south of Little Pine Creek, near Bishop's ranch,"" Owens Valley (Before May 10, 1862, probably April)",Cal,California,,not stated,,,,12–15 killed,,,,Madley (2016),,,,,,,,,,,,3,471
+m-313,madley,1862,5,14,Angel's Ranch (ridge above Korbel),Cal,California,California Volunteers,volunteer,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,471
+m-314,madley,1862,6,7,Mattole Valley,Cal,California,California Volunteers,volunteer,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,472
+m-315,madley,1862,6,24,Shore of Owens Lake,Cal,California,Evans's Second California Cavalry,volunteer,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,414; 543
+m-316,madley,1862,,,East of Red Bluff (Summer 1862),Cal,California,,not stated,,,,8+ killed,,,,Madley (2016),,,,,,,,,,,,3,472
+m-317,madley,1862,7,9,"""near the Upper Crossing of Mad River""",Cal,California,"Ketchum's Third Infantry, California Volunteers",volunteer,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,414; 544
+m-318,madley,1862,8,1,"Near Upper Station, Northwestern Round Valley Reservation",Cal,California,,not stated,,,,22–45 killed,,,,Madley (2016),,,,,,,,,,,,3; 5,472; 528
+m-319,madley,1862,8,4,"Near Stony Creek (Before Aug 4, 1862)",Cal,California,,not stated,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,472
+m-320,madley,1862,8,4,"""Big Antelope"" Creek or ""the head of Antelope Creek""",Cal,California,,not stated,,,,23–25 killed,,,,Madley (2016),,,,,,,,,,,,3,473
+m-321,madley,1862,8,21,Light's Prairie (five miles from Arcata),Cal,California,Ousley's soldiers and vigilantes,volunteer; civilian,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,473; 544
+m-322,madley,1862,8,24,Little River,Cal,California,Campbell's soldiers and vigilantes,volunteer; civilian,,,,22–40 killed (including 1 to 6 women),,,,Madley (2016),,,,,,,,,,,,3; 7,473; 544
+m-323,madley,1862,10,24,"""Hot Creek""?",Cal,California,Mellen's Second California Cavalry,volunteer,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,415; 544
+m-324,madley,1862,11,17,"Near Pit River and ""Tula valley""",Cal,California,Soldiers and volunteers,volunteer,,,,"11+ killed (""seven Indians, and squaws and papooses"")",,,,Madley (2016),,,,,,,,,,,,3; 7,473; 544
+m-325,madley,1863,1,9,Ball Creek,Cal,California,,not stated,,,,"11+ killed (including ""some"" women)",,,,Madley (2016),,,,,,,,,,,,3,473
+m-326,madley,1863,1,24,"At or near Fort Seward (Before Jan 24, 1863)",Cal,California,,not stated,,,,6–~40 killed,,,,Madley (2016),,,,,,,,,,,,3,473
+m-327,madley,1863,2,17,"Near Fort Seward (Before Feb 17, 1863)",Cal,California,,not stated,,,,23 killed,,,,Madley (2016),,,,,,,,,,,,3,473
+m-328,madley,1863,3,,Near Big Pine,Cal,California,Soldiers and volunteers,volunteer,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,416; 544
+m-329,madley,1863,3,,Owens Valley region (Mid-March 1863),Cal,California,Evans's Second California Cavalry and volunteers,volunteer,,,,~6 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,473; 545
+m-330,madley,1863,3,19,At and near Owens Lake,Cal,California,Evans's Second California Cavalry and volunteers,volunteer,,,,16–33 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,474; 545
+m-331,madley,1863,3,22,"North Fork of Eel River near Kitten Valley (Before March 22, 1863)",Cal,California,Flynn (Second California Infantry),volunteer,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,474
+m-332,madley,1863,3,23,North Fork of Eel River,Cal,California,Flynn (Second California Infantry),volunteer,,,,9 killed,,,,Madley (2016),,,,,,,,,,,,3,474
+m-333,madley,1863,3,23,"Middle Fork of Eel River (After March 23, 1863)",Cal,California,Flynn (Second California Infantry),volunteer,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,474
+m-334,madley,1863,3,23,"Middle Fork of Eel River (After March 23, 1863)",Cal,California,Flynn (Second California Infantry),volunteer,,,,18–43 killed,,,,Madley (2016),,,,,,,,,,,,3,474
+m-335,madley,1863,4,9,"""Williams' Valley (four miles north of Round Valley)""",Cal,California,Second California Infantry,volunteer,,,,6+ killed,,,,Madley (2016),,,,,,,,,,,,3,474
+m-336,madley,1863,4,10,North of Big Pine Creek,Cal,California,Ropes's Second Cavalry and auxiliaries,volunteer,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,1; 7,372; 545
+m-337,madley,1863,4,11,"Near Big Bend, North Fork Eel River (Before April 11, 1863)",Cal,California,,not stated,,,,30–38 killed,,,,Madley (2016),,,,,,,,,,,,3,474
+m-338,madley,1863,4,13,"Owens Valley / Owens River region (April 13–17, 1863)",Cal,California,Cavalry,volunteer,,,,~150 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,474; 545
+w-keyesville-massacre,wikipedia; madley,1863,4,19,"Keyesville massacre (Wofford Heights, ""about ten miles from Keysville"" on the Kern River)",,California,McLaughlin's Second California Cavalry,volunteer,,Tübatulabal,named in the Wikipedia article,32–40 killed,,,,Madley (2016),35.7695,-118.4353,5.0,"Wikipedia, “Keyesville massacre”, https://en.wikipedia.org/wiki/Keyesville_massacre (article coordinates)",,,,,,,https://en.wikipedia.org/wiki/Keyesville_massacre,3; 7,474; 545
+m-339,madley,1863,5,,Near Owens Lake (May? 1863),Cal,California,"Church's company, Second California Cavalry",volunteer,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,416; 545
+m-340,madley,1863,5,3,Inyo Mountains near Owens Valley,Cal,California,McLaughlin's Second California Cavalry,volunteer,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,416; 545
+m-341,madley,1863,5,21,"Owens Valley region (Before May 21, 1863)",Cal,California,McLaughlin's Second California Cavalry,volunteer,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,416; 546
+m-342,madley,1863,5,23,"Fort Independence, Owens Valley",Cal,California,McLaughlin's Second California Cavalry,volunteer,,,,34 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,474; 546
+m-343,madley,1863,6,,"Near ""the breaks of Mill Creek""",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-344,madley,1863,6,7,"Helltown, Butte County (June 7 or 8, 1863)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-345,madley,1863,7,,Near Round Valley,Cal,California,"Douglas's Second Infantry, California Volunteers and colonists",volunteer; civilian,,,,4 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,417; 546
+m-346,madley,1863,7,,Round Valley,Cal,California,Soldiers,volunteer,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,417; 546
+m-347,madley,1863,7,8,"On Redwood Creek, Humboldt County",Cal,California,Mountaineer Battalion,volunteer,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-348,madley,1863,7,21,Round Valley,Cal,California,Soldiers,volunteer,,,,5–8 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,475; 546
+m-349,madley,1863,7,23,On Grouse Creek,Cal,California,Mountaineer Battalion,volunteer,,,,6 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-350,madley,1863,7,27,Missouri Bend,Cal,California,,not stated,,,,"5 killed (""Dick, Pike and Charley, with one squaw and a little girl"")",,,,Madley (2016),,,,,,,,,,,,3,475
+m-351,madley,1863,7,,"Alabama Hills region, Owens Valley (Late July or Aug 1863)",Cal,California,,not stated,,,,9 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-352,madley,1863,9,12,"""North Eel river"" (Before Sept 12, 1863)",Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-353,madley,1863,10,,"""Hot Creek country""",Cal,California,"Second Cavalry, California Volunteers",volunteer,,,,2 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,418; 546
+m-354,madley,1863,10,30,"Smith River Reservation (Before Oct 30, 1863)",Cal,California,"Second Infantry, California Volunteers",volunteer,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,418; 547
+m-355,madley,1863,11,17,Near Willow Creek,Cal,California,Mountaineer Battalion,volunteer,,,,5–7 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-356,madley,1863,12,25,"Christmas Prairie between Arcata and Trinity River, near Bald Mountain on Redwood Creek (Dec 25–27, 1863)",Cal,California,Mountaineer Battalion,volunteer,,,,2+ killed,,,,Madley (2016),,,,,,,,,,,,2; 7,418; 547
+m-357,madley,1864,2,2,"White Thorn Valley Rancherias, Upper Mattole",Cal,California,Mountaineer Battalion,volunteer,,,,13–14 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-358,madley,1864,2,29,"""ridge between Mad river and Redwood Creek, not far from . . . Snyder's ranch""",Cal,California,Mountaineer Battalion,volunteer,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,419; 547
+m-359,madley,1864,3,12,"""at the mouth of the Klamath"" and Fort Gaston",Cal,California,Mountaineer Battalion,volunteer,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,1; 7,373; 547
+m-360,madley,1864,3,27,Eel River region,Cal,California,"Second Infantry, California Volunteers",volunteer,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,475
+m-361,madley,1864,3,28,On Eel River,Cal,California,"Second Infantry, California Volunteers",volunteer,,,,16 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-362,madley,1864,4,16,"""North Fork of Eel River"" (Before April 16, 1864)",Cal,California,Mountaineer Battalion,volunteer,,,,25–26 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-363,madley,1864,4,28,"""Big Bend, on Eel River""",Cal,California,Mountaineer Battalion,volunteer,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-364,madley,1864,5,2,"Booth's Run, Lawrence Creek near Iaqua",Cal,California,Mountaineer Battalion,volunteer,,,,7–9 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-365,madley,1864,5,21,"Trinity region (Before May 21, 1864)",Cal,California,Mountaineer Battalion,volunteer,,,,11 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-366,madley,1864,5,23,"""on the Trinity border""",Cal,California,Mountaineer Battalion,volunteer,,,,11+ killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-367,madley,1864,7,11,Eel River region (Between July 11 and early Sept 1864),Cal,California,Mountaineer Battalion and Sixth California Infantry,volunteer,,,,8 killed,,,,Madley (2016),,,,,,,,,,,,7,548
+m-368,madley,1864,8,13,"Ten miles northwest of Surprise Valley ""in the direction of Goose Lake"" (Before Aug 13, 1864)",Cal,California,,not stated,,,,12+ killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-369,madley,1864,9,,North of Millville,Cal,California,,not stated,,,,300 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-370,madley,1864,9,24,"Antelope Creek (Before Sept 24, 1864)",Cal,California,,not stated,,,,12–13 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-371,madley,1864,9,,Multiple locations in and around Millville (Sept or Oct 1864),Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-372,madley,1864,9,,"""town of Cottonwood"" (Sept or Oct 1864)",Cal,California,,not stated,,,,~20 killed,,,,Madley (2016),,,,,,,,,,,,3,476
+m-373,madley,1864,10,3,West side of the Sacramento River,Cal,California,,not stated,,,,~8 killed,,,,Madley (2016),,,,,,,,,,,,3,477
+m-374,madley,1864,12,7,Round Valley,Cal,California,Soldiers,volunteer,,,,"1 killed (""a fifteen-year-old Yuki, Hope-no-clan"")",,,,Madley (2016),,,,,,,,,,,,2; 7,421; 548
+m-375,madley,1865,1,,"Near Taboose Ranch, Owens Valley",Cal,California,,not stated,,,,17 killed,,,,Madley (2016),,,,,,,,,,,,3,477
+m-376,madley,1865,1,1,"""three miles from Lechler's house"" near Lone Pine",Cal,California,,not stated,,,,8–50+ killed,,,,Madley (2016),,,,,,,,,,,,3,477
+m-377,madley,1865,1,5,"Shore of Owens Lake, near the mouth of Owens River",Cal,California,,not stated,,,,~20–100+ killed,,,,Madley (2016),,,,,,,,,,,,3; 5,477; 528
+m-378,madley,1865,3,18,"""near to Oak Grove"" in Yahi Yana territory (After March 18, 1865)",Cal,California,,not stated,,Yana (Yahi),Madley (2016),8 killed,,,,Madley (2016),,,,,,,,,,,,3,477
+m-379,madley,1865,8,,East side of Owens Lake,Cal,California,Soldiers,volunteer,,,,3 killed,,,,Madley (2016),,,,,,,,,,,,2; 7,422; 548
+m-380,madley,1865,8,13,"""in the region of the three knolls,"" upper Mill Creek (Aug 13 or 14, 1865)",Cal,California,,not stated,,,,5–16+ killed,,,,Madley (2016),,,,,,,,,,,,3,477
+m-381,madley,1866,,,Deer Creek,Cal,California,,not stated,,,,10 killed,,,,Madley (2016),,,,,,,,,,,,3,477
+m-382,madley,1866,2,15,"""Guano valley, about fifty miles northeast of Fort Bidwell,"" probably in southern Oregon",Cal,Oregon,"Second Cavalry, California Volunteers",volunteer,,,,80–116 killed,,,,Madley (2016),,,,,,,,,,,,3; 5; 7,478; 528; 548
+m-383,madley,1866,8,22,"Cave, north of Dye Creek (After Aug 22, 1866)",Cal,California,,not stated,,Yana,Madley (2016),~30 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-384,madley,1866,8,29,"Near the headwaters of Antelope Creek or ""two miles [from] the Antelope Flour mill, five miles from Red Bluff""",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-385,madley,1866,10,6,"""cave on the head of Antelope Creek"" (Before Oct 6, 1866)",Cal,California,,not stated,,,,4–5 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-386,madley,1866,11,10,"""West of Warner Basin and north of Surprise Valley"" (Before Nov 10, 1866)",Cal,California,"""soldiers and citizens""",regular; civilian,,,,14+ killed,,,,Madley (2016),,,,,,,,,,,,3; 7,478; 549
+m-387,madley,1867,1,,Near Surprise Valley,Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+980,heitman; madley,1867,3,11,"Arab Canyon, Coso Mountains, Cal (Near ""Rainy Spring Cañon"" twenty miles from ""Hot Springs"", March 12?)",Cal,California,"Detach D, 1 cav (Neil's First US Cavalry)",regular,,,,5 killed,,,,Madley (2016),36.1618,-117.7545,,"Heitman (1903), vol. 2, entry as printed; second pass, exact name variant: GNIS Coso Mountain (240959, Range, CA)",Snake War,Camp Independence,78,427,,980,,3; 7,478; 549
+m-388,madley,1867,3,,"""near Cushenbury City,"" east of San Bernardino (Late March 1867)",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-389,madley,1867,5,16,"""Buck's Flat, on Little Antelope creek"" (Between May 16 and 22, 1867)",Cal,California,,not stated,,,,5–7 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-390,madley,1867,6,27,"""Ink's creek, above the Yokum place""",Cal,California,,not stated,,,,7 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-391,madley,1867,,,Antelope Valley area (Fall 1867),Cal,California,,not stated,,,,8–9 killed,,,,Madley (2016),,,,,,,,,,,,3,478
+m-392,madley,1867,9,22,"Between the California border on the west side of Goose Lake and the forks of Pit River (Sept 22–25, 1867)",Cal,California,Crook's force,regular,,,,12 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,479; 549
+1071,heitman; wikipedia; madley,1867,9,26,"Infernal Caverns, near Pitt River, Cal (Lava field near South Fork of Pit River and Likely, Sept 26–28, 1867)",Cal,California,"H, 1 cav; D, 23 inf, and Boise Indian scouts (Crook's force)",regular,yes,Achomawi (Pit River); Modoc; Northern Paiute,research note,8–25 killed (Madley: 8–20+; research note: ~20–25),"6 soldiers + 2 civilians killed, 12 wounded",,,research note; Madley (2016),41.2721,-120.5761,2.0,"Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Infernal_Caverns (Infernal Caverns, Likely, California); the Geographic Names Information System feature 261785 (Infernal Caverns Battleground Memorial Monument, Modoc County, CA), used only to place the documented site",Snake War,Fort Bidwell,74,429,,1071,https://en.wikipedia.org/wiki/Battle_of_Infernal_Caverns,3; 7,479; 549
+m-393,madley,1867,12,,Long Valley,Cal,California,,not stated,,,,9–10 killed,,,,Madley (2016),,,,,,,,,,,,3,479
+m-394,madley,1868,,,Campo Seco (may refer to 1866 Dye Creek cave massacre),Cal,California,,not stated,,Yana,Madley (2016),33 killed,,,,Madley (2016),,,,,,,,,,,,3,479
+m-395,madley,1868,2,3,"Near Independence (Before Feb 3, 1868)",Cal,California,Soldiers,regular,,,,20 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,479; 549
+m-396,madley,1868,2,22,"Vicinity of Woodland, Yolo County (Before Feb 22, 1868)",Cal,California,,not stated,,,,5 killed,,,,Madley (2016),,,,,,,,,,,,3,479
+m-397,madley,1868,5,6,Northern end of Surprise Valley,Cal,California,Soldiers and vigilantes,regular; civilian,,,,16 killed,,,,Madley (2016),,,,,,,,,,,,3; 7,479; 549
+m-398,madley,1868,11,26,"""on Laribee Creek about eight miles south of [Silas] Hoagland's . . . on the Van Duzen"" River",Cal,California,,not stated,,,,6–19 killed,,,,Madley (2016),,,,,,,,,,,,3,480
+m-399,madley,1869,1,,Two attacks near Larabee Creek (Early Jan 1869),Cal,California,Soldiers and vigilantes,regular; civilian,,,,8 killed (4+4),,,,Madley (2016),,,,,,,,,,,,3; 7,480; 550
+m-400,madley,1869,3,,"""in the neighborhood of Laribee Creek""",Cal,California,Soldiers,regular,,,,1 killed,,,,Madley (2016),,,,,,,,,,,,1; 7,373; 550
+m-401,madley,1871,4,,Near Mill Creek headwaters,Cal,California,,not stated,,Yana,Madley (2016),~30 killed,,,,Madley (2016),,,,,,,,,,,,3,480
+1444,heitman; wikipedia; madley,1872,11,29,"Near Lost River, Oreg (""Lost River"" near the California / Oregon border)",Oreg,California,"B, 1 cav (Jackson's US Cavalry)",regular,,Modoc,research note,2–8 killed (Madley: 2–7; research note: ~2–8),"1 soldier killed, 7 wounded (+ 2–3 civilians killed)",,,research note; Madley (2016),41.996,-121.524,5.0,"Wikipedia, https://en.wikipedia.org/wiki/Battle_of_Lost_River (article coordinates)",Modoc War,Fort Klamath,86,438,,1444,https://en.wikipedia.org/wiki/Battle_of_Lost_River,3; 7,480; 550
+1456,heitman; wikipedia; madley,1873,1,17,"Modoc Caves in Lava Beds, near Tule Lake, Cal (Captain Jack's Stronghold)",Cal,California,"B, F, and G, 1 cav; B and C and detach F, 21 inf (Wheaton's soldiers and auxiliaries)",regular,,Modoc,research note,0–1 killed (Madley: 1; research note: 0),"11–12 killed, 25–28 wounded (regulars & volunteers)",,,research note; Madley (2016),41.9093,-121.5331,1.0,"Wikipedia, 'First Battle of the Stronghold', https://en.wikipedia.org/wiki/First_Battle_of_the_Stronghold (date 1873-01-17, infobox date); coordinates: Wikipedia article coordinates, Wikidata Q5390656; stated dimension 1000 m. Matched to Heitman (1903) by date, state and units",Modoc War,Fort Klamath,94,438,,1456,https://en.wikipedia.org/wiki/First_Battle_of_the_Stronghold,2; 7,425; 550
+1466,heitman; wikipedia; madley,1873,4,14,"Lava Beds, Cal (Captain Jack's Stronghold in the Modoc lava beds, April 14–17, 1873)",Cal,California,"B, F, G, H, and K, 1 cav; A, E, K, and M, 4 art; E and G, 12 inf, B, C, I, and detach F, 21 inf; Indian scouts (Gillem's soldiers and auxiliaries)",regular,yes,Modoc,research note,1–16 killed (Madley: 1–16; research note: ~2–11),"7 killed, 16–17 wounded (Apr 15–17 assault; excl. Apr 11 peace-commission killings)",,,research note; Madley (2016),41.8246,-121.5003,1.0,"Wikipedia, 'Second Battle of the Stronghold', https://en.wikipedia.org/wiki/Second_Battle_of_the_Stronghold (date 1873-04-15 to 1873-04-17, infobox date); coordinates: Wikipedia article coordinates, Wikidata Q7443127; stated dimension 1000 m. Matched to Heitman (1903) by date, state and units",Modoc War,Fort Klamath,104,438,,1466,https://en.wikipedia.org/wiki/Second_Battle_of_the_Stronghold,3; 7,480; 550
+1469,heitman; wikipedia; madley,1873,4,26,"Lava Beds, Cal (Sandy Butte)",Cal,California,"A and K, 4 art; E, 12 inf (Gillem's soldiers and auxiliaries)",regular,,Modoc,named in the Wikipedia article,0–1 killed,,,,Madley (2016),41.7594,-121.5169,,"Heitman (1903), vol. 2, entry as printed; GNIS primary point",Modoc War,Fort Klamath,110,438,,1469,https://en.wikipedia.org/wiki/Battle_of_Sand_Butte,2; 7,426; 550
+1474,heitman; wikipedia; madley,1873,5,10,"Lake Soras, Cal (Dry / Sorass Lake)",Cal,California,"B and G, 1 cav; B, 4 art; Indian scouts (Davis's soldiers and auxiliaries)",regular,yes,Modoc,named in the Wikipedia article,"1 killed (""Ellen's Man George"")",,,,Madley (2016),41.6907,-121.2992,2.0,"Heitman (1903), vol. 2, p. 439, 10-May, Lake Soras, Cal; Erwin N. Thompson, Modoc War (NPS/Lava Beds NM); USGS Perez 7.5' Quad ('Battle of Dry Lake 1873': 41.6907, -121.2992)",Modoc War,Fort Bidwell,96,439,,1474,https://en.wikipedia.org/wiki/Battle_of_Dry_Lake,2; 7,426; 550
+m-402,madley,1873,5,18,"""near Fairchild's Ranch""",Cal,California,Davis's cavalrymen,regular,,Modoc,Madley (2016),5 killed (2 men and 3 women),,,,Madley (2016),,,,,,,,,,,,3; 7,480; 550
+m-403,madley,1873,10,3,Fort Klamath,Cal,Oregon,Army court martial,regular,,Modoc,Madley (2016),"4 killed (Black Jim, Boston Charley, John Schonchin, and Kintpuash / Captain Jack)",,,,Madley (2016),,,,,,,,,,,,2; 7,426; 550

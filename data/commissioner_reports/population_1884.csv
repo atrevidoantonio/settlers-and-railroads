@@ -1,0 +1,846 @@
+report_year,table,table_number,state,agency,tribe,level,column,variable,value,footnote,raw,check_raw,ocr_agreement,source,consistency,page,agency_as_printed,tribe_as_printed,row_occurrence
+1884,population,1,ARIZONA,Colorado River Agency,Mohave,tribe,population,population,813,,813,,,manual_transcription,,284,Colorado River Agency,Mohave,1
+1884,population,1,ARIZONA,Colorado River Agency,Chimehuevi,tribe,population,population,212,,212,,,manual_transcription,,284,Colorado River Agency,Chimehuevis,1
+1884,population,1,ARIZONA,Colorado River Agency,Colorado River Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,225,,225,,,manual_transcription,,284,Colorado River Agency,Colorado River Agency (bracketed),1
+1884,population,1,ARIZONA,Colorado River Agency,Colorado River Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,800,,800,,,manual_transcription,,284,Colorado River Agency,Colorado River Agency (bracketed),1
+1884,population,1,ARIZONA,Colorado River Agency,Colorado River Agency (bracketed),agency,can_use_english,can_use_english,50,,50,,,manual_transcription,,284,Colorado River Agency,Colorado River Agency (bracketed),1
+1884,population,1,ARIZONA,Colorado River Agency,Colorado River Agency (bracketed),agency,can_read,can_read,48,,48,,,manual_transcription,,284,Colorado River Agency,Colorado River Agency (bracketed),1
+1884,population,1,ARIZONA,Colorado River Agency,Colorado River Agency (bracketed),agency,births,births,17,,17,,,manual_transcription,,284,Colorado River Agency,Colorado River Agency (bracketed),1
+1884,population,1,ARIZONA,Colorado River Agency,Colorado River Agency (bracketed),agency,deaths,deaths,17,,17,,,manual_transcription,,284,Colorado River Agency,Colorado River Agency (bracketed),1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Pima,tribe,population,population,4800,,4800,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Pima,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Pima,tribe,citizens_dress_wholly,citizens_dress_wholly,3500,,3500,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Pima,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Pima,tribe,citizens_dress_in_part,citizens_dress_in_part,1300,,1300,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Pima,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Maricopa,tribe,population,population,574,,574,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Maricopa,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Maricopa,tribe,citizens_dress_wholly,citizens_dress_wholly,200,,200,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Maricopa,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Maricopa,tribe,citizens_dress_in_part,citizens_dress_in_part,374,,374,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Maricopa,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Papago,tribe,population,population,7300,,7300,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Papago,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency",Papago,tribe,citizens_dress_wholly,citizens_dress_wholly,7300,,7300,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency",Papago,1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency","Pima, Maricopa and Papago Agency (bracketed)",agency,can_use_english,can_use_english,25,,25,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency","Pima, Maricopa and Papago Agency (bracketed)",1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency","Pima, Maricopa and Papago Agency (bracketed)",agency,can_read,can_read,30,,30,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency","Pima, Maricopa and Papago Agency (bracketed)",1
+1884,population,1,ARIZONA,"Pima, Maricopa and Papago Agency","Pima, Maricopa and Papago Agency (bracketed)",agency,deaths,deaths,16,,16,,,manual_transcription,,284,"Pima, Maricopa and Papago Agency","Pima, Maricopa and Papago Agency (bracketed)",1
+1884,population,1,ARIZONA,San Carlos Agency,White Mountain Apache,tribe,population,population,3600,,3600,,,manual_transcription,,284,San Carlos Agency,White Mountain Apache,1
+1884,population,1,ARIZONA,San Carlos Agency,Chiricahua,tribe,population,population,500,,500,,,manual_transcription,,284,San Carlos Agency,Chiricahua,1
+1884,population,1,ARIZONA,San Carlos Agency,Apache Yuma,tribe,population,population,300,,300,,,manual_transcription,,284,San Carlos Agency,Apache Yuma,1
+1884,population,1,ARIZONA,San Carlos Agency,Apache Mohave,tribe,population,population,600,,600,,,manual_transcription,,284,San Carlos Agency,Apache Mohave,1
+1884,population,1,ARIZONA,San Carlos Agency,San Carlos Agency (bracketed),agency,can_use_english,can_use_english,10,,10,,,manual_transcription,,284,San Carlos Agency,San Carlos Agency (bracketed),1
+1884,population,1,ARIZONA,San Carlos Agency,San Carlos Agency (bracketed),agency,can_read,can_read,4,,4,,,manual_transcription,,284,San Carlos Agency,San Carlos Agency (bracketed),1
+1884,population,1,ARIZONA,San Carlos Agency,San Carlos Agency (bracketed),agency,deaths,deaths,31,,31,,,manual_transcription,,284,San Carlos Agency,San Carlos Agency (bracketed),1
+1884,population,1,ARIZONA,Indians in Arizona not under an agent,Hualapai,tribe,population,population,620,report_of_1883,a620,,,manual_transcription,,284,Indians in Arizona not under an agent,Hualapai,1
+1884,population,1,ARIZONA,Indians in Arizona not under an agent,Yuma,tribe,population,population,930,report_of_1883,a930,,,manual_transcription,,284,Indians in Arizona not under an agent,Yuma,1
+1884,population,1,ARIZONA,Indians in Arizona not under an agent,Mohave,tribe,population,population,700,report_of_1883,a700,,,manual_transcription,,284,Indians in Arizona not under an agent,Mohave,1
+1884,population,1,ARIZONA,Indians in Arizona not under an agent,Supai,tribe,population,population,214,report_of_1883,a214,,,manual_transcription,,284,Indians in Arizona not under an agent,Suppai,1
+1884,population,1,CALIFORNIA,Hoopa Valley Agency,Hoopa,tribe,population,population,509,,509,,,manual_transcription,,284,Hoopa Valley Agency,Hoopa,1
+1884,population,1,CALIFORNIA,Hoopa Valley Agency,Hoopa,tribe,citizens_dress_wholly,citizens_dress_wholly,509,,509,,,manual_transcription,,284,Hoopa Valley Agency,Hoopa,1
+1884,population,1,CALIFORNIA,Hoopa Valley Agency,Hoopa,tribe,can_use_english,can_use_english,200,,200,,,manual_transcription,,284,Hoopa Valley Agency,Hoopa,1
+1884,population,1,CALIFORNIA,Hoopa Valley Agency,Hoopa,tribe,can_read,can_read,11,,11,,,manual_transcription,,284,Hoopa Valley Agency,Hoopa,1
+1884,population,1,CALIFORNIA,Hoopa Valley Agency,Hoopa,tribe,births,births,6,,6,,,manual_transcription,,284,Hoopa Valley Agency,Hoopa,1
+1884,population,1,CALIFORNIA,Hoopa Valley Agency,Hoopa,tribe,deaths,deaths,5,,5,,,manual_transcription,,284,Hoopa Valley Agency,Hoopa,1
+1884,population,1,CALIFORNIA,Mission Agency,Serrano,tribe,population,population,318,,318,,,manual_transcription,,284,Mission Agency,Serranos,1
+1884,population,1,CALIFORNIA,Mission Agency,Diegueno,tribe,population,population,731,,731,,,manual_transcription,,284,Mission Agency,Dieguenos,1
+1884,population,1,CALIFORNIA,Mission Agency,Coahuila,tribe,population,population,778,,778,,,manual_transcription,,284,Mission Agency,Coahuila,1
+1884,population,1,CALIFORNIA,Mission Agency,San Luis Rey,tribe,population,population,1120,,1120,,,manual_transcription,,284,Mission Agency,San Luis Rey,1
+1884,population,1,CALIFORNIA,Mission Agency,Mission Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,2400,,2400,,,manual_transcription,,284,Mission Agency,Mission Agency (bracketed),1
+1884,population,1,CALIFORNIA,Mission Agency,Mission Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,500,,500,,,manual_transcription,,284,Mission Agency,Mission Agency (bracketed),1
+1884,population,1,CALIFORNIA,Mission Agency,Mission Agency (bracketed),agency,can_use_english,can_use_english,100,,100,,,manual_transcription,,284,Mission Agency,Mission Agency (bracketed),1
+1884,population,1,CALIFORNIA,Mission Agency,Mission Agency (bracketed),agency,can_read,can_read,150,,150,,,manual_transcription,,284,Mission Agency,Mission Agency (bracketed),1
+1884,population,1,CALIFORNIA,Mission Agency,Mission Agency (bracketed),agency,births,births,100,,100,,,manual_transcription,,284,Mission Agency,Mission Agency (bracketed),1
+1884,population,1,CALIFORNIA,Mission Agency,Mission Agency (bracketed),agency,deaths,deaths,50,,50,,,manual_transcription,,284,Mission Agency,Mission Agency (bracketed),1
+1884,population,1,CALIFORNIA,Round Valley Agency,Concou,tribe,population,population,154,,154,,,manual_transcription,,284,Round Valley Agency,Concou,1
+1884,population,1,CALIFORNIA,Round Valley Agency,Little Lake,tribe,population,population,165,,165,,,manual_transcription,,284,Round Valley Agency,Little Lake,1
+1884,population,1,CALIFORNIA,Round Valley Agency,Red Wood,tribe,population,population,32,,32,,,manual_transcription,,284,Round Valley Agency,Red Wood,1
+1884,population,1,CALIFORNIA,Round Valley Agency,Ukie,tribe,population,population,215,,215,,,manual_transcription,,284,Round Valley Agency,Ukie,1
+1884,population,1,CALIFORNIA,Round Valley Agency,Potter Valley,tribe,population,population,10,,10,,,manual_transcription,,284,Round Valley Agency,Potter Valley,1
+1884,population,1,CALIFORNIA,Round Valley Agency,Pitt River,tribe,population,population,23,,23,,,manual_transcription,,284,Round Valley Agency,Pitt River,1
+1884,population,1,CALIFORNIA,Round Valley Agency,Round Valley Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,599,,599,,,manual_transcription,,284,Round Valley Agency,Round Valley Agency (bracketed),1
+1884,population,1,CALIFORNIA,Round Valley Agency,Round Valley Agency (bracketed),agency,can_use_english,can_use_english,500,,500,,,manual_transcription,,284,Round Valley Agency,Round Valley Agency (bracketed),1
+1884,population,1,CALIFORNIA,Round Valley Agency,Round Valley Agency (bracketed),agency,can_read,can_read,76,,76,,,manual_transcription,,284,Round Valley Agency,Round Valley Agency (bracketed),1
+1884,population,1,CALIFORNIA,Round Valley Agency,Round Valley Agency (bracketed),agency,births,births,29,,29,,,manual_transcription,,284,Round Valley Agency,Round Valley Agency (bracketed),1
+1884,population,1,CALIFORNIA,Round Valley Agency,Round Valley Agency (bracketed),agency,deaths,deaths,23,,23,,,manual_transcription,,284,Round Valley Agency,Round Valley Agency (bracketed),1
+1884,population,1,CALIFORNIA,Tule River Agency,Tule and Tejon,tribe,population,population,143,,143,,,manual_transcription,,284,Tule River Agency,Tule and Tejon,1
+1884,population,1,CALIFORNIA,Tule River Agency,Tule and Tejon,tribe,citizens_dress_wholly,citizens_dress_wholly,143,,143,,,manual_transcription,,284,Tule River Agency,Tule and Tejon,1
+1884,population,1,CALIFORNIA,Tule River Agency,Tule and Tejon,tribe,can_use_english,can_use_english,70,,70,,,manual_transcription,,284,Tule River Agency,Tule and Tejon,1
+1884,population,1,CALIFORNIA,Tule River Agency,Tule and Tejon,tribe,can_read,can_read,36,,36,,,manual_transcription,,284,Tule River Agency,Tule and Tejon,1
+1884,population,1,CALIFORNIA,Tule River Agency,Tule and Tejon,tribe,births,births,7,,7,,,manual_transcription,,284,Tule River Agency,Tule and Tejon,1
+1884,population,1,CALIFORNIA,Tule River Agency,Tule and Tejon,tribe,deaths,deaths,7,,7,,,manual_transcription,,284,Tule River Agency,Tule and Tejon,1
+1884,population,1,CALIFORNIA,Tule River Agency,"Wichumni, Keweah, and King's River",tribe,population,population,540,report_of_1883,a540,,,manual_transcription,,284,Tule River Agency,"Wichumni, Keweah, and King's River",1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Sierra County,tribe,population,population,12,report_of_1883,a12,,,manual_transcription,,284,Indians in California not under an agent,Sierra County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,El Dorado County,tribe,population,population,193,report_of_1883,a193,,,manual_transcription,,284,Indians in California not under an agent,El Dorado County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Mendocino County,tribe,population,population,1240,report_of_1883,a1240,,,manual_transcription,,284,Indians in California not under an agent,Mendocino County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Shasta County,tribe,population,population,1037,report_of_1883,a1037,,,manual_transcription,,284,Indians in California not under an agent,Shasta County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Yolo County,tribe,population,population,47,report_of_1883,a47,,,manual_transcription,,286,Indians in California not under an agent,Yolo County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Tehama County,tribe,population,population,157,report_of_1883,a157,,,manual_transcription,,286,Indians in California not under an agent,Tehama County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Solano County,tribe,population,population,21,report_of_1883,a21,,,manual_transcription,,286,Indians in California not under an agent,Solano County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Lassen County,tribe,population,population,330,report_of_1883,a330,,,manual_transcription,,286,Indians in California not under an agent,Lassen County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Colusa County,tribe,population,population,353,report_of_1883,a353,,,manual_transcription,,286,Indians in California not under an agent,Colusa County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Humboldt County,tribe,population,population,224,report_of_1883,a224,,,manual_transcription,,286,Indians in California not under an agent,Humboldt County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Marin County,tribe,population,population,162,report_of_1883,a162,,,manual_transcription,,286,Indians in California not under an agent,Marin County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Sonoma County,tribe,population,population,339,report_of_1883,a339,,,manual_transcription,,286,Indians in California not under an agent,Sonoma County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Butte County,tribe,population,population,522,report_of_1883,a522,,,manual_transcription,,286,Indians in California not under an agent,Butte County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Plumas County,tribe,population,population,508,report_of_1883,a508,,,manual_transcription,,286,Indians in California not under an agent,Plumas County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Placer County,tribe,population,population,91,report_of_1883,a91,,,manual_transcription,,286,Indians in California not under an agent,Placer County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Napa County,tribe,population,population,64,report_of_1883,a64,,,manual_transcription,,286,Indians in California not under an agent,Napa County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Sutter County,tribe,population,population,12,report_of_1883,a12,,,manual_transcription,,286,Indians in California not under an agent,Sutter County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Amador County,tribe,population,population,272,report_of_1883,a272,,,manual_transcription,,286,Indians in California not under an agent,Amador County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Nevada County,tribe,population,population,98,report_of_1883,a98,,,manual_transcription,,286,Indians in California not under an agent,Nevada County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Lake County,tribe,population,population,774,report_of_1883,a774,,,manual_transcription,,286,Indians in California not under an agent,Lake County,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Regua ranch,tribe,population,population,64,report_of_1883,a64,,,manual_transcription,,286,Indians in California not under an agent,Regua ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Wirks-wah ranch,tribe,population,population,19,report_of_1883,a19,,,manual_transcription,,286,Indians in California not under an agent,Wirks-wah ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Hoppa ranch,tribe,population,population,22,report_of_1883,a22,,,manual_transcription,,286,Indians in California not under an agent,Hoppa ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Wakel ranch,tribe,population,population,4,report_of_1883,a4,,,manual_transcription,,286,Indians in California not under an agent,Wakel ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Too-rup ranch,tribe,population,population,15,report_of_1883,a15,,,manual_transcription,,286,Indians in California not under an agent,Too-rup ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Sah-sil ranch,tribe,population,population,18,report_of_1883,a18,,,manual_transcription,,286,Indians in California not under an agent,Sah-sil ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Ai-yolch ranch,tribe,population,population,32,report_of_1883,a32,,,manual_transcription,,286,Indians in California not under an agent,Ai-yolch ranch,1
+1884,population,1,CALIFORNIA,Indians in California not under an agent,Sur-per ranch,tribe,population,population,39,report_of_1883,a39,,,manual_transcription,,286,Indians in California not under an agent,Sur-per ranch,1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,population,population,991,,991,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,citizens_dress_wholly,citizens_dress_wholly,75,,75,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,citizens_dress_in_part,citizens_dress_in_part,400,,400,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,can_use_english,can_use_english,24,,24,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,can_read,can_read,24,,24,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,births,births,35,,35,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,COLORADO,Southern Ute Agency,"Moache, Capote, and Weeminuche Utes",tribe,deaths,deaths,27,,27,,,manual_transcription,,286,Southern Ute Agency,"Muache, Capote, and Weeminuche Utes",1
+1884,population,1,DAKOTA,Cheyenne River Agency,Blackfeet Sioux,tribe,population,population,224,,224,,,manual_transcription,,286,Cheyenne River Agency,Blackfeet Sioux,1
+1884,population,1,DAKOTA,Cheyenne River Agency,Sans Arc Sioux,tribe,population,population,788,,788,,,manual_transcription,,286,Cheyenne River Agency,Sans-Arc Sioux,1
+1884,population,1,DAKOTA,Cheyenne River Agency,Miniconjou Sioux,tribe,population,population,1382,,1382,,,manual_transcription,,286,Cheyenne River Agency,Minneconjon Sioux,1
+1884,population,1,DAKOTA,Cheyenne River Agency,Two Kettle Sioux,tribe,population,population,750,,750,,,manual_transcription,,286,Cheyenne River Agency,Two Kettle Sioux,1
+1884,population,1,DAKOTA,Cheyenne River Agency,Cheyenne River Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,2500,,2500,,,manual_transcription,,286,Cheyenne River Agency,Cheyenne River Agency (bracketed),1
+1884,population,1,DAKOTA,Cheyenne River Agency,Cheyenne River Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,644,,644,,,manual_transcription,,286,Cheyenne River Agency,Cheyenne River Agency (bracketed),1
+1884,population,1,DAKOTA,Cheyenne River Agency,Cheyenne River Agency (bracketed),agency,can_use_english,can_use_english,125,,125,,,manual_transcription,,286,Cheyenne River Agency,Cheyenne River Agency (bracketed),1
+1884,population,1,DAKOTA,Cheyenne River Agency,Cheyenne River Agency (bracketed),agency,can_read,can_read,650,,650,,,manual_transcription,,286,Cheyenne River Agency,Cheyenne River Agency (bracketed),1
+1884,population,1,DAKOTA,Cheyenne River Agency,Cheyenne River Agency (bracketed),agency,births,births,123,,123,,,manual_transcription,,286,Cheyenne River Agency,Cheyenne River Agency (bracketed),1
+1884,population,1,DAKOTA,Cheyenne River Agency,Cheyenne River Agency (bracketed),agency,deaths,deaths,72,,72,,,manual_transcription,,286,Cheyenne River Agency,Cheyenne River Agency (bracketed),1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,population,population,1098,,1098,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,citizens_dress_wholly,citizens_dress_wholly,150,,150,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,citizens_dress_in_part,citizens_dress_in_part,948,,948,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,can_use_english,can_use_english,9,,9,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,can_read,can_read,169,,169,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,births,births,59,,59,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Yanktonai Sioux,tribe,deaths,deaths,35,,35,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,population,population,1424,,1424,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,citizens_dress_wholly,citizens_dress_wholly,138,,138,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,citizens_dress_in_part,citizens_dress_in_part,100,,100,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,can_use_english,can_use_english,16,,16,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,can_read,can_read,91,,91,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,births,births,12,,12,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,tribe,deaths,deaths,11,,11,,,manual_transcription,,286,Crow Creek and Lower Brulé Agency,Lower Brulé Sioux,1
+1884,population,1,DAKOTA,Devil's Lake Agency,Devil's Lake Agency (bracketed),agency,population,population,864,,864,,,manual_transcription,,286,Devil's Lake Agency,Devil's Lake Agency (bracketed),1
+1884,population,1,DAKOTA,Devil's Lake Agency,Devil's Lake Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,864,,864,,,manual_transcription,,286,Devil's Lake Agency,Devil's Lake Agency (bracketed),1
+1884,population,1,DAKOTA,Devil's Lake Agency,Devil's Lake Agency (bracketed),agency,can_use_english,can_use_english,3,,3,,,manual_transcription,,286,Devil's Lake Agency,Devil's Lake Agency (bracketed),1
+1884,population,1,DAKOTA,Devil's Lake Agency,Devil's Lake Agency (bracketed),agency,can_read,can_read,172,,172,,,manual_transcription,,286,Devil's Lake Agency,Devil's Lake Agency (bracketed),1
+1884,population,1,DAKOTA,Devil's Lake Agency,Devil's Lake Agency (bracketed),agency,births,births,40,,40,,,manual_transcription,,286,Devil's Lake Agency,Devil's Lake Agency (bracketed),1
+1884,population,1,DAKOTA,Devil's Lake Agency,Devil's Lake Agency (bracketed),agency,deaths,deaths,42,,42,,,manual_transcription,,286,Devil's Lake Agency,Devil's Lake Agency (bracketed),1
+1884,population,1,DAKOTA,Fort Berthold Agency,Arickaree,tribe,population,population,544,,544,,,manual_transcription,,286,Fort Berthold Agency,Arickaree,1
+1884,population,1,DAKOTA,Fort Berthold Agency,Gros Ventre,tribe,population,population,347,,347,,,manual_transcription,,286,Fort Berthold Agency,Gros Ventre,1
+1884,population,1,DAKOTA,Fort Berthold Agency,Mandan,tribe,population,population,311,,311,,,manual_transcription,,286,Fort Berthold Agency,Mandan,1
+1884,population,1,DAKOTA,Fort Berthold Agency,Fort Berthold Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,250,,250,,,manual_transcription,,286,Fort Berthold Agency,Fort Berthold Agency (bracketed),1
+1884,population,1,DAKOTA,Fort Berthold Agency,Fort Berthold Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,150,,150,,,manual_transcription,,286,Fort Berthold Agency,Fort Berthold Agency (bracketed),1
+1884,population,1,DAKOTA,Fort Berthold Agency,Fort Berthold Agency (bracketed),agency,can_use_english,can_use_english,35,,35,,,manual_transcription,,286,Fort Berthold Agency,Fort Berthold Agency (bracketed),1
+1884,population,1,DAKOTA,Fort Berthold Agency,Fort Berthold Agency (bracketed),agency,can_read,can_read,100,,100,,,manual_transcription,,286,Fort Berthold Agency,Fort Berthold Agency (bracketed),1
+1884,population,1,DAKOTA,Fort Berthold Agency,Fort Berthold Agency (bracketed),agency,births,births,10,,10,,,manual_transcription,,286,Fort Berthold Agency,Fort Berthold Agency (bracketed),1
+1884,population,1,DAKOTA,Fort Berthold Agency,Fort Berthold Agency (bracketed),agency,deaths,deaths,43,,43,,,manual_transcription,,286,Fort Berthold Agency,Fort Berthold Agency (bracketed),1
+1884,population,1,DAKOTA,Pine Ridge Agency,Oglala Sioux,tribe,population,population,7800,,7800,,,manual_transcription,,286,Pine Ridge Agency,Ogalalla Sioux,1
+1884,population,1,DAKOTA,Pine Ridge Agency,Northern Cheyenne,tribe,population,population,500,,500,,,manual_transcription,,286,Pine Ridge Agency,Northern Cheyenne,1
+1884,population,1,DAKOTA,Pine Ridge Agency,Pine Ridge Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,800,,800,,,manual_transcription,,286,Pine Ridge Agency,Pine Ridge Agency (bracketed),1
+1884,population,1,DAKOTA,Pine Ridge Agency,Pine Ridge Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,3200,,3200,,,manual_transcription,,286,Pine Ridge Agency,Pine Ridge Agency (bracketed),1
+1884,population,1,DAKOTA,Pine Ridge Agency,Pine Ridge Agency (bracketed),agency,can_use_english,can_use_english,200,,200,,,manual_transcription,,286,Pine Ridge Agency,Pine Ridge Agency (bracketed),1
+1884,population,1,DAKOTA,Pine Ridge Agency,Pine Ridge Agency (bracketed),agency,can_read,can_read,100,,100,,,manual_transcription,,286,Pine Ridge Agency,Pine Ridge Agency (bracketed),1
+1884,population,1,DAKOTA,Pine Ridge Agency,Pine Ridge Agency (bracketed),agency,births,births,63,,63,,,manual_transcription,,286,Pine Ridge Agency,Pine Ridge Agency (bracketed),1
+1884,population,1,DAKOTA,Pine Ridge Agency,Pine Ridge Agency (bracketed),agency,deaths,deaths,100,,100,,,manual_transcription,,286,Pine Ridge Agency,Pine Ridge Agency (bracketed),1
+1884,population,1,DAKOTA,Rosebud Agency,"Brulé Sioux, No. 1",tribe,population,population,2102,,2102,,,manual_transcription,,288,Rosebud Agency,"Brulé Sioux, No. 1",1
+1884,population,1,DAKOTA,Rosebud Agency,"Brulé Sioux, No. 2",tribe,population,population,1493,,1493,,,manual_transcription,,288,Rosebud Agency,"Brulé Sioux, No. 2",1
+1884,population,1,DAKOTA,Rosebud Agency,Loafer Sioux,tribe,population,population,1558,,1558,,,manual_transcription,,288,Rosebud Agency,Loafer Sioux,1
+1884,population,1,DAKOTA,Rosebud Agency,Wazhazha Sioux,tribe,population,population,1161,,1161,,,manual_transcription,,288,Rosebud Agency,Wahzahzah Sioux,1
+1884,population,1,DAKOTA,Rosebud Agency,Two Kettle Sioux,tribe,population,population,453,,453,,,manual_transcription,,288,Rosebud Agency,Two Kettle Sioux,1
+1884,population,1,DAKOTA,Rosebud Agency,Northern Sioux,tribe,population,population,429,,429,,,manual_transcription,,288,Rosebud Agency,Northern Sioux,1
+1884,population,1,DAKOTA,Rosebud Agency,Bulldog Sioux,tribe,population,population,184,,184,,,manual_transcription,,288,Rosebud Agency,Bulldog Sioux,1
+1884,population,1,DAKOTA,Rosebud Agency,Mixed Sioux,tribe,population,population,568,,568,,,manual_transcription,,288,Rosebud Agency,Mixed Sioux,1
+1884,population,1,DAKOTA,Rosebud Agency,Rosebud Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,7948,,7948,,,manual_transcription,,288,Rosebud Agency,Rosebud Agency (bracketed),1
+1884,population,1,DAKOTA,Rosebud Agency,Rosebud Agency (bracketed),agency,can_use_english,can_use_english,75,,75,,,manual_transcription,,288,Rosebud Agency,Rosebud Agency (bracketed),1
+1884,population,1,DAKOTA,Rosebud Agency,Rosebud Agency (bracketed),agency,can_read,can_read,100,,100,,,manual_transcription,,288,Rosebud Agency,Rosebud Agency (bracketed),1
+1884,population,1,DAKOTA,Rosebud Agency,Rosebud Agency (bracketed),agency,deaths,deaths,45,,45,,,manual_transcription,,288,Rosebud Agency,Rosebud Agency (bracketed),1
+1884,population,1,DAKOTA,Sisseton Agency,Sisseton and Wahpeton Sioux,tribe,births,births,63,,63,,,manual_transcription,,288,Sisseton Agency,Sisseton and Wahpeton Sioux,1
+1884,population,1,DAKOTA,Sisseton Agency,Sisseton and Wahpeton Sioux,tribe,deaths,deaths,42,,42,,,manual_transcription,,288,Sisseton Agency,Sisseton and Wahpeton Sioux,1
+1884,population,1,DAKOTA,Standing Rock Agency,Lower Yanktonai Sioux,tribe,population,population,1347,,1347,,,manual_transcription,,288,Standing Rock Agency,Lower Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Standing Rock Agency,Upper Yanktonai Sioux,tribe,population,population,631,,631,,,manual_transcription,,288,Standing Rock Agency,Upper Yanktonnais Sioux,1
+1884,population,1,DAKOTA,Standing Rock Agency,Blackfeet Sioux,tribe,population,population,654,,654,,,manual_transcription,,288,Standing Rock Agency,Blackfeet Sioux,1
+1884,population,1,DAKOTA,Standing Rock Agency,Hunkpapa Sioux,tribe,population,population,1976,,1976,,,manual_transcription,,288,Standing Rock Agency,Uncapapa Sioux,1
+1884,population,1,DAKOTA,Standing Rock Agency,Mixed blood of above bands,tribe,population,population,113,,113,,,manual_transcription,,288,Standing Rock Agency,Mixed blood of above bands,1
+1884,population,1,DAKOTA,Standing Rock Agency,Standing Rock Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,1500,,1500,,,manual_transcription,,288,Standing Rock Agency,Standing Rock Agency (bracketed),1
+1884,population,1,DAKOTA,Standing Rock Agency,Standing Rock Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,3221,,3221,,,manual_transcription,,288,Standing Rock Agency,Standing Rock Agency (bracketed),1
+1884,population,1,DAKOTA,Standing Rock Agency,Standing Rock Agency (bracketed),agency,can_use_english,can_use_english,75,,75,,,manual_transcription,,288,Standing Rock Agency,Standing Rock Agency (bracketed),1
+1884,population,1,DAKOTA,Standing Rock Agency,Standing Rock Agency (bracketed),agency,can_read,can_read,210,,210,,,manual_transcription,,288,Standing Rock Agency,Standing Rock Agency (bracketed),1
+1884,population,1,DAKOTA,Standing Rock Agency,Standing Rock Agency (bracketed),agency,births,births,167,,167,,,manual_transcription,,288,Standing Rock Agency,Standing Rock Agency (bracketed),1
+1884,population,1,DAKOTA,Standing Rock Agency,Standing Rock Agency (bracketed),agency,deaths,deaths,132,,132,,,manual_transcription,,288,Standing Rock Agency,Standing Rock Agency (bracketed),1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,population,population,1950,,1950,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,citizens_dress_wholly,citizens_dress_wholly,875,,875,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,citizens_dress_in_part,citizens_dress_in_part,725,,725,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,can_use_english,can_use_english,320,,320,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,can_read,can_read,680,,680,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,births,births,96,,96,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Yankton Agency,Yankton Sioux,tribe,deaths,deaths,53,,53,,,manual_transcription,,288,Yankton Agency,Yankton Sioux,1
+1884,population,1,DAKOTA,Indians in Dakota not under an agent,Turtle Mountain band of Pembina Chippewa,tribe,population,population,400,report_of_1883,a400,,,manual_transcription,,288,Indians in Dakota not under an agent,Turtle Mountain band of Pembina Chippewa,1
+1884,population,1,IDAHO,Fort Hall Agency,Bannock,tribe,population,population,462,,462,,,manual_transcription,,288,Fort Hall Agency,Bannack,1
+1884,population,1,IDAHO,Fort Hall Agency,Shoshone,tribe,population,population,1090,,1090,,,manual_transcription,,288,Fort Hall Agency,Shoshone,1
+1884,population,1,IDAHO,Fort Hall Agency,Fort Hall Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,200,,200,,,manual_transcription,,288,Fort Hall Agency,Fort Hall Agency (bracketed),1
+1884,population,1,IDAHO,Fort Hall Agency,Fort Hall Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,110,,110,,,manual_transcription,,288,Fort Hall Agency,Fort Hall Agency (bracketed),1
+1884,population,1,IDAHO,Fort Hall Agency,Fort Hall Agency (bracketed),agency,can_use_english,can_use_english,45,,45,,,manual_transcription,,288,Fort Hall Agency,Fort Hall Agency (bracketed),1
+1884,population,1,IDAHO,Fort Hall Agency,Fort Hall Agency (bracketed),agency,can_read,can_read,19,,19,,,manual_transcription,,288,Fort Hall Agency,Fort Hall Agency (bracketed),1
+1884,population,1,IDAHO,Fort Hall Agency,Fort Hall Agency (bracketed),agency,births,births,52,,52,,,manual_transcription,,288,Fort Hall Agency,Fort Hall Agency (bracketed),1
+1884,population,1,IDAHO,Fort Hall Agency,Fort Hall Agency (bracketed),agency,deaths,deaths,46,,46,,,manual_transcription,,288,Fort Hall Agency,Fort Hall Agency (bracketed),1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,population,population,814,,814,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,citizens_dress_wholly,citizens_dress_wholly,40,,40,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,citizens_dress_in_part,citizens_dress_in_part,70,,70,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,can_use_english,can_use_english,16,,16,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,can_read,can_read,1,,1,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,births,births,27,,27,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Lemhi Agency,"Shoshone, Bannock, and Sheepeater",tribe,deaths,deaths,13,,13,,,manual_transcription,,288,Lemhi Agency,"Shoshone, Bannack, and Sheepeater",1
+1884,population,1,IDAHO,Nez Percé Agency,Nez Percé,tribe,population,population,1310,,1310,,,manual_transcription,,288,Nez Percé Agency,Nez Percé,1
+1884,population,1,IDAHO,Nez Percé Agency,Nez Percé,tribe,citizens_dress_wholly,citizens_dress_wholly,1010,,1010,,,manual_transcription,,288,Nez Percé Agency,Nez Percé,1
+1884,population,1,IDAHO,Nez Percé Agency,Nez Percé,tribe,citizens_dress_in_part,citizens_dress_in_part,280,,280,,,manual_transcription,,288,Nez Percé Agency,Nez Percé,1
+1884,population,1,IDAHO,Nez Percé Agency,Nez Percé,tribe,can_use_english,can_use_english,270,,270,,,manual_transcription,,288,Nez Percé Agency,Nez Percé,1
+1884,population,1,IDAHO,Nez Percé Agency,Nez Percé,tribe,can_read,can_read,170,,170,,,manual_transcription,,288,Nez Percé Agency,Nez Percé,1
+1884,population,1,IDAHO,Indians in Idaho not under an agent,Pend d'Oreille and Kootenai,tribe,population,population,600,,600,,,manual_transcription,,288,Indians in Idaho not under an agent,Pend d'Oreille and Kootenais,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Cheyenne,tribe,population,population,3905,,3905,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Cheyenne,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Cheyenne,tribe,citizens_dress_wholly,citizens_dress_wholly,315,,315,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Cheyenne,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Cheyenne,tribe,citizens_dress_in_part,citizens_dress_in_part,3590,,3590,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Cheyenne,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Cheyenne,tribe,can_use_english,can_use_english,225,,225,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Cheyenne,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Cheyenne,tribe,can_read,can_read,225,,225,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Cheyenne,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Arapaho,tribe,population,population,2366,,2366,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Arapaho,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Arapaho,tribe,citizens_dress_wholly,citizens_dress_wholly,323,,323,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Arapaho,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Arapaho,tribe,citizens_dress_in_part,citizens_dress_in_part,2043,,2043,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Arapaho,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Arapaho,tribe,can_use_english,can_use_english,262,,262,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Arapaho,1
+1884,population,1,INDIAN TERRITORY,Cheyenne and Arapaho Agency,Arapaho,tribe,can_read,can_read,204,,204,,,manual_transcription,,288,Cheyenne and Arapaho Agency,Arapaho,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Kiowa,tribe,population,population,1152,,1152,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Kiowa,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Comanche,tribe,population,population,1382,,1382,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Comanche,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Apache,tribe,population,population,308,,308,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Apache,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Wichita,tribe,population,population,209,,209,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Wichita,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Waco,tribe,population,population,40,,40,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Wacoe,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Towaconie,tribe,population,population,163,,163,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Towaconie,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Keechie,tribe,population,population,79,,79,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Keechie,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Penetethka Comanche,tribe,population,population,165,,165,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Penetheka Comanche,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Delaware,tribe,population,population,74,,74,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Delaware,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency",Caddo,tribe,population,population,555,,555,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency",Caddo,1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",agency,citizens_dress_wholly,citizens_dress_wholly,325,,325,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",agency,citizens_dress_in_part,citizens_dress_in_part,650,,650,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",agency,can_use_english,can_use_english,350,,350,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",agency,can_read,can_read,248,,248,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",agency,births,births,27,,27,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",1
+1884,population,1,INDIAN TERRITORY,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",agency,deaths,deaths,80,,80,,,manual_transcription,,290,"Kiowa, Comanche, and Wichita Agency","Kiowa, Comanche, and Wichita Agency (bracketed)",1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage,tribe,population,population,1570,,1570,,,manual_transcription,,290,Osage Agency,Osage,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Kaw,tribe,population,population,245,,245,,,manual_transcription,,290,Osage Agency,Kaw,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,446,,446,,,manual_transcription,,290,Osage Agency,Osage Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,295,,295,,,manual_transcription,,290,Osage Agency,Osage Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage Agency (bracketed),agency,can_use_english,can_use_english,475,,475,,,manual_transcription,,290,Osage Agency,Osage Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage Agency (bracketed),agency,can_read,can_read,265,,265,,,manual_transcription,,290,Osage Agency,Osage Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage Agency (bracketed),agency,births,births,106,,106,,,manual_transcription,,290,Osage Agency,Osage Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Osage Agency (bracketed),agency,deaths,deaths,172,,172,,,manual_transcription,,290,Osage Agency,Osage Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Quapaw,tribe,population,population,150,,150,,,manual_transcription,,290,Osage Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Otoe and Missouria,tribe,population,population,274,,274,,,manual_transcription,,290,Osage Agency,Otoe and Missouria,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Otoe and Missouria,tribe,citizens_dress_wholly,citizens_dress_wholly,9,,9,,,manual_transcription,,290,Osage Agency,Otoe and Missouria,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Otoe and Missouria,tribe,citizens_dress_in_part,citizens_dress_in_part,265,,265,,,manual_transcription,,290,Osage Agency,Otoe and Missouria,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Otoe and Missouria,tribe,can_use_english,can_use_english,39,,39,,,manual_transcription,,290,Osage Agency,Otoe and Missouria,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Otoe and Missouria,tribe,can_read,can_read,33,,33,,,manual_transcription,,290,Osage Agency,Otoe and Missouria,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Pawnee,tribe,population,population,1142,,1142,,,manual_transcription,,290,Osage Agency,Pawnee,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Pawnee,tribe,citizens_dress_wholly,citizens_dress_wholly,100,,100,,,manual_transcription,,290,Osage Agency,Pawnee,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Pawnee,tribe,citizens_dress_in_part,citizens_dress_in_part,300,,300,,,manual_transcription,,290,Osage Agency,Pawnee,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Pawnee,tribe,births,births,22,,22,,,manual_transcription,,290,Osage Agency,Pawnee,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Pawnee,tribe,deaths,deaths,13,,13,,,manual_transcription,,290,Osage Agency,Pawnee,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,population,population,560,,560,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,citizens_dress_wholly,citizens_dress_wholly,18,,18,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,citizens_dress_in_part,citizens_dress_in_part,120,,120,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,can_use_english,can_use_english,10,,10,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,can_read,can_read,58,,58,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,births,births,58,,58,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Ponca,tribe,deaths,deaths,72,,72,,,manual_transcription,,290,Osage Agency,Ponca,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,population,population,287,,287,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,citizens_dress_wholly,citizens_dress_wholly,23,,23,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,citizens_dress_in_part,citizens_dress_in_part,132,,132,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,can_use_english,can_use_english,14,,14,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,can_read,can_read,45,,45,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,births,births,41,,41,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Osage Agency,Nez Percé,tribe,deaths,deaths,18,,18,,,manual_transcription,,290,Osage Agency,Nez Percé,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Seneca,tribe,population,population,225,,225,,,manual_transcription,,290,Quapaw Agency,Seneca,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Seneca,tribe,citizens_dress_wholly,citizens_dress_wholly,225,,225,,,manual_transcription,,290,Quapaw Agency,Seneca,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Seneca,tribe,can_use_english,can_use_english,145,,145,,,manual_transcription,,290,Quapaw Agency,Seneca,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Seneca,tribe,can_read,can_read,79,,79,,,manual_transcription,,290,Quapaw Agency,Seneca,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Seneca,tribe,births,births,4,,4,,,manual_transcription,,290,Quapaw Agency,Seneca,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Seneca,tribe,deaths,deaths,6,,6,,,manual_transcription,,290,Quapaw Agency,Seneca,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Wyandotte,tribe,population,population,284,,284,,,manual_transcription,,290,Quapaw Agency,Wyandotte,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Wyandotte,tribe,citizens_dress_wholly,citizens_dress_wholly,284,,284,,,manual_transcription,,290,Quapaw Agency,Wyandotte,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Wyandotte,tribe,can_use_english,can_use_english,250,,250,,,manual_transcription,,290,Quapaw Agency,Wyandotte,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Wyandotte,tribe,can_read,can_read,175,,175,,,manual_transcription,,290,Quapaw Agency,Wyandotte,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Wyandotte,tribe,births,births,3,,3,,,manual_transcription,,290,Quapaw Agency,Wyandotte,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Wyandotte,tribe,deaths,deaths,6,,6,,,manual_transcription,,290,Quapaw Agency,Wyandotte,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Eastern Shawnee,tribe,population,population,71,,71,,,manual_transcription,,290,Quapaw Agency,Eastern Shawnee,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Eastern Shawnee,tribe,citizens_dress_wholly,citizens_dress_wholly,71,,71,,,manual_transcription,,290,Quapaw Agency,Eastern Shawnee,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Eastern Shawnee,tribe,can_use_english,can_use_english,65,,65,,,manual_transcription,,290,Quapaw Agency,Eastern Shawnee,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Eastern Shawnee,tribe,can_read,can_read,19,,19,,,manual_transcription,,290,Quapaw Agency,Eastern Shawnee,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Eastern Shawnee,tribe,births,births,3,,3,,,manual_transcription,,290,Quapaw Agency,Eastern Shawnee,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Eastern Shawnee,tribe,deaths,deaths,6,,6,,,manual_transcription,,290,Quapaw Agency,Eastern Shawnee,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Miami (Western),tribe,population,population,60,,60,,,manual_transcription,,290,Quapaw Agency,Miamis (Western),1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Miami (Western),tribe,citizens_dress_wholly,citizens_dress_wholly,60,,60,,,manual_transcription,,290,Quapaw Agency,Miamis (Western),1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Miami (Western),tribe,can_use_english,can_use_english,46,,46,,,manual_transcription,,290,Quapaw Agency,Miamis (Western),1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Miami (Western),tribe,can_read,can_read,40,,40,,,manual_transcription,,290,Quapaw Agency,Miamis (Western),1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Miami (Western),tribe,births,births,3,,3,,,manual_transcription,,290,Quapaw Agency,Miamis (Western),1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Miami (Western),tribe,deaths,deaths,6,,6,,,manual_transcription,,290,Quapaw Agency,Miamis (Western),1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Peoria,tribe,population,population,140,,140,,,manual_transcription,,290,Quapaw Agency,Peoria,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Peoria,tribe,citizens_dress_wholly,citizens_dress_wholly,140,,140,,,manual_transcription,,290,Quapaw Agency,Peoria,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Peoria,tribe,can_use_english,can_use_english,98,,98,,,manual_transcription,,290,Quapaw Agency,Peoria,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Peoria,tribe,can_read,can_read,72,,72,,,manual_transcription,,290,Quapaw Agency,Peoria,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Peoria,tribe,births,births,3,,3,,,manual_transcription,,290,Quapaw Agency,Peoria,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Peoria,tribe,deaths,deaths,6,,6,,,manual_transcription,,290,Quapaw Agency,Peoria,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Modoc,tribe,population,population,94,,94,,,manual_transcription,,290,Quapaw Agency,Modoc,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Modoc,tribe,citizens_dress_wholly,citizens_dress_wholly,94,,94,,,manual_transcription,,290,Quapaw Agency,Modoc,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Modoc,tribe,can_use_english,can_use_english,60,,60,,,manual_transcription,,290,Quapaw Agency,Modoc,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Modoc,tribe,can_read,can_read,24,,24,,,manual_transcription,,290,Quapaw Agency,Modoc,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Modoc,tribe,births,births,3,,3,,,manual_transcription,,290,Quapaw Agency,Modoc,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Modoc,tribe,deaths,deaths,7,,7,,,manual_transcription,,290,Quapaw Agency,Modoc,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Quapaw,tribe,population,population,53,,53,,,manual_transcription,,290,Quapaw Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Quapaw,tribe,citizens_dress_wholly,citizens_dress_wholly,53,,53,,,manual_transcription,,290,Quapaw Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Quapaw,tribe,can_use_english,can_use_english,20,,20,,,manual_transcription,,290,Quapaw Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Quapaw,tribe,can_read,can_read,17,,17,,,manual_transcription,,290,Quapaw Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Quapaw,tribe,births,births,6,,6,,,manual_transcription,,290,Quapaw Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Quapaw,tribe,deaths,deaths,8,,8,,,manual_transcription,,290,Quapaw Agency,Quapaw,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Ottawa,tribe,population,population,122,,122,,,manual_transcription,,290,Quapaw Agency,Ottawa,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Ottawa,tribe,citizens_dress_wholly,citizens_dress_wholly,122,,122,,,manual_transcription,,290,Quapaw Agency,Ottawa,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Ottawa,tribe,can_use_english,can_use_english,120,,120,,,manual_transcription,,290,Quapaw Agency,Ottawa,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Ottawa,tribe,can_read,can_read,97,,97,,,manual_transcription,,290,Quapaw Agency,Ottawa,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Ottawa,tribe,births,births,2,,2,,,manual_transcription,,290,Quapaw Agency,Ottawa,1
+1884,population,1,INDIAN TERRITORY,Quapaw Agency,Ottawa,tribe,deaths,deaths,4,,4,,,manual_transcription,,290,Quapaw Agency,Ottawa,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox of the Mississippi,tribe,population,population,445,,445,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox of the Mississippi,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Absentee Shawnee,tribe,population,population,720,,720,,,manual_transcription,,290,Sac and Fox Agency,Absentee Shawnee,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Pottawatomie (citizen),tribe,population,population,500,,500,,,manual_transcription,,290,Sac and Fox Agency,Pottawatomie (citizen),1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Mexican Kickapoo,tribe,population,population,326,,326,,,manual_transcription,,290,Sac and Fox Agency,Mexican Kickapoo,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Iowa,tribe,population,population,88,,88,,,manual_transcription,,290,Sac and Fox Agency,Iowa,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Mokohoko band Sac and Fox wandering in Kansas,tribe,population,population,340,,340,,,manual_transcription,,290,Sac and Fox Agency,Mokohoko band Sac and Fox wandering in Kansas,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Otoe,tribe,population,population,240,,240,,,manual_transcription,,290,Sac and Fox Agency,Otoe,1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,500,,500,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,400,,400,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox Agency (bracketed),agency,can_use_english,can_use_english,1000,,1000,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox Agency (bracketed),agency,can_read,can_read,210,,210,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox Agency (bracketed),agency,births,births,90,,90,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Sac and Fox Agency,Sac and Fox Agency (bracketed),agency,deaths,deaths,60,,60,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox Agency (bracketed),1
+1884,population,1,INDIAN TERRITORY,Union Agency,Chickasaw,tribe,population,population,6000,,6000,,,manual_transcription,,290,Union Agency,Chickasaw,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Chickasaw,tribe,citizens_dress_wholly,citizens_dress_wholly,6000,,6000,,,manual_transcription,,290,Union Agency,Chickasaw,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Chickasaw,tribe,can_use_english,can_use_english,5000,,5000,,,manual_transcription,,290,Union Agency,Chickasaw,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Choctaw,tribe,population,population,18000,,18000,,,manual_transcription,,290,Union Agency,Choctaw,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Choctaw,tribe,citizens_dress_wholly,citizens_dress_wholly,18000,,18000,,,manual_transcription,,290,Union Agency,Choctaw,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Choctaw,tribe,can_use_english,can_use_english,12000,,12000,,,manual_transcription,,290,Union Agency,Choctaw,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Cherokee,tribe,population,population,23000,,23000,,,manual_transcription,,290,Union Agency,Cherokee,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Cherokee,tribe,citizens_dress_wholly,citizens_dress_wholly,23000,,23000,,,manual_transcription,,290,Union Agency,Cherokee,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Cherokee,tribe,can_use_english,can_use_english,18000,,18000,,,manual_transcription,,290,Union Agency,Cherokee,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Creek,tribe,population,population,14000,,14000,,,manual_transcription,,290,Union Agency,Creek,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Creek,tribe,citizens_dress_wholly,citizens_dress_wholly,14000,,14000,,,manual_transcription,,290,Union Agency,Creek,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Creek,tribe,can_use_english,can_use_english,10000,,10000,,,manual_transcription,,290,Union Agency,Creek,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Seminole,tribe,population,population,3000,,3000,,,manual_transcription,,290,Union Agency,Seminole,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Seminole,tribe,citizens_dress_wholly,citizens_dress_wholly,3000,,3000,,,manual_transcription,,290,Union Agency,Seminole,1
+1884,population,1,INDIAN TERRITORY,Union Agency,Seminole,tribe,can_use_english,can_use_english,800,,800,,,manual_transcription,,290,Union Agency,Seminole,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,population,population,354,,354,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,citizens_dress_wholly,citizens_dress_wholly,10,,10,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,citizens_dress_in_part,citizens_dress_in_part,200,,200,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,can_use_english,can_use_english,250,,250,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,can_read,can_read,200,,200,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,births,births,10,,10,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,IOWA,Sac and Fox Agency,Sac and Fox,tribe,deaths,deaths,5,,5,,,manual_transcription,,290,Sac and Fox Agency,Sac and Fox,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,population,population,432,,432,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,citizens_dress_wholly,citizens_dress_wholly,205,,205,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,citizens_dress_in_part,citizens_dress_in_part,120,,120,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,can_use_english,can_use_english,280,,280,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,can_read,can_read,165,,165,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,births,births,21,,21,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Pottawatomie,tribe,deaths,deaths,26,,26,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Pottawatomie,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,population,population,243,,243,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,citizens_dress_wholly,citizens_dress_wholly,164,,164,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,citizens_dress_in_part,citizens_dress_in_part,70,,70,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,can_use_english,can_use_english,210,,210,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,can_read,can_read,78,,78,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,births,births,18,,18,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Kickapoo,tribe,deaths,deaths,9,,9,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Kickapoo,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,tribe,population,population,66,,66,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,tribe,citizens_dress_wholly,citizens_dress_wholly,66,,66,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,tribe,can_use_english,can_use_english,54,,54,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,tribe,can_read,can_read,35,,35,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,tribe,births,births,1,,1,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,tribe,deaths,deaths,5,,5,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Chippewa and Munsee,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,population,population,92,,92,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,citizens_dress_wholly,citizens_dress_wholly,18,,18,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,citizens_dress_in_part,citizens_dress_in_part,35,,35,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,can_use_english,can_use_english,56,,56,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,can_read,can_read,34,,34,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,births,births,5,,5,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,tribe,deaths,deaths,5,,5,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Sac and Fox of Missouri,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,population,population,143,,143,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,citizens_dress_wholly,citizens_dress_wholly,80,,80,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,citizens_dress_in_part,citizens_dress_in_part,30,,30,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,can_use_english,can_use_english,120,,120,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,can_read,can_read,105,,105,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,births,births,10,,10,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,KANSAS,Pottawatomie and Great Nemaha Agency,Iowa,tribe,deaths,deaths,8,,8,,,manual_transcription,,292,Pottawatomie and Great Nemaha Agency,Iowa,1
+1884,population,1,MICHIGAN,Mackinac Agency,Pottawatomie of Huron,tribe,population,population,77,,77,,,manual_transcription,,292,Mackinac Agency,Pottawatomie of Huron,1
+1884,population,1,MICHIGAN,Mackinac Agency,Pottawatomie of Huron,tribe,citizens_dress_wholly,citizens_dress_wholly,77,,77,,,manual_transcription,,292,Mackinac Agency,Pottawatomie of Huron,1
+1884,population,1,MICHIGAN,Mackinac Agency,Pottawatomie of Huron,tribe,can_use_english,can_use_english,50,,50,,,manual_transcription,,292,Mackinac Agency,Pottawatomie of Huron,1
+1884,population,1,MICHIGAN,Mackinac Agency,Pottawatomie of Huron,tribe,can_read,can_read,55,,55,,,manual_transcription,,292,Mackinac Agency,Pottawatomie of Huron,1
+1884,population,1,MICHIGAN,Mackinac Agency,Pottawatomie of Huron,tribe,births,births,2,,2,,,manual_transcription,,292,Mackinac Agency,Pottawatomie of Huron,1
+1884,population,1,MICHIGAN,Mackinac Agency,Pottawatomie of Huron,tribe,deaths,deaths,2,,2,,,manual_transcription,,292,Mackinac Agency,Pottawatomie of Huron,1
+1884,population,1,MICHIGAN,Mackinac Agency,"Chippewa of Saginaw, Swan Creek, and Black River",tribe,population,population,2500,,2500,,,manual_transcription,,292,Mackinac Agency,"Chippewa of Saginaw, Swan Creek, and Black River",1
+1884,population,1,MICHIGAN,Mackinac Agency,Chippewa of Lake Superior,tribe,population,population,1000,,1000,,,manual_transcription,,292,Mackinac Agency,Chippewa of Lake Superior,1
+1884,population,1,MICHIGAN,Mackinac Agency,Ottawa and Chippewa,tribe,population,population,6000,,6000,,,manual_transcription,,292,Mackinac Agency,Ottawa and Chippewa,1
+1884,population,1,MICHIGAN,Mackinac Agency,Mackinac Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,9500,,9500,,,manual_transcription,,292,Mackinac Agency,Mackinac Agency (bracketed),1
+1884,population,1,MICHIGAN,Mackinac Agency,Mackinac Agency (bracketed),agency,can_use_english,can_use_english,4000,,4000,,,manual_transcription,,292,Mackinac Agency,Mackinac Agency (bracketed),1
+1884,population,1,MICHIGAN,Mackinac Agency,Mackinac Agency (bracketed),agency,can_read,can_read,5000,,5000,,,manual_transcription,,292,Mackinac Agency,Mackinac Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,Mississippi Chippewa,tribe,population,population,948,,948,,,manual_transcription,,292,White Earth Agency,Mississippi Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Otter Tail Pillager Chippewa,tribe,population,population,601,,601,,,manual_transcription,,292,White Earth Agency,Otter Tail Pillager Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Pembina Chippewa,tribe,population,population,214,,214,,,manual_transcription,,292,White Earth Agency,Pembina Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,White Earth Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,1638,,1638,,,manual_transcription,,292,White Earth Agency,White Earth Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,White Earth Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,125,,125,,,manual_transcription,,292,White Earth Agency,White Earth Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,White Earth Agency (bracketed),agency,can_use_english,can_use_english,297,,297,,,manual_transcription,,292,White Earth Agency,White Earth Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,White Earth Agency (bracketed),agency,can_read,can_read,305,,305,,,manual_transcription,,292,White Earth Agency,White Earth Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,White Earth Agency (bracketed),agency,births,births,19,,19,,,manual_transcription,,292,White Earth Agency,White Earth Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,White Earth Agency (bracketed),agency,deaths,deaths,41,,41,,,manual_transcription,,292,White Earth Agency,White Earth Agency (bracketed),1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,population,population,1069,,1069,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,citizens_dress_wholly,citizens_dress_wholly,100,,100,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,citizens_dress_in_part,citizens_dress_in_part,969,,969,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,can_use_english,can_use_english,30,,30,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,can_read,can_read,40,,40,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,births,births,16,,16,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,Red Lake Chippewa,tribe,deaths,deaths,17,,17,,,manual_transcription,,292,White Earth Agency,Red Lake Chippewa,1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,population,population,1479,,1479,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,citizens_dress_in_part,citizens_dress_in_part,1161,,1161,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,can_use_english,can_use_english,18,,18,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,can_read,can_read,22,,22,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,births,births,8,,8,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,"Pillager Chippewa, Leech Lake",tribe,deaths,deaths,15,,15,,,manual_transcription,,292,White Earth Agency,"Pillager Chippewa, Leech Lake",1
+1884,population,1,MINNESOTA,White Earth Agency,Mississippi Chippewa,tribe,population,population,82,,82,,,manual_transcription,,292,White Earth Agency,Mississippi Chippewa,2
+1884,population,1,MINNESOTA,White Earth Agency,Mississippi Chippewa at Mille Lac,tribe,population,population,894,,894,,,manual_transcription,,292,White Earth Agency,Mississippi Chippewa at Mille Lac,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,population,population,2300,,2300,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,citizens_dress_wholly,citizens_dress_wholly,10,,10,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,citizens_dress_in_part,citizens_dress_in_part,2290,,2290,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,can_use_english,can_use_english,8,,8,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,can_read,can_read,16,,16,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,births,births,46,,46,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Blackfeet Agency,Piegan,tribe,deaths,deaths,247,,247,,,manual_transcription,,292,Blackfeet Agency,Piegans,1
+1884,population,1,MONTANA,Crow Agency,Crow,tribe,population,population,3226,,3226,,,manual_transcription,,292,Crow Agency,Crows,1
+1884,population,1,MONTANA,Crow Agency,Crow,tribe,citizens_dress_wholly,citizens_dress_wholly,60,,60,,,manual_transcription,,292,Crow Agency,Crows,1
+1884,population,1,MONTANA,Crow Agency,Crow,tribe,citizens_dress_in_part,citizens_dress_in_part,140,,140,,,manual_transcription,,292,Crow Agency,Crows,1
+1884,population,1,MONTANA,Crow Agency,Crow,tribe,can_use_english,can_use_english,42,,42,,,manual_transcription,,292,Crow Agency,Crows,1
+1884,population,1,MONTANA,Crow Agency,Crow,tribe,can_read,can_read,42,,42,,,manual_transcription,,292,Crow Agency,Crows,1
+1884,population,1,MONTANA,Flathead Agency,Flathead,tribe,population,population,133,,133,,,manual_transcription,,292,Flathead Agency,Flatheads,1
+1884,population,1,MONTANA,Flathead Agency,Pend d'Oreilles,tribe,population,population,986,,986,,,manual_transcription,,292,Flathead Agency,Pend d’Oreilles,1
+1884,population,1,MONTANA,Flathead Agency,Kootenai,tribe,population,population,615,,615,,,manual_transcription,,292,Flathead Agency,Kootenais,1
+1884,population,1,MONTANA,Flathead Agency,Flathead Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,292,Flathead Agency,Flathead Agency (bracketed),1
+1884,population,1,MONTANA,Flathead Agency,Flathead Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,1100,,1100,,,manual_transcription,,292,Flathead Agency,Flathead Agency (bracketed),1
+1884,population,1,MONTANA,Flathead Agency,Flathead Agency (bracketed),agency,can_use_english,can_use_english,250,,250,,,manual_transcription,,292,Flathead Agency,Flathead Agency (bracketed),1
+1884,population,1,MONTANA,Flathead Agency,Flathead Agency (bracketed),agency,can_read,can_read,160,,160,,,manual_transcription,,292,Flathead Agency,Flathead Agency (bracketed),1
+1884,population,1,MONTANA,Flathead Agency,Flathead Agency (bracketed),agency,births,births,96,,96,,,manual_transcription,,292,Flathead Agency,Flathead Agency (bracketed),1
+1884,population,1,MONTANA,Flathead Agency,Flathead Agency (bracketed),agency,deaths,deaths,60,,60,,,manual_transcription,,292,Flathead Agency,Flathead Agency (bracketed),1
+1884,population,1,MONTANA,Fort Belknap Agency,Gros Ventre,tribe,population,population,1150,,1150,,,manual_transcription,,292,Fort Belknap Agency,Gros Ventre,1
+1884,population,1,MONTANA,Fort Belknap Agency,Assiniboine,tribe,population,population,1000,,1000,,,manual_transcription,,292,Fort Belknap Agency,Assinaboine,1
+1884,population,1,MONTANA,Fort Belknap Agency,Fort Belknap Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,75,,75,,,manual_transcription,,292,Fort Belknap Agency,Fort Belknap Agency (bracketed),1
+1884,population,1,MONTANA,Fort Belknap Agency,Fort Belknap Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,100,,100,,,manual_transcription,,292,Fort Belknap Agency,Fort Belknap Agency (bracketed),1
+1884,population,1,MONTANA,Fort Belknap Agency,Fort Belknap Agency (bracketed),agency,can_read,can_read,12,,12,,,manual_transcription,,292,Fort Belknap Agency,Fort Belknap Agency (bracketed),1
+1884,population,1,MONTANA,Fort Belknap Agency,Fort Belknap Agency (bracketed),agency,births,births,35,,35,,,manual_transcription,,292,Fort Belknap Agency,Fort Belknap Agency (bracketed),1
+1884,population,1,MONTANA,Fort Belknap Agency,Fort Belknap Agency (bracketed),agency,deaths,deaths,26,,26,,,manual_transcription,,292,Fort Belknap Agency,Fort Belknap Agency (bracketed),1
+1884,population,1,MONTANA,Fort Peck Agency,Assiniboine,tribe,population,population,1195,,1195,,,manual_transcription,,292,Fort Peck Agency,Assinaboine,1
+1884,population,1,MONTANA,Fort Peck Agency,Yanktonai Sioux,tribe,population,population,3542,,3542,,,manual_transcription,,292,Fort Peck Agency,Yanktonnais Sioux,1
+1884,population,1,MONTANA,Fort Peck Agency,Santee Sioux,tribe,population,population,423,,423,,,manual_transcription,,292,Fort Peck Agency,Santee Sioux,1
+1884,population,1,MONTANA,Fort Peck Agency,Oglala and Teton Sioux,tribe,population,population,205,,205,,,manual_transcription,,292,Fort Peck Agency,Ogallalla and Teton Sioux,1
+1884,population,1,MONTANA,Fort Peck Agency,Fort Peck Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,292,Fort Peck Agency,Fort Peck Agency (bracketed),1
+1884,population,1,MONTANA,Fort Peck Agency,Fort Peck Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,800,,800,,,manual_transcription,,292,Fort Peck Agency,Fort Peck Agency (bracketed),1
+1884,population,1,MONTANA,Fort Peck Agency,Fort Peck Agency (bracketed),agency,can_use_english,can_use_english,40,,40,,,manual_transcription,,292,Fort Peck Agency,Fort Peck Agency (bracketed),1
+1884,population,1,MONTANA,Fort Peck Agency,Fort Peck Agency (bracketed),agency,can_read,can_read,76,,76,,,manual_transcription,,292,Fort Peck Agency,Fort Peck Agency (bracketed),1
+1884,population,1,MONTANA,Fort Peck Agency,Fort Peck Agency (bracketed),agency,births,births,200,,200,,,manual_transcription,,292,Fort Peck Agency,Fort Peck Agency (bracketed),1
+1884,population,1,MONTANA,Fort Peck Agency,Fort Peck Agency (bracketed),agency,deaths,deaths,410,,410,,,manual_transcription,,292,Fort Peck Agency,Fort Peck Agency (bracketed),1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,population,population,174,,174,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,citizens_dress_wholly,citizens_dress_wholly,87,,87,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,citizens_dress_in_part,citizens_dress_in_part,87,,87,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,can_use_english,can_use_english,10,,10,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,can_read,can_read,10,,10,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,births,births,4,,4,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Ponca,tribe,deaths,deaths,7,,7,,,manual_transcription,,294,Santee and Flandreau Agency,Ponca,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux,tribe,population,population,806,,806,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux,tribe,citizens_dress_wholly,citizens_dress_wholly,806,,806,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux,tribe,can_use_english,can_use_english,200,,200,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux,tribe,can_read,can_read,375,,375,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux,tribe,births,births,34,,34,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux,tribe,deaths,deaths,37,,37,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux at Flandreau,tribe,population,population,250,,250,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux at Flandreau,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux at Flandreau,tribe,citizens_dress_wholly,citizens_dress_wholly,250,,250,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux at Flandreau,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux at Flandreau,tribe,can_use_english,can_use_english,6,,6,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux at Flandreau,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux at Flandreau,tribe,can_read,can_read,150,,150,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux at Flandreau,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux at Flandreau,tribe,births,births,8,,8,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux at Flandreau,1
+1884,population,1,NEBRASKA,Santee and Flandreau Agency,Santee Sioux at Flandreau,tribe,deaths,deaths,9,,9,,,manual_transcription,,294,Santee and Flandreau Agency,Santee Sioux at Flandreau,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,population,population,1205,,1205,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,citizens_dress_wholly,citizens_dress_wholly,600,,600,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,citizens_dress_in_part,citizens_dress_in_part,300,,300,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,can_use_english,can_use_english,350,,350,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,can_read,can_read,110,,110,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,births,births,73,,73,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Winnebago,tribe,deaths,deaths,18,,18,,,manual_transcription,,294,Winnebago and Omaha Agency,Winnebago,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,population,population,1167,,1167,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,citizens_dress_wholly,citizens_dress_wholly,300,,300,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,citizens_dress_in_part,citizens_dress_in_part,150,,150,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,can_use_english,can_use_english,350,,350,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,can_read,can_read,175,,175,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,births,births,61,,61,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEBRASKA,Winnebago and Omaha Agency,Omaha,tribe,deaths,deaths,12,,12,,,manual_transcription,,294,Winnebago and Omaha Agency,Omaha,1
+1884,population,1,NEVADA,Nevada Agency,Paiute,tribe,population,population,3580,,3580,,,manual_transcription,,294,Nevada Agency,Pi-Ute,1
+1884,population,1,NEVADA,Nevada Agency,Paiute,tribe,population,population,600,,600,,,manual_transcription,,294,Nevada Agency,Pah-Ute,2
+1884,population,1,NEVADA,Nevada Agency,Nevada Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,4000,,4000,,,manual_transcription,,294,Nevada Agency,Nevada Agency (bracketed),1
+1884,population,1,NEVADA,Nevada Agency,Nevada Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,180,,180,,,manual_transcription,,294,Nevada Agency,Nevada Agency (bracketed),1
+1884,population,1,NEVADA,Nevada Agency,Nevada Agency (bracketed),agency,can_use_english,can_use_english,800,,800,,,manual_transcription,,294,Nevada Agency,Nevada Agency (bracketed),1
+1884,population,1,NEVADA,Nevada Agency,Nevada Agency (bracketed),agency,can_read,can_read,28,,28,,,manual_transcription,,294,Nevada Agency,Nevada Agency (bracketed),1
+1884,population,1,NEVADA,Nevada Agency,Nevada Agency (bracketed),agency,births,births,180,,180,,,manual_transcription,,294,Nevada Agency,Nevada Agency (bracketed),1
+1884,population,1,NEVADA,Nevada Agency,Nevada Agency (bracketed),agency,deaths,deaths,140,,140,,,manual_transcription,,294,Nevada Agency,Nevada Agency (bracketed),1
+1884,population,1,NEVADA,Western Shoshone Agency,Shoshone,tribe,population,population,836,,836,,,manual_transcription,,294,Western Shoshone Agency,Shoshone,1
+1884,population,1,NEVADA,Western Shoshone Agency,Shoshone,tribe,can_use_english,can_use_english,75,,75,,,manual_transcription,,294,Western Shoshone Agency,Shoshone,1
+1884,population,1,NEVADA,Western Shoshone Agency,Shoshone,tribe,can_read,can_read,25,,25,,,manual_transcription,,294,Western Shoshone Agency,Shoshone,1
+1884,population,1,NEVADA,Western Shoshone Agency,Shoshone,tribe,births,births,15,,15,,,manual_transcription,,294,Western Shoshone Agency,Shoshone,1
+1884,population,1,NEVADA,Western Shoshone Agency,Shoshone,tribe,deaths,deaths,11,,11,,,manual_transcription,,294,Western Shoshone Agency,Shoshone,1
+1884,population,1,NEVADA,Indians wandering in Nevada,Indians wandering in Nevada,tribe,population,population,3300,report_of_1883,"a3,300",,,manual_transcription,,294,Indians wandering in Nevada,Indians wandering in Nevada,1
+1884,population,1,NEVADA,Indians wandering in Nevada,Indians wandering in Nevada,tribe,citizens_dress_wholly,citizens_dress_wholly,2750,,"a2,750",,,manual_transcription,,294,Indians wandering in Nevada,Indians wandering in Nevada,1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero Apache,tribe,population,population,900,,900,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero Apache,1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Jicarilla Apache,tribe,population,population,890,,890,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Jicarilla Apache,1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,4,,4,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,1786,,1786,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),agency,can_use_english,can_use_english,12,,12,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),agency,can_read,can_read,20,,20,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),agency,births,births,150,,150,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),1
+1884,population,1,NEW MEXICO,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),agency,deaths,deaths,25,,25,,,manual_transcription,,294,Mescalero and Jicarilla Agency,Mescalero and Jicarilla Agency (bracketed),1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,population,population,17200,,17200,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,citizens_dress_in_part,citizens_dress_in_part,10000,,10000,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,can_use_english,can_use_english,50,,50,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,can_read,can_read,25,,25,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,births,births,600,,600,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Navajo,tribe,deaths,deaths,400,,400,,,manual_transcription,,294,Navajo Agency,Navajo,1
+1884,population,1,NEW MEXICO,Navajo Agency,Moqui Pueblo,tribe,population,population,1813,report_of_1883,"a1,813",,,manual_transcription,,294,Navajo Agency,Moquis Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,population,population,9200,,9200,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,citizens_dress_wholly,citizens_dress_wholly,175,,175,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,citizens_dress_in_part,citizens_dress_in_part,9025,,9025,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,can_use_english,can_use_english,75,,75,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,can_read,can_read,150,,150,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,births,births,400,,400,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW MEXICO,Pueblo Agency,Pueblo,tribe,deaths,deaths,200,,200,,,manual_transcription,,294,Pueblo Agency,Pueblo,1
+1884,population,1,NEW YORK,New York Agency,Allegany Reserve: Seneca,tribe,population,population,793,,793,,,manual_transcription,,294,New York Agency,Allegany Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Allegany Reserve: Onondaga,tribe,population,population,86,,86,,,manual_transcription,,294,New York Agency,Allegany Reserve: Onondaga,1
+1884,population,1,NEW YORK,New York Agency,Allegany Reserve: Tonawanda,tribe,population,population,11,report_of_1883,a11,,,manual_transcription,,294,New York Agency,Allegany Reserve: Tonawanda,1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,890,,890,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_use_english,can_use_english,600,,600,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_read,can_read,350,,350,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,births,births,36,,36,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,deaths,deaths,46,,46,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),1
+1884,population,1,NEW YORK,New York Agency,Cattaraugus Reserve: Seneca,tribe,population,population,1310,,1310,,,manual_transcription,,294,New York Agency,Cattaraugus Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Cattaraugus Reserve: Onondaga,tribe,population,population,45,,45,,,manual_transcription,,294,New York Agency,Cattaraugus Reserve: Onondaga,1
+1884,population,1,NEW YORK,New York Agency,Cattaraugus Reserve: Cayuga,tribe,population,population,166,,166,,,manual_transcription,,294,New York Agency,Cattaraugus Reserve: Cayuga,1
+1884,population,1,NEW YORK,New York Agency,Cattaraugus Reserve: Tuscarora,tribe,population,population,4,report_of_1883,a4,,,manual_transcription,,294,New York Agency,Cattaraugus Reserve: Tuscarora,1
+1884,population,1,NEW YORK,New York Agency,Cattaraugus Reserve: Tonawanda,tribe,population,population,14,report_of_1883,a14,,,manual_transcription,,294,New York Agency,Cattaraugus Reserve: Tonawanda,1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,1539,,1539,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),2
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_use_english,can_use_english,900,,900,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),2
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_read,can_read,650,,650,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),2
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,births,births,54,,54,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),2
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,deaths,deaths,61,,61,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),2
+1884,population,1,NEW YORK,New York Agency,Oneida Reserve: Oneida,tribe,population,population,172,,172,,,manual_transcription,,294,New York Agency,Oneida Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,Oneida Reserve: Oneida,tribe,citizens_dress_wholly,citizens_dress_wholly,172,,172,,,manual_transcription,,294,New York Agency,Oneida Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,Oneida Reserve: Oneida,tribe,can_use_english,can_use_english,172,,172,,,manual_transcription,,294,New York Agency,Oneida Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,Oneida Reserve: Oneida,tribe,can_read,can_read,100,,100,,,manual_transcription,,294,New York Agency,Oneida Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,Oneida Reserve: Oneida,tribe,births,births,3,,3,,,manual_transcription,,294,New York Agency,Oneida Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,Oneida Reserve: Oneida,tribe,deaths,deaths,5,,5,,,manual_transcription,,294,New York Agency,Oneida Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,Cornplanter Reserve: Seneca,tribe,population,population,80,,80,,,manual_transcription,,294,New York Agency,Cornplanter Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Cornplanter Reserve: Seneca,tribe,citizens_dress_wholly,citizens_dress_wholly,80,,80,,,manual_transcription,,294,New York Agency,Cornplanter Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Cornplanter Reserve: Seneca,tribe,can_use_english,can_use_english,50,,50,,,manual_transcription,,294,New York Agency,Cornplanter Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Cornplanter Reserve: Seneca,tribe,can_read,can_read,20,,a20,,,manual_transcription,,294,New York Agency,Cornplanter Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Cornplanter Reserve: Seneca,tribe,births,births,3,,a3,,,manual_transcription,,294,New York Agency,Cornplanter Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Cornplanter Reserve: Seneca,tribe,deaths,deaths,8,,a8,,,manual_transcription,,294,New York Agency,Cornplanter Reserve: Seneca,1
+1884,population,1,NEW YORK,New York Agency,Onondaga Reserve: Onondaga,tribe,population,population,298,,298,,,manual_transcription,,294,New York Agency,Onondaga Reserve: Onondaga,1
+1884,population,1,NEW YORK,New York Agency,Onondaga Reserve: Tonawanda,tribe,population,population,3,report_of_1883,a3,,,manual_transcription,,294,New York Agency,Onondaga Reserve: Tonawanda,1
+1884,population,1,NEW YORK,New York Agency,Onondaga Reserve: Oneida,tribe,population,population,70,,70,,,manual_transcription,,294,New York Agency,Onondaga Reserve: Oneida,1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,371,,371,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),3
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_use_english,can_use_english,230,,230,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),3
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_read,can_read,120,,120,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),3
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,births,births,10,,10,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),3
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,deaths,deaths,12,,12,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),3
+1884,population,1,NEW YORK,New York Agency,Saint Regis: Saint Regis,tribe,population,population,937,,937,,,manual_transcription,,294,New York Agency,Saint Regis: Saint Regis,1
+1884,population,1,NEW YORK,New York Agency,Saint Regis: Saint Regis,tribe,citizens_dress_wholly,citizens_dress_wholly,937,,a937,,,manual_transcription,,294,New York Agency,Saint Regis: Saint Regis,1
+1884,population,1,NEW YORK,New York Agency,Saint Regis: Saint Regis,tribe,can_use_english,can_use_english,700,,a700,,,manual_transcription,,294,New York Agency,Saint Regis: Saint Regis,1
+1884,population,1,NEW YORK,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,tribe,population,population,557,,557,,,manual_transcription,,294,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,1
+1884,population,1,NEW YORK,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,tribe,citizens_dress_wholly,citizens_dress_wholly,557,,557,,,manual_transcription,,294,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,1
+1884,population,1,NEW YORK,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,tribe,can_use_english,can_use_english,300,,300,,,manual_transcription,,294,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,1
+1884,population,1,NEW YORK,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,tribe,can_read,can_read,225,,225,,,manual_transcription,,294,New York Agency,Tonawanda Reserve: Tonawanda band of Seneca,1
+1884,population,1,NEW YORK,New York Agency,Tuscarora Reserve: Tuscarora,tribe,population,population,419,,419,,,manual_transcription,,294,New York Agency,Tuscarora Reserve: Tuscarora,1
+1884,population,1,NEW YORK,New York Agency,Tuscarora Reserve: Onondaga,tribe,population,population,42,,42,,,manual_transcription,,294,New York Agency,Tuscarora Reserve: Onondaga,1
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,461,,461,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),4
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_use_english,can_use_english,300,,300,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),4
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,can_read,can_read,200,,200,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),4
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,births,births,8,,8,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),4
+1884,population,1,NEW YORK,New York Agency,New York Agency (bracketed),agency,deaths,deaths,32,,32,,,manual_transcription,,294,New York Agency,New York Agency (bracketed),4
+1884,population,1,NORTH CAROLINA,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",tribe,population,population,3100,,3100,,,manual_transcription,,294,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",1
+1884,population,1,NORTH CAROLINA,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",tribe,citizens_dress_wholly,citizens_dress_wholly,3100,,3100,,,manual_transcription,,294,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",1
+1884,population,1,NORTH CAROLINA,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",tribe,can_use_english,can_use_english,2600,,2600,,,manual_transcription,,294,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",1
+1884,population,1,NORTH CAROLINA,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",tribe,can_read,can_read,1000,,1000,,,manual_transcription,,294,Cherokee,"Eastern Cherokee in North Carolina, Georgia, and Tennessee",1
+1884,population,1,OREGON,Grande Ronde Agency,Clackama,tribe,population,population,54,,54,,,manual_transcription,,296,Grand Ronde Agency,Clackama,1
+1884,population,1,OREGON,Grande Ronde Agency,Rogue River,tribe,population,population,63,,63,,,manual_transcription,,296,Grand Ronde Agency,Rogue River,1
+1884,population,1,OREGON,Grande Ronde Agency,Umpqua,tribe,population,population,131,,131,,,manual_transcription,,296,Grand Ronde Agency,Umpqua,1
+1884,population,1,OREGON,Grande Ronde Agency,Remnants of other tribes,tribe,population,population,438,,438,,,manual_transcription,,296,Grand Ronde Agency,Remnants of other tribes,1
+1884,population,1,OREGON,Grande Ronde Agency,Grande Ronde Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,686,,686,,,manual_transcription,,296,Grand Ronde Agency,Grand Ronde Agency (bracketed),1
+1884,population,1,OREGON,Grande Ronde Agency,Grande Ronde Agency (bracketed),agency,can_use_english,can_use_english,600,,600,,,manual_transcription,,296,Grand Ronde Agency,Grand Ronde Agency (bracketed),1
+1884,population,1,OREGON,Grande Ronde Agency,Grande Ronde Agency (bracketed),agency,can_read,can_read,70,,70,,,manual_transcription,,296,Grand Ronde Agency,Grand Ronde Agency (bracketed),1
+1884,population,1,OREGON,Klamath Agency,Klamath,tribe,population,population,707,,707,,,manual_transcription,,296,Klamath Agency,Klamath,1
+1884,population,1,OREGON,Klamath Agency,Modoc,tribe,population,population,151,,151,,,manual_transcription,,296,Klamath Agency,Modoc,1
+1884,population,1,OREGON,Klamath Agency,Snake,tribe,population,population,165,,165,,,manual_transcription,,296,Klamath Agency,Snake,1
+1884,population,1,OREGON,Klamath Agency,Klamath Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,1023,,1023,,,manual_transcription,,296,Klamath Agency,Klamath Agency (bracketed),1
+1884,population,1,OREGON,Klamath Agency,Klamath Agency (bracketed),agency,can_use_english,can_use_english,595,,595,,,manual_transcription,,296,Klamath Agency,Klamath Agency (bracketed),1
+1884,population,1,OREGON,Klamath Agency,Klamath Agency (bracketed),agency,can_read,can_read,151,,151,,,manual_transcription,,296,Klamath Agency,Klamath Agency (bracketed),1
+1884,population,1,OREGON,Klamath Agency,Klamath Agency (bracketed),agency,births,births,40,,40,,,manual_transcription,,296,Klamath Agency,Klamath Agency (bracketed),1
+1884,population,1,OREGON,Klamath Agency,Klamath Agency (bracketed),agency,deaths,deaths,38,,38,,,manual_transcription,,296,Klamath Agency,Klamath Agency (bracketed),1
+1884,population,1,OREGON,Siletz Agency,Alsea,tribe,population,population,98,report_of_1883,a98,,,manual_transcription,,296,Siletz Agency,Alsea,1
+1884,population,1,OREGON,Siletz Agency,Chasta Costa,tribe,population,population,55,report_of_1883,a55,,,manual_transcription,,296,Siletz Agency,Chasta Costa,1
+1884,population,1,OREGON,Siletz Agency,Chetco,tribe,population,population,68,report_of_1883,a68,,,manual_transcription,,296,Siletz Agency,Chetco,1
+1884,population,1,OREGON,Siletz Agency,Tootootna,tribe,population,population,83,report_of_1883,a83,,,manual_transcription,,296,Siletz Agency,Tootootna,1
+1884,population,1,OREGON,Siletz Agency,Coos,tribe,population,population,73,report_of_1883,a73,,,manual_transcription,,296,Siletz Agency,Coos,1
+1884,population,1,OREGON,Siletz Agency,Umpqua,tribe,population,population,20,report_of_1883,a20,,,manual_transcription,,296,Siletz Agency,Umpqua,1
+1884,population,1,OREGON,Siletz Agency,Coquille,tribe,population,population,114,report_of_1883,a114,,,manual_transcription,,296,Siletz Agency,Coquill,1
+1884,population,1,OREGON,Siletz Agency,Euchre,tribe,population,population,40,report_of_1883,a40,,,manual_transcription,,296,Siletz Agency,Euchre,1
+1884,population,1,OREGON,Siletz Agency,Nultonatna,tribe,population,population,33,report_of_1883,a33,,,manual_transcription,,296,Siletz Agency,Nultonatna,1
+1884,population,1,OREGON,Siletz Agency,Galise Creek,tribe,population,population,37,report_of_1883,a37,,,manual_transcription,,296,Siletz Agency,Galise Creek,1
+1884,population,1,OREGON,Siletz Agency,Joshua,tribe,population,population,44,report_of_1883,a44,,,manual_transcription,,296,Siletz Agency,Joshua,1
+1884,population,1,OREGON,Siletz Agency,Klamath,tribe,population,population,46,report_of_1883,a46,,,manual_transcription,,296,Siletz Agency,Klamath,1
+1884,population,1,OREGON,Siletz Agency,Sixes,tribe,population,population,53,report_of_1883,a53,,,manual_transcription,,296,Siletz Agency,Sixes,1
+1884,population,1,OREGON,Siletz Agency,Macnootna,tribe,population,population,40,report_of_1883,a40,,,manual_transcription,,296,Siletz Agency,Macnootna,1
+1884,population,1,OREGON,Siletz Agency,Nestucca,tribe,population,population,37,report_of_1883,a37,,,manual_transcription,,296,Siletz Agency,Neztucca,1
+1884,population,1,OREGON,Siletz Agency,Rogue River,tribe,population,population,53,report_of_1883,a53,,,manual_transcription,,296,Siletz Agency,Rogue River,1
+1884,population,1,OREGON,Siletz Agency,Salmon River,tribe,population,population,18,report_of_1883,a18,,,manual_transcription,,296,Siletz Agency,Salmon River,1
+1884,population,1,OREGON,Siletz Agency,Siuslaw,tribe,population,population,85,report_of_1883,a85,,,manual_transcription,,296,Siletz Agency,Siuslaw,1
+1884,population,1,OREGON,Siletz Agency,Siletz Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,997,,997,,,manual_transcription,,296,Siletz Agency,Siletz Agency (bracketed),1
+1884,population,1,OREGON,Siletz Agency,Siletz Agency (bracketed),agency,can_use_english,can_use_english,600,,600,,,manual_transcription,,296,Siletz Agency,Siletz Agency (bracketed),1
+1884,population,1,OREGON,Siletz Agency,Siletz Agency (bracketed),agency,can_read,can_read,135,,135,,,manual_transcription,,296,Siletz Agency,Siletz Agency (bracketed),1
+1884,population,1,OREGON,Siletz Agency,Siletz Agency (bracketed),agency,births,births,28,,28,,,manual_transcription,,296,Siletz Agency,Siletz Agency (bracketed),1
+1884,population,1,OREGON,Siletz Agency,Siletz Agency (bracketed),agency,deaths,deaths,31,,31,,,manual_transcription,,296,Siletz Agency,Siletz Agency (bracketed),1
+1884,population,1,OREGON,Umatilla Agency,Walla Walla,tribe,population,population,240,,240,,,manual_transcription,,296,Umatilla Agency,Walla Walla,1
+1884,population,1,OREGON,Umatilla Agency,Cayuse,tribe,population,population,340,,340,,,manual_transcription,,296,Umatilla Agency,Cayuse,1
+1884,population,1,OREGON,Umatilla Agency,Umatilla,tribe,population,population,150,,150,,,manual_transcription,,296,Umatilla Agency,Umatilla,1
+1884,population,1,OREGON,Umatilla Agency,Umatilla Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,200,,200,,,manual_transcription,,296,Umatilla Agency,Umatilla Agency (bracketed),1
+1884,population,1,OREGON,Umatilla Agency,Umatilla Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,530,,530,,,manual_transcription,,296,Umatilla Agency,Umatilla Agency (bracketed),1
+1884,population,1,OREGON,Umatilla Agency,Umatilla Agency (bracketed),agency,can_use_english,can_use_english,150,,150,,,manual_transcription,,296,Umatilla Agency,Umatilla Agency (bracketed),1
+1884,population,1,OREGON,Umatilla Agency,Umatilla Agency (bracketed),agency,can_read,can_read,42,,42,,,manual_transcription,,296,Umatilla Agency,Umatilla Agency (bracketed),1
+1884,population,1,OREGON,Umatilla Agency,Umatilla Agency (bracketed),agency,births,births,20,,20,,,manual_transcription,,296,Umatilla Agency,Umatilla Agency (bracketed),1
+1884,population,1,OREGON,Umatilla Agency,Umatilla Agency (bracketed),agency,deaths,deaths,14,,14,,,manual_transcription,,296,Umatilla Agency,Umatilla Agency (bracketed),1
+1884,population,1,OREGON,Warm Springs Agency,Warm Spring,tribe,population,population,427,,427,,,manual_transcription,,296,Warm Springs Agency,Warm Spring,1
+1884,population,1,OREGON,Warm Springs Agency,Wasco,tribe,population,population,261,,261,,,manual_transcription,,296,Warm Springs Agency,Wasco,1
+1884,population,1,OREGON,Warm Springs Agency,Tenino,tribe,population,population,74,,74,,,manual_transcription,,296,Warm Springs Agency,Tenino,1
+1884,population,1,OREGON,Warm Springs Agency,John Day,tribe,population,population,52,,52,,,manual_transcription,,296,Warm Springs Agency,John Day,1
+1884,population,1,OREGON,Warm Springs Agency,Paiute,tribe,population,population,5,,5,,,manual_transcription,,296,Warm Springs Agency,Pi-Ute,1
+1884,population,1,OREGON,Warm Springs Agency,Warm Springs Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,700,,700,,,manual_transcription,,296,Warm Springs Agency,Warm Springs Agency (bracketed),1
+1884,population,1,OREGON,Warm Springs Agency,Warm Springs Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,119,,119,,,manual_transcription,,296,Warm Springs Agency,Warm Springs Agency (bracketed),1
+1884,population,1,OREGON,Warm Springs Agency,Warm Springs Agency (bracketed),agency,can_use_english,can_use_english,40,,40,,,manual_transcription,,296,Warm Springs Agency,Warm Springs Agency (bracketed),1
+1884,population,1,OREGON,Warm Springs Agency,Warm Springs Agency (bracketed),agency,can_read,can_read,80,,80,,,manual_transcription,,296,Warm Springs Agency,Warm Springs Agency (bracketed),1
+1884,population,1,OREGON,Warm Springs Agency,Warm Springs Agency (bracketed),agency,births,births,40,,40,,,manual_transcription,,296,Warm Springs Agency,Warm Springs Agency (bracketed),1
+1884,population,1,OREGON,Warm Springs Agency,Warm Springs Agency (bracketed),agency,deaths,deaths,25,,25,,,manual_transcription,,296,Warm Springs Agency,Warm Springs Agency (bracketed),1
+1884,population,1,OREGON,Indians in Oregon not under an Agent,Indians roaming on Columbia River,tribe,population,population,800,report_of_1883,a800,,,manual_transcription,,296,Indians in Oregon not under an Agent,Indians roaming on Columbia River,1
+1884,population,1,TEXAS,Tonkawa Special Agency,Lipan,tribe,population,population,19,,19,,,manual_transcription,,296,Tonkawa Special Agency,Lipan,1
+1884,population,1,TEXAS,Tonkawa Special Agency,Tonkawa,tribe,population,population,78,,78,,,manual_transcription,,296,Tonkawa Special Agency,Tonkawa,1
+1884,population,1,TEXAS,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,97,,97,,,manual_transcription,,296,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),1
+1884,population,1,TEXAS,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),agency,can_use_english,can_use_english,60,,60,,,manual_transcription,,296,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),1
+1884,population,1,TEXAS,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),agency,can_read,can_read,1,,1,,,manual_transcription,,296,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),1
+1884,population,1,TEXAS,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),agency,births,births,3,,3,,,manual_transcription,,296,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),1
+1884,population,1,TEXAS,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),agency,deaths,deaths,4,,4,,,manual_transcription,,296,Tonkawa Special Agency,Tonkawa Special Agency (bracketed),1
+1884,population,1,TEXAS,Indians in Texas not under an Agent,"Alabama, Cushatta, and Muskokee",tribe,population,population,290,report_of_1883,a290,,,manual_transcription,,296,Indians in Texas not under an Agent,"Alabama, Cushatta, and Muskokee",1
+1884,population,1,UTAH,Ouray Agency,Ute,tribe,population,population,1250,,1250,,,manual_transcription,,298,Ouray Agency,Ute,1
+1884,population,1,UTAH,Ouray Agency,Ute,tribe,citizens_dress_wholly,citizens_dress_wholly,10,,10,,,manual_transcription,,298,Ouray Agency,Ute,1
+1884,population,1,UTAH,Ouray Agency,Ute,tribe,citizens_dress_in_part,citizens_dress_in_part,1240,,1240,,,manual_transcription,,298,Ouray Agency,Ute,1
+1884,population,1,UTAH,Ouray Agency,Ute,tribe,can_use_english,can_use_english,6,,6,,,manual_transcription,,298,Ouray Agency,Ute,1
+1884,population,1,UTAH,Ouray Agency,Ute,tribe,births,births,32,,32,,,manual_transcription,,298,Ouray Agency,Ute,1
+1884,population,1,UTAH,Ouray Agency,Ute,tribe,deaths,deaths,13,,13,,,manual_transcription,,298,Ouray Agency,Ute,1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Ute,tribe,population,population,528,,528,,,manual_transcription,,298,Uintah Valley Agency,Uintah Ute,1
+1884,population,1,UTAH,Uintah Valley Agency,White River Ute,tribe,population,population,531,,531,,,manual_transcription,,298,Uintah Valley Agency,White River Ute,1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Valley Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,24,,24,,,manual_transcription,,298,Uintah Valley Agency,Uintah Valley Agency (bracketed),1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Valley Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,1035,,1035,,,manual_transcription,,298,Uintah Valley Agency,Uintah Valley Agency (bracketed),1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Valley Agency (bracketed),agency,can_use_english,can_use_english,56,,56,,,manual_transcription,,298,Uintah Valley Agency,Uintah Valley Agency (bracketed),1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Valley Agency (bracketed),agency,can_read,can_read,25,,25,,,manual_transcription,,298,Uintah Valley Agency,Uintah Valley Agency (bracketed),1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Valley Agency (bracketed),agency,births,births,36,,36,,,manual_transcription,,298,Uintah Valley Agency,Uintah Valley Agency (bracketed),1
+1884,population,1,UTAH,Uintah Valley Agency,Uintah Valley Agency (bracketed),agency,deaths,deaths,28,,28,,,manual_transcription,,298,Uintah Valley Agency,Uintah Valley Agency (bracketed),1
+1884,population,1,UTAH,Indians in Utah not under an agent,Pah-Vant,tribe,population,population,134,report_of_1883,a134,,,manual_transcription,,298,Indians in Utah not under an agent,Pah-Vant,1
+1884,population,1,UTAH,Indians in Utah not under an agent,Goshute,tribe,population,population,256,report_of_1883,a256,,,manual_transcription,,298,Indians in Utah not under an agent,Goship Ute,1
+1884,population,1,WASHINGTON,Colville Agency,Colville,tribe,population,population,670,,670,,,manual_transcription,,298,Colville Agency,Colville,1
+1884,population,1,WASHINGTON,Colville Agency,Lake,tribe,population,population,333,,333,,,manual_transcription,,298,Colville Agency,Lake,1
+1884,population,1,WASHINGTON,Colville Agency,Okanagan,tribe,population,population,330,,330,,,manual_transcription,,298,Colville Agency,O'Kanagan,1
+1884,population,1,WASHINGTON,Colville Agency,San Poel,tribe,population,population,400,,400,,,manual_transcription,,298,Colville Agency,San Poel,1
+1884,population,1,WASHINGTON,Colville Agency,Methow,tribe,population,population,315,,315,,,manual_transcription,,298,Colville Agency,Methow,1
+1884,population,1,WASHINGTON,Colville Agency,Spokane,tribe,population,population,685,,685,,,manual_transcription,,298,Colville Agency,Spokane,1
+1884,population,1,WASHINGTON,Colville Agency,Kalispel,tribe,population,population,400,,400,,,manual_transcription,,298,Colville Agency,Calispel,1
+1884,population,1,WASHINGTON,Colville Agency,Colville Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,3120,,3120,,,manual_transcription,,298,Colville Agency,Colville Agency (bracketed),1
+1884,population,1,WASHINGTON,Colville Agency,Colville Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,500,,500,,,manual_transcription,,298,Colville Agency,Colville Agency (bracketed),1
+1884,population,1,WASHINGTON,Colville Agency,Colville Agency (bracketed),agency,can_use_english,can_use_english,400,,400,,,manual_transcription,,298,Colville Agency,Colville Agency (bracketed),1
+1884,population,1,WASHINGTON,Colville Agency,Colville Agency (bracketed),agency,can_read,can_read,300,,300,,,manual_transcription,,298,Colville Agency,Colville Agency (bracketed),1
+1884,population,1,WASHINGTON,Colville Agency,Coeur d'Aléne,tribe,population,population,487,,487,,,manual_transcription,,298,Colville Agency,Coeur d'Aléne,1
+1884,population,1,WASHINGTON,Colville Agency,Coeur d'Aléne,tribe,citizens_dress_wholly,citizens_dress_wholly,487,,487,,,manual_transcription,,298,Colville Agency,Coeur d'Aléne,1
+1884,population,1,WASHINGTON,Colville Agency,Coeur d'Aléne,tribe,can_use_english,can_use_english,250,,250,,,manual_transcription,,298,Colville Agency,Coeur d'Aléne,1
+1884,population,1,WASHINGTON,Colville Agency,Coeur d'Aléne,tribe,can_read,can_read,85,,85,,,manual_transcription,,298,Colville Agency,Coeur d'Aléne,1
+1884,population,1,WASHINGTON,Colville Agency,Coeur d'Aléne,tribe,births,births,23,,23,,,manual_transcription,,298,Colville Agency,Coeur d'Aléne,1
+1884,population,1,WASHINGTON,Colville Agency,Coeur d'Aléne,tribe,deaths,deaths,18,,18,,,manual_transcription,,298,Colville Agency,Coeur d'Aléne,1
+1884,population,1,WASHINGTON,Neah Bay Agency,Makah,tribe,population,population,510,,510,,,manual_transcription,,298,Neah Bay Agency,Makah,1
+1884,population,1,WASHINGTON,Neah Bay Agency,Quillehute,tribe,population,population,250,,250,,,manual_transcription,,298,Neah Bay Agency,Quillehute,1
+1884,population,1,WASHINGTON,Neah Bay Agency,Neah Bay Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,298,Neah Bay Agency,Neah Bay Agency (bracketed),1
+1884,population,1,WASHINGTON,Neah Bay Agency,Neah Bay Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,360,,360,,,manual_transcription,,298,Neah Bay Agency,Neah Bay Agency (bracketed),1
+1884,population,1,WASHINGTON,Neah Bay Agency,Neah Bay Agency (bracketed),agency,can_use_english,can_use_english,75,,75,,,manual_transcription,,298,Neah Bay Agency,Neah Bay Agency (bracketed),1
+1884,population,1,WASHINGTON,Neah Bay Agency,Neah Bay Agency (bracketed),agency,can_read,can_read,63,,63,,,manual_transcription,,298,Neah Bay Agency,Neah Bay Agency (bracketed),1
+1884,population,1,WASHINGTON,Neah Bay Agency,Neah Bay Agency (bracketed),agency,births,births,14,,14,,,manual_transcription,,298,Neah Bay Agency,Neah Bay Agency (bracketed),1
+1884,population,1,WASHINGTON,Neah Bay Agency,Neah Bay Agency (bracketed),agency,deaths,deaths,15,,15,,,manual_transcription,,298,Neah Bay Agency,Neah Bay Agency (bracketed),1
+1884,population,1,WASHINGTON,Quinaielt Agency,Quinaielt,tribe,population,population,106,,106,,,manual_transcription,,298,Quinaielt Agency,Quinaielt,1
+1884,population,1,WASHINGTON,Quinaielt Agency,Queet,tribe,population,population,84,,84,,,manual_transcription,,298,Quinaielt Agency,Queet,1
+1884,population,1,WASHINGTON,Quinaielt Agency,Hoh,tribe,population,population,64,,64,,,manual_transcription,,298,Quinaielt Agency,Hoh,1
+1884,population,1,WASHINGTON,Quinaielt Agency,Chehalis and Gray's Harbor,tribe,population,population,120,,120,,,manual_transcription,,298,Quinaielt Agency,Chehalis and Gray's Harbor,1
+1884,population,1,WASHINGTON,Quinaielt Agency,Shoalwater Bay,tribe,population,population,116,,116,,,manual_transcription,,298,Quinaielt Agency,Shoalwater Bay,1
+1884,population,1,WASHINGTON,Quinaielt Agency,Quinaielt Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,490,,490,,,manual_transcription,,298,Quinaielt Agency,Quinaielt Agency (bracketed),1
+1884,population,1,WASHINGTON,Quinaielt Agency,Quinaielt Agency (bracketed),agency,can_use_english,can_use_english,40,,40,,,manual_transcription,,298,Quinaielt Agency,Quinaielt Agency (bracketed),1
+1884,population,1,WASHINGTON,Quinaielt Agency,Quinaielt Agency (bracketed),agency,can_read,can_read,34,,34,,,manual_transcription,,298,Quinaielt Agency,Quinaielt Agency (bracketed),1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Puyallup,tribe,population,population,565,,565,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Puyallup,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Puyallup,tribe,citizens_dress_wholly,citizens_dress_wholly,565,,565,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Puyallup,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Puyallup,tribe,can_use_english,can_use_english,375,,375,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Puyallup,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Puyallup,tribe,can_read,can_read,107,,107,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Puyallup,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Puyallup,tribe,births,births,21,,21,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Puyallup,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Puyallup,tribe,deaths,deaths,10,,10,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Puyallup,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Chehalis,tribe,population,population,142,,142,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Chehalis,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Chehalis,tribe,citizens_dress_wholly,citizens_dress_wholly,142,,142,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Chehalis,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Chehalis,tribe,can_use_english,can_use_english,135,,135,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Chehalis,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Chehalis,tribe,can_read,can_read,33,,33,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Chehalis,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Chehalis,tribe,births,births,4,,4,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Chehalis,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Chehalis,tribe,deaths,deaths,4,,4,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Chehalis,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Nisqually,tribe,population,population,205,,205,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Nisqually,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Nisqually,tribe,citizens_dress_wholly,citizens_dress_wholly,205,,205,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Nisqually,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Nisqually,tribe,can_use_english,can_use_english,85,,85,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Nisqually,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Nisqually,tribe,can_read,can_read,43,,43,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Nisqually,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Nisqually,tribe,births,births,7,,7,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Nisqually,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Nisqually,tribe,deaths,deaths,13,,13,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Nisqually,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Squaxin,tribe,population,population,128,,128,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Squaxin,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Squaxin,tribe,citizens_dress_wholly,citizens_dress_wholly,128,,128,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Squaxin,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Squaxin,tribe,can_use_english,can_use_english,52,,52,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Squaxin,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Squaxin,tribe,can_read,can_read,19,,19,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Squaxin,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Squaxin,tribe,births,births,6,,6,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Squaxin,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,Squaxin,tribe,deaths,deaths,12,,12,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,Squaxin,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Klallam,tribe,population,population,401,,401,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Klallam,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Klallam,tribe,citizens_dress_wholly,citizens_dress_wholly,401,,401,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Klallam,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Klallam,tribe,can_use_english,can_use_english,75,,75,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Klallam,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Klallam,tribe,can_read,can_read,40,,40,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Klallam,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Klallam,tribe,births,births,6,,6,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Klallam,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Klallam,tribe,deaths,deaths,28,,28,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Klallam,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Kokomish,tribe,population,population,230,,230,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Kokomish,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Kokomish,tribe,citizens_dress_wholly,citizens_dress_wholly,230,,230,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Kokomish,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Kokomish,tribe,can_use_english,can_use_english,124,,124,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Kokomish,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Kokomish,tribe,can_read,can_read,48,,48,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Kokomish,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Kokomish,tribe,births,births,3,,3,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Kokomish,1
+1884,population,1,WASHINGTON,Nisqually and S'Kokomish Agency,S'Kokomish,tribe,deaths,deaths,12,,12,,,manual_transcription,,298,Nisqually and S'Kokomish Agency,S'Kokomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,population,population,500,,500,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,citizens_dress_in_part,citizens_dress_in_part,100,,100,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,can_use_english,can_use_english,80,,80,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,can_read,can_read,40,,40,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,births,births,12,,12,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Tulalip,tribe,deaths,deaths,25,,25,,,manual_transcription,,298,Tulalip Agency,Tulalip,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,population,population,150,,150,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,citizens_dress_wholly,citizens_dress_wholly,110,,110,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,citizens_dress_in_part,citizens_dress_in_part,40,,40,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,can_use_english,can_use_english,70,,70,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,can_read,can_read,15,,15,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,births,births,4,,4,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Madison,tribe,deaths,deaths,3,,3,,,manual_transcription,,298,Tulalip Agency,Madison,1
+1884,population,1,WASHINGTON,Tulalip Agency,Muckleshoot,tribe,population,population,85,,85,,,manual_transcription,,298,Tulalip Agency,Muckleshoot,1
+1884,population,1,WASHINGTON,Tulalip Agency,Muckleshoot,tribe,citizens_dress_wholly,citizens_dress_wholly,60,,60,,,manual_transcription,,298,Tulalip Agency,Muckleshoot,1
+1884,population,1,WASHINGTON,Tulalip Agency,Muckleshoot,tribe,citizens_dress_in_part,citizens_dress_in_part,25,,25,,,manual_transcription,,298,Tulalip Agency,Muckleshoot,1
+1884,population,1,WASHINGTON,Tulalip Agency,Muckleshoot,tribe,can_use_english,can_use_english,30,,30,,,manual_transcription,,298,Tulalip Agency,Muckleshoot,1
+1884,population,1,WASHINGTON,Tulalip Agency,Muckleshoot,tribe,can_read,can_read,20,,20,,,manual_transcription,,298,Tulalip Agency,Muckleshoot,1
+1884,population,1,WASHINGTON,Tulalip Agency,Muckleshoot,tribe,births,births,5,,5,,,manual_transcription,,298,Tulalip Agency,Muckleshoot,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,population,population,175,,175,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,citizens_dress_wholly,citizens_dress_wholly,125,,125,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,citizens_dress_in_part,citizens_dress_in_part,50,,50,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,can_use_english,can_use_english,40,,40,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,can_read,can_read,15,,15,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,births,births,10,,10,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Swinomish,tribe,deaths,deaths,5,,5,,,manual_transcription,,298,Tulalip Agency,Swinomish,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,population,population,275,,275,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,citizens_dress_wholly,citizens_dress_wholly,200,,200,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,citizens_dress_in_part,citizens_dress_in_part,75,,75,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,can_use_english,can_use_english,50,,50,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,can_read,can_read,40,,40,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,births,births,5,,5,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Tulalip Agency,Lummi,tribe,deaths,deaths,10,,10,,,manual_transcription,,298,Tulalip Agency,Lummi,1
+1884,population,1,WASHINGTON,Yakama Agency,"Yakama, Klickitat, Pisquose, Wenatshepum, Seapcat, Paiute, and others",tribe,population,population,3120,,3120,,,manual_transcription,,298,Yakama Agency,"Yakama, Klikitat, Pisquouse, Wenatshe-pam, Seapcat, Pi-Ute, and others",1
+1884,population,1,WASHINGTON,Yakama Agency,"Yakama, Klickitat, Pisquose, Wenatshepum, Seapcat, Paiute, and others",tribe,citizens_dress_wholly,citizens_dress_wholly,1400,,1400,,,manual_transcription,,298,Yakama Agency,"Yakama, Klikitat, Pisquouse, Wenatshe-pam, Seapcat, Pi-Ute, and others",1
+1884,population,1,WASHINGTON,Yakama Agency,"Yakama, Klickitat, Pisquose, Wenatshepum, Seapcat, Paiute, and others",tribe,citizens_dress_in_part,citizens_dress_in_part,1100,,1100,,,manual_transcription,,298,Yakama Agency,"Yakama, Klikitat, Pisquouse, Wenatshe-pam, Seapcat, Pi-Ute, and others",1
+1884,population,1,WASHINGTON,Yakama Agency,"Yakama, Klickitat, Pisquose, Wenatshepum, Seapcat, Paiute, and others",tribe,can_use_english,can_use_english,350,,350,,,manual_transcription,,298,Yakama Agency,"Yakama, Klikitat, Pisquouse, Wenatshe-pam, Seapcat, Pi-Ute, and others",1
+1884,population,1,WASHINGTON,Yakama Agency,"Yakama, Klickitat, Pisquose, Wenatshepum, Seapcat, Paiute, and others",tribe,can_read,can_read,350,,350,,,manual_transcription,,298,Yakama Agency,"Yakama, Klikitat, Pisquouse, Wenatshe-pam, Seapcat, Pi-Ute, and others",1
+1884,population,1,WASHINGTON,Indians in Washington Territory not under an agent,Moses's band on Columbia Reservation,tribe,population,population,150,report_of_1883,a150,,,manual_transcription,,300,Indians in Washington Territory not under an agent,Moses' band on Columbia Reservation,1
+1884,population,1,WISCONSIN,Green Bay Agency,Oneida,tribe,population,population,1500,,1500,,,manual_transcription,,300,Green Bay Agency,Oneida,1
+1884,population,1,WISCONSIN,Green Bay Agency,Oneida,tribe,citizens_dress_wholly,citizens_dress_wholly,1500,,1500,,,manual_transcription,,300,Green Bay Agency,Oneida,1
+1884,population,1,WISCONSIN,Green Bay Agency,Oneida,tribe,can_use_english,can_use_english,800,,800,,,manual_transcription,,300,Green Bay Agency,Oneida,1
+1884,population,1,WISCONSIN,Green Bay Agency,Oneida,tribe,can_read,can_read,800,,800,,,manual_transcription,,300,Green Bay Agency,Oneida,1
+1884,population,1,WISCONSIN,Green Bay Agency,Oneida,tribe,births,births,86,,86,,,manual_transcription,,300,Green Bay Agency,Oneida,1
+1884,population,1,WISCONSIN,Green Bay Agency,Oneida,tribe,deaths,deaths,62,,62,,,manual_transcription,,300,Green Bay Agency,Oneida,1
+1884,population,1,WISCONSIN,Green Bay Agency,Stockbridge,tribe,population,population,186,,186,,,manual_transcription,,300,Green Bay Agency,Stockbridge,1
+1884,population,1,WISCONSIN,Green Bay Agency,Stockbridge,tribe,citizens_dress_wholly,citizens_dress_wholly,136,,136,,,manual_transcription,,300,Green Bay Agency,Stockbridge,1
+1884,population,1,WISCONSIN,Green Bay Agency,Stockbridge,tribe,can_use_english,can_use_english,136,,136,,,manual_transcription,,300,Green Bay Agency,Stockbridge,1
+1884,population,1,WISCONSIN,Green Bay Agency,Stockbridge,tribe,can_read,can_read,75,,75,,,manual_transcription,,300,Green Bay Agency,Stockbridge,1
+1884,population,1,WISCONSIN,Green Bay Agency,Stockbridge,tribe,births,births,4,,4,,,manual_transcription,,300,Green Bay Agency,Stockbridge,1
+1884,population,1,WISCONSIN,Green Bay Agency,Stockbridge,tribe,deaths,deaths,6,,6,,,manual_transcription,,300,Green Bay Agency,Stockbridge,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,population,population,1400,,1400,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,citizens_dress_wholly,citizens_dress_wholly,1200,,1200,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,citizens_dress_in_part,citizens_dress_in_part,200,,200,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,can_use_english,can_use_english,250,,250,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,can_read,can_read,350,,350,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,births,births,78,,78,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,Green Bay Agency,Menomonee,tribe,deaths,deaths,62,,62,,,manual_transcription,,300,Green Bay Agency,Menomonee,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Red Cliff,tribe,population,population,214,,214,,,manual_transcription,,300,La Point Agency,Chippewa at Red Cliff,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Red Cliff,tribe,citizens_dress_wholly,citizens_dress_wholly,214,,214,,,manual_transcription,,300,La Point Agency,Chippewa at Red Cliff,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Red Cliff,tribe,can_use_english,can_use_english,175,,175,,,manual_transcription,,300,La Point Agency,Chippewa at Red Cliff,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Red Cliff,tribe,can_read,can_read,165,,165,,,manual_transcription,,300,La Point Agency,Chippewa at Red Cliff,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Red Cliff,tribe,births,births,20,,20,,,manual_transcription,,300,La Point Agency,Chippewa at Red Cliff,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Red Cliff,tribe,deaths,deaths,13,,13,,,manual_transcription,,300,La Point Agency,Chippewa at Red Cliff,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,population,population,500,,500,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,citizens_dress_wholly,citizens_dress_wholly,400,,400,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,citizens_dress_in_part,citizens_dress_in_part,100,,100,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,can_use_english,can_use_english,250,,250,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,can_read,can_read,250,,250,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,births,births,12,,12,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bad River,tribe,deaths,deaths,27,,27,,,manual_transcription,,300,La Point Agency,Chippewa at Bad River,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,population,population,1041,,1041,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,citizens_dress_wholly,citizens_dress_wholly,850,,850,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,citizens_dress_in_part,citizens_dress_in_part,191,,191,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,can_use_english,can_use_english,520,,520,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,can_read,can_read,80,,80,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,births,births,30,,30,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac Court d'Oreilles,tribe,deaths,deaths,50,,50,,,manual_transcription,,300,La Point Agency,Chippewa at Lac Court d'Oreille,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Fond du Lac,tribe,population,population,403,,403,,,manual_transcription,,300,La Point Agency,Chippewa at Fond du Lac,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Fond du Lac,tribe,citizens_dress_wholly,citizens_dress_wholly,215,,215,,,manual_transcription,,300,La Point Agency,Chippewa at Fond du Lac,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Fond du Lac,tribe,can_use_english,can_use_english,45,,45,,,manual_transcription,,300,La Point Agency,Chippewa at Fond du Lac,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Fond du Lac,tribe,can_read,can_read,65,,65,,,manual_transcription,,300,La Point Agency,Chippewa at Fond du Lac,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Fond du Lac,tribe,births,births,26,,26,,,manual_transcription,,300,La Point Agency,Chippewa at Fond du Lac,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Fond du Lac,tribe,deaths,deaths,8,,8,,,manual_transcription,,300,La Point Agency,Chippewa at Fond du Lac,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Grand Portage,tribe,population,population,258,,258,,,manual_transcription,,300,La Point Agency,Chippewa at Grand Portage,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Grand Portage,tribe,citizens_dress_wholly,citizens_dress_wholly,258,,258,,,manual_transcription,,300,La Point Agency,Chippewa at Grand Portage,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Grand Portage,tribe,can_use_english,can_use_english,75,,75,,,manual_transcription,,300,La Point Agency,Chippewa at Grand Portage,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Grand Portage,tribe,can_read,can_read,44,,44,,,manual_transcription,,300,La Point Agency,Chippewa at Grand Portage,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Grand Portage,tribe,births,births,10,,10,,,manual_transcription,,300,La Point Agency,Chippewa at Grand Portage,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Grand Portage,tribe,deaths,deaths,7,,7,,,manual_transcription,,300,La Point Agency,Chippewa at Grand Portage,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bois Forte,tribe,population,population,665,,665,,,manual_transcription,,300,La Point Agency,Chippewa at Bois Forte,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bois Forte,tribe,citizens_dress_wholly,citizens_dress_wholly,250,,250,,,manual_transcription,,300,La Point Agency,Chippewa at Bois Forte,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bois Forte,tribe,citizens_dress_in_part,citizens_dress_in_part,415,,415,,,manual_transcription,,300,La Point Agency,Chippewa at Bois Forte,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bois Forte,tribe,can_read,can_read,50,,50,,,manual_transcription,,300,La Point Agency,Chippewa at Bois Forte,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bois Forte,tribe,births,births,17,,17,,,manual_transcription,,300,La Point Agency,Chippewa at Bois Forte,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Bois Forte,tribe,deaths,deaths,12,,12,,,manual_transcription,,300,La Point Agency,Chippewa at Bois Forte,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac du Flambeau,tribe,population,population,511,,511,,,manual_transcription,,300,La Point Agency,Chippewa at Lac du Flambeau,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac du Flambeau,tribe,citizens_dress_wholly,citizens_dress_wholly,500,,500,,,manual_transcription,,300,La Point Agency,Chippewa at Lac du Flambeau,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac du Flambeau,tribe,citizens_dress_in_part,citizens_dress_in_part,11,,11,,,manual_transcription,,300,La Point Agency,Chippewa at Lac du Flambeau,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac du Flambeau,tribe,can_use_english,can_use_english,25,,25,,,manual_transcription,,300,La Point Agency,Chippewa at Lac du Flambeau,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac du Flambeau,tribe,births,births,12,,12,,,manual_transcription,,300,La Point Agency,Chippewa at Lac du Flambeau,1
+1884,population,1,WISCONSIN,La Point Agency,Chippewa at Lac du Flambeau,tribe,deaths,deaths,22,,22,,,manual_transcription,,300,La Point Agency,Chippewa at Lac du Flambeau,1
+1884,population,1,WISCONSIN,Indians in Wisconsin not under an agent,Winnebago,tribe,population,population,930,report_of_1883,a930,,,manual_transcription,,300,Indians in Wisconsin not under an agent,Winnebago,1
+1884,population,1,WISCONSIN,Indians in Wisconsin not under an agent,Pottawatomie (Prairie band),tribe,population,population,280,report_of_1883,a280,,,manual_transcription,,300,Indians in Wisconsin not under an agent,Pottawatomie (Prairie band),1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone,tribe,population,population,890,,890,,,manual_transcription,,300,Shoshone Agency,Shoshone,1
+1884,population,1,WYOMING,Shoshone Agency,Northern Arapaho,tribe,population,population,965,,965,,,manual_transcription,,300,Shoshone Agency,Northern Arapaho,1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone Agency (bracketed),agency,citizens_dress_wholly,citizens_dress_wholly,100,,100,,,manual_transcription,,300,Shoshone Agency,Shoshone Agency (bracketed),1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone Agency (bracketed),agency,citizens_dress_in_part,citizens_dress_in_part,400,,400,,,manual_transcription,,300,Shoshone Agency,Shoshone Agency (bracketed),1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone Agency (bracketed),agency,can_use_english,can_use_english,15,,15,,,manual_transcription,,300,Shoshone Agency,Shoshone Agency (bracketed),1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone Agency (bracketed),agency,can_read,can_read,9,,9,,,manual_transcription,,300,Shoshone Agency,Shoshone Agency (bracketed),1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone Agency (bracketed),agency,births,births,27,,27,,,manual_transcription,,300,Shoshone Agency,Shoshone Agency (bracketed),1
+1884,population,1,WYOMING,Shoshone Agency,Shoshone Agency (bracketed),agency,deaths,deaths,31,,31,,,manual_transcription,,300,Shoshone Agency,Shoshone Agency (bracketed),1
+1884,population,1,MISCELLANEOUS,Not under an agent,Miami and Seminole in Indiana and Florida,tribe,population,population,892,report_of_1883,a892,,,manual_transcription,,300,Not under an agent,Miami and Seminole in Indiana and Florida,1
+1884,population,1,MISCELLANEOUS,Not under an agent,Oldtown Indians in Maine,tribe,population,population,410,report_of_1883,a410,,,manual_transcription,,300,Not under an agent,Oldtown Indians in Maine,1

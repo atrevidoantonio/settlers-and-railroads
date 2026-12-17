@@ -1,0 +1,22 @@
+event,year,force,share_basis,killed_low,killed_high,share_low,share_high,source_note,women_children_killed_low,women_children_killed_high,others_killed_low,others_killed_high,share_midpoint,killed_midpoint
+Fall Creek,1824,Settlers or militia,count,9,9,0.778,0.778,"3 women, 4 children of 9 killed",7.0,7.0,2.0,2.0,0.778,9.0
+Council House Fight,1840,Settlers or militia,count,35,35,0.143,0.143,"McLeod: 3 women, 2 children of 35",5.0,5.0,30.0,30.0,0.143,35.0
+Fort Utah,1850,Settlers or militia,count,41,102,0.01,0.049,40-100 men and 1-2 women,0.402,4.976,39.0,101.0,0.029,71.5
+Bloody Island,1850,U.S. military,wording,60,200,0.5,1.0,"60-200 killed; ""mostly women and children"" (state landmark; infobox lists old men, women and children)",30.0,200.0,0.0,100.0,0.75,130.0
+Nephi,1853,Settlers or militia,count,7,7,0.0,0.0,7 men executed,0.0,0.0,7.0,7.0,0.0,7.0
+Ash Hollow,1855,U.S. military,wording,86,86,0.4,0.55,"86 killed; ""nearly half"" and ""about half"" women and children",34.4,47.3,38.7,51.6,0.475,86.0
+Wichita Village,1858,U.S. military,count,58,70,0.029,0.034,"Van Dorn: 56 men and 2 women on the field, 70 total",1.657,2.414,56.0,68.0,0.032,64.0
+1860 Wiyot,1860,Settlers or militia,wording,80,250,0.5,1.0,"80-250 killed, ""mostly women and children""",40.0,250.0,0.0,125.0,0.75,165.0
+Pease River,1860,Settlers or militia,wording,14,14,0.9,1.0,"14 killed; Quanah Parker: ""virtually all women and children""",12.6,14.0,0.0,1.4,0.95,14.0
+Bear River,1863,U.S. military,count,250,493,0.225,0.225,250-493 killed; one account: 90 women and children of about 400,56.25,110.925,193.75,382.075,0.225,371.5
+Keyesville,1863,U.S. military,count,35,35,0.0,0.0,35 men shot or sabered,0.0,0.0,35.0,35.0,0.0,35.0
+Sand Creek,1864,U.S. military,count,133,161,0.6,0.796,two-thirds of ~150; Brinkley 105/133; Tappan 109/137; 161 per Ochinee count,79.8,128.095,27.182,64.4,0.698,147.0
+Washita,1868,U.S. military,count,36,60,0.667,0.667,"Cheyenne accounts ~20 men, ~40 women and children; Utley: a dozen warriors, twice as many women and children",24.0,40.0,12.0,20.0,0.667,48.0
+Marias,1870,U.S. military,count,155,217,0.306,0.903,Baker 53/173; Bear Head 140/155; Kipp 217,47.486,196.0,15.0,150.52,0.605,186.0
+Sappa Creek,1875,U.S. military,count,27,27,0.296,0.741,Henely 8/27; Cheyenne account 20/27,8.0,20.0,7.0,19.0,0.519,27.0
+Little Bighorn,1876,U.S. military,count,41,110,0.091,0.244,6 women and 4 children; 31-100 others killed,3.727,26.829,31.0,100.0,0.167,75.5
+Big Hole,1877,U.S. military,count,70,90,0.529,0.667,"70-90 dead, fewer than 33 warriors",37.0,60.0,23.333,42.429,0.598,80.0
+Canyon Creek,1877,U.S. military,count,3,3,0.0,0.0,"Yellow Wolf: 1 warrior, 2 old men",0.0,0.0,3.0,3.0,0.0,3.0
+Bear Paw,1877,U.S. military,count,25,25,0.08,0.08,"23 men, 2 women",2.0,2.0,23.0,23.0,0.08,25.0
+Angoon,1882,U.S. military,count,6,6,1.0,1.0,six children killed in naval bombardment,6.0,6.0,0.0,0.0,1.0,6.0
+Wounded Knee,1890,U.S. military,count,146,300,0.425,0.72,"field count 84 men, 44 women, 18 children; 150-300 killed ""mostly women and children""; upper bound assumes no men beyond the 84 counted",62.0,216.0,40.88,172.603,0.572,223.0

@@ -1,0 +1,80 @@
+post_name,state,gnis_feature_id,gnis_name,gnis_class,gnis_county,latitude,longitude,km_from_army_1871,status
+Fort Bliss,TX,2032122,Fort Bliss Main Post Historic District,Locale,El Paso,31.8081631,-106.4355417,9.2,confirmed
+Fort Davis,TX,1357585,Fort Davis National Historic Site,Park,Jeff Davis,30.5993036,-103.8961905,27.2,confirmed
+Fort Griffin,TX,1336054,Fort Griffin State Park,Park,Shackelford,32.9228895,-99.225077,27.5,confirmed
+Fort Mcintosh,TX,2032127,Fort McIntosh,Locale,Webb,27.5158512,-99.5211535,40.3,check
+Fort Mckavett,TX,2028311,Fort McKavett State Historical Park,Park,Menard,30.8254526,-100.1123028,21.1,confirmed
+Fort Richardson,TX,1384135,Fort Richardson (historical),Military,Jack,33.2072222,-98.1638889,14.8,confirmed
+Post Of Ringgold Barracks,TX,2031987,Fort Ringgold Historic District,Locale,Starr,26.3753433,-98.8114156,4.7,confirmed
+Post Of San Antonio Arsenal,TX,,,,,,,,no GNIS post feature
+Fort Stockton,TX,2014526,Historic Fort Stockton,Building,Pecos,30.8918209,-102.8668219,27.8,confirmed
+Camp Bowie,AZ,4746,Camp Bowie (historical),Military,Cochise,32.149804,-109.4525624,59.1,check
+Camp Colorado,AZ,,,,,,,,no GNIS post feature
+Camp Date Creek,AZ,2405,Camp Date Creek,Locale,Yavapai,34.2641906,-112.9251849,78.7,check
+Camp Grant,AZ,23912,Fort Grant (historical),Locale,Graham,32.6228472,-109.9459112,344.3,check
+Camp Mojave,AZ,2576315,Fort Mojave Post Cemetery (historical),Cemetery,Mohave,35.0437,-114.62199,39.8,check
+Camp Verde,AZ,42848,Camp Verde Military Reservation (historical),Military,Yavapai,34.5725,-111.865,12.4,confirmed
+Camp Bidwell,CA,2791927,Fort Bidwell Cemetery,Cemetery,Modoc,41.8631001,-120.161789,5.2,confirmed
+Camp Halleck,NV,862724,Camp Halleck (historical),Locale,Elko,40.8060357,-115.3361665,1.1,confirmed
+Camp Independence,CA,1804678,Fort Independence Campground,Locale,Inyo,36.8199326,-118.2167625,63.8,check
+Camp Mcdermit,NV,863301,Fort McDermit (historical),Military,Humboldt,41.9722222,-117.6205556,10.7,confirmed
+Camp Winfield Scott,NV,862990,Camp Winfield Scott (historical),Locale,Humboldt,41.5326738,-117.5687422,6.8,confirmed
+Fort Cape Disappointment,WA,1519702,Fort Canby,Populated Place,Pacific,46.2834336,-124.0540425,2.5,confirmed
+Fort Colville,WA,1519704,Fort Colville Historical Monument,Park,Stevens,48.5718481,-117.8788702,14.9,confirmed
+Camp Harney,OR,1638231,Fort Harney Historical Monument,Locale,Harney,43.6137646,-118.8218763,28.9,confirmed
+Fort Klamath,OR,1159240,Fort Klamath (historical),Military,Klamath,42.6936111,-121.9694444,5.8,confirmed
+Camp San Juan Island,WA,2796861,English Camp Cemetery,Cemetery,San Juan,48.5829968,-123.1412896,15.9,confirmed
+Camp Three Forks,ID,399461,Camp Three Forks (historical),Military,Owyhee,42.7158333,-117.0244444,21.6,confirmed
+Fort Vancouver,WA,2512376,Vancouver Barracks,Military,Clark,45.625499,-122.665142,51.0,check
+Fort Arbuckle,OK,1092949,Fort Arbuckle Ruins,Locale,Garvin,34.5256408,-97.2486324,12.3,confirmed
+Fort Bayard,NM,1680716,Fort Bayard Military Reservation (historical),Military,Grant,32.8152778,-108.1558333,26.8,confirmed
+Fort Craig,NM,1680749,Fort Craig (historical),Military,Socorro,33.6355556,-107.0141667,25.1,confirmed
+Fort Dodge,KS,485192,Fort Dodge (historical),Military,Ford,37.7305556,-99.9347222,26.3,confirmed
+Fort Gibson,OK,1092959,Fort Gibson Citizen's Cemetery,Cemetery,Muskogee,35.7974399,-95.2288626,2.3,confirmed
+Fort Barker,KS,485193,Fort Harker (historical),Military,Ellsworth,38.7111111,-98.1583333,11.8,confirmed
+Fort Hays,KS,475284,Old Fort Hays Museum,Building,Ellis,38.86172,-99.342206,32.1,check
+Fort Leavenworth,KS,2512205,Fort Leavenworth,Military,Leavenworth,39.3568423,-94.9152905,15.7,confirmed
+Fort Lyon,CO,195535,Old Fort Lyon,Locale,Bent,38.1005622,-103.124094,5.8,confirmed
+Fort Mcrae,NM,918187,Fort McRae (historical),Military,Sierra,33.1911111,-107.1438889,18.4,confirmed
+Fort Reynolds,CO,193811,Fort Reynolds,Populated Place,Pueblo,38.230558,-104.3033005,9.3,confirmed
+Fort Riley,KS,2512216,Fort Riley,Military,Geary,39.058327,-96.8215535,9.2,confirmed
+Fort Selden,NM,920001,Fort Selden (historical),Military,Doña Ana,32.4836111,-106.9194444,10.5,confirmed
+Fort Stanton,NM,932338,Fort Stanton Historical Marker,Park,Lincoln,33.495914,-105.5230362,10.7,confirmed
+Fort Union,NM,915784,Fort Union (historical),Military,Mora,35.9072222,-105.0116667,5.2,confirmed
+Fort Wingate,NM,933729,Fort Wingate Historic Site,Locale,McKinley,35.3750264,-108.5089659,72.7,check
+Fort Zarah,KS,485188,Fort Zarah (historical),Military,Barton,38.4027778,-98.7305556,10.9,confirmed
+Fort Bridger,WY,1588633,Fort Bridger Cemetery,Cemetery,Uinta,41.3024538,-110.3850665,13.3,confirmed
+Fort Laramie,WY,1597073,Fort Laramie National Historic Site,Park,Goshen,42.2030166,-104.5459112,2.0,confirmed
+Fort Mcpherson,NE,833467,Fort McPherson (historical),Military,Lincoln,41.0161111,-100.5175,2.3,confirmed
+Fort D. A. Russell,WY,,,,,,,,no GNIS post feature
+Fort Sanders,WY,1609091,Fort Sanders (historical),Locale,Albany,41.2710896,-105.5986011,9.7,confirmed
+Fort Sedgwick,CO,182696,Fort Sedgwick (historical),Populated Place,Sedgwick,40.9430477,-102.3804646,11.9,confirmed
+Fort Fred Steele,WY,1588638,Fort Fred Steele,Locale,Carbon,41.7774599,-106.9386522,17.7,confirmed
+Fort Buford,ND/SD,1940261,Fort Buford (historical),Military,Williams,47.9863889,-104.0013889,1.5,confirmed
+Camp Cooke,MT,1722818,Camp Cooke (historical),Military,Fergus,47.7327778,-109.6761111,128.3,check
+Fort Randall,ND/SD,1255116,Fort Randall Historic Site,Locale,Gregory,43.0502727,-98.5603604,32.8,check
+Fort Rice,ND/SD,1034244,Fort Rice Landing (historical),Locale,Morton,46.5022165,-100.5837322,19.4,confirmed
+Fort Ripley,MN,2071766,Fort Ripley (historical),Locale,Crow Wing,46.16667,-94.35972,3.8,confirmed
+Fort Snelling,MN,659635,Fort Snelling State Park,Park,Hennepin,44.8857988,-93.1779985,7.6,confirmed
+Fort Stevenson,ND/SD,1029022,Fort Stevenson Public Use Area,Park,McLean,47.5908333,-101.4198834,11.8,confirmed
+Fort Sully,ND/SD,1263547,Fort Sully (historical),Locale,Hughes,44.346094,-100.2748532,8.7,confirmed
+Fort Totten,ND/SD,2782190,Fort Totten Post Cemetery,Cemetery,Benson,47.9776837,-98.9932763,7.0,confirmed
+Fort Wadsworth,ND/SD,1265446,Old Fort Sisseton (historical),Locale,Marshall,45.6571752,-97.5295416,7.9,confirmed
+Camp Baker,MT,798872,Camp Baker Recreation Site,Locale,Meagher,46.7993933,-111.1799512,26.2,confirmed
+Camp Stambaugh,WY,1599801,Fort Stambaugh Historical,Locale,Fremont,42.5035672,-108.6806663,26.2,confirmed
+Fort Scott,KS,485182,Old Fort Scott (historical),Military,Bourbon,37.8430556,-94.7036111,20.0,confirmed
+Fort Duncan,TX,2032125,Fort Duncan,Locale,Maverick,28.7071988,-100.4992436,14.0,confirmed
+Camp Cady,CA,240075,Camp Cady Ranch,Locale,San Bernardino,34.9369297,-116.6130848,34.1,check
+Camp Crittenden,AZ,40516,Fort Crittenden (historical),Locale,Santa Cruz,31.6612008,-110.7006385,12.0,confirmed
+Fort Whipple,AZ,42739,Fort Whipple,Populated Place,Yavapai,34.5547464,-112.4526688,9.3,confirmed
+Fort Hall,ID,376341,Fort Hall Number 2 Historic Site,Locale,Bingham,43.1471385,-112.184694,206.6,check
+Fort Bascom,NM,931678,Fort Bascom Historical Marker,Park,San Miguel,35.3178303,-103.7032995,23.8,confirmed
+Fort Garland,CO,192832,Fort Garland Cemetery,Cemetery,Costilla,37.4241693,-105.4277788,10.8,confirmed
+Fort Larned,KS,475845,Fort Larned National Historic Site,Park,Pawnee,38.1804697,-99.2183678,19.2,confirmed
+Fort Sill,OK,2512221,Fort Sill,Military,Comanche,34.6814486,-98.519255,2.4,confirmed
+Camp Supply,OK,2706358,Fort Supply Hospital Cemetery,Cemetery,Woodward,36.5722174,-99.5622169,9.8,confirmed
+Camp Douglas,UT,1448417,Fort Douglas Cemetery,Cemetery,Salt Lake,40.7602181,-111.8240891,5.8,confirmed
+Fort Fetterman,WY,1594389,Site of Old Fort Fetterman,Locale,Converse,42.8402449,-105.4797102,3.3,confirmed
+Fort Kearney,NE,1873803,Fort Kearney (historical),Military,Kearney,40.6430556,-99.0055556,13.1,confirmed
+Fort Ellis,MT,1743900,Fort Ellis (historical),Military,Gallatin,45.6544444,-110.9430556,11.6,confirmed
+Fort Ransom,ND/SD,1032105,Site of Old Fort Ransom,Locale,Ransom,46.5180263,-97.9395462,35.3,check

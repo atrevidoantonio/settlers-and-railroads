@@ -1,0 +1,10 @@
+GEOID,NAME,NAMELSAD,CLASSFP,COMPTYP
+3235R,Rosebud,Rosebud Indian Reservation,D8,R
+2810R,Pine Ridge,Pine Ridge Reservation,D2,R
+0855R,Crow Creek,Crow Creek Reservation,D2,R
+0605R,Cheyenne River,Cheyenne River Reservation,D8,R
+2030R,Lower Brule,Lower Brule Reservation,D8,R
+3970R,Standing Rock,Standing Rock Reservation,D2,R
+3235T,Rosebud,Rosebud Off-Reservation Trust Land,D5,T
+0605T,Cheyenne River,Cheyenne River Off-Reservation Trust Land,D5,T
+2030T,Lower Brule,Lower Brule Off-Reservation Trust Land,D5,T

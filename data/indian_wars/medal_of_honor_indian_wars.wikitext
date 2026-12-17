@@ -1,0 +1,4046 @@
+{{short description|None}}
+{{Use American English|date=March 2026}}
+{{Medal of Honor recipients}}
+The Indian Wars is the name used by the United States government to describe a series of military conflicts between the United States and Indigenous peoples from 1776 to 1898.
+
+{{compact ToC|q=|u=|x=|notes=yes|refs=yes}}
+
+==Medal of Honor==
+{{Main|Medal of Honor}}
+The [[Medal of Honor]] was created during the [[American Civil War]] and is the highest military decoration presented by the [[United States]] government to a member of its armed forces. Receiving the award did not originally require that the recipient must have distinguished themselves at the risk of their own life above and beyond the call of duty in action against an enemy of the United States; that language was added later.
+
+Due to the nature of this medal, it is commonly presented [[Posthumous recognition|posthumously]].<ref name=AMOHW>{{cite web
+ |access-date=February 9, 2010
+ |url=http://www.defenselink.mil/faq/pis/med_of_honor.html
+ |work=Frequently Asked Questions (FAQ)
+ |title=A Brief History – The Medal of Honor
+ |publisher=Department of Defense
+ |date=August 8, 2006
+ |url-status=dead
+ |archive-url=https://web.archive.org/web/20090519025114/http://www.defenselink.mil/faq/pis/med_of_honor.html
+ |archive-date=May 19, 2009
+}}</ref>{{Failed verification|date=February 2018}}
+
+{{clear}}
+
+==A==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:George Emerson Albee.jpg|75px]]
+|{{nowrap|{{Sortname|George E.|Albee}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Brazos River, [[Texas]]
+|{{nowrap|{{dts|1869|Oct|28}}}}
+|[[41st Infantry Regiment (United States)|41st U.S. Infantry]]
+|Attacked with 2 men a force of 11 Indians, drove them from the hills, and reconnoitered the country beyond.
+|-
+|[[File:Alchesay.jpg|75px]]
+|{{nowrap|{{Sortname|William|Alchesay}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Allen|William Allen (soldier)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Turret Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Mar|27}}}}
+|Company I, [[23rd Infantry Regiment (United States)|23d U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Anderson|James Anderson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Oct|5}}}}
+|Company M, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|Gallantry during the pursuit and fight with Indians.
+|-
+|[[File:Edgar R Aston.jpg|75px]]
+|{{nowrap|{{Sortname|Edgar R.|Aston}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|San Carlos, [[Arizona Territory]]
+|{{nowrap|{{dts|1868|May|30}}}}
+|Company L, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|With two other men, voluntarily scouted hostile terrain to find a wagon passage and held off an Apache attack
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William G.|Austin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|While the Indians were concealed in a ravine, assisted men on the skirmish line, directing their fire, etc., and using every effort to dislodge the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James F.|Ayers}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|Rapid pursuit, gallantry, energy, and enterprise in an engagement with Indians.
+|}
+
+==B==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:John B Babcock.jpg|75px]]
+|{{nowrap|{{Sortname|John B.|Babcock}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Spring Creek, [[Nebraska]]
+|{{nowrap|{{dts|1869|May|16}}}}
+|[[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Led his men in their defense against an attack by a superior force of Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James E.|Bailey|James E. Bailey (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company E, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|[[File:George William Baird.jpg|75px]]
+|{{nowrap|{{Sortname|George W.|Baird}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}} and [[Adjutant]]
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|[[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Most distinguished gallantry in action with the Nez Perce Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Baker|John Baker (Medal of Honor, 1876)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Musician (rank)|Musician]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company D, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Gallantry in engagements.
+|-
+|[[File:Frank Baldwin Brady-Handy 2.jpg|75px|Frank D. Baldwin]]
+|{{nowrap|{{Sortname|Frank D.|Baldwin|Frank Baldwin}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|McClellans Creek, [[Texas]]
+|{{nowrap|{{dts|1874|Nov|8}}}}
+|[[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|For rescuing two girls being held by Native Americans. Second award, previously received a Medal for actions in the [[American Civil War|Civil War]].
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Neil|Bancroft}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Little Bighorn River|Little Big Horn]], [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company A, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|Brought water for the wounded under a most galling fire.
+|-
+|[[File:Will Croft Barnes.jpg|75px]]
+|{{nowrap|{{Sortname|Will C.|Barnes}}}}
+|[[United States Army|Army]]
+|{{Sort|E-02|[[Private First Class#United States|Private First Class]]}}
+|[[Fort Apache, Arizona|Fort Apache]], [[Arizona Territory]]
+|{{nowrap|{{dts|1881|Sep|11}}}}
+|[[United States Army Signal Corps|Signal Corps]]
+|Bravery in action in Arizona.  The Army Reserve center in Phoenix, Arizona is named for him.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Richard|Barrett|Richard Barrett (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|[[Sycamore Canyon]], [[Arizona Territory]]
+|{{nowrap|{{dts|1872|May|23}}}}
+|Company A, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Conspicuous gallantry in a charge upon the Tonto Apaches.
+|-
+|[[File:Clay Beauford.jpg|75px]]
+|{{nowrap|{{Sortname|Clay|Beauford}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company B, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James J.|Bell|James Bell (soldier, born 1845)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jul|9}}}}<ref>{{cite web | url=https://www.cmohs.org/recipients/james-bell | title=James Bell &#124; Indian Campaigns &#124; U.S. Army &#124; Medal of Honor Recipient }}</ref>
+|Company E, [[7th Infantry Regiment (United States)|7th U.S. Infantry]]
+|Carried dispatches to Gen. Crook at the imminent risk of his life.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frederick|Bergendahl}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Staked Plains, [[Texas]]
+|{{nowrap|{{dts|1874|Dec|8}}}}
+|[[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|Gallantry in a long chase after Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Heinrich|Bertram}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}
+|[[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles A.|Bessey}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Elkhorn Creek, [[Wyoming Territory]]
+|{{nowrap|{{dts|1877|Jan|13}}}}
+|Company A, [[3rd Cavalry Regiment (United States)|3rd U.S. Cavalry]]
+|Led his men in a defense against an Indian attack, helped the wounded although wounded himself
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Daniel|Bishop|Daniel Bishop (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+||Turret Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Mar|25}}}}
+|Company A, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Gallantry in engagements.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Blair|James Blair (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company I, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Blanquet}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[U.S. Army Indian Scouts|Indian Scout]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Samuel|Bowden|Samuel Bowden (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Oct|5}}}}
+|Company M, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|Gallantry in pursuit of and fight with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Alonzo|Bowman}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Cibicu Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1881|Aug|30}}}}
+|Company D, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|Conspicuous and extraordinary bravery in attacking mutinous scouts.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Boyne}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Mimbres Mountains, N. Mex. and Cuchillo Negro River near [[Ojo Caliente, New Mexico|Ojo Caliente]], [[New Mexico Territory]]
+|{{nowrap|{{dts|1879|May|29}}}} and {{nowrap|{{dts|1879|Sep|27}}}}
+|Company C, [[9th Cavalry Regiment (United States)|9th U.S. Cavalry]]
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Sanford|Bradbury}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Hell Canyon, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Jul|3}}}}
+|Company L, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Conspicuous gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward|Branagan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company F, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|Abram B.|Brant}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company D, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|Brought water for the wounded under a most galling fire.
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|Frank|Bratling}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Fort Selden, [[New Mexico Territory]]
+|{{nowrap|{{dts|1873|Jul|8}}}}&nbsp;– {{nowrap|{{dts|1873|Jul|11}}}}
+|Company C, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Services against hostile Indians.
+|-
+|[[File:Loyd Brett.jpg|75px]]
+|{{nowrap|{{Sortname|Lloyd M.|Brett|Lloyd Milton Brett}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|O'Fallons Creek, [[Montana Territory]]
+|{{nowrap|{{dts|1880|Apr|1}}}}
+|[[2nd Cavalry Regiment (United States)|2nd U.S. Cavalry]]
+|Fearless exposure and dashing bravery in cutting off the Indians' pony herd, thereby greatly crippling the hostiles.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Brogan|James Brogan (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Simon Valley, [[Arizona Territory]]
+|{{nowrap|{{dts|1877|Dec|14}}}}
+|Company G, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|Engaged singlehanded 2 renegade Indians until his horse was shot under him and then pursued them so long as he was able.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Brophy|James Brophy (soldier)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Benjamin|Brown|Benjamin Brown (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1889|May|11}}}}
+|Company C, [[24th Infantry Regiment (United States)|24th U.S. Infantry]]
+|Although shot in the abdomen, in a fight between a paymaster's escort and robbers, did not leave the field until again wounded through both arms.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Brown|James Brown (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Davidson Canyon near Camp Crittenden, [[Arizona Territory]]
+|{{nowrap|{{dts|1872|Aug|27}}}}
+|Company F, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|In command of a detachment of 4 men defeated a superior force.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Lorenzo D.|Brown}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Big Hole, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Aug|9}}}}
+|Company A, [[7th Infantry Regiment (United States)|7th U.S. Infantry]]
+|After having been severely wounded in right shoulder, continued to do duty in a most courageous manner.
+|-
+|[[File:William C Bryan.jpg|75px]]
+|{{nowrap|{{Sortname|William C.|Bryan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-07|[[Hospital Steward]]}}
+|Powder River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Mar|17}}}}
+|
+|Accompanied a detachment of cavalry in a charge on a village of hostile Indians and fought through the engagements, having his horse killed under him. He continued to fight on foot, and under severe fire and without assistance conveyed 2 wounded comrades to places of safety, saving them from capture.
+|-
+|[[File:Oscar Burkard.jpg|75px]]
+|{{nowrap|{{Sortname|Oscar|Burkard}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Battle of Sugar Point]], [[Leech Lake]], [[Minnesota]]
+|{{nowrap|{{dts|1898|Oct|5}}}}
+|Hospital Corps
+|Tended Wounded under fire; last Medal of Honor awarded for [[Indian Wars]].
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patrick J.|Burke}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Farrier]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Richard|Burke|Richard Burke (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company G, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Gallantry in engagements.
+|-
+|[[File:George Ritter Burnett.jpg|75px]]
+|{{nowrap|{{Sortname|George R.|Burnett|George Ritter Burnett}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Cuchillo Negro Mountains, [[New Mexico Territory]]
+|{{nowrap|{{dts|1881|Aug|16}}}}
+|2nd US Cavalry
+|Saved the life of a dismounted soldier, who was in imminent danger of being cut off, by alone galloping quickly to his assistance under heavy fire and escorting him to a place of safety, his horse being twice shot in this action.
+|-
+|[[File:EdmondButler.jpg|75px]]
+|{{nowrap|{{Sortname|Edmond|Butler}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|[[Wolf Mountains]], [[Montana Territory]]
+|{{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Most distinguished gallantry in action with hostile Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Denis|Byrne|Denis Byrne (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company G, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Gallantry in engagements.
+|}
+
+==C==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Joseph|Cable|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company I, 5th US Infantry
+|"Gallantry in action."
+|-
+|[[File:Thomas J. Callan.jpg|75px]]
+|{{nowrap|{{Sortname|Thomas J.|Callan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}&nbsp;– {{nowrap|{{dts|1876|Jun|26}}}}
+|Company B, 7th US Cavalry
+|Displayed conspicuously good conduct in assisting to drive away the Indians<br />Surname misspelled "Callen" on citation
+|-
+|[[File:James Spencer Calvert Arlington National Cemetery.jpg|75px]]
+|{{nowrap|{{Sortname|James S.|Calvert}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company C, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Heth|Canfield}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Blue, [[Nebraska]]
+|{{nowrap|{{dts|1870|May|15}}}}
+|Company C, 2nd US Cavalry
+|"Gallantry in action."
+|-
+|[[File:LouisHCarpenter.jpg|75px]]
+|{{nowrap|{{Sortname|Louis H.|Carpenter}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|Indian campaigns, Kansas and Colorado
+|{{nowrap|{{dts|1868|Sep}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company H, 10th US Cavalry
+|Was gallant and meritorious throughout the campaigns, especially in the combat of October 15 and in the forced march on September 23, 24 and 25 to the relief of Forsyth's Scouts, who were known to be in danger of annihilation by largely superior forces of Indians
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Carr|John Carr (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|29}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Carroll|Thomas Carroll (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company L, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Carter|George Carter (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:MasonCarter.jpg|75px]]
+|{{nowrap|{{Sortname|Mason|Carter}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|5th US Cavalry
+|Led a charge under a galling fire, in which he inflicted great loss upon the enemy.
+|-
+|[[File:Robert G Carter MOH.jpg|75px]]
+|{{nowrap|{{Sortname|Robert G.|Carter}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|On Brazos, River, [[Texas]]
+|{{nowrap|{{dts|1871|Oct|10}}}}
+|4th US Cavalry
+|Held the left of the line with a few men during the charge of a large body of Indians, after the right of the line had retreated, and by delivering a rapid fire succeeded in checking the enemy until other troops came to the rescue.
+|-
+|[[File:William Harding Carter.jpg|75px]]
+|{{nowrap|{{Sortname|William H.|Carter|William Harding Carter}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Cibicu, [[Arizona Territory]]
+|{{nowrap|{{dts|1881|Aug|30}}}}
+|6th US Cavalry
+|Rescued, with the voluntary assistance of 2 soldiers, the wounded from under a heavy fire.
+|-
+|[[File:James S Casey.jpg|75px|James S. Casey]]
+|{{nowrap|{{Sortname|James S.|Casey}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|Wolf Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, 5th US Infantry
+|Led his command in a successful charge against superior numbers of the enemy strongly posted.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Amos|Chapman}}}}
+|[[United States Army|Army]]
+|{{Sort|E-00|Civilian [[Reconnaissance|Scout]]}}
+|Washita River, Texas
+|{{nowrap|{{dts|1874|Sep|12}}}}
+|
+|"Gallantry in action." Was one of fewer than 10 civilians in history to receive the Medal of Honor. All four cavalry troopers and two civilian scouts in [[Zachariah T. Woodall]]'s courier detail were awarded the Medal of Honor for this hours-long battle along the [[Washita River]] (some texts say [[Wichita River]], a more southerly tributary of the same [[Red River of the South]] watershed).
+|-
+|[[File:Benjamin Cheever.jpg|75px]]
+|{{nowrap|{{Sortname|Benjamin H.|Cheever, Jr.}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|White River, [[South Dakota]]
+|{{nowrap|{{dts|1891|Jan|1}}}}
+|6th US Cavalry
+|Headed the advance across White River partly frozen, in a spirited movement to the effective assistance of Troop K, 6th U.S. Cavalry.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Chiquito|Chiquito (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[U.S. Army Indian Scouts|Indian Scout]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01871-12-32|Winter of 1871–73}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John E.|Clancy}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Musician (rank)|Musician]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, 1st US Artillery
+|Twice voluntarily rescued wounded comrades under fire of the enemy.
+|-
+|{{center|—}}
+|[[Wilfred Clark (Medal of Honor)|Wilfred Clark]]
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Big Hole, Mont. and Camas Meadows, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|Aug|9}}}} and {{nowrap|{{dts|1877|Aug|20}}}}
+|Company L, 2nd US Cavalry
+|Conspicuous gallantry, especial skill as sharpshooter.
+|-
+|[[File:PowhatanHenryClarkeCROP.jpg|75px]]
+|{{nowrap|{{Sortname|Powhatan H.|Clarke|Powhatan Henry Clarke}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Pinito Mountains, Sonora, Mex.
+|{{nowrap|{{dts|1886|May|3}}}}
+|10th US Cavalry
+|Rushed forward to the rescue of a soldier who was severely wounded and lay, disabled, exposed to the enemy's fire, and carried him to a place of safety.
+|-
+|[[File:Cody-Buffalo-Bill-LOC.jpg|75px]]
+|{{nowrap|{{Sortname|William F.|Cody|Buffalo Bill}}}}
+|[[United States Army|Army]]
+|{{Sort|E-00|Civilian [[Reconnaissance|Scout]]}}
+|Platte River, Nebraska
+|{{nowrap|{{dts|1872|Apr|26}}}}
+|Civilian Scout with 3rd US Cavalry
+|"Gallantry in action." Later known as the legendary westerner and showman Buffalo Bill Cody.
+|-
+|[[File:John W. Comfort.jpg|75px]]
+|{{nowrap|{{Sortname|John W.|Comfort}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Staked Plains, [[Texas]]
+|{{nowrap|{{dts|1874|Nov|5}}}}
+|Company A, 4th US Cavalry
+|Ran down and killed an Indian.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Connor|John Connor (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company H, 6th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Aquilla|Coonrod}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company C, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|Corcoran|Michael Corcoran (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Agua Fria River, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company E, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{Sortname||Co-Rux-Te-Chod-Ish||Coruxtechodish}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Republican River, [[Kansas]]
+|{{nowrap|{{dts|1869|Jul|8}}}}
+|Pawnee Scouts
+|Also known as "Mad Bear"
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Samuel H.|Craig}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Santa Cruz Mountains, Mex.
+|{{nowrap|{{dts|1886|May|15}}}}
+|Company D, 4th US Cavalry
+|Conspicuous gallantry during an attack on a hostile Apache Indian Camp; seriously wounded.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Crandall|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Crist|John Crist (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1869|Nov|26}}}}
+|Company L, 8th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Benjamin C. Criswell.jpg|75px]]
+|{{nowrap|{{Sortname|Benjamin C.|Criswell}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company B, 7th US Cavalry
+|Rescued the body of Lt. Hodgson from within the enemy's lines; brought up ammunition and encouraged the men in the most exposed positions under heavy fire.
+|-
+|[[File:Thomas Cruse.png|75px]]
+|{{nowrap|{{Sortname|Thomas|Cruse}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Big Dry Fork, [[Arizona Territory]]
+|{{nowrap|{{dts|1882|Jul|17}}}}
+|6th US Cavalry
+|Gallantly charged hostile Indians, and with his carbine compelled a party of them to keep under cover of their breastworks, thus being enabled to recover a severely wounded soldier.
+|-
+|[[File:William G Cubberly.jpg|75px]]
+|{{nowrap|{{Sortname|William G.|Cubberly}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|San Carlos, [[Arizona Territory]]
+|{{nowrap|{{dts|1868|May|30}}}}
+|Company L, 8th US Cavalry
+|With 2 other men he volunteered to search for a wagon passage out of a 4,000-foot valley wherein an infantry column was immobile. This small group passed 6&nbsp;miles among hostile Apache terrain finding the sought passage. On their return trip down the canyon they were attacked by Apache who were successfully held at bay.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Cunningham|Charles Cunningham (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company B, 7th US Cavalry
+|Declined to leave the line when wounded in the neck during heavy fire and fought bravely all next day.
+|}
+
+==D==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|+
+|-
+! class="unsortable" |Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !! class="unsortable" |Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Daily|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James T.|Daniels}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1890|Mar|7}}}}
+|Company L, 4th US Cavalry
+|Untiring energy and cool gallantry under fire in an engagement with Apache Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|Dawson|Michael Dawson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Trumpeter]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Matthias W. Day.jpg|75px]]
+|{{nowrap|{{Sortname|Matthias W.|Day}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Las Animas Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1879|Sep|18}}}}
+|9th US Cavalry
+|Removed a wounded comrade, under a heavy fire, to a place of safety.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William L.|Day|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{dts|1872}}}}–73
+|Company E, 5th US Cavalry
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+| style="background:#e3d9ff;" |{{nowrap|{{Sortname|William|De Armond}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|11}}}}
+|Company I, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Deary}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Apache Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1874|Apr|2}}}}
+|Company L, 5th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frederick|Deetline}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company D, 7th US Cavalry
+|Voluntarily brought water to the wounded under fire.
+|-
+|[[File:Photo of US Medal of Honor recipient John Denny (cropped).jpg|75px]]
+|{{nowrap|{{Sortname|John|Denny|John Denny (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Las Animas Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1879|Sep|18}}}}
+|Company B, 9th US Cavalry
+|Removed a wounded comrade, under a heavy fire, to a place of safety.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles H.|Dickens}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Billydixon.jpg|75px]]
+|{{nowrap|{{Sortname|William|Dixon|Billy Dixon}}}}
+|[[United States Army|Army]]
+|{{Sort|E-00|Civilian [[Reconnaissance|Scout]]}}
+|Washita River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|12}}}}
+|Civilian Scout
+|"Gallantry in action." Was one of fewer than ten civilians in history to receive the Medal of Honor.
+|-
+|[[File:Francis Safford Dodge.jpg|75px]]
+|{{nowrap|{{Sortname|Francis S.|Dodge}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|Near White River Agency, [[Colorado]]
+|{{nowrap|{{dts|1879|Sep|29}}}}
+|Company D, 9th US Cavalry
+|With a force of 40 men rode all night to the relief of a command that had been defeated and was besieged by an overwhelming force of Indians, reached the field at daylight, joined in the action and fought for 3 days.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John L.|Donahue}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Cornelius|Donavan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Agua Fria River, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company E, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John S.|Donelly}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Company G, 5th US Infantry
+|"Gallantry in action"
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James B.|Doshier}}}}
+|[[United States Army|Army]]
+|{{Sort|E-00|Civilian Post Guide}}
+|Holliday Creek, [[Texas]]; Little Wichita River
+|{{nowrap|{{dts|1870|Oct|5}}}}
+|
+|"Gallantry in action" and on the march.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Dougherty|William Dougherty (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Dowling|James Dowling (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|}
+
+==E==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William D.|Edwards}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Big Hole, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Aug|9}}}}
+|Company F, 7th US Infantry
+|Bravery in action
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George H.|Eldridge}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company C, 6th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Elsatsoosh.jpg|75px]]
+|{{nowrap|{{Sortname||Elsatsoosu}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edwin L.|Elwood}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Robert Temple Emmet.jpg|75px]]
+|{{nowrap|{{Sortname|Robert T.|Emmet|Robert Temple Emmet}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Las Animas Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1879|Sep|18}}}}
+|Troop G, 9th US Cavalry
+|Lt. Emmet was in G Troop which was sent to relieve a detachment of soldiers under attack by hostile Apaches During a flank attack on the Indian camp, made to divert the hostiles Lt. Emmet and 5 of his men became surrounded when the Indians returned to defend their camp. Finding that the Indians were making for a position from which they could direct their fire on the retreating troop, the Lieutenant held his point with his party until the soldiers reached the safety of a canyon. Lt. Emmet then continued to hold his position while his party recovered their horses. The enemy force consisted of approximately 200.
+|-
+|[[File:William Evans.jpg|75px]]
+|{{nowrap|{{Sortname|William|Evans|William Evans (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jul|9}}}}
+|Company E, 7th US Infantry
+|Carried dispatches to Brig. Gen. Crook through a country occupied by Sioux.
+|}
+
+==F==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:Pompei Factor- medal of honor 1875.jpg|75px]]
+|{{nowrap|{{Sortname|Pompey|Factor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Pecos River, [[Texas]]
+|{{nowrap|{{dts|1875|Apr|25}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|With 3 other men, he participated in a charge against 25 hostiles while on a scouting patrol.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Falcott}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company L, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Daniel|Farren}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Mosheim|Feaster}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|For extraordinary gallantry, advancing to an exposed position and holding it, in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota.
+|-
+|[[File:James Fegan illustration from Uncle Sam's Medal of Honor.jpg|75px]]
+|{{nowrap|{{Sortname|James|Fegan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Plum Creek, [[Kansas]]
+|{{nowrap|{{dts|1868|Mar}}}}
+|Company H, [[3d United States Infantry Regiment (The Old Guard)|3d U.S. Infantry]]
+|While in charge of a powder train en route from Fort Harker to Fort Dodge, Kans., was attacked by a party of desperadoes, who attempted to rescue a deserter in his charge and to fire the train. Sgt. Fegan, singlehanded, repelled the attacking party, wounding 2 of them, and brought his train through in safety.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Ferrari}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Red Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Sep|23}}}}
+|Company D, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Hermann|Fichter}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Whetstone Mountains]], [[Arizona Territory]]
+|{{nowrap|{{dts|1871|May|5}}}}
+|Company F, [[3d Armored Cavalry Regiment (United States)|3d U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John H.|Foley}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Loupe Fork, Platte River, [[Nebraska]]
+|{{nowrap|{{dts|1872|Apr|26}}}}
+|Company B, [[3d Armored Cavalry Regiment (United States)|3d U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William H.|Folly}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Nicholas|Foran}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company L, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas H.|Forsyth}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Powder River, [[Wyoming Territory]]
+|{{nowrap|{{dts|1876|Nov|25}}}}
+|Company M, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|Though dangerously wounded, he maintained his ground with a small party against a largely superior force after his commanding officer had been shot down during a sudden attack and rescued that officer and a comrade from the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Foster|William Foster (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company F, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Christopher|Freemeyer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company D, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|}
+
+==G==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Peter W.|Gardiner}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th US Cavalry
+|With 5 other men he waded in mud and water up the creek to a position directly behind an entrenched Cheyenne position, who were using natural bank pits to good advantage against the main column. This surprise attack from the enemy rear broke their resistance.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Harry|Garland|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Little Muddy Creek, Mont. and Camas Meadows, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|May|7}}}} and {{nowrap|{{dts|1877|Aug|29}}}}
+|Company L, 2nd US Cavalry
+|"Gallantry in action" with hostile Sioux, at Little Muddy Creek, Mont.; having been wounded in the hip so as to be unable to stand, at Camas Meadows, Idaho, he still continued to direct the men under his charge until the enemy withdrew.
+|-
+|[[File:Ernest Albert Garlington 1911.jpg|75px]]
+|{{nowrap|{{Sortname|Ernest A.|Garlington|Ernest Albert Garlington}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|7th U.S. Cavalry
+|For the admirable manner in which he managed the portion of his troop (A) under his charge, and the fighting qualities displayed by him in the performance of this duties during the action against hostile Sioux Indians, at the crossing of Wounded Knee Creek, South Dakota, where he was severely wounded.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Gates|George Gates (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Bugler (rank)|Bugler]]}}
+|Picacho Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Jun|4}}}}
+|Company F, 8th US Cavalry
+|Killed an Indian warrior and captured his arms.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas H.|Gay}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Geiger}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company H, 7th United States Cavalry
+|With 3 comrades during the entire engagement courageously held a position that secured water for the command.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Georgian}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frederick W.|Gerber}}}}
+|[[United States Army|Army]]
+|{{Sort|E-09|[[Sergeant Major#United States|Sergeant Major]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{dts|1839}}}}–71
+|U.S. Engineers
+|Distinguished gallantry in many actions and in recognition of long, faithful, and meritorious services covering a period of 32 years.
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|John J.|Given}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company K, 6th US Cavalry
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Albert|Glawinski}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Powder River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Mar|17}}}}
+|Company M, 3rd US Cavalry
+|During a retreat he selected exposed positions, he was part of the rear guard.
+|-
+|[[File:Thaddeus Brown Glover.jpg|75px]]
+|{{nowrap|{{Sortname|Thaddeus B.|Glover}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Mizpah Creek, Mont. and Pumpkin Creek, [[Montana Territory]]
+|{{nowrap|{{dts|1879|Apr|10}}}} and {{nowrap|{{dts|1880|Feb|10}}}}
+|Company B, 2nd US Cavalry
+|While in charge of small scouting parties, fought, charged, surrounded, and captured war parties of Sioux Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|Glynn}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1872|Jul|13}}}}
+|Company F, 5th US Cavalry
+|Drove off, singlehanded, 8 hostile Indians, killing and wounding 5.
+|-
+|[[File:Edward Settle Godfrey.jpg|75px]]
+|{{nowrap|{{Sortname|Edward S.|Godfrey|Edward Settle Godfrey}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|7th US Cavalry
+|Led his command into action when he was severely wounded.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patrick|Golden}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:TheodoreGoldin.jpg|75px]]
+|{{nowrap|{{Sortname|Theodore W.|Goldin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|26}}}}
+|Company G, 7th US Cavalry
+|One of a party of volunteers who, under a heavy fire from the Indians, went for and brought water to the wounded .
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|David|Goodman|David Goodman (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Lyry Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|14}}}}
+|Company L, 8th US Cavalry
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Grant|George Grant (soldier)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Fort Phil Kearny to Fort C. F. Smith, [[Dakota Territory]]
+|{{nowrap|{{dts|1867|Feb}}}}
+|Company E, [[18th Infantry Regiment (United States)|18th U.S. Infantry]]
+|Bravery, energy, and perseverance, involving much suffering and privation through attacks by hostile Indians, deep snows, etc., while voluntarily carrying dispatches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Clinton|Greaves}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Florida Mountains, [[New Mexico Territory]]
+|{{nowrap|{{dts|1877|Jan|24}}}}
+|Company C, 9th US Cavalry
+|While part of a small detachment to persuade a band of renegade Apache Indians to surrender, his group was surrounded. Cpl. Greaves in the center of the savage hand-to-hand fighting, managed to shoot and bash a gap through the swarming Apaches, permitting his companions to break free .
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Francis C.|Green}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company K, 8th US Cavalry
+|Bravery in action.
+|-
+|[[File:John Green MOH.jpg|75px|John Green]]
+|{{nowrap|{{Sortname|John|Green|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|O-04|[[Major (United States)|Major]]}}
+|[[First Battle of the Stronghold]]
+|{{nowrap|{{dts|1873|Jan|17}}}}
+|1st US Cavalry
+|In order to reassure his command, this officer, in the most fearless manner and exposed to very great danger, walked in front of the line; the command, thus encouraged, advanced over the lava upon the Indians who were concealed among the rocks.
+|-
+|[[File:John C. Gresham.jpg|75px]]
+|{{nowrap|{{Sortname|John C.|Gresham|John Chowning Gresham}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|7th US Cavalry
+|Voluntarily led a party into a ravine to dislodge Sioux Indians concealed therein. He was wounded during this action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward P.|Grimes}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Milk River, Colo.
+|{{nowrap|{{dts|1879|Sep|29}}}}&nbsp;– {{nowrap|{{dts|1879|Oct|5}}}}
+|Company F, 5th US Cavalry
+|The command being almost out of ammunition and surrounded on 3 sides by the enemy, he voluntarily brought up a supply under heavy flre at almost point blank range.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Jacob|Gunther}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company E, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|}
+
+==H==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Haddoo}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company B, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Hall|John Hall (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians
+|-
+|[[File:William Preble Hall.jpg|75px]]
+|{{nowrap|{{Sortname|William P.|Hall|William Preble Hall}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Near Camp on White River, Colo.
+|{{nowrap|{{dts|1879|Oct|20}}}}
+|[[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|With a reconnoitering party of 3 men, was attacked by 35 Indians and several times exposed himself to draw the fire of the enemy, giving his small party opportunity to reply with much effect.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frank|Hamilton|Frank Hamilton (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Agua Fria River, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company E, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Mathew H.|Hamilton}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company G, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|For conspicuous bravery in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota, on the 29th, and for coolness and bravery in action near the Catholic Mission, on White Clay Creek, South Dakota, on the 30th.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|[[File:Richard P. Hanley.jpg|75px]]
+|{{nowrap|{{Sortname|Richard P.|Hanley}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company C, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|Recaptured, singlehanded, and without orders, within the enemy's lines and under a galling fire lasting some 20&nbsp;minutes, a stampeded pack mule loaded with ammunition.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Mosher A.|Harding}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|Gallantry in action.
+|-
+|[[File:John Harrington.jpg|75px]]
+|{{nowrap|{{Sortname|John|Harrington|John Harrington (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Washita River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|12}}}}
+|Company H, 6th US Cavalry
+|While carrying dispatches was attacked by 125 hostile Indians, whom he and his comrades fought throughout the day. He was severely wounded in the hip and unable to move. He continued to fight, defending an exposed dying man. All four cavalry troopers and two civilian scouts in [[Zachariah T. Woodall]]'s courier detail were awarded the Medal of Honor for this hours-long battle along the [[Washita River]] (some texts say [[Wichita River]], a more southernly tributary of the same [[Red River of the South]] watershed).
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles D.|Harris}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Red Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Sep|23}}}}
+|Company D, 8th US Cavalry
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|David W.|Harris|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company A, 7th US Cavalry
+|Brought water to the wounded, at great danger to his life, under a most galling fire from the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William M.|Harris}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company D, 7th US Cavalry
+|Voluntarily brought water to the wounded under fire of the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Joshija B.|Hartzog}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, 1st US Artillery
+|For bravery in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Paul|Haupt|Paul Haupt (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Hell Canyon, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Jul|3}}}}
+|Company L, 8th US Cavalry
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Harry L.|Hawthorne}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|2nd U.S. Artillery
+|For the gallantry, coolness, discretion, and effect with which he handled and served his guns in action against hostile Sioux Indians, on Wounded Knee Creek, South Dakota, where he was severely wounded.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Fred S.|Hay}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}
+|Company I, 5th US Infantry
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Richard|Heartery}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cibicu, [[Arizona Territory]]
+|{{nowrap|{{dts|1881|Aug|30}}}}
+|Company D, 6th US Cavalry
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Clamor|Heise}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Leander|Herron}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Fort Dodge, [[Kansas]]
+|{{nowrap|{{dts|1868|Sep|2}}}}
+|Company A, 3rd US Infantry
+|While detailed as mail courier from the fort, voluntarily went to the assistance of a party of 4 enlisted men, who were attacked by about 50 Indians at some distance from the fort and remained with them until the party was relieved.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles H.|Heyl}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Near Fort Hartsuff, [[Nebraska]]
+|{{nowrap|{{dts|1876|Apr|28}}}}
+|23rd US Infantry
+|Voluntarily, and with most conspicuous gallantry, charged with 3 men upon 6 Indians who were entrenched upon a hillside.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas P.|Higgins}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frank E.|Hill|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Date Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1872|Sep|8}}}}
+|Company E, 5th US Cavalry
+|Secured the person of a hostile Apache Chief, although while holding the chief he was severely wounded in the back by another Indian
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James M.|Hill|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Turret Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Mar|25}}}}
+|Company A, 5th US Cavalry
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Marvin C.|Hillock}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|White Clay Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|30}}}}
+|Company B, 7th US Cavalry
+|For distinguished bravery in action against hostile Sioux Indians, near the Catholic Mission, on White Clay Creek, South Dakota, continuing on duty though painfully wounded.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|Himmelsback}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Blue, [[Nebraska]]
+|{{nowrap|{{dts|1870|May|15}}}}
+|Company C, 2nd US Cavalry
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Lehmann|Hinemann}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company L, 1st US Cavalry
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Hobday}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company A, 7th US Cavalry
+|Conspicuous and gallant conduct in battle.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Hogan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company G, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|''(1st award)'' Gallantry in actions.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Hogan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|Company G, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|''(2nd award)'' Carried Lt. [[Henry Romeyn]], who was severely wounded, off the field of battle under heavy fire.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Holden|Henry Holden (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Battle of the Little Bighorn]]
+|{{nowrap|{{dts|1876|June|25}}}}
+|Company D, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|Brought up ammunition under a galling fire from the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|David|Holland|David Holland (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, 5th US Infantry
+|Gallantry in actions
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|George|Hooker|George Hooker (Medal of Honor)}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Tonto Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Jan|22}}}}
+|Company K, 5th US Cavalry
+|Gallantry in action in which he was killed.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Samuel|Hoover}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Bugler (rank)|Bugler]]}}
+|[[Santa Maria Mountains]], [[Arizona Territory]]
+|{{nowrap|{{dts|1873|May|6}}}}
+|Company A, 1st Cavalry
+|Gallantry in action, also services as trailer in May 1872.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Simpson|Hornaday}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th Cavalry
+|With 5 other men he waded in mud and water up the creek to a position directly behind an entrenched Cheyenne position, who were using natural bank pits to good advantage against the main column . This surprise attack from the enemy rear broke their resistance
+|-
+|[[File:Robert Lee HowzeClass1888.jpg|75px]]
+|{{nowrap|{{Sortname|Robert Lee|Howze}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|White River, [[South Dakota]]
+|{{nowrap|{{dts|1891|Jan|1}}}}
+|[[6th Cavalry Regiment (United States)]]
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Hubbard|Thomas Hubbard (soldier)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Blue, [[Nebraska]]
+|{{nowrap|{{dts|1870|May|15}}}}
+|Company C, 2nd US Cavalry
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James W.|Huff}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company L, 1st US Cavalry
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|[[File:EliHuggins.jpg|75px]]
+|{{nowrap|{{Sortname|Eli L.|Huggins}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|O'Fallons Creek, [[Montana Territory]]
+|{{nowrap|{{dts|1880|Apr|1}}}}
+|2nd US Cavalry
+|Surprised the Indians in their strong position and fought them until dark with great boldness.
+|-
+|[[File:Charles Frederic Humphrey.jpg|75px]]
+|{{nowrap|{{Sortname|Charles F.|Humphrey, Sr.|Charles Frederic Humphrey, Sr.}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Clearwater, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|Jul|11}}}}
+|4th US Artillery
+|Led a party through withering fire and recovered an abandoned howitzer and 2 Gatling guns lying between the lines a few yards from the Indians
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Fred O.|Hunt}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, 5th Infantry
+|Gallantry in actions.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Rufus D.|Hutchinson}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company B, 7th US Cavalry
+|Guarded and carried the wounded, brought water for the same, and posted and directed the men in his charge under galling fire from the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry J.|Hyde|Henry J. Hyde (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company M, 1st US Cavalry
+|Gallant conduct during campaigns and engagements with Apaches.
+|}
+
+==I==
+{|class="wikitable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:Bernard J D Irwin.jpg|75px]]
+|{{nowrap|{{Sortname|Bernard J. D.|Irwin}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Medical Corps (United States Army)|Assistant Surgeon]]}}
+|Apache Pass, [[Arizona Territory]]
+|{{nowrap|{{dts|1861|Feb|13}}}}&nbsp;– {{nowrap|{{dts|1861|Feb|14}}}}
+|
+|For rescuing 60 soldiers trapped by [[Cochise]]
+|}
+
+==J==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:American officer James Jackson after retirement.jpg|75px]]
+|{{nowrap|{{Sortname|James|Jackson|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|Camas Meadows, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|Aug|20}}}}
+|[[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Dismounted from his horse in the face of a heavy fire from pursuing Indians, and with the assistance of 1 or 2 of the men of his command secured to a place of safety the body of his trumpeter, who had been shot
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|James|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|11}}}}
+|[[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frederick|Jarvis}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Bernhard|Jetter}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Sioux campaign
+|{{nowrap|{{dts|1890|Dec}}}}
+|Company K, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|For distinguished bravery in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota, on the 29th, and for special gallantry in action, near the Catholic Mission, on White Clay Creek, South Dakota, on the 30th.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Jim|dab=Medal of Honor recipient}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01871-12-32|Winter of 1871–73}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|[[File:Henry Johnson, MOH.jpg|75px]]
+|{{nowrap|{{Sortname|Henry|Johnson|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Milk River, Colo.
+|{{nowrap|{{dts|1879|Oct|2}}}}&nbsp;– {{nowrap|{{dts|1879|Oct|5}}}}
+|Company D, [[9th Cavalry Regiment (United States)|9th U.S. Cavalry]]
+|[[Buffalo Soldier]]. Voluntarily left fortified shelter and under heavy fire at close range made the rounds of the pits to instruct the guards, fought his way to the creek and back to bring water to the wounded.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward|Johnston|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Gallantry in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William H.|Jones|William H. Jones (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Farrier]]}}
+|Little Muddy Creek, Mont. and Camas Meadows, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|May|7}}}} and {{nowrap|{{dts|1877|Aug|20}}}}
+|Company L, [[2nd Cavalry Regiment (United States)|2nd U.S. Cavalry]]
+|Gallantry in the attack against hostile Sioux Indians on May 7, 1877 at Muddy Creek, Mont., and in the engagement with Nez Perces Indians at Camas Meadows, Idaho, on 20 August 1877 in which he sustained a painful knee wound.
+|-
+|[[File:George Jordan (MOH).jpg|75px]]
+|{{nowrap|{{sortname|George|Jordan|George Jordan (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Fort Tularosa, N. Mex. and Carrizo Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1880|May|14}}}} and {{nowrap|{{dts|1881|Aug|12}}}}
+|Company K, [[9th Cavalry Regiment (United States)|9th U.S. Cavalry]]
+|While commanding a detachment of 25 men at Fort Tularosa, N. Mex., repulsed a force of more than 100 Indians. At Carrizo Canyon, N . Mex., while commanding the right of a detachment of 19 men, on 12 August 1881, he stubbornly held his ground in an extremely exposed position and gallantly forced back a much superior number of the enemy, preventing them from surrounding the command.
+|}
+
+==K==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Kay|John Kay (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Oct|21}}}}
+|Company L, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Brought a comrade, severely wounded, from under the fire of a large party of the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Daniel|Keating|Daniel Keating (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Oct|5}}}}
+|Company M, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action" and in pursuit of Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Bartholomew T.|Keenan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Trumpeter]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Keenan|John Keenan (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Kelley|Charles Kelley (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John J. H.|Kelly}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}
+|Company I, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Kelly|Thomas Kelly (Indian Wars soldier)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}
+|Company I, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."  Interred in Mount Calvary Cemetery, Lansing Kansas
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Kelsay}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[U.S. Army Indian Scouts|Indian Scout]]}}
+|Unknown
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Philip|Kennedy|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John Brown|Kerr}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|White River, [[South Dakota]]
+|{{nowrap|{{dts|1891|Jan|1}}}}
+|[[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|For distinguished bravery while in command of his troop in action against hostile Sioux Indians on the north bank of the White River, near the mouth of Little Grass Creek, S. Dak., where he defeated a force of 300 Brule Sioux warriors, and turned the Sioux tribe, which was endeavoring to enter the Bad Lands, back into the Pine Ridge Agency.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Kerrigan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company H, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Kilmartin|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1871|May|5}}}}
+|Company F, [[3rd Cavalry Regiment (United States)|3rd U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Kirk|John Kirk (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company L, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John A.|Kirkwood}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Slim Buttes, [[Dakota Territory]]
+|{{nowrap|{{dts|1876|Sep|9}}}}
+|Company M, [[3rd Cavalry Regiment (United States)|3rd U.S. Cavalry]]
+|Bravely endeavored to dislodge some Sioux Indians secreted in a ravine.
+|-
+|[[File:George K. Kitchen.jpg|75px]]
+|{{nowrap|{{Sortname|George K.|Kitchen}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}
+|Company H, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|[[File:Albert Knaak and Medal of Honor recipient "Indian Wars" in section 2, grave 101. at Fort Meade National Cemetery, Old Stone Road, Sturgis, Meade County, South Dakota (cropped).tif|75px]]
+|{{nowrap|{{Sortname|Albert|Knaak}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Joseph F.|Knight}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|White River, [[South Dakota]]
+|{{nowrap|{{dts|1891|Jan|1}}}}
+|Troop F, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|Led the advance in a spirited movement to the assistance of Troop K, 6th U.S. Cavalry.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John W.|Knox}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}
+|Company I, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Koelpin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}
+|Company I, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Kosoha}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[U.S. Army Indian Scouts|Indian Scout]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|Wendelin|Kreher}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Kyle|John Kyle (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Republican River, [[Kansas]]
+|{{nowrap|{{dts|1869|Jul|8}}}}
+|Company M, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|This soldier and 2 others were attacked by 8 Indians, but beat them off and badly wounded 2 of them.
+|}
+
+==L==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:David Larkin (framed).jpg|75px|David Larkin]]
+|{{nowrap|{{Sortname|David|Larkin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Farrier]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company F, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Lawrence|James Lawrence (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:Sgt John S. Lawton.jpg|75px]]
+|{{nowrap|{{Sortname|John S.|Lawton}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Milk River, [[Colorado]]
+|{{nowrap|{{dts|1879|Sep|29}}}}
+|Company D, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Coolness and steadiness under fire; volunteered to accompany a small detachment on a very dangerous mission.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Lenihan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Clear Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Jan|2}}}}
+|Company K, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patrick J.|Leonard|Patrick James Leonard}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Blue, [[Nebraska]]
+|{{nowrap|{{dts|1870|May|15}}}}
+|Company C, [[2nd Cavalry Regiment (United States)|2nd U.S. Cavalry]]
+|"Gallantry in action."  
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patrick T.|Leonard|Patrick Thomas Leonard}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Fort Hartsuff, [[Nebraska]]
+|{{nowrap|{{dts|1876|Apr|28}}}}
+|Company A, [[23rd Infantry Regiment (United States)|23d U.S. Infantry]]
+|Gallantry in charge on hostile Sioux.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Leonard|William Leonard (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Muddy Creek, [[Montana Territory]]
+|{{nowrap|{{dts|1877|May|7}}}}
+|Company L, [[2nd Cavalry Regiment (United States)|2nd U.S. Cavalry]]
+|Bravery in action.
+|-
+|[[File:William B. Lewis.jpg|75px]]
+|{{nowrap|{{Sortname|William B.|Lewis|William B. Lewis (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Bluff Station, [[Wyoming Territory]]
+|{{nowrap|{{dts|1877|Jan|20}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|22}}}}
+|Company B, 3rd US Cavalry
+|Bravery in skirmish.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Little|Thomas Little (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Bugler (rank)|Bugler]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Francis W.|Lohnes}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Gilmans Ranch, [[Nebraska Territory]]
+|{{nowrap|{{dts|1865|May|12}}}}
+|Company H, 1st Nebraska Veterans Cavalry
+|Gallantry in defending Government property against Indians.
+|-
+|[[File:Oscar Fitzalan Long.png|75px]]
+|{{nowrap|{{Sortname|Oscar F.|Long|Oscar Fitzalan Long}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|5th U.S. Infantry
+|Having been directed to order a troop of cavalry to advance, and finding both its officers killed, he voluntarily assumed command, and under a heavy fire from the Indians advanced the troop to its proper position.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Lowthers}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th US Cavalry
+|With 5 other men he waded in mud and water up the creek to a position directly behind an entrenched Cheyenne position, who were using natural bank pits to good advantage against the main column. This surprise attack from the enemy rear broke their resistance.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Loyd|George Loyd (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company I, 7th US Cavalry
+|For courage, zeal, and attention to duty in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota, especially after having been severely wounded through the lung.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Leonidas S.|Lytle}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Near Fort Selden, [[New Mexico Territory]]
+|{{nowrap|{{dts|1873|Jul|8}}}}&nbsp;– {{nowrap|{{dts|1873|Jul|11}}}}
+|Company C, 8th US Cavalry
+|Services against hostile Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Jeptha L.|Lytton}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Fort Hartsuff, [[Nebraska]]
+|{{nowrap|{{dts|1876|Apr|28}}}}
+|Company A, 23rd US Infantry
+|Gallantry in charge on hostile Sioux.
+|}
+
+==M==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Machol}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1872}}}}–73
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaign and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Herbert|Mahers}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Seneca Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company F, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|[[File:John C. Gresham.jpg|75px]]
+|{{nowrap|{{Sortname|Gregory|Mahoney}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Near Red River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|26}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|28}}}}
+|Company E, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|Gallantry in attack on a large party of Cheyennes.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patrick|Martin|Patrick Martin (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Castle Dome Mountains|Castle Dome]] and [[Santa Maria Mountains]], [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Jun}}}}&nbsp;– {{nowrap|{{dts|1873|Jul}}}}
+|Company G, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Gallant services in operations of Capt. James Burns, 5th U.S. Cavalry.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|David A.|Matthews}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company E, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:Marion Perry Maus.JPG|75px]]
+|{{nowrap|{{Sortname|Marion P.|Maus|Marion Perry Maus}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Sierra Madre Mountains, [[Mexico]]
+|{{nowrap|{{dts|1886|Jan|11}}}}
+|[[1st Infantry Regiment (United States)|1st U.S. Infantry]]
+|Most distinguished gallantry in action with hostile Apaches led by Geronimo and Natchez.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|May|John May (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company L, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|[[File:Isaiah Mays.jpg|75px]]
+|{{nowrap|{{Sortname|Isaiah|Mays}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1889|May|11}}}}
+|Company B, [[24th Infantry Regiment (United States)|24th U.S. Infantry]]
+|Gallantry in the fight between Paymaster Wham's escort and robbers. Mays walked and crawled 2&nbsp;miles to a ranch for help.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Bernard|McBride}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:William McBryar, USV.jpg|75px]]
+|{{nowrap|{{Sortname|William|McBryar}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1890|Mar|7}}}}
+|Company K, [[10th Cavalry Regiment (United States)|10th U.S. Cavalry]]
+|Distinguished himself for coolness, bravery and marksmanship while his troop was in pursuit of hostile Apache Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|McCabe|William McCabe (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Near Red River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|26}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|28}}}}
+|Company E, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|Gallantry in attack on a large party of Cheyennes.
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|Bernard|McCann}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company F, [[22d Infantry Regiment (United States)|22d U.S. Infantry]]
+|"Gallantry in action."
+|-
+|[[File:Michael McCarthy MOH.jpg|75px|Michael McCarthy]]
+|{{nowrap|{{Sortname|Michael M.|McCarthy}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|White Bird Canyon, [[Idaho Territory]]
+|{{nowrap|{{dts|1876|Jun}}}}&nbsp;– {{nowrap|{{dts|1877|Jan}}}}
+|Troop H, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Was detailed with 6 men to hold a commanding position, and held it with great gallantry until the troops fell back. He then fought his way through the Indians, rejoined a portion of his command, and continued the fight in retreat. He had 2 horses shot from under him, and was captured, but escaped and reported for duty after 3 days' hiding and wandering in the mountains.
+|-
+|[[File:Edward John McClernand.png|75px]]
+|{{nowrap|{{Sortname|Edward J.|McClernand|Edward John McClernand}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|[[2nd Cavalry Regiment (United States)|2d U.S. Cavalry]]
+|Gallantly attacked a band of hostiles and conducted the combat with excellent skill and boldness.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|McCormick|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company G, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action" .
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Franklin M.|McDonald}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Near Fort Griffin, [[Texas]]
+|{{nowrap|{{dts|1872|Aug|5}}}}
+|Company G, [[11th Infantry Regiment (United States)|11th U.S. Infantry]]
+|Gallantry in defeating Indians who attacked the mail.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|McDonald|James McDonald (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Robert|McDonald|Robert McDonald (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Wolf Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Jan|8}}}}
+|[[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|Led his command in a successful charge against superior numbers of hostile Indians, strongly posted.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael A.|McGann}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Rosebud River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|17}}}}
+|Company F, [[3d Armored Cavalry Regiment (United States)|3rd U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Owen|McGar}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|McHugh|John McHugh (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action"
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Daniel|McKinley}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|McLennon}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Musician (rank)|Musician]]}}
+|Big Hole, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Aug|9}}}}
+|Company A, [[7th Infantry Regiment (United States)|7th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|McLoughlin|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|Henry A.|McMasters}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company A, 4th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Albert W.|McMillan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, 7th US Cavalry
+|While engaged with Indians concealed in a ravine, he assisted the men on the skirmish line, directed their fire, encouraged them by example, and used every effort to dislodge the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|McNally|James McNally (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company E, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|McNamara|William McNamara (soldier)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company F, 4th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Robert|McPhelan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company E, 5th US Infantry
+|"For gallantry in charging with three Privates and driving from hills a larger number of Indians, and for Meritorious Conduct in the performance of his duty as a File Closer in the execution of which he was severely wounded."  Interred in Leavenworth National Cemetery, Leavenworth Kansas
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles H.|McVeagh}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Nicholas|Meaher}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry W. B.|Mechlin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company H, 7th US Cavalry
+|With 3 comrades during the entire engagement courageously held a position that secured water for the command.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Merrill|John Merrill (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Milk River, [[Colorado]]
+|{{nowrap|{{dts|1879|Sep|29}}}}
+|Company F, 5th US Cavalry
+|Though painfully wounded, he remained on duty and rendered gallant and valuable service.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Daniel H.|Miller|Daniel H. Miller (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1871|May|5}}}}
+|Company F, 3rd US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Miller|George Miller (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company H, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George W.|Miller|George W. Miller (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Mitchell|John Mitchell (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|11}}}}
+|Company I, 5th US Infantry
+|Gallantry in engagement with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John J.|Mitchell|John J. Mitchell (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Hell Canyon, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Jul|3}}}}
+|Company L, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles H.|Montrose}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company I, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Moquin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Milk River, [[Colorado]]
+|{{nowrap|{{dts|1879|Sep|29}}}}&nbsp;– {{nowrap|{{dts|1879|Oct|5}}}}
+|Company F, 5th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Moran|John Moran (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Seneca Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company F, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|[[File:George Horace Morgan.png|75px]]
+|{{nowrap|{{Sortname|George H.|Morgan}}}}
+|[[United States Army|Army]]
+|{{Sort|O-01|[[US Second Lieutenant|Second Lieutenant]]}}
+|Big Dry Fork, [[Arizona Territory]]
+|{{nowrap|{{dts|1882|Jul|17}}}}
+|3rd US Cavalry
+|Gallantly held his ground at a critical moment and fired upon the advancing enemy (hostile Indians) until he was disabled by a shot.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Moriarity}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company E, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James L.|Morris}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Near Fort Selden, [[New Mexico Territory]]
+|{{nowrap|{{dts|1873|Jul|8}}}}&nbsp;– {{nowrap|{{dts|1873|Jul|11}}}}
+|Company C, 8th US Cavalry
+|Services against hostile Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William W.|Morris|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|11}}}}
+|Company H, 6th US Cavalry
+|Gallantry in engagement with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Mott|John Mott (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1871|May|5}}}}
+|Company F, 3rd US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Myles Moylan.jpg|75px]]
+|{{nowrap|{{Sortname|Myles|Moylan}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|7th US Cavalry
+|Gallantly led his command in action against Nez Perce Indians until he was severely wounded.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward|Murphy|Edward Murphy (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward F.|Murphy|Edward F. Murphy (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Milk River, [[Colorado]]
+|{{nowrap|{{dts|1879|Sep|29}}}}
+|Company D, 5th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Jeremiah Murphy.jpeg|75px]]
+|{{nowrap|{{Sortname|Jeremiah J. |Murphy}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Powder River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Mar|17}}}}
+|Company M, 3rd US Cavalry
+|Being the only member of his picket not disabled, he attempted to save a wounded comrade.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Philip|Murphy|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Seneca Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company F, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Murphy|Thomas Murphy (Medal of Honor, 1869)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Seneca Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|25}}}}
+|Company F, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Murray|Thomas Murray (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company B, 7th US Cavalry
+|Brought up the pack train, and on the second day the rations, under a heavy fire from the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Fred|Myers|Fred Myers (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|White River, [[South Dakota]]
+|{{nowrap|{{dts|1891|Jan|1}}}}
+|Company K, 6th US Cavalry
+|With 5 men repelled a superior force of the enemy and held his position against their repeated efforts to recapture it.
+|}
+
+==N==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Nannasaddie}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[U.S. Army Indian Scouts|Indian Scout]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{dts|1872}}}}–73
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname||Nantaje}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[U.S. Army Indian Scouts|Indian Scout]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{dts|1872}}}}–73
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Gallant conduct during campaigns and engagements with Apaches. Name sometimes spelled "Nantahe".
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Solon D.|Neal}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company L, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Adam|Neder}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Sioux campaign
+|{{nowrap|{{dts|1890|Dec}}}}
+|Company A, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|Distinguished bravery.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frederick S.|Neilon}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|11}}}}
+|Company A, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action." Alias: Frank Singleton
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Newman|Henry Newman (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1872|Jul|13}}}}
+|Company F, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|He and 2 companions covered the withdrawal of wounded comrades from the fire of an Apache band well concealed among rocks.
+|-
+|[[File:John Nihill (framed).jpg|75px|John Nihill]]
+|{{nowrap|{{Sortname|John|Nihill}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1872|Jul|13}}}}
+|Company F, [[5th Cavalry Regiment (United States)|5th U.S. Cavalry]]
+|Fought and defeated 4 hostile Apaches located between him and his comrades.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Richard J.|Nolan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Farrier]]}}
+|White Clay Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|30}}}}
+|Company I, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|Bravery.
+|}
+
+==O==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|O'Callaghan|John O'Callaghan (Medal of Honor)|Ocallaghan, John}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Francis|Oliver|Francis Oliver (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|O'Neill|William O'Neill (Medal of Honor)|Oneill, William}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company I, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|Bravery in action.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|O'Regan|Michael O'Regan (Medal of Honor)|Oregan, Michael}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Moses|Orr}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Apache Campaigns
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company A, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Osborne|William Osborn (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Apache Campaigns
+|{{nowrap|{{Sort|01872-12-32|Winter of 1872–73}}}}
+|Company M, [[1st Cavalry Regiment (United States)|1st U.S. Cavalry]]
+|Gallant conduct during campaigns and engagements with Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John F.|O'Sullivan|John Francis O'Sullivan|Osullivan, John F.}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Staked Plains, [[Texas]]
+|{{nowrap|{{dts|1874|Dec|8}}}}
+|Company I, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|Gallantry in a long chase after Indians.
+|}
+
+==P==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Adam|Paine}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Canyon Blanco tributary of the Red River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|26}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|27}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|Rendered invaluable service to Col. R. S. Mackenzie, 4th U.S. Cavalry, during this engagement.
+|-
+|[[File:Photograph of Colonel William R. Parnell, Company H, First Cavalry.jpg|75px]]
+|{{nowrap|{{Sortname|William R.|Parnell}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|White Bird Canyon, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|Jun|17}}}}
+|1st US Cavalry
+|With a few men, in the face of a heavy fire from pursuing Indians and at imminent peril, returned and rescued a soldier whose horse had been killed and who had been left behind in the retreat.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Isaac|Payne}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Trumpeter]]}}
+|Pecos River, [[Texas]]
+|{{nowrap|{{dts|1875|Apr|25}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]]
+|With 3 other men, he participated in a charge against 25 hostiles while on a scouting patrol.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward|Pengally}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Josiah|Pennsyl}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|11}}}}
+|Company M, 6th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Lewis|Phife}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Wilhelm O.|Philipsen}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Milk River, Colo.
+|{{nowrap|{{dts|1879|Sep|29}}}}
+|Company D, 5th US Cavalry
+|With 9 others voluntarily attacked and captured a strong position held by Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Samuel D.|Phillips}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Muddy Creek, [[Montana Territory]]
+|{{nowrap|{{dts|1877|May|7}}}}
+|Company H, 2d US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edwin|Phoenix}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near Red River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|26}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|28}}}}
+|Company E, 4th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frederick|Platten}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Sappa Creek]], [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th US Cavalry
+|With 5 other men he waded in mud and water up the creek to a position directly behind an entrenched Cheyenne position, who were using natural bank pits to good advantage against the main column. This surprise attack from the enemy rear broke their resistance.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John A.|Poppe}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Milk River, Colo.
+|{{nowrap|{{dts|1879|Sep|29}}}}&nbsp;– {{nowrap|{{dts|1879|Oct|5}}}}
+|Company F, 5th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Samuel|Porter|Samuel Porter (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Farrier]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company L, 6th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Powers|Thomas Powers (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Pratt|James Pratt (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company I, 4th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Pym}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Battle of the Little Bighorn
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company B, 7th US Cavalry
+|Voluntarily went for water and secured the same under heavy fire.
+|}
+
+==R==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Raerick}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Lyry Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|14}}}}
+|Company L, 8th US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Theodore|Ragnar}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|White Clay Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|30}}}}
+|Company K, 7th US Cavalry
+|Bravery.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Rankin|William Rankin (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company F, 4th US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James C.|Reed}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Apr|29}}}}
+|Company A, 8th US Cavalry
+|Defended his position (with 3 others) against a party of 17 hostile Indians under heavy fire at close quarters, the entire party except himself being severely wounded
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Samuel|Richman}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company E, 8th US Cavalry
+|Bravery in actions with Indians.
+|-
+|[[File:Hampton Mitchell Roach.jpg|75px]]
+|{{nowrap|{{Sortname|Hampton M.|Roach}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Milk River, Colo.
+|{{nowrap|{{dts|1879|Sep|29}}}}&nbsp;– {{nowrap|{{dts|1879|Oct|5}}}}
+|Company F, 5th US Cavalry
+|Erected breastworks under fire; also kept the command supplied with water 3 consecutive nights while exposed to fire from ambushed Indians at close range
+|-
+|[[File:Marcus M Robbins.jpg|75px|Marcus Robbins]]
+|{{nowrap|{{Sortname|Marcus M.|Robbins|Marcus Robbins}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th US Cavalry
+|With 5 other men he waded in mud and water up the creek to a position directly behind an entrenched Cheyenne position, who were using natural bank pits to good advantage against the main column. This surprise attack from the enemy rear broke their resistance
+|-
+|[[File:Joseph Robinson MOH.jpg|75px|Joseph Robinson]]
+|{{nowrap|{{Sortname|Joseph|Robinson|Joseph Robinson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Rosebud River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|17}}}}
+|Company D, 3rd US Cavalry
+|Discharged his duties while in charge of the skirmish line under fire with judgment and great coolness and brought up the lead horses at a critical moment
+|-
+|[[File:David Roche.jpg|75px|David Roche]]
+|{{nowrap|{{Sortname|David|Roche|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Rodenburg}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patrick|Rogan|Patrick Rogan (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Big Hole, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Aug|9}}}}
+|Company A, 7th US Infantry
+|Verified and reported the company while subjected to a galling fire from the enemy.
+|-
+|[[File:Henry Romeyn.jpg|75px]]
+|{{nowrap|{{Sortname|Henry|Romeyn}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|5th US Infantry
+|Led his command into close range of the enemy, there maintained his position, and vigorously prosecuted the fight until he was severely wounded
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward|Rooney|Edward Rooney (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company D, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Peter|Roth|Peter Roth (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Washita River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|12}}}}
+|Company A, 6th US Cavalry
+|While carrying dispatches was attacked by 125 hostile Indians, whom he and his comrades fought throughout the day.  All four cavalry troopers and two civilian scouts in [[Zachariah T. Woodall]]'s courier detail were awarded the Medal of Honor for this hours-long battle along the [[Washita River]] (some texts say [[Wichita River]], a more southernly tributary of the same [[Red River of the South]] watershed).
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John F.|Rowalt}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Lyry Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|14}}}}
+|Company I, 8th US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Y. B.|Rowdy|Y. B. Rowdy (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1890|Mar|7}}}}
+|Company A, [[U.S. Army Indian Scouts|Indian Scouts]]
+|Bravery in action with Apache Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Stanislaus|Roy}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company A, 7th US Cavalry
+|Brought water to the wounded at great danger to life and under a most galling fire of the enemy.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Russell|James Russell (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|David|Ryan|David Ryan (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company G, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Dennis|Ryan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Gageby Creek, Indian Territory
+|{{nowrap|{{dts|1874|Dec|2}}}}
+|Company I, 6th US Cavalry
+|Courage while in command of a detachment.
+|}
+
+==S==
+{{legend2|#e3d9ff|This along with the {{KIA}}, indicates that the Medal of Honor was awarded posthumously|border=1px solid #AAAAAA}}
+
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Albert|Sale}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Santa Maria River (Arizona)|Santa Maria River]], [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Jun|29}}}}
+|Company F, 8th US Cavalry
+|Gallantry in killing an Indian warrior and capturing pony and effects.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Schnitzer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Wagon]]er}}
+|Horseshoe Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1882|Apr|23}}}}
+|Company G, 4th US Cavalry
+|Assisted, under a heavy fire, to rescue a wounded comrade.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Julius|Schou}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Sioux Campaign
+|{{nowrap|{{dts|1870}}}}
+|Company I, 22nd US Infantry
+|Carried dispatches to Fort Buford.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Schroeter}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George D.|Scott}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}&nbsp;– {{nowrap|{{dts|1876|Jun|26}}}}
+|Company D, 7th US Cavalry
+|Voluntarily brought water to the wounded under fire.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Robert B.|Scott |Robert B Scott}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Griffin|Seward}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Wagon]]er}}
+|[[Chiricahua Mountains]], [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Shaffer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward C.|Sharpless}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Upper Washita, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|9}}}}&nbsp;– {{nowrap|{{dts|1874|Sep|11}}}}
+|Company H, 6th US Cavalry
+|While carrying dispatches was attacked by 125 hostile Indians, whom he (and a comrade) fought throughout the day.
+|-
+|[[File:Thomas Shaw (MOH).jpg|75px]]
+|{{nowrap|{{Sortname|Thomas|Shaw|Thomas Shaw (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Carrizo Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1881|Aug|12}}}}
+|Company K, 9th US Cavalry
+|Forced the enemy back after stubbornly holding his ground in an extremely exposed position and prevented the enemy's superior numbers from surrounding his command
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Sheerin|John Sherwin (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Blacksmith]]}}
+|Near Fort Selden, [[New Mexico Territory]]
+|{{nowrap|{{dts|1873|Jul|8}}}}&nbsp;– {{nowrap|{{dts|1873|Jul|11}}}}
+|Company C, 8th US Cavalry
+|Services against hostile Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles B.|Sheppard}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company A, 5th US Infantry
+|Bravery in action with Sioux.
+|-
+|[[File:John H. Shingle.jpg|75px]]
+|{{nowrap|{{Sortname|John H.|Shingle}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Rosebud River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|17}}}}
+|Company I, 3rd US Cavalry
+|"Gallantry in action." Alias: John Henry
+|-
+|[[File:Col John Oscar Skinner.jpg|75px]]
+|{{nowrap|{{Sortname|John O.|Skinner}}}}
+|[[United States Army|Army]]
+|{{Sort|E-00|Civilian Contract Surgeon}}
+|Lava Beds, [[Oregon]]
+|{{nowrap|{{dts|1873|Jan|17}}}}
+|
+|Rescued a wounded soldier who lay under a close and heavy fire during the assault on the Modoc stronghold after 2 soldiers had unsuccessfully attempted to make the rescue and both had been wounded in doing so
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Andrew J.|Smith|Andrew J. Smith (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles E.|Smith|Charles E. Smith (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company H, 6th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:File-Cornelius C. Smith.jpg|75px]]
+|{{nowrap|{{Sortname|Cornelius C.|Smith}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Near White River, [[South Dakota]]
+|{{nowrap|{{dts|1891|Jan|1}}}}
+|Company K, 6th US Cavalry
+|With 4 men of his troop drove off a superior force of the enemy and held his position against their repeated efforts to recapture it, and subsequently pursued them a great distance
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|George W.|Smith|George W. Smith (Medal of Honor)}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Washita River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|12}}}}
+|Company M, 6th US Cavalry
+|While carrying dispatches was attacked by 125 hostile Indians, whom he and his comrades fought throughout the day. Pvt. Smith was mortally wounded during the engagement and died early the next day.  All four cavalry troopers and two civilian scouts in [[Zachariah T. Woodall]]'s courier detail were awarded the Medal of Honor for this hours-long battle along the [[Washita River]] (some texts say [[Wichita River]], a more southernly tributary of the same [[Red River of the South]] watershed).
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Otto|Smith}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company K, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Robert|Smith|Robert Smith (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Slim Buttes, [[Dakota Territory]]
+|{{nowrap|{{dts|1876|Sep|9}}}}
+|Company M, 3rd US Cavalry
+|Special bravery in endeavoring to dislodge Indians secreted in a ravine .
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Theodore F.|Smith}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas J.|Smith|Thomas J. Smith (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Smith|William Smith (Medal of Honor, 1869)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William H.|Smith|William H. Smith (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Elmer A.|Snow}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Trumpeter]]}}
+|Rosebud Creek, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|17}}}}
+|Company M, 3rd US Cavalry
+|Bravery in action; was wounded in both arms
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Orizoba|Spence}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action"
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George|Springer|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Emanuel|Stance}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Kickapoo Springs, [[Texas]]
+|{{nowrap|{{dts|1870|May|20}}}}
+|Company F, 9th US Cavalry
+|Gallantry on scout after Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Eben|Stanley}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|near Turret Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1873|Mar|25}}}}&nbsp;and {{nowrap|{{dts|1873|Mar|27}}}}
+|Company A, 5th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Edward|Stanley|Edward Stanley (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Seneca Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Aug|26}}}}
+|Company F, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Rudolph|Stauffer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Near Camp Hualpai, [[Arizona Territory]]
+|{{nowrap|{{dts|1872}}}}
+|Company K, 5th US Cavalry
+|Gallantry on scouts after Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Christian|Steiner|dab=soldier}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Saddle]]r}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Benjamin F.|Stewart}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Big Horn River, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jul|9}}}}
+|Company E, 7th US Infantry
+|Carried dispatches to Gen. Crook at imminent risk of his life.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Julius H.|Stickoffer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Saddle]]r}}
+|Cienaga Springs, [[Utah]]
+|{{nowrap|{{dts|1868|Nov|11}}}}
+|Company L, 8th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|style="background:#e3d9ff;"|{{nowrap|{{Sortname|Thomas W.|Stivers}}}}{{KIA}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}&nbsp;– {{nowrap|{{dts|1876|Jun|26}}}}
+|Company D, 7th US Cavalry
+|Voluntarily brought water to the wounded under fire.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Alonzo|Stokes}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company H, 6th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William H.|Strayer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Loupe Forke, Platte River, [[Nebraska]]
+|{{nowrap|{{dts|1872|Apr|26}}}}
+|Company B, 3rd US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Benoni|Strivson}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Simon|Suhler}}}}<ref group="nb" name="suhler"/>
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians. Served under the assumed name of Charles Gardner.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Sullivan|Thomas Sullivan (Medal of Honor, 1869)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action" against Indians concealed in a ravine.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Thomas|Sullivan|Thomas Sullivan (Medal of Honor, 1890)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, 7th US Cavalry
+|Conspicuous bravery in action against Indians concealed in a ravine.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Sumner|James Sumner (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John A.|Sutherland|John Alexander Sutherland}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company L, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|}
+
+==T==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:Rescue of Lt. Charles King.jpg|75px]]
+|{{nowrap|{{Sortname|Bernard|Taylor|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Near Sunset Pass, [[Arizona Territory]]
+|{{nowrap|{{dts|1874|Nov|1}}}}
+|Company A, 5th US Cavalry
+|Bravery in rescuing Lt. King, 5th U.S. Cavalry, from Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Taylor|Charles Taylor (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Big Dry Wash, [[Arizona Territory]]
+|{{nowrap|{{dts|1882|Jul|17}}}}
+|Company D, 3rd US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Wilbur N.|Taylor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868}}}}–69
+|Company K, 8th US Cavalry
+|Bravery in actions with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Richard L.|Tea|Richard Longstreet Tea}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Sappa Creek, [[Kansas]]
+|{{nowrap|{{dts|1875|Apr|23}}}}
+|Company H, 6th US Cavalry
+|With 5 other men he waded in mud and water up the creek to a position directly behind an entrenched Cheyenne position, who were using natural bank pits to good advantage against the main column. This surprise attack from the enemy rear broke their resistance.
+|-
+|[[File:Charles L. Thomas.jpg|75px]]
+|{{nowrap|{{Sortname|Charles L.|Thomas|dab=Medal of Honor, 1865}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Powder River, [[Montana Territory]] and [[Dakota Territory]]
+|{{nowrap|{{dts|1865|Sep|17}}}}
+|Company E, 11th Ohio Cavalry
+|Carried a message through a country infested with hostile Indians and saved the life of a comrade en route.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George W.|Thompson|George W. Thompson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Blue, [[Nebraska]]
+|{{nowrap|{{dts|1870|May|15}}}}
+|Company C, 2nd US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Thompson|dab=Medal of Honor, 1869}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|Bravery in action with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Peter|Thompson|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Battle of the Little Bighorn
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company C, 7th US Cavalry
+|Brought water to the wounded, even after being shot through the head.
+|-
+|[[File:Henry Remsen Tilton.jpg|75px]]
+|{{nowrap|{{Sortname|Henry R.|Tilton}}}}
+|[[United States Army|Army]]
+|{{Sort|O-04|[[Major (United States)|Major]]}} and [[Medical Corps (United States Army)|Surgeon]]
+|Bear Paw Mountain, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Sep|30}}}}
+|
+|Fearlessly risked his life and displayed great gallantry in rescuing and protecting the wounded men.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Frank|Tolan}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company D, 7th US Cavalry
+|Voluntarily brought water to the wounded under fire.
+|-
+|[[File:Sergeant Toy receiving the Medal of Honor.jpg|75px]]
+|{{nowrap|{{Sortname|Frederick E.|Toy}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company G, 7th US Cavalry
+|Bravery.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Tracy|John Tracy (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 8th US Cavalry
+|Bravery in action with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Jacob|Trautman}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company I, 7th US Cavalry
+|Killed a hostile Indian at close quarters, and, although entitled to retirement from service, remained to the close of the campaign.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James H.|Turpin}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1872}}}}–74
+|Company L, 5th US Cavalry
+|"Gallantry in action"s with Apaches.
+|}
+
+==V==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|[[File:Charles Varnum.png|75px]]
+|{{nowrap|{{Sortname|Charles A.|Varnum|Charles Varnum}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Captain (United States O-3)|Captain]]}}
+|White Clay Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|30}}}}
+|Company A, 7th US Cavalry
+|While executing an order to withdraw, seeing that a continuance of the movement would expose another troop of his regiment to being cut off and surrounded, he disregarded orders to retire, placed himself in front of his men, led a charge upon the advancing Indians, regained a commanding position that had just been vacated, and thus insured a safe withdrawal of both detachments without further loss.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Ernest|Veuve}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Farrier]]}}
+|Staked Plains, [[Texas]]
+|{{nowrap|{{dts|1874|Nov|3}}}}
+|Company A, 4th US Cavalry
+|Gallant manner in which he faced a desperate Indian.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Otto|Voit}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Saddle]]r}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}
+|Company H, 7th US Cavalry
+|Volunteered with George Geiger, Charles Windolph, and Henry Mechlin to hold an exposed position standing erect on the brow of the hill facing the Little Big Horn River. They fired constantly in this manner for more than 20&nbsp;minutes diverting fire and attention from another group filling canteens of water that were desperately needed.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Leroy H.|Vokes}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Loupe Fork, Platte River, [[Nebraska]]
+|{{nowrap|{{dts|1872|Apr|26}}}}
+|Company B, 3rd US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Rudolph|von Medem}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[United States Army|Army]]
+|{{nowrap|{{dts|1872}}}}–73
+|Company A, 5th US Cavalry
+|"Gallantry in action"s and campaigns.
+|}
+
+==W==
+{|class="wikitable sortable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Allen|Walker|Allen Walker (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Texas]]
+|{{nowrap|{{dts|1891|Dec|30}}}}
+|Company C, 3rd US Cavalry
+|While carrying dispatches, he attacked a party of 3 armed men and secured papers valuable to the United States.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Walker|John Walker (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Red Creek, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Sep|23}}}}
+|Company D, 8th US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Wallace|William Wallace (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, 5th US Infantry
+|"Gallantry in action."
+|-
+|[[File:AugustusWalley1.jpg|75px]]
+|{{nowrap|{{Sortname|Augustus|Walley}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cuchillo Negro Mountains, [[New Mexico Territory]]
+|{{nowrap|{{dts|1881|Aug|16}}}}
+|Company I, 9th US Cavalry
+|Bravery in action with hostile Apaches.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles H.|Ward|Charles H. Ward (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James|Ward|James Ward (Medal of Honor, 1890)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company B, 7th US Cavalry
+|For distinguished bravery in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota, where, although severely wounded, he continued fighting.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John|Ward|John Ward (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Pecos River, [[Texas]]
+|{{nowrap|{{dts|1875|Apr|25}}}}
+|[[U.S. Army Indian Scouts|Indian Scouts]], attached to US 24th Infantry
+|With 3 other men, he participated in a charge against 25 hostiles while on a scouting patrol.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Lewis|Warrington|Lewis Warrington (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Muchague Valley, [[Texas]]
+|{{nowrap|{{dts|1874|Dec|8}}}}
+|4th US Cavalry
+|Gallantry in a combat with 5 Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|James C.|Watson|James C. Watson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company L, 6th US Cavalry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Joseph|Watson|Joseph Watson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Near Picacho Mountain, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Jun|4}}}}
+|Company F, 8th US Cavalry
+|Killed an Indian warrior and captured his arms.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Andrew J.|Weaher}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, 8th US Cavalry
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:Paul H. Weinert c.1906.jpg|75px]]
+|{{nowrap|{{Sortname|Paul H.|Weinert}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Wounded Knee Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}
+|Company E, 1st US Artillery
+|For gallantry and enterprise in action against hostile Sioux Indians, at Wounded Knee Creek, South Dakota.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Enoch R.|Weiss}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Chiricahua Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1869|Oct|20}}}}
+|Company G, 1st US Cavalry
+|"Gallantry in action" with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles H.|Welch|dab=Medal of Honor}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}&nbsp;– {{nowrap|{{dts|1876|Jun|26}}}}
+|Company D, 7th US Cavalry
+|Voluntarily brought water to the wounded under fire.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Michael|Welch|Michael Welch (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Oct|5}}}}
+|Company M, 6th US Cavalry
+|"Gallantry in action."
+|-
+|[[File:Col Frank West.jpg|75px]]
+|{{nowrap|{{Sortname|Frank|West|Frank West (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Big Dry Wash, [[Arizona Territory]]
+|{{nowrap|{{dts|1882|Jul|17}}}}
+|6th US Cavalry
+|Rallied his command and led it in the advance against the enemy's fortifled position.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Patton G.|Whitehead}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company C, 5th US Infantry
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Jacob|Widmer}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Milk River, Colo.
+|{{nowrap|{{dts|1879|Sep|29}}}}
+|Company D, 5th US Cavalry
+|Volunteered to accompany a small detachment on a very dangerous mission.
+|-
+|[[File:Wilber E. Wilder (U.S. Army Medal of Honor recipient).jpg|75px]]
+|{{nowrap|{{Sortname|Wilber E.|Wilder|Wilber Elliott Wilder}}}}
+|[[United States Army|Army]]
+|{{Sort|O-02|[[US First Lieutenant|First Lieutenant]]}}
+|Horseshoe Canyon, [[New Mexico Territory]]
+|{{nowrap|{{dts|1882|Apr|23}}}}
+|4th US Cavalry
+|Assisted, under a heavy fire, to rescue a wounded comrade.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Wilkens}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|Little Muddy Creek, Mont. and Camas Meadows, [[Idaho Territory]]
+|{{nowrap|{{dts|1877|May|7}}}} and {{nowrap|{{dts|1877|Aug|20}}}}
+|Company L, 2nd US Cavalry
+|Bravery in actions with Indians.
+|-
+|[[File:Moses Williams (cropped).jpg|75px]]
+|{{nowrap|{{Sortname|Moses|Williams|Moses Williams (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-06|[[First Sergeant (United States)|First Sergeant]]}}
+|foothills of the Cuchillo Negro Mountains, [[New Mexico Territory]]
+|{{nowrap|{{dts|1881|Aug|16}}}}
+|Company I, 9th US Cavalry
+|Rallied a detachment, skillfully conducted a running flight of 3 or 4 hours, and by his coolness, bravery, and unflinching devotion to duty in standing by his commanding officer in an exposed position under a heavy fire from a large party of Indians saved the lives of at least 3 of his comrades.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Henry|Wills|Henry Wills (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Near Fort Selden, [[New Mexico Territory]]
+|{{nowrap|{{dts|1873|Jul|8}}}}&nbsp;– {{nowrap|{{dts|1873|Jul|11}}}}
+|Company C, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Services against hostile Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Benjamin|Wilson|Benjamin Wilson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Oct|5}}}}
+|Company M, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Wilson|Charles Wilson (Medal of Honor)}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Cedar Creek, etc., [[Montana Territory]]
+|{{nowrap|{{dts|1876|Oct|21}}}}&nbsp;– {{nowrap|{{dts|1877|Jan|8}}}}
+|Company H, [[5th Infantry Regiment (United States)|5th U.S. Infantry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Milden H.|Wilson}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Big Hole, [[Montana Territory]]
+|{{nowrap|{{dts|1877|Aug|9}}}}
+|Company I, [[7th Infantry Regiment (United States)|7th U.S. Infantry]]
+|Gallantry in forming company from line of skirmishers and deploying again under a galling fire, and in carrying dispatches at the imminent risk of his life.
+|-
+|[[File:Sgt. William Wilson, Two-Time U.S. Medal of Honor Winner (San Francisco Call, Dec. 25, 1895).jpg|75px]]
+|{{nowrap|{{Sortname|William|Wilson|dab=soldier, born 1847}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Colorado Valley, [[Texas]]
+|{{nowrap|{{dts|1872|Mar|28}}}}
+|Company I, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|''(1st award)'' In pursuit of a band of cattle thieves from New Mexico Territory.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Wilson|dab=soldier, born 1847}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Red River, [[Texas]]
+|{{nowrap|{{dts|1872|Sep|29}}}}
+|Company I, [[4th Cavalry Regiment (United States)|4th U.S. Cavalry]]
+|''(2nd award)'' Distinguished conduct in action with Indians.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William O.|Wilson|William Othello Wilson}}}}
+|[[United States Army|Army]]
+|{{Sort|E-04|[[Corporal#United States|Corporal]]}}
+|Sioux Campaign
+|{{nowrap|{{dts|1890}}}}
+|Company I, [[9th Cavalry Regiment (United States)|9th U.S. Cavalry]]
+|Private (then Corporal) William O. Wilson, Troop I, 9th Cavalry: For gallantry in carrying a message for assistance through country occupied by the enemy, when the wagon train under escort of Captain Loud was attacked by hostile Sioux Indians, near the Pine Ridge Agency, South Dakota.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Charles|Windolph}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Little Big Horn, [[Montana Territory]]
+|{{nowrap|{{dts|1876|Jun|25}}}}&nbsp;– {{nowrap|{{dts|1876|Jun|26}}}}
+|Company H, [[7th Cavalry Regiment (United States)|7th U.S. Cavalry]]
+|With 3 comrades, during the entire engagement, courageously held a position that secured water for the command.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Claron A.|Windus}}}}
+|[[United States Army|Army]]
+|{{Sort|E-03|[[Bugler (rank)|Bugler]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company L, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|William|Winterbottom}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Wichita River, [[Texas]]
+|{{nowrap|{{dts|1870|Jul|12}}}}
+|Company A, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|"Gallantry in action."
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Joseph|Witcome}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|-
+|[[File:Leonard Wood 1903.jpg|75px]]
+|{{nowrap|{{Sortname|Leonard|Wood}}}}
+|[[United States Army|Army]]
+|{{Sort|O-03|[[Medical Corps (United States Army)|Assistant Surgeon]]}}
+|In Apache campaign
+|{{nowrap|{{Sort|01886|Summer of 1886}}}}
+|[[United States Army|Army]]
+|Voluntarily carried dispatches through hostile territory and assumed command of a detachment in pursuit of [[Geronimo]]'s band.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Zachariah T.|Woodall}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|Washita River, [[Texas]]
+|{{nowrap|{{dts|1874|Sep|12}}}}
+|Company I, [[6th Cavalry Regiment (United States)|6th U.S. Cavalry]]
+|While in command of 5 men and carrying dispatches, was attacked by 125 Indians, whom, he with his command fought throughout the day, he being severely wounded.  All four cavalry troopers and two civilian scouts in Woodall's courier detail were awarded the Medal of Honor for this hours-long battle along the [[Washita River]] (some texts say [[Wichita River]], a more southernly tributary of the same [[Red River of the South]] watershed).
+|-
+|[[File:Brent Woods with hat.jpg|75px]]
+|{{nowrap|{{Sortname|Brent|Woods}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[New Mexico Territory]]
+|{{nowrap|{{dts|1881|Aug|19}}}}
+|Company B, [[9th Cavalry Regiment (United States)|9th U.S. Cavalry]]
+|Saved the lives of his comrades and citizens of the detachment.
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|George G.|Wortman}}}}
+|[[United States Army|Army]]
+|{{Sort|E-05|[[Sergeant#United States|Sergeant]]}}
+|[[Arizona Territory]]
+|{{nowrap|{{dts|1868|Aug}}}}&nbsp;– {{nowrap|{{dts|1868|Oct}}}}
+|Company B, [[8th Cavalry Regiment (United States)|8th U.S. Cavalry]]
+|Bravery in scouts and actions against Indians.
+|}
+
+==Y==
+{|class="wikitable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|John P.|Yount}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Whetstone Mountains, [[Arizona Territory]]
+|{{nowrap|{{dts|1871|May|5}}}}
+|Company F, 3rd US Cavalry
+|"Gallantry in action" with Indians.
+|}
+
+==Z==
+{|class="wikitable"
+|-
+!class="unsortable"|Image !! Name !! Service !! Rank !! Place of action !! Date of action !! Unit !!class="unsortable"|Notes
+|-
+|{{center|—}}
+|{{nowrap|{{Sortname|Hermann|Ziegner}}}}
+|[[United States Army|Army]]
+|{{Sort|E-01|[[Private (United States)|Private]]}}
+|Wounded Knee Creek and White Clay Creek, [[South Dakota]]
+|{{nowrap|{{dts|1890|Dec|29}}}}&nbsp;– {{nowrap|{{dts|1890|Dec|30}}}}
+|Troop E, 7th US Cavalry
+|For conspicuous bravery in an attack on hostile Sioux Indians, concealed in a ravine at Wounded Knee Creek, South Dakota, on the 29th, and again near the Catholic Mission, on White Clay Creek, South Dakota, on the 30th, in defense of the crest of a hill against a force of hostile Sioux Indians.<ref>War Dept., General Orders and Circulars, 1891, G.O. No. 100, Dec. 17, 1891.</ref>
+|}
+
+==Notes==
+{{Reflist|group="nb"|refs=
+<ref group="nb" name="suhler">Suhler served under the alias "Charles Gardner" and his medal was issued in that name.</ref>
+}}
+
+==References==
+{{reflist}}
+* {{cite web
+|access-date=June 29, 2009
+|url = http://www.history.army.mil/html/moh/mohstats.html
+|archive-url = https://archive.today/20120629070209/http://www.history.army.mil/html/moh/mohstats.html
+|url-status = dead
+|archive-date = June 29, 2012
+|title = Medal of Honor recipients
+|work = Medal of Honor statistics
+|publisher= [[United States Army Center of Military History]]
+|date = June 8, 2009}}
+* {{cite web
+|access-date=June 29, 2009
+|url = http://www.history.army.mil/html/moh/indianwars.html
+|archive-url = https://archive.today/20090423105411/http://www.history.army.mil/html/moh/indianwars.html
+|url-status = dead
+|archive-date = April 23, 2009
+|title = Medal of Honor recipients
+|work = Indian War Campaigns
+|publisher= [[United States Army Center of Military History]]
+|date = June 8, 2009}}
+
+==External links==
+* [https://themedalofhonor.com/category/indian-campaigns/ themedalofhonor.com Indian Campaigns list]
+
+[[Category:Lists of Medal of Honor recipients|Indian Wars]]
+[[Category:Wars between the United States and Native Americans]]
+[[Category:Native American-related lists]]

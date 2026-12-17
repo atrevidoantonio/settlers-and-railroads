@@ -1,0 +1,8 @@
+act_date,citation,road,point_sequence,miles_each_side_states,miles_each_side_territories,states_at_act
+1862-07-01,12 Stat. 489,Union Pacific: Iowa point to the 100th meridian to the common terminus,up_iowa_point > up_100th_meridian > up_cp_common_terminus,10,10,
+1862-07-01,12 Stat. 489,"Leavenworth, Pawnee and Western: mouth of the Kansas River to the 100th meridian point",kansas_mouth > up_100th_meridian,10,10,
+1862-07-01,12 Stat. 489,Central Pacific: Sacramento to the common terminus,central_pacific_at_sacramento > up_cp_common_terminus,10,10,
+1862-07-01,12 Stat. 489,Sioux City branch,sioux_city > sioux_city_junction,10,10,
+1864-07-02,13 Stat. 356,Burlington and Missouri River in Nebraska,bmr_missouri_point > bmr_up_junction,20,20,
+1864-07-02,13 Stat. 365,Northern Pacific main line,np_east_terminus > np_west_terminus,20,40,"WI,MN"
+1866-07-27,14 Stat. 292,Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing,albuquerque > ap_35th_parallel_east > ap_35th_parallel_west > ap_colorado_crossing,20,40,

@@ -1,0 +1,947 @@
+item,itemLabel,aliases,stateLabel,lat,lon,founded,closed,coordinate_sources,article
+http://www.wikidata.org/entity/Q5471323,Fort Herkimer,,New York,4.3016944444444E1,-7.49525E1,,,,https://en.wikipedia.org/wiki/Fort_Herkimer
+http://www.wikidata.org/entity/Q5471321,Fort Henry,,North Dakota,4.7943388888889E1,-1.0401269444444E2,,,,https://en.wikipedia.org/wiki/Fort_Henry_(North_Dakota)
+http://www.wikidata.org/entity/Q5471324,Fort Herkimer Church,,New York,4.3018056E1,-7.4954444E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Herkimer_Church
+http://www.wikidata.org/entity/Q5471355,Fort Curtis,Fort Hovey,Missouri,3.75903E1,-9.06264E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Curtis_(Missouri)
+http://www.wikidata.org/entity/Q5471357,Fort Good Hope,Fort Good Hope; House of Hope; Fort Goede Hoop,Connecticut,4.176E1,-7.267E1,,,English Wikipedia,https://en.wikipedia.org/wiki/House_of_Hope_(fort)
+http://www.wikidata.org/entity/Q5471362,Fort Hoskins,Fort Hoskins Park; Fort Hoskins Historic Site; Fort Hoskins Historic Park; Fort Hoskins Site; Fort Hoskins Historical Park,Benton County,4.4674E1,-1.2346E2,2002-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hoskins
+http://www.wikidata.org/entity/Q5471363,Fort Howard,,Fort Howard,3.919833333E1,-7.644361111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Howard_(Maryland)
+http://www.wikidata.org/entity/Q5471367,Fort Howell,,South Carolina,3.2234444E1,-8.0691944E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Howell
+http://www.wikidata.org/entity/Q5471364,Fort Howard,,Wisconsin,4.45167E1,-8.80167E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Howard_(Wisconsin)
+http://www.wikidata.org/entity/Q5471374,Fort Hunt,Fort Hunt Park,Fairfax,3.87147E1,-7.70531E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hunt_Park
+http://www.wikidata.org/entity/Q5471374,Fort Hunt,Fort Hunt Park,Fairfax County,3.87147E1,-7.70531E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hunt_Park
+http://www.wikidata.org/entity/Q5471377,Fort Hunter,"Fort Hunter, New York",Florida,4.2942222222222E1,-7.4285E1,1712-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Hunter,_New_York"
+http://www.wikidata.org/entity/Q5471382,Fort Independence,,California,3.682527778E1,-1.1837166667E2,1862-07-04T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Independence_(California)
+http://www.wikidata.org/entity/Q5471380,Fort Hunter Liggett,,Monterey County,3.5952226E1,-1.2123065E2,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hunter_Liggett
+http://www.wikidata.org/entity/Q5471386,Fort Insley,,Kansas,3.7846E1,-9.4705E1,,,,https://en.wikipedia.org/wiki/Fort_Insley
+http://www.wikidata.org/entity/Q5471384,Fort Independence,,Orwell,4.38269E1,-7.33806E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Independence_(Vermont)
+http://www.wikidata.org/entity/Q5471394,Fort Jackson,,Elmore County,3.2503333E1,-8.6256389E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Toulouse_and_Fort_Jackson
+http://www.wikidata.org/entity/Q5471395,Fort Jackson,,Arlington County,3.88709E1,-7.70418E1,1861-01-01T00:00:00Z,1865-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Jackson_(Virginia)
+http://www.wikidata.org/entity/Q5471392,Fort Jackson,,Columbia,3.4039166666667E1,-8.0822222222222E1,,,,https://en.wikipedia.org/wiki/Fort_Jackson_(South_Carolina)
+http://www.wikidata.org/entity/Q5471393,Fort Jackson,"Fort Jackson, Louisiana",Plaquemines Parish,2.93578E1,-8.9455E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Jackson,_Louisiana"
+http://www.wikidata.org/entity/Q5471398,Fort Jackson,,,4.2858972222222E1,-9.0177194444444E1,,,,https://en.wikipedia.org/wiki/Fort_Jackson_(Wisconsin)
+http://www.wikidata.org/entity/Q5471406,Fort Jefferson,Fort Jefferson Site; Old Fort Jefferson; Site of Fort Jefferson,Ballard County,3.6953108333333E1,-8.9089791666667E1,1800-01-01T00:00:00Z,1800-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Jefferson_(Kentucky)
+http://www.wikidata.org/entity/Q5471415,Fort Johnston,,North Carolina,3.39182E1,-7.80175E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Johnston_(North_Carolina)
+http://www.wikidata.org/entity/Q5471412,Fort Johnson,,Warsaw,4.0355173E1,-9.1432928E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Johnson_(19th_century)
+http://www.wikidata.org/entity/Q5471418,Fort Jones,,Pennsylvania,4.04125E1,-7.99806E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Jones_(Mount_Oliver)
+http://www.wikidata.org/entity/Q5471419,Fort Juniata Crossing,Fort Juniata; Juniata Crossing,Pennsylvania,4.00022E1,-7.82679E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Juniata_Crossing
+http://www.wikidata.org/entity/Q5471422,Fort Kearny,,"Washington, D.C.",3.8955254E1,-7.7066098E1,1862-01-01T00:00:00Z,1866-01-01T00:00:00Z,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Kearny_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q5471420,Fort Kamehameha,,Honolulu,2.1323333E1,-1.57959444E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Kamehameha
+http://www.wikidata.org/entity/Q5471425,Fort Kearny,Fort Kearney,Kearney County,4.065E1,-9.9E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Kearny
+http://www.wikidata.org/entity/Q5471428,Fort King George,Fort King George State Historic Site; Fort King George Museum,Darien,3.1364638E1,-8.1416444E1,1721-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_King_George
+http://www.wikidata.org/entity/Q5471429,Fort Kent,,Maine,4.72525E1,-6.8590833E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Kent_(fort)
+http://www.wikidata.org/entity/Q5471445,Fort Koshkonong,,,4.2926944444444E1,-8.8831111111111E1,,,,https://en.wikipedia.org/wiki/Fort_Koshkonong
+http://www.wikidata.org/entity/Q5471451,Fort Lamotte,,,3.8997888888889E1,-8.7598361111111E1,,,,https://en.wikipedia.org/wiki/Fort_Lamotte
+http://www.wikidata.org/entity/Q5471449,Fort Lafayette,,Pennsylvania,4.04439E1,-7.99984E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lafayette_(Pennsylvania)
+http://www.wikidata.org/entity/Q5471455,Fort Lane,,Kansas,3.89591E1,-9.52426E1,1856-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lane_(Kansas)
+http://www.wikidata.org/entity/Q5471457,Fort Lapwai,,Nez Perce County,4.645E1,-1.16817E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lapwai
+http://www.wikidata.org/entity/Q3077830,Fort Crevecoeur,Fort Creve Coeur; Fort Crèvecœur,Illinois,4.0648888888889E1,-8.9606666666667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Crevecoeur
+http://www.wikidata.org/entity/Q3077859,Fort Duncan,,Eagle Pass,2.870143811E1,-1.0050526515E2,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Duncan
+http://www.wikidata.org/entity/Q3077859,Fort Duncan,,Eagle Pass,2.870722222E1,-1.0049916667E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Duncan
+http://www.wikidata.org/entity/Q3077862,Fort Eustis,,Newport News,3.71593E1,-7.65752E1,1918-03-07T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Eustis
+http://www.wikidata.org/entity/Q3077870,Fort Funston,Lake Merced Military Reservation,San Francisco,3.7715E1,-1.22502E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Funston
+http://www.wikidata.org/entity/Q3077881,Fort Gratiot,,Port Huron,4.2995E1,-8.242805556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gratiot
+http://www.wikidata.org/entity/Q3077887,Fort Halifax,Fort Halifax State Historic Site,Winslow,4.45397E1,-6.96299E1,,,,https://en.wikipedia.org/wiki/Fort_Halifax_(Maine)
+http://www.wikidata.org/entity/Q3077888,Fort Holmes,,Michigan,4.58583E1,-8.46164E1,1812-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Holmes
+http://www.wikidata.org/entity/Q3077889,Fort Holabird,Holabird Signal Depot; Holabird Ordnance Depot; Camp Holabird,Baltimore,3.926667E1,-7.653361E1,1918-01-01T00:00:00Z,1973-01-01T00:00:00Z,Geographic Names Information System; GeoNames,https://en.wikipedia.org/wiki/Fort_Holabird
+http://www.wikidata.org/entity/Q3077902,Fort La Baye,,La Baye,4.4305E1,-8.80058E1,1717-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_La_Baye
+http://www.wikidata.org/entity/Q3077900,Fort King,,Ocala,2.9188889E1,-8.2082222E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_King
+http://www.wikidata.org/entity/Q3077920,Fort Le Boeuf,,Pennsylvania,4.19395E1,-7.99825E1,1753-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Le_Boeuf
+http://www.wikidata.org/entity/Q3077930,Fort Lyon,Fort Wise,Bent County,3.8074167E1,-1.031325E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lyon
+http://www.wikidata.org/entity/Q3077931,Fort Lévis,Fort Levis,Lisbon,4.4740555555556E1,-7.5441666666667E1,1759-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_L%C3%A9vis
+http://www.wikidata.org/entity/Q3077935,Fort Macomb,,Orleans Parish,3.0064167E1,-8.9804167E1,1822-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Macomb
+http://www.wikidata.org/entity/Q3077941,Fort Maurepas,,Biloxi,3.0405556E1,-8.8829167E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Maurepas
+http://www.wikidata.org/entity/Q3077947,Fort Mifflin,,Philadelphia,3.98753E1,-7.5213E1,1771-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mifflin
+http://www.wikidata.org/entity/Q3077945,Fort Miami,,Fort Wayne,4.10508E1,-8.50811E1,1715-01-01T00:00:00Z,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_Miami_(Indiana)
+http://www.wikidata.org/entity/Q3077961,Fort Nassau,fort Nassau,,3.9886E1,-7.51278E1,,1651-01-01T00:00:00Z,Atlas of Mutual Heritage,https://en.wikipedia.org/wiki/Fort_Nassau_(South_River)
+http://www.wikidata.org/entity/Q3077971,Fort Orleans,,,3.92748E1,-9.32612E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Orleans
+http://www.wikidata.org/entity/Q3077968,Fort Ontario,,Oswego,4.3465833333333E1,-7.6508055555556E1,1839-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Ontario
+http://www.wikidata.org/entity/Q3077977,Fort Ouiatenon,,Indiana,4.04064E1,-8.69639E1,1717-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ouiatenon
+http://www.wikidata.org/entity/Q2326790,Fort Keogh,,Custer County,4.63756E1,-1.05883E2,1876-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Keogh
+http://www.wikidata.org/entity/Q2512856,Camp Century,,Greenland,7.716666667E1,-6.113333333E1,,,French Wikipedia,https://en.wikipedia.org/wiki/Camp_Century
+http://www.wikidata.org/entity/Q2613729,Fort Brown,,Brownsville,2.588623361E1,-9.749405649E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Brown
+http://www.wikidata.org/entity/Q2754717,Fort Beversreede,,Pennsylvania,3.98981E1,-7.52117E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Beversreede
+http://www.wikidata.org/entity/Q2817296,Fort Dodge,,Kansas,3.77306E1,-9.99347E1,1865-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dodge_(United_States_Army_Post)
+http://www.wikidata.org/entity/Q3077758,Fort A.P. Hill,Fort Anderson-Pinn-Hill; Fort Walker,Caroline County,3.81178E1,-7.72764E1,1941-06-11T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_A.P._Hill
+http://www.wikidata.org/entity/Q3077763,Fort Antes,Antes Fort,Pennsylvania,4.11911E1,-7.72386E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Antes
+http://www.wikidata.org/entity/Q3077774,Fort Bayard,,"Washington, D.C.",3.89564E1,-7.70911E1,1862-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Bayard_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q3077778,Fort Benjamin Hawkins,Fort Hawkins,Georgia,3.28489E1,-8.36116E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Benjamin_Hawkins
+http://www.wikidata.org/entity/Q3077779,Fort Beauharnois,,Florence Township,4.4511667E1,-9.2315278E1,1727-01-01T00:00:00Z,1756-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Beauharnois
+http://www.wikidata.org/entity/Q3077777,Fort Belle Fontaine,Fort Bellefontaine; Cantonment Belle Fontaine,St. Louis County,3.88274E1,-9.02155E1,1805-08-10T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Belle_Fontaine
+http://www.wikidata.org/entity/Q3077782,Fort Boise,Old Fort Boise,Canyon County,4.3823644E1,-1.17020383E2,,,,https://en.wikipedia.org/wiki/Fort_Boise
+http://www.wikidata.org/entity/Q3077790,Fort Bowie,,Cochise County,3.21461E1,-1.09436E2,1864-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bowie
+http://www.wikidata.org/entity/Q3077799,Fort Carillon,,Ticonderoga,4.3841666666667E1,-7.33875E1,1755-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Carillon
+http://www.wikidata.org/entity/Q3077800,Fort de Buade,,Michigan,4.55158E1,-8.44333E1,1683-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_de_Buade
+http://www.wikidata.org/entity/Q3077804,Fort de Cavagnial,Post of the Missouri; Fort de la Trinité; Fort Cavagnolle; Fort Cavagnal,Kansas City,3.91067E1,-9.46764E1,1744-01-01T00:00:00Z,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_de_Cavagnial
+http://www.wikidata.org/entity/Q3077819,Fort Charlotte,The Fort of Colonial Mobile; Fort Conde-Charlotte; Fort Condé; Fort Conde,Mobile,3.0688966E1,-8.8042259E1,1723-01-01T00:00:00Z,,,"https://en.wikipedia.org/wiki/Fort_Charlotte,_Mobile"
+http://www.wikidata.org/entity/Q3077816,Fort Corcoran,,Arlington County,3.88961E1,-7.70758E1,1861-01-01T00:00:00Z,1867-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Corcoran
+http://www.wikidata.org/entity/Q4994594,Fort Frederik,Ft. Frederik; Ft. Frederick; Frederiksfort; Fort Frederick,Frederiksted,1.7715256E1,-6.4883453E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Frederik
+http://www.wikidata.org/entity/Q4994594,Fort Frederik,Ft. Frederik; Ft. Frederick; Frederiksfort; Fort Frederick,Saint Croix District,1.7715256E1,-6.4883453E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Frederik
+http://www.wikidata.org/entity/Q5026953,Camp Adair,,Oregon,4.47E1,-1.23208E2,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Adair
+http://www.wikidata.org/entity/Q5026959,Camp Allen,,Norfolk,3.69283E1,-7.62939E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Allen
+http://www.wikidata.org/entity/Q5026967,Camp Anza,,,3.3943E1,-1.17463E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Anza
+http://www.wikidata.org/entity/Q5026978,Camp Ashland,"Camp Ashland, Nebraska",Nebraska,4.10686E1,-9.63347E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Ashland
+http://www.wikidata.org/entity/Q5027012,Camp Blanding,,Clay County,2.99519E1,-8.19799E1,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Blanding
+http://www.wikidata.org/entity/Q5027023,Camp Bowie,,Brownwood,3.165813889E1,-9.895711111E1,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Bowie
+http://www.wikidata.org/entity/Q5027023,Camp Bowie,,Brown County,3.165813889E1,-9.895711111E1,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Bowie
+http://www.wikidata.org/entity/Q5027023,Camp Bowie,,Texas,3.165813889E1,-9.895711111E1,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Bowie
+http://www.wikidata.org/entity/Q5027030,Camp Bullis,,Bexar County,2.96833E1,-9.85667E1,1917-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Bullis
+http://www.wikidata.org/entity/Q5027033,Camp Butner,,Granville County,3.6139E1,-7.879E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Butner
+http://www.wikidata.org/entity/Q5027039,Camp Callan,,California,3.28825E1,-1.17246E2,1940-11-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Callan
+http://www.wikidata.org/entity/Q5027040,Camp Calvin B. Matthews,,California,3.28758E1,-1.17228E2,1917-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Calvin_B._Matthews
+http://www.wikidata.org/entity/Q5027060,Camp Chase,,Columbus,3.9943889E1,-8.3075833E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Chase
+http://www.wikidata.org/entity/Q5027080,"Camp Colt, Pennsylvania",,Pennsylvania,3.98149E1,-7.72375E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Camp_Colt,_Pennsylvania"
+http://www.wikidata.org/entity/Q5027107,Camp Curtin Memorial Methodist Episcopal Church,,Pennsylvania,4.02594E1,-7.68792E1,1895-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Curtin_Memorial_Methodist_Episcopal_Church
+http://www.wikidata.org/entity/Q5027108,Camp Curtis,,California,4.0891E1,-1.2408E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Curtis
+http://www.wikidata.org/entity/Q5027109,Camp Curtis Guild,,Massachusetts,4.25394E1,-7.10761E1,1916-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Curtis_Guild
+http://www.wikidata.org/entity/Q5027115,Camp Dawson,,West Virginia,3.94453E1,-7.967E1,1909-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Dawson_(West_Virginia)
+http://www.wikidata.org/entity/Q5027123,Camp Dick Robinson,,Kentucky,3.7689444444444E1,-8.4659166666667E1,,,,https://en.wikipedia.org/wiki/Camp_Dick_Robinson
+http://www.wikidata.org/entity/Q5027121,Camp Dennison,,Ohio,3.9191111E1,-8.4290556E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Dennison
+http://www.wikidata.org/entity/Q5027128,Camp Dodge,,Iowa,4.17031E1,-9.37186E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Dodge
+http://www.wikidata.org/entity/Q5027143,Camp Dunlap,,Imperial County,3.42286E1,-1.16265E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Dunlap
+http://www.wikidata.org/entity/Q74880,Fort Detroit,,Michigan,4.23289E1,-8.30458E1,1701-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pontchartrain_du_D%C3%A9troit
+http://www.wikidata.org/entity/Q186160,Fort Irwin National Training Center,Fort Irwin Military Reservation; Fort Irwin,San Bernardino County,3.5246388888889E1,-1.1668194444444E2,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Irwin_National_Training_Center
+http://www.wikidata.org/entity/Q209377,Fort Pitt,,Pittsburgh,4.04411E1,-8.0009E1,1759-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pitt_(Pennsylvania)
+http://www.wikidata.org/entity/Q209679,Fort Duquesne,Fort Le Quesne; Fort Du Quesne,Pittsburgh,4.0441627777778E1,-8.0010944444444E1,1754-07-03T00:00:00Z,1758-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Duquesne
+http://www.wikidata.org/entity/Q256931,Fort Fisher,,Wilmington,3.39717E1,-7.79194E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fisher
+http://www.wikidata.org/entity/Q261208,Fort Casey,,Island County,4.8164444444444E1,-1.2267805555556E2,,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Casey
+http://www.wikidata.org/entity/Q305286,Fort Dearborn,Site of Fort Dearborn; Ft. Dearborn; Fort Dearborn (Illinois),Chicago,4.188806E1,-8.762389E1,1803-01-01T00:00:00Z,1856-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Dearborn
+http://www.wikidata.org/entity/Q309202,Camp David,WPA Camp 3; WPA Camp #3; USS Shangri La; NSF Thurmont; Naval Support Facility Thurmont; Camp Hi-Catoctin; Camp 3; Shangri-La,Frederick County,3.9648333333333E1,-7.7463611111111E1,1935-01-01T00:00:00Z,,Geographic Names Information System; GeoNames,https://en.wikipedia.org/wiki/Camp_David
+http://www.wikidata.org/entity/Q315054,Fort Oswego,,Oswego,4.3461666666667E1,-7.6514166666667E1,,,,https://en.wikipedia.org/wiki/Fort_Oswego
+http://www.wikidata.org/entity/Q370648,Fort Michilimackinac,,Mackinaw City,4.5786667E1,-8.4735978E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Michilimackinac
+http://www.wikidata.org/entity/Q376168,Fort Buchanan,"Fort Buchanan, Arizona",Q816,3.16575E1,-1.1070694444444E2,1856-01-01T00:00:00Z,,,"https://en.wikipedia.org/wiki/Fort_Buchanan,_Arizona"
+http://www.wikidata.org/entity/Q392426,Fort Ritchie,Camp Ritchie; Camp Albert C. Ritchie,Washington County,3.97006E1,-7.75028E1,1926-01-01T00:00:00Z,1998-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ritchie
+http://www.wikidata.org/entity/Q430020,Fort Miami,,Michigan,4.21109E1,-8.64823E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Miami_(Michigan)
+http://www.wikidata.org/entity/Q480993,Fort Snelling,"Fort Snelling at Bdote; Bdote Fort Snelling; Fort Snelling, Minnesota",Fort Snelling,4.4892778E1,-9.3180556E1,1819-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Snelling
+http://www.wikidata.org/entity/Q483988,"Camp Casey, South Korea",,Dongducheon,3.792191389E1,1.2708546111E2,1952-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Camp_Casey,_South_Korea"
+http://www.wikidata.org/entity/Q488929,Camp Peary,,Virginia,3.733E1,-7.667E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Peary
+http://www.wikidata.org/entity/Q495790,Camp Jackson,,Howon-dong,3.769805556E1,1.2704388889E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Jackson_(Korea)
+http://www.wikidata.org/entity/Q509549,Fort George G. Meade,Fort George Meade; Fort George Gorden Meade; Fort George G Meade; Camp Meade Cantonment and Field Signal School; Camp Annapolis Junction; Camp Admiral; Camp Meade; Fort Meade,Anne Arundel County,3.91069E1,-7.67431E1,1917-06-23T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Meade
+http://www.wikidata.org/entity/Q5027157,Camp Ellis,,Fulton County,4.03744E1,-9.03583E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Ellis
+http://www.wikidata.org/entity/Q5027178,Camp Forrest,,Coffee County,3.53548E1,-8.61523E1,,1946-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Camp_Forrest
+http://www.wikidata.org/entity/Q5027199,Camp Grafton,,Ramsey County,4.80519E1,-9.89068E1,1904-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Grafton
+http://www.wikidata.org/entity/Q5027206,Camp Grant,,Winnebago County,4.22083E1,-8.90822E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Grant_(Illinois)
+http://www.wikidata.org/entity/Q5027207,Camp Grayling,,Michigan,4.45975E1,-8.48994E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Grayling
+http://www.wikidata.org/entity/Q5027223,Camp Gruber,,Oklahoma,3.5676E1,-9.51869E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Gruber
+http://www.wikidata.org/entity/Q5027230,Camp Hancock,,Richmond County,3.3467E1,-8.2038E1,1917-07-18T00:00:00Z,1919-03-27T00:00:00Z,,https://en.wikipedia.org/wiki/Camp_Hancock_(Georgia)
+http://www.wikidata.org/entity/Q5027242,Camp Havedoneit,,Massachusetts,4.16251E1,-7.03956E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Havedoneit
+http://www.wikidata.org/entity/Q5027245,Camp Henderson,,Oregon,4.28044E1,-1.17733E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Henderson
+http://www.wikidata.org/entity/Q5027285,Camp Joe Holt,,Indiana,3.82756E1,-8.57636E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Joe_Holt
+http://www.wikidata.org/entity/Q5027299,Camp Kearny,,San Diego,3.28659831E1,-1.171030354E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Kearny
+http://www.wikidata.org/entity/Q5027302,Camp Kilmer,,New Jersey,4.05167E1,-7.44458E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Kilmer
+http://www.wikidata.org/entity/Q5027318,Camp Kulis,,Alaska,6.12608E1,-1.49817E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Kulis
+http://www.wikidata.org/entity/Q5027332,Camp Lawrence J. Hearn,,,3.25844E1,-1.1709E2,,,,https://en.wikipedia.org/wiki/Camp_Lawrence_J._Hearn
+http://www.wikidata.org/entity/Q5027344,Camp Leroy Johnson,,,3.0030277777778E1,-9.0045555555556E1,,,,https://en.wikipedia.org/wiki/Camp_Leroy_Johnson
+http://www.wikidata.org/entity/Q5027361,Camp Lockett,,California,3.26081E1,-1.16472E2,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Lockett
+http://www.wikidata.org/entity/Q5027374,Camp Mabry,Camp Mabry Historic District,Travis County,3.031579317E1,-9.776068456E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Camp_Mabry
+http://www.wikidata.org/entity/Q5027374,Camp Mabry,Camp Mabry Historic District,Travis County,3.03185E1,-9.77614E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Mabry
+http://www.wikidata.org/entity/Q5027374,Camp Mabry,Camp Mabry Historic District,Austin,3.031579317E1,-9.776068456E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Camp_Mabry
+http://www.wikidata.org/entity/Q5027374,Camp Mabry,Camp Mabry Historic District,Austin,3.03185E1,-9.77614E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Mabry
+http://www.wikidata.org/entity/Q5027374,Camp Mabry,Camp Mabry Historic District,Texas,3.031579317E1,-9.776068456E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Camp_Mabry
+http://www.wikidata.org/entity/Q5027374,Camp Mabry,Camp Mabry Historic District,Texas,3.03185E1,-9.77614E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Mabry
+http://www.wikidata.org/entity/Q5027396,Camp Maxey,,Texas,3.37814E1,-9.55442E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Maxey
+http://www.wikidata.org/entity/Q5027413,"Camp Merritt, New Jersey",,Bergen County,4.09413E1,-7.39768E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Camp_Merritt,_New_Jersey"
+http://www.wikidata.org/entity/Q5027419,Camp Millard,,Ohio,4.080166667E1,-8.2955E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Millard
+http://www.wikidata.org/entity/Q5027417,Camp Michaux,Pine Grove Furnace Prisoner of War Interrogation Camp; Pine Grove Furnace POW Interrogation Camp; Camp S-51-PA,Pine Grove Furnace State Park,4.0032E1,-7.7309E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Pine_Grove_Furnace_Prisoner_of_War_Interrogation_Camp
+http://www.wikidata.org/entity/Q5027417,Camp Michaux,Pine Grove Furnace Prisoner of War Interrogation Camp; Pine Grove Furnace POW Interrogation Camp; Camp S-51-PA,Pennsylvania,4.0032E1,-7.7309E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Pine_Grove_Furnace_Prisoner_of_War_Interrogation_Camp
+http://www.wikidata.org/entity/Q5027420,Camp Mills,Camp Albert L. Mills,New York,4.07244E1,-7.36106E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Mills
+http://www.wikidata.org/entity/Q5027427,Camp Morena,,San Diego County,3.27106E1,-1.16518E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Morena
+http://www.wikidata.org/entity/Q5027439,Camp Murray,"Camp Murray, WA; Camp Murray, Washington",Pierce County,4.7118E1,-1.2256E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Murray
+http://www.wikidata.org/entity/Q5027440,Camp Myles Standish,,Massachusetts,4.19479E1,-7.11324E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Myles_Standish
+http://www.wikidata.org/entity/Q5027447,Camp Navajo,Navajo Ordnance Depot; Navajo Depot Activity; Navajo Army Depot,Coconino County,3.51936E1,-1.11842E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Navajo
+http://www.wikidata.org/entity/Q5027455,Camp New York,,,2.96621E1,4.74175E1,,,,https://en.wikipedia.org/wiki/Camp_New_York
+http://www.wikidata.org/entity/Q5027457,Camp Newton D. Baker,Camp Newton Baker,El Paso County,3.17982E1,-1.06444E2,1916-01-01T00:00:00Z,1920-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Camp_Newton_D._Baker
+http://www.wikidata.org/entity/Q5027490,Camp Parapet,,Louisiana,2.9960833E1,-9.0155556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Parapet
+http://www.wikidata.org/entity/Q5027488,Camp Papago Park,POW Camp Papago Park,Phoenix,3.34707E1,-1.11949E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Papago_Park
+http://www.wikidata.org/entity/Q5027501,Camp Perkins,,Massachusetts,4.16853E1,-7.04023E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Perkins
+http://www.wikidata.org/entity/Q5027510,Camp Poplar River,,Montana,4.81131E1,-1.05198E2,1880-01-01T00:00:00Z,1893-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Poplar_River
+http://www.wikidata.org/entity/Q5027526,Camp Rapid,,South Dakota,4.40792E1,-1.03267E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Rapid
+http://www.wikidata.org/entity/Q5027528,Camp James A. Garfield,RVAAP; Ravenna Training and Logistics Site; Ravenna Arsenal; Ravenna Army Ammunition Plant; James A. Garfield Joint Military Training Center; Camp Ravenna Joint Military Training Center,Ohio,4.1203E1,-8.1066E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_James_A._Garfield
+http://www.wikidata.org/entity/Q5027544,"Camp Roberts, California",,California,3.578E1,-1.20787E2,,,English Wikipedia,"https://en.wikipedia.org/wiki/Camp_Roberts,_California"
+http://www.wikidata.org/entity/Q5027554,Camp Rudder,,Florida,3.06267E1,-8.67453E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Rudder
+http://www.wikidata.org/entity/Q5027563,Camp Savage,,Savage,4.4778055555556E1,-9.3351944444444E1,,,,https://en.wikipedia.org/wiki/Camp_Savage
+http://www.wikidata.org/entity/Q5027560,Camp San Luis Obispo,,San Luis Obispo County,3.53214E1,-1.20739E2,1928-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_San_Luis_Obispo
+http://www.wikidata.org/entity/Q5027560,Camp San Luis Obispo,,California,3.53214E1,-1.20739E2,1928-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_San_Luis_Obispo
+http://www.wikidata.org/entity/Q5027578,Camp Shelby,,Mississippi,3.1187777777778E1,-8.9199166666667E1,1917-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Camp_Shelby
+http://www.wikidata.org/entity/Q5027576,Camp Shanks,,,4.10361E1,-7.39583E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Shanks
+http://www.wikidata.org/entity/Q5027596,Camp Smith,,New York,4.12989E1,-7.39419E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Smith_(New_York)
+http://www.wikidata.org/entity/Q5027627,Camp Tarawa,,Hawaii County,1.976E1,-1.55554E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Tarawa
+http://www.wikidata.org/entity/Q5027659,Camp Wallace,,Virginia,3.72251E1,-7.66324E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Wallace
+http://www.wikidata.org/entity/Q5027669,Camp Watson,,Oregon,4.44853E1,-1.19894E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Watson
+http://www.wikidata.org/entity/Q5027679,Camp White,,Oregon,4.24375E1,-1.22858E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_White
+http://www.wikidata.org/entity/Q5027694,Camp Withycombe,,Oregon,4.5413E1,-1.22554E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Withycombe
+http://www.wikidata.org/entity/Q5027708,Camp Zachary Taylor,,Kentucky,3.81956E1,-8.57156E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Zachary_Taylor
+http://www.wikidata.org/entity/Q5034003,Cantonment Burgwin,,New Mexico,3.62756E1,-1.05577E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Cantonment_Burgwin
+http://www.wikidata.org/entity/Q5470702,Fort Adair,Adair's Station,Tennessee,3.6026E1,-8.39271E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Adair
+http://www.wikidata.org/entity/Q5470704,Fort Adams,,Rhode Island,4.1475E1,-7.1341111E1,1798-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Adams
+http://www.wikidata.org/entity/Q5470714,Fort Allen,Truby's Blockhouse,Westmoreland County,4.0279E1,-7.95916E1,1774-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Allen_(Westmoreland_County,_Pennsylvania)"
+http://www.wikidata.org/entity/Q5470715,Fort Algernon,Ft. Algernon; Fort Algernourne,,3.70018E1,-7.63097E1,1609-01-01T00:00:00Z,1730-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Algernon
+http://www.wikidata.org/entity/Q5470726,Fort Anderson,,Humboldt County,4.097111111E1,-1.2384027778E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Anderson_(California)
+http://www.wikidata.org/entity/Q5470730,Fort Andrew,,,4.22975E1,-7.093388889E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Andrew
+http://www.wikidata.org/entity/Q5470728,Fort Anderson,,Kentucky,3.7093E1,-8.8602016666667E1,,,,https://en.wikipedia.org/wiki/Fort_Anderson_(Kentucky)
+http://www.wikidata.org/entity/Q5470729,Fort Anderson,,,3.404E1,-7.7946E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Anderson_(North_Carolina)
+http://www.wikidata.org/entity/Q5470742,Fort Arbuckle,,Oklahoma,3.45275E1,-9.725E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Arbuckle_(Oklahoma)
+http://www.wikidata.org/entity/Q5470754,Fort Assinniboine,,Hill County,4.8499722E1,-1.09794167E2,1879-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Assinniboine
+http://www.wikidata.org/entity/Q5470923,Fort Churchill Generating Station,,Nevada,3.91281E1,-1.19132E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Churchill_Generating_Station
+http://www.wikidata.org/entity/Q5470927,Fort Christmas,,Florida,2.85623E1,-8.10215E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Christmas
+http://www.wikidata.org/entity/Q5470929,Fort Clark,Fort Clark Historic District,Brackettville,2.930592271E1,-1.0042038069E2,,,Texas Historic Sites Atlas,"https://en.wikipedia.org/wiki/Fort_Clark,_Texas"
+http://www.wikidata.org/entity/Q5470932,Fort Clinch,,Nassau County,3.0704689E1,-8.1454461E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Clinch
+http://www.wikidata.org/entity/Q5470936,Fort Clinton,,New York,4.1393888888889E1,-7.3952777777778E1,,,,https://en.wikipedia.org/wiki/Fort_Clinton
+http://www.wikidata.org/entity/Q5470943,Fort Cocke,,,3.93792E1,-7.88669E1,,,,https://en.wikipedia.org/wiki/Fort_Cocke
+http://www.wikidata.org/entity/Q5470941,"Fort Clinton, Central Park",,Manhattan,4.07953E1,-7.39522E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Clinton_(Central_Park)
+http://www.wikidata.org/entity/Q5470944,Fort Cockhill,,,4.0877204E1,-7.3924309E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cockhill
+http://www.wikidata.org/entity/Q5470945,Fort Cobb,,Oklahoma,3.51064E1,-9.84197E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cobb
+http://www.wikidata.org/entity/Q5470967,Fort Jay,Fort Columbus,Manhattan,4.069111111E1,-7.401638889E1,1794-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Jay
+http://www.wikidata.org/entity/Q5470969,Fort Concho,Fort Concho Historic District,San Angelo,3.145409569E1,-1.0042928079E2,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Concho
+http://www.wikidata.org/entity/Q5470974,Fort Conti,,New York,4.3262777777778E1,-7.9063055555556E1,,,,https://en.wikipedia.org/wiki/Fort_Conti
+http://www.wikidata.org/entity/Q5470987,Fort Craig,,Arlington County,3.88704E1,-7.70816E1,1861-08-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Craig_(Virginia)
+http://www.wikidata.org/entity/Q5470984,Fort Craig,,New Mexico,3.36356E1,-1.07014E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Craig
+http://www.wikidata.org/entity/Q5470990,Fort Crittenden,,Q816,3.16575E1,-1.10707E2,1867-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Crittenden
+http://www.wikidata.org/entity/Q5470995,Fort Crockett,,Galveston,2.927162E1,-9.481867E1,1903-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Crockett
+http://www.wikidata.org/entity/Q5470999,Fort Crowder,,Missouri,3.68182E1,-9.43695E1,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Crowder
+http://www.wikidata.org/entity/Q5471002,Fort Cummings,,New Mexico,3.24656E1,-1.07646E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cummings
+http://www.wikidata.org/entity/Q5471004,Fort Custer,Ft. Custer,Montana,4.57269E1,-1.07574E2,1877-01-01T00:00:00Z,1989-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Custer_(Montana)
+http://www.wikidata.org/entity/Q5471010,Fort D.A. Russell,Fort Francis E. Warren; Fort David A. Russell; Francis E. Warren Air Force Base,Wyoming,4.11664E1,-1.04863E2,1867-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_D._A._Russell_(Wyoming)
+http://www.wikidata.org/entity/Q948933,Fort Mason,Fort Mason Center for Arts & Culture; FMCAC,San Francisco,3.7807778E1,-1.22429722E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mason
+http://www.wikidata.org/entity/Q964399,Fort Leonard Wood,"Fort Leonard Wood, MO",Pulaski County,3.77725E1,-9.2113888888889E1,1940-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Leonard_Wood
+http://www.wikidata.org/entity/Q964399,Fort Leonard Wood,"Fort Leonard Wood, MO",Missouri,3.77725E1,-9.2113888888889E1,1940-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Leonard_Wood
+http://www.wikidata.org/entity/Q981618,Camp Swift,"Camp Swift, TX; Camp Swift, Texas",Bastrop County,3.01839E1,-9.72978E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Camp_Swift,_Texas"
+http://www.wikidata.org/entity/Q983650,Fort Knox,Camp Knox Military Reservation; Camp Knox; Camp Henry Knox Army Reservation; Camp Henry Knox,Meade County,3.7915972222222E1,-8.595625E1,1918-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox
+http://www.wikidata.org/entity/Q983650,Fort Knox,Camp Knox Military Reservation; Camp Knox; Camp Henry Knox Army Reservation; Camp Henry Knox,Meade County,3.789113E1,-8.596363E1,1918-01-01T00:00:00Z,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox
+http://www.wikidata.org/entity/Q983650,Fort Knox,Camp Knox Military Reservation; Camp Knox; Camp Henry Knox Army Reservation; Camp Henry Knox,Bullitt County,3.7915972222222E1,-8.595625E1,1918-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox
+http://www.wikidata.org/entity/Q983650,Fort Knox,Camp Knox Military Reservation; Camp Knox; Camp Henry Knox Army Reservation; Camp Henry Knox,Bullitt County,3.789113E1,-8.596363E1,1918-01-01T00:00:00Z,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox
+http://www.wikidata.org/entity/Q983650,Fort Knox,Camp Knox Military Reservation; Camp Knox; Camp Henry Knox Army Reservation; Camp Henry Knox,Hardin County,3.7915972222222E1,-8.595625E1,1918-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox
+http://www.wikidata.org/entity/Q983650,Fort Knox,Camp Knox Military Reservation; Camp Knox; Camp Henry Knox Army Reservation; Camp Henry Knox,Hardin County,3.789113E1,-8.596363E1,1918-01-01T00:00:00Z,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox
+http://www.wikidata.org/entity/Q3505731,Fort Lewis,"Fort Lewis, Washington; Fort Lewis, WA",Pierce County,4.7080654E1,-1.225812758E2,1917-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Lewis_(Washington)
+http://www.wikidata.org/entity/Q3651658,Camp Greene,,Charlotte,3.52253E1,-8.08823E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Greene
+http://www.wikidata.org/entity/Q3654611,Camp Perry,,Erie Township,4.1541111111111E1,-8.3021666666667E1,1909-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Camp_Perry
+http://www.wikidata.org/entity/Q3710071,Fort McPherson,,Georgia,3.37062E1,-8.44333E1,1885-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McPherson
+http://www.wikidata.org/entity/Q3748471,Fort Atkinson,,Nebraska,4.14522E1,-9.60125E1,1971-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Atkinson_(Nebraska)
+http://www.wikidata.org/entity/Q3748473,Fort Bridger,,Uinta County,4.1317778E1,-1.10391944E2,1928-06-27T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bridger
+http://www.wikidata.org/entity/Q3748478,Fort Myer,,Arlington County,3.8880343E1,-7.7079735E1,1881-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Myer
+http://www.wikidata.org/entity/Q3748479,Fort Wainwright,"Fort Wainwright, AK; Fort Wainwright, Alaska",Alaska,6.48278E1,-1.47643E2,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wainwright
+http://www.wikidata.org/entity/Q3885416,Fort Jesup,Fort Jesup State Historic Site,Sabine Parish,3.1611389E1,-9.3400833E1,1822-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Jesup
+http://www.wikidata.org/entity/Q4374532,Fort Saint Louis,French Texas,Victoria County,2.833E1,-9.612E1,1685-01-01T00:00:00Z,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_Saint-Louis_(Texas)
+http://www.wikidata.org/entity/Q4492003,Fort Knox,Fort Knox State Park; Fort Knox (Maine); Fort Knox State Historic Site,Prospect,4.4566194E1,-6.8802417E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Knox_(Maine)
+http://www.wikidata.org/entity/Q4492009,Fort Western,,Augusta,4.4315956E1,-6.9771026E1,1754-01-01T00:00:00Z,,English Wikivoyage,https://en.wikipedia.org/wiki/Fort_Western
+http://www.wikidata.org/entity/Q4804996,Fort Klamath,Ft. Klamath Park; Ft. Klamath; Fort Klamath Park,Klamath County,4.269152E1,-1.2197335E2,1863-01-01T00:00:00Z,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Klamath
+http://www.wikidata.org/entity/Q4868703,Fort Dobbs,,Province of North Carolina,3.5821667E1,-8.0895E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dobbs_(North_Carolina)
+http://www.wikidata.org/entity/Q4868703,Fort Dobbs,,North Carolina,3.5821667E1,-8.0895E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dobbs_(North_Carolina)
+http://www.wikidata.org/entity/Q5471806,Fort Pearsall,,West Virginia,3.93431E1,-7.87667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pearsall
+http://www.wikidata.org/entity/Q5471818,Fort Peyton,,,2.9824722222222E1,-8.136E1,1837-08-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Peyton
+http://www.wikidata.org/entity/Q5471823,Fort Pickering,,Massachusetts,4.2526667E1,-7.0900556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pickering
+http://www.wikidata.org/entity/Q5471820,Fort Phoenix,,Fairhaven,4.1623889E1,-7.0903056E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Phoenix
+http://www.wikidata.org/entity/Q5471826,Fort Pickett,Fort Barfoot; Camp Pickett,Nottoway County,3.70533E1,-7.79491E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pickett
+http://www.wikidata.org/entity/Q5471826,Fort Pickett,Fort Barfoot; Camp Pickett,Brunswick County,3.70533E1,-7.79491E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pickett
+http://www.wikidata.org/entity/Q5471826,Fort Pickett,Fort Barfoot; Camp Pickett,Dinwiddie County,3.70533E1,-7.79491E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pickett
+http://www.wikidata.org/entity/Q5471826,Fort Pickett,Fort Barfoot; Camp Pickett,Virginia,3.70533E1,-7.79491E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pickett
+http://www.wikidata.org/entity/Q5471828,Fort Phil Kearny,,Wyoming,4.45322E1,-1.06826E2,1866-07-13T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Phil_Kearny
+http://www.wikidata.org/entity/Q5471850,Fort Platte,,Wyoming,4.22093E1,-1.04538E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Platte
+http://www.wikidata.org/entity/Q5471865,Fort Popham,,Phippsburg,4.3755E1,-6.978361111E1,1857-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Popham
+http://www.wikidata.org/entity/Q5471868,Fort Porter,,Buffalo,4.29006E1,-7.88967E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Porter
+http://www.wikidata.org/entity/Q5471874,Fort Prince George,,South Carolina,3.48581E1,-8.28939E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Prince_George_(South_Carolina)
+http://www.wikidata.org/entity/Q5471872,Fort Preble,,South Portland,4.364861111E1,-7.022638889E1,1808-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Preble
+http://www.wikidata.org/entity/Q5471873,Fort Prince George,,,3.8881E1,-7.698746E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Prince_George
+http://www.wikidata.org/entity/Q5471876,Fort Proctor,,St. Bernard Parish,2.9867306E1,-8.9678283E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Proctor
+http://www.wikidata.org/entity/Q5471887,Fort Raines,,Washington,4.56525E1,-1.21918E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Raines
+http://www.wikidata.org/entity/Q5471894,Fort Randolph,,West Virginia,3.88377E1,-8.2122E1,1776-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Randolph_(West_Virginia)
+http://www.wikidata.org/entity/Q5471895,Fort Ranger,,,4.360444444E1,-7.301166667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ranger
+http://www.wikidata.org/entity/Q5471907,Fort Renville,,,4.50324E1,-9.58785E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Renville
+http://www.wikidata.org/entity/Q5471904,Fort Reno,,Canadian County,3.5561667E1,-9.8035E1,1874-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Reno_(Oklahoma)
+http://www.wikidata.org/entity/Q5471911,Fort Reno,Old Fort Reno; Fort Connor,Johnson County,4.38275E1,-1.0624E2,1865-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Reno_(Wyoming)
+http://www.wikidata.org/entity/Q5471914,Fort Richardson,,Anchorage,6.12541E1,-1.49695E2,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Richardson_(Alaska)
+http://www.wikidata.org/entity/Q5471915,Fort Richardson,,Jack County,3.320686171E1,-9.815731356E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Richardson_(Texas)
+http://www.wikidata.org/entity/Q5471915,Fort Richardson,,Jack County,3.3208056E1,-9.8164722E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Richardson_(Texas)
+http://www.wikidata.org/entity/Q5471915,Fort Richardson,,Texas,3.320686171E1,-9.815731356E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Richardson_(Texas)
+http://www.wikidata.org/entity/Q5471915,Fort Richardson,,Texas,3.3208056E1,-9.8164722E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Richardson_(Texas)
+http://www.wikidata.org/entity/Q5471913,Fort Rice,Psíŋ Otȟúŋwahe,North Dakota,4.65128E1,-1.00584E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Rice
+http://www.wikidata.org/entity/Q5471917,Fort Richardson,,Arlington County,3.88544E1,-7.70873E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Richardson_(Arlington,_Virginia)"
+http://www.wikidata.org/entity/Q5471924,Fort Ridgely,,Nicollet County,4.4450833E1,-9.4731667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ridgely
+http://www.wikidata.org/entity/Q5471933,Fort Roberdeau,Lead Mine Fort,Pennsylvania,4.05825E1,-7.82739E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Roberdeau
+http://www.wikidata.org/entity/Q5471938,Fort Robidoux,,,4.04597E1,-1.099167E2,,,,https://en.wikipedia.org/wiki/Fort_Robidoux
+http://www.wikidata.org/entity/Q5471939,Fort Robinson,,Sioux County,4.2668889E1,-1.03467222E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Robinson
+http://www.wikidata.org/entity/Q5471939,Fort Robinson,,Dawes County,4.2668889E1,-1.03467222E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Robinson
+http://www.wikidata.org/entity/Q5471936,Fort Robert Smalls,,Pennsylvania,4.04147E1,-7.99606E1,1863-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Robert_Smalls
+http://www.wikidata.org/entity/Q5471951,Fort Row,,Kansas,3.7668055555556E1,-9.5833055555556E1,,,Google Street View,https://en.wikipedia.org/wiki/Fort_Row
+http://www.wikidata.org/entity/Q5471954,Fort Ruby,"Camp Ruby,",Nevada,4.00678E1,-1.15529E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ruby
+http://www.wikidata.org/entity/Q5471955,Fort Ruckman,,Nahant,4.2420625E1,-7.093023889E1,1924-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ruckman
+http://www.wikidata.org/entity/Q5471956,Fort Rucker,"Fort Rucker, Arizona",Cochise County,3.17514E1,-1.09384E2,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Rucker,_Arizona"
+http://www.wikidata.org/entity/Q5471957,Fort Ruger,,Honolulu,2.12675E1,-1.57808611E2,1906-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ruger
+http://www.wikidata.org/entity/Q519254,Fort William Henry,,New York,4.3420277777778E1,-7.3711111111111E1,1755-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_William_Henry
+http://www.wikidata.org/entity/Q527175,Fort Wayne,,Indiana,4.10855E1,-8.51363E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wayne_(Indiana_fort)
+http://www.wikidata.org/entity/Q549331,Fort Mose Historic State Park,Fort Mose,St. Johns County,2.9927778E1,-8.1325278E1,1994-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mose
+http://www.wikidata.org/entity/Q566356,Fort Stanwix,,Rome,4.3210555555556E1,-7.5455277777778E1,1758-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stanwix
+http://www.wikidata.org/entity/Q590879,Fort Leavenworth,"Fort Leavenworth, Kansas; Fort Leavenworth, KS",Leavenworth County,3.9355E1,-9.4921111111111E1,1827-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Leavenworth
+http://www.wikidata.org/entity/Q602739,Fort Carson,"Fort Carson, CO",El Paso County,3.85555596E1,-1.04842556E2,1942-01-31T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Carson
+http://www.wikidata.org/entity/Q606315,Fort Worden,,Port Townsend,4.8139752777778E1,-1.2276585833333E2,,,German Wikipedia,https://en.wikipedia.org/wiki/Fort_Worden
+http://www.wikidata.org/entity/Q633264,Fort Amsterdam,Fort Willem Hendrick; Fort William Henry; Fort Anne; Fort James; Fort George,New York,4.0704E1,-7.40137E1,1625-01-01T00:00:00Z,,Atlas of Mutual Heritage,https://en.wikipedia.org/wiki/Fort_Amsterdam
+http://www.wikidata.org/entity/Q3077981,Fort Pike,,Orleans Parish,3.0166111E1,-8.9736944E1,1819-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pike
+http://www.wikidata.org/entity/Q3077995,Fort Randall,Fort Randall Military Post,South Dakota,4.3024444E1,-9.8624167E1,1856-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Randall
+http://www.wikidata.org/entity/Q3077992,Fort Prudhomme,,Memphis,3.5141E1,-9.0055E1,,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_Prudhomme
+http://www.wikidata.org/entity/Q3077993,Fort Reading,,Shasta County,4.047E1,-1.2223E2,,,,https://en.wikipedia.org/wiki/Fort_Reading
+http://www.wikidata.org/entity/Q3078002,Fort Rosalie,,Natchez,3.155721E1,-9.1410281E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Rosalie
+http://www.wikidata.org/entity/Q3078036,Fort Saint-Frédéric,Fort Saint-Frederic,Crown Point,4.4029167E1,-7.3431111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Saint-Fr%C3%A9d%C3%A9ric
+http://www.wikidata.org/entity/Q3078047,Fort St. Joseph,Fort St. Joseph Archaeological Site,Niles,4.1813611E1,-8.6262222E1,1680-01-01T00:00:00Z,1795-01-01T00:00:00Z,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_St._Joseph_(Niles,_Michigan)"
+http://www.wikidata.org/entity/Q3078049,Fort St. Joseph,,Michigan,4.30019E1,-8.24276E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_St._Joseph_(Port_Huron)
+http://www.wikidata.org/entity/Q3078070,Fort Sainte Anne,,Isle La Motte,4.49E1,-7.33475E1,1666-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sainte_Anne_(Vermont)
+http://www.wikidata.org/entity/Q3078073,Fort Sandoské,Fort Sandoske,Ohio,4.15347E1,-8.27292E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sandosk%C3%A9
+http://www.wikidata.org/entity/Q3078091,Fort Tombecbe,Tombecbee,Sumter County,3.2698333E1,-8.8117778E1,1736-01-01T00:00:00Z,1797-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Tombecbe
+http://www.wikidata.org/entity/Q3078095,Fort Toulouse,,Elmore County,3.2506619E1,-8.6251569E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Toulouse
+http://www.wikidata.org/entity/Q3078108,Fort Wilhelmus,,New Jersey,4.00917E1,-7.48458E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wilhelmus
+http://www.wikidata.org/entity/Q3078113,Fort Yamhill,Ft. Yamhill,Polk County,4.5069E1,-1.2357E2,1856-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Yamhill
+http://www.wikidata.org/entity/Q3078159,Fort de Chartres,,Randolph County,3.8084444E1,-9.0157778E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_de_Chartres
+http://www.wikidata.org/entity/Q3078182,Fort De La Boulaye,,Plaquemines Parish,2.9649167E1,-8.9944444E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_De_La_Boulaye_Site
+http://www.wikidata.org/entity/Q3078184,Fort de La Présentation,Fort Oswegatchie; Fort La Galette; Fort de La Presentation,Ogdensburg,4.4695556E1,-7.5500833E1,1749-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_de_La_Pr%C3%A9sentation
+http://www.wikidata.org/entity/Q3078281,Fort Assumption,,Tennessee,3.5122E1,-9.0074E1,1739-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Assumption
+http://www.wikidata.org/entity/Q3078309,Fort Presque Isle,Presque Isle Fort; Fort de la Presqu'île,Erie,4.2137085E1,-8.0079374E1,1753-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Presque_Isle
+http://www.wikidata.org/entity/Q3306698,Fort Duchesne,"Fort Duchesne, Utah; Fort Duchesne, UT",Uintah County,4.0293333333333E1,-1.0986333333333E2,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Duchesne,_Utah"
+http://www.wikidata.org/entity/Q5027561,Camp Santiago,,Salinas,1.79903E1,-6.62858E1,1940-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Camp_Santiago_Joint_Training_Center
+http://www.wikidata.org/entity/Q5027586,"Camp Sherman, Ohio",,Ohio,3.93681E1,-8.30008E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Sherman_(Ohio)
+http://www.wikidata.org/entity/Q5471093,Fort DuPont,,New Castle County,3.95714E1,-7.55836E1,1863-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_DuPont
+http://www.wikidata.org/entity/Q5471096,Fort Dummer,,Brattleboro,4.28309E1,-7.25504E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dummer
+http://www.wikidata.org/entity/Q5471109,Fort Duvall,,Massachusetts,4.23001E1,-7.08959E1,1920-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Duvall
+http://www.wikidata.org/entity/Q5471118,Fort Egbert,,Southeast Fairbanks Census Area,6.47897E1,-1.41214E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Egbert
+http://www.wikidata.org/entity/Q5471119,Fort Elizabeth Meagher,,Montana,4.56417E1,-1.10918E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Elizabeth_Meagher
+http://www.wikidata.org/entity/Q5471123,Fort Elliott,,Wheeler County,3.551777778E1,-1.0045638889E2,1875-06-05T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Elliott
+http://www.wikidata.org/entity/Q5471127,Fort Ellsworth,,Alexandria,3.8806E1,-7.70687E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/3c9155baf314b2f6f57b76fc5c487482,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ellsworth
+http://www.wikidata.org/entity/Q5471125,Fort Ellis,,Montana,4.56544E1,-1.10976E2,1867-08-27T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ellis
+http://www.wikidata.org/entity/Q5471131,Fort Ethan Allen,,Essex,4.45056E1,-7.31503E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ethan_Allen
+http://www.wikidata.org/entity/Q5471131,Fort Ethan Allen,,Colchester,4.45056E1,-7.31503E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ethan_Allen
+http://www.wikidata.org/entity/Q5471135,Fort Eustis Military Railroad,,Virginia,3.71569E1,-7.6597E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Eustis_Military_Railroad
+http://www.wikidata.org/entity/Q5471136,Fort Evans,,Virginia,3.91108E1,-7.75313E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Evans
+http://www.wikidata.org/entity/Q5471142,Fort Fillmore,,New Mexico,3.22578E1,-1.06743E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fillmore
+http://www.wikidata.org/entity/Q5471141,Fort Fetterman,,Wyoming,4.28403E1,-1.0548E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fetterman
+http://www.wikidata.org/entity/Q5471146,Fort Fish,,Manhattan,4.0797E1,-7.396E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fish
+http://www.wikidata.org/entity/Q5471145,Fort Firelands,,Ohio,4.15328E1,-8.28277E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Firelands
+http://www.wikidata.org/entity/Q5471172,Fort Fraser,,Florida,2.79476E1,-8.1866E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fraser_(Florida)
+http://www.wikidata.org/entity/Q5471182,Fort Frederick,,Vermont,4.44896E1,-7.31863E1,,,,https://en.wikipedia.org/wiki/Fort_Frederick_(Vermont)
+http://www.wikidata.org/entity/Q5471180,Fort Frederick,Fort Frederick State Park,Washington County,3.9609167E1,-7.8021389E1,1922-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Frederick_State_Park
+http://www.wikidata.org/entity/Q5471186,Fort Fremont Battery,,Beaufort County,3.2305556E1,-8.0643333E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fremont_Battery
+http://www.wikidata.org/entity/Q5471184,Fort Fremont,,Beaufort,3.230527778E1,-8.064333333E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fremont
+http://www.wikidata.org/entity/Q5471190,Fort Gaddis,,Pennsylvania,3.9867222E1,-7.9744167E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gaddis
+http://www.wikidata.org/entity/Q5471191,Fort Gaines,,Dauphin Island,3.024833333E1,-8.807694444E1,1821-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gaines_(Alabama)
+http://www.wikidata.org/entity/Q5471188,Fort Frye,,Ohio,3.9545E1,-8.1636E1,1791-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Frye
+http://www.wikidata.org/entity/Q5471193,Fort Garland,,Fort Garland,3.7424E1,-1.05432E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Garland
+http://www.wikidata.org/entity/Q5471199,Fort Gaston,,California,4.10503E1,-1.23674E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gaston
+http://www.wikidata.org/entity/Q5471202,Fort Gates,,Texas,3.13906E1,-9.76839E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gates
+http://www.wikidata.org/entity/Q5471212,Fort George,,Brunswick,4.39167E1,-6.99661E1,1715-01-01T00:00:00Z,1736-01-01T00:00:00Z,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_George_(Brunswick,_Maine)"
+http://www.wikidata.org/entity/Q5471486,Fort Laurens,,Ohio,4.0638889E1,-8.1456111E1,1778-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Laurens
+http://www.wikidata.org/entity/Q5471485,Fort Laughlin,,Pennsylvania,4.04186E1,-7.9975E1,1863-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Laughlin
+http://www.wikidata.org/entity/Q5471490,Fort Lawton Air Force Station,,Washington,4.76575E1,-1.2241305556E2,1961-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lawton_Air_Force_Station
+http://www.wikidata.org/entity/Q5471489,Fort Lawton,,Washington,4.7661E1,-1.22415E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lawton
+http://www.wikidata.org/entity/Q5471499,Fort Lee,,Massachusetts,4.25319E1,-7.08744E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Lee_(Salem,_Massachusetts)"
+http://www.wikidata.org/entity/Q5471500,Fort Lee Air Force Station,,Virginia,3.72522E1,-7.73225E1,1956-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lee_Air_Force_Station
+http://www.wikidata.org/entity/Q5471510,Fort Levett,,Portland,4.364305556E1,-7.019527778E1,1898-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Levett
+http://www.wikidata.org/entity/Q5471515,Fort Ligonier,Loyalhanna fort,Pennsylvania,4.0240833E1,-7.9237778E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ligonier
+http://www.wikidata.org/entity/Q5471522,Fort Lincoln,Fort Lincoln blockhouse,Kansas,3.78409E1,-9.4713E1,,,,https://en.wikipedia.org/wiki/Fort_Lincoln_blockhouse
+http://www.wikidata.org/entity/Q5471526,Fort Liscum,,Alaska,6.108583333E1,-1.4635861111E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Liscum
+http://www.wikidata.org/entity/Q5471525,Fort Lisa,Fort Manuel Lisa Trading Post; Fort Manuel; Fort Mandan,North Dakota,4.729611111E1,-1.0128611111E2,1809-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lisa_(North_Dakota)
+http://www.wikidata.org/entity/Q5471530,Fort Lisa,,Omaha,4.1361E1,-9.5939E1,1812-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Lisa_(Nebraska)
+http://www.wikidata.org/entity/Q5471534,Fort Logan,,,3.9644E1,-1.05044E2,,,,https://en.wikipedia.org/wiki/Fort_Logan
+http://www.wikidata.org/entity/Q5471532,Fort Livingston,,Louisiana,2.9273333E1,-8.9945278E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Livingston,_Louisiana"
+http://www.wikidata.org/entity/Q5471538,Fort Logan H. Roots,North Little Rock Veterans Administration Hospital Historic District; Fort Roots; Fort Logan H. Roots Military Post Historic District,Arkansas,3.4775E1,-9.22958E1,1894-12-03T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Logan_H._Roots
+http://www.wikidata.org/entity/Q5471540,Fort Logan and Blockhouse,,Montana,4.668E1,-1.111675E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Logan_and_Blockhouse
+http://www.wikidata.org/entity/Q5471547,Fort Loudoun,,Monroe County,3.5595833E1,-8.4203611E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Loudoun_(Tennessee)
+http://www.wikidata.org/entity/Q5471552,Fort Loudoun,Fort Loudon,Pennsylvania,3.9915E1,-7.791E1,1756-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Loudoun_(Pennsylvania)
+http://www.wikidata.org/entity/Q5471558,Fort Lyon,Camp Lyon,Fairfax County,3.87939E1,-7.70778E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/4c10172bf46c69e70ecc35487bbe2820,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lyon_(Virginia)
+http://www.wikidata.org/entity/Q5471556,Fort Lowell,,Tucson,3.226E1,-1.10874E2,1873-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Lowell_(Tucson,_Arizona)"
+http://www.wikidata.org/entity/Q5471581,Fort Maitland,,Florida,2.86205E1,-8.13648E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Maitland
+http://www.wikidata.org/entity/Q5471587,Fort Marcy,,Santa Fe,3.56894E1,-1.05932E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Marcy_(New_Mexico)
+http://www.wikidata.org/entity/Q5471584,Fort Manhassett,,Texas,2.97332E1,-9.38745E1,,,,https://en.wikipedia.org/wiki/Fort_Manhassett
+http://www.wikidata.org/entity/Q5471593,Fort Martin Scott,,Fredericksburg,3.0249444E1,-9.8846389E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Martin_Scott
+http://www.wikidata.org/entity/Q15218129,Fort Nuestra Señora de la Soledad,Fort Nuestra Senora de la Soledad,Umatac,1.329333333E1,1.446575E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Nuestra_Se%C3%B1ora_de_la_Soledad
+http://www.wikidata.org/entity/Q15218134,Fort Philip,,,4.281527778E1,-7.081805556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Philip
+http://www.wikidata.org/entity/Q15218150,Fort Santa Agueda,Fort Apugan,Hagåtña,1.347361111E1,1.4474777778E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Santa_Agueda
+http://www.wikidata.org/entity/Q15218159,Fort Standish,,,4.232935278E1,-7.092785833E1,1899-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Standish_(Boston,_Massachusetts)"
+http://www.wikidata.org/entity/Q15218160,Fort Standish,,Plymouth,4.199531389E1,-7.0631625E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Standish_(Plymouth,_Massachusetts)"
+http://www.wikidata.org/entity/Q15218169,Fort Tillinghast,,Arlington County,3.88785E1,-7.70838333E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Tillinghast
+http://www.wikidata.org/entity/Q15218193,Fort at Salisbury Point,,,4.281905E1,-7.082013611E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_at_Salisbury_Point
+http://www.wikidata.org/entity/Q15713041,Camp Hudson,,Texas,2.99586E1,-1.01146E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Hudson
+http://www.wikidata.org/entity/Q16208327,Camp Reynolds,,,4.1328E1,-8.0432E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Reynolds
+http://www.wikidata.org/entity/Q16211089,Fort Hyndshaw,,,4.108619444E1,-7.500755556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hyndshaw
+http://www.wikidata.org/entity/Q16230332,Fort Dupuy,,,4.09985E1,-7.5127E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Depuy
+http://www.wikidata.org/entity/Q16256235,Camp Ethan Allen Training Site,,,4.44796321E1,-7.29508469E1,,,,https://en.wikipedia.org/wiki/Ethan_Allen_Firing_Range
+http://www.wikidata.org/entity/Q16256244,Camp Gordon Johnston,,,2.9912E1,-8.45418E1,1941-09-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Camp_Gordon_Johnston
+http://www.wikidata.org/entity/Q16836581,Fort San Carlos,Fort San Carlos de Barrancas,Old Fernandina,3.068868E1,-8.145687E1,1816-01-01T00:00:00Z,1821-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_San_Carlos
+http://www.wikidata.org/entity/Q16836581,Fort San Carlos,Fort San Carlos de Barrancas,Kingdom of Spain,3.068868E1,-8.145687E1,1816-01-01T00:00:00Z,1821-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_San_Carlos
+http://www.wikidata.org/entity/Q16837422,Fort Casey,,,2.6669517E1,-8.2246484E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Casey_(Florida)
+http://www.wikidata.org/entity/Q16851175,Camp Welfare,,Fairfield County,3.44897E1,-8.09511E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Welfare
+http://www.wikidata.org/entity/Q16877063,Fort Chevalier de Repentigny,,Michigan,4.6499904E1,-8.4340547E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Chevalier_de_Repentigny
+http://www.wikidata.org/entity/Q16891363,Fort Dawes,,,4.23489E1,-7.09565E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dawes
+http://www.wikidata.org/entity/Q16891374,Fort Baker,Fort Baker (Humboldt County),,4.04481E1,-1.23657E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Baker_(Humboldt_County)
+http://www.wikidata.org/entity/Q16891377,Fort Norfolk,,Norfolk,3.68567E1,-7.63067E1,1775-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Norfolk_(Virginia)
+http://www.wikidata.org/entity/Q16891392,Fort Marrow,,Randolph County,3.86333E1,-8.00225E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Marrow
+http://www.wikidata.org/entity/Q16931149,Fort Carlos III,Fort Carlos,Arkansas County,3.4018158333333E1,-9.1345397222222E1,1781-07-11T00:00:00Z,1791-03-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Carlos_III
+http://www.wikidata.org/entity/Q16974902,Fort Cricket Hill,,Mathews County,3.74875E1,-7.630611111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cricket_Hill
+http://www.wikidata.org/entity/Q16981229,Fort Gibbon,,Alaska,6.51714E1,-1.520532E2,1899-01-01T00:00:00Z,1923-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Gibbon
+http://www.wikidata.org/entity/Q16981238,Fort Richmond,,Maine,4.4091666666667E1,-6.9785277777778E1,,,,https://en.wikipedia.org/wiki/Fort_Richmond_(Maine)
+http://www.wikidata.org/entity/Q16993683,Fort Foster,,York County,4.30675E1,-7.069138889E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Foster_(Kittery,_Maine)"
+http://www.wikidata.org/entity/Q16993690,Fort St. George,,Maine,4.4072222222222E1,-6.9181944444444E1,,,,"https://en.wikipedia.org/wiki/Fort_St._George_(Thomaston,_Maine)"
+http://www.wikidata.org/entity/Q17182783,Fort Dette,,,3.7953635E1,-9.1772826E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dette
+http://www.wikidata.org/entity/Q17182794,Fort Menaskoux,,Maine,4.38494E1,-6.97883E1,,,,https://en.wikipedia.org/wiki/Fort_Menaskoux
+http://www.wikidata.org/entity/Q17182950,Fort Loyal,,Maine,4.3659E1,-7.02481E1,1678-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Loyal
+http://www.wikidata.org/entity/Q17182962,Fort Wyman,,Missouri,3.7936881E1,-9.1775858E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wyman
+http://www.wikidata.org/entity/Q17513874,Camp on Pawnee Fork,,Kansas,3.81738E1,-9.91648E1,1859-11-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_on_Pawnee_Fork
+http://www.wikidata.org/entity/Q18150248,Fort Buchanan,,Kansas,3.91071E1,-9.77242E1,1857-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Buchanan_(Kansas)
+http://www.wikidata.org/entity/Q18150255,Fort Colville,,Washington Territory,4.85719E1,-1.17879E2,1859-12-19T00:00:00Z,1882-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Colville
+http://www.wikidata.org/entity/Q18150259,Fort Cowlitz,,,4.6467E1,-1.22826E2,,,,https://en.wikipedia.org/wiki/Fort_Cowlitz
+http://www.wikidata.org/entity/Q18150288,Fort Lincoln,Fort Lincoln Park,"Washington, D.C.",3.89267E1,-7.69565E1,1861-01-01T00:00:00Z,,Geographic Names Information System; GeoNames,https://en.wikipedia.org/wiki/Fort_Lincoln_(District_of_Columbia)
+http://www.wikidata.org/entity/Q18150302,Fort Palmetto,,Charleston County,3.28231E1,-7.97656E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Palmetto
+http://www.wikidata.org/entity/Q18150325,Fort Plymouth,,Kansas,3.99586E1,-9.57151E1,1856-10-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Plymouth
+http://www.wikidata.org/entity/Q18150330,Fort Pringle,,Charleston,3.27139E1,-7.99853E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pringle
+http://www.wikidata.org/entity/Q18150335,Fort Totten,,"Washington, D.C.",3.89486111E1,-7.70047222E1,1861-08-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Totten_Park
+http://www.wikidata.org/entity/Q18150340,Fort Trenholm,,Charleston,3.27081E1,-7.99969E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Trenholm
+http://www.wikidata.org/entity/Q18150349,Fort Wakarusa,,Kansas,3.89272E1,-9.51376E1,1855-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wakarusa
+http://www.wikidata.org/entity/Q18151007,Fort Edward Johnson,,Virginia,3.8315E1,-7.93867E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Edward_Johnson
+http://www.wikidata.org/entity/Q18355915,Fort Black,,,4.04188E1,-7.99407E1,1863-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Black
+http://www.wikidata.org/entity/Q18391342,Camp Eagle,,,1.6408E1,1.07631E2,1968-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Camp_Eagle_(Vietnam)
+http://www.wikidata.org/entity/Q18708391,Fort Piper,,Pennsylvania,4.01295E1,-7.83302E1,,,,https://en.wikipedia.org/wiki/Fort_Piper
+http://www.wikidata.org/entity/Q19844918,Fort St. Clair,Ft. St. Clair; Fort Saint Clair,Eaton,3.97381E1,-8.46543E1,1791-01-01T00:00:00Z,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_St._Clair
+http://www.wikidata.org/entity/Q19865802,Fort Cronkhite,,Sausalito,3.78322E1,-1.22535E2,1930-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cronkhite
+http://www.wikidata.org/entity/Q19865805,Fort Foster,The Rim,East Machias,4.47169E1,-6.73958E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Foster_(Washington_County,_Maine)"
+http://www.wikidata.org/entity/Q19878018,Fort Maginnis,,Fergus County,4.7185544E1,-1.0913855383333E2,1880-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Maginnis
+http://www.wikidata.org/entity/Q20829142,Fort Willoughby,,Charlotte Amalie,1.8325963545156E1,-6.4930275976921E1,,,,"https://en.wikipedia.org/wiki/Fort_Willoughby,_U.S._Virgin_Islands"
+http://www.wikidata.org/entity/Q20829142,Fort Willoughby,,United States Virgin Islands,1.8325963545156E1,-6.4930275976921E1,,,,"https://en.wikipedia.org/wiki/Fort_Willoughby,_U.S._Virgin_Islands"
+http://www.wikidata.org/entity/Q21015982,Fort Nelson,,Virginia,3.6847222222222E1,-7.6304166666667E1,1776-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Nelson_(Virginia)
+http://www.wikidata.org/entity/Q21015981,Fort Barry,,Marin County,3.7828E1,-1.22525E2,1908-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Barry
+http://www.wikidata.org/entity/Q21187833,Fort Morris,,,3.176791E1,-8.128119E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Morris
+http://www.wikidata.org/entity/Q21187909,Fort Crook,,,4.1088633E1,-1.2151435E2,,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_Crook_(California)
+http://www.wikidata.org/entity/Q21197583,Fort Church,,Little Compton,4.147944444E1,-7.118333333E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Church_(Rhode_Island)
+http://www.wikidata.org/entity/Q21197581,Camp Varnum,,,4.144638889E1,-7.143333333E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Varnum
+http://www.wikidata.org/entity/Q21197586,Fort Kearny,,Saunderstown,4.149055556E1,-7.142277778E1,1908-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Kearny_(Rhode_Island)
+http://www.wikidata.org/entity/Q21197584,Fort Greene,,Easton's Point,4.1381388888889E1,-7.1483333333333E1,1794-01-01T00:00:00Z,,,"https://en.wikipedia.org/wiki/Fort_Greene_(Narragansett,_Rhode_Island)"
+http://www.wikidata.org/entity/Q22022567,Fort Armistead,,Hawkins Point,3.920888889E1,-7.653388889E1,1897-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Armistead
+http://www.wikidata.org/entity/Q22058769,Fort Saulsbury,,Slaughter Beach,3.893416667E1,-7.533055556E1,1924-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Saulsbury
+http://www.wikidata.org/entity/Q22059349,Fort Mary,,Maine,4.34479E1,-7.03571E1,,,,https://en.wikipedia.org/wiki/Fort_Mary_(Maine)
+http://www.wikidata.org/entity/Q22059405,Fort Sumner,,,4.36675E1,-7.025083333E1,1794-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sumner_(Maine)
+http://www.wikidata.org/entity/Q22060983,Fort Franklin,,New York,4.0919E1,-7.3488E1,,,,https://en.wikipedia.org/wiki/Fort_Franklin_(New_York)
+http://www.wikidata.org/entity/Q22073415,Fort Whitman,,,4.836355556E1,-1.2253594444E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Whitman
+http://www.wikidata.org/entity/Q22673194,Fort San Jose,,Guam,1.329916667E1,1.4465583333E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_San_Jose
+http://www.wikidata.org/entity/Q22673199,Fort Santo Angel,,Umatac,1.329722222E1,1.4465611111E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Santo_Angel
+http://www.wikidata.org/entity/Q24063775,Fort Piute,,,3.5115E1,-1.1498527778E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Piute
+http://www.wikidata.org/entity/Q24191953,Fort Lane,Fort Lane Military Post Site,Oregon,4.242661111E1,-1.2297697222E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lane_(Oregon)
+http://www.wikidata.org/entity/Q24192803,Fort Washington Collegiate Church,,,4.0850966E1,-7.3937569E1,,,,https://en.wikipedia.org/wiki/Fort_Washington_Collegiate_Church
+http://www.wikidata.org/entity/Q24553447,Fort Miller,Fort Darby; Darby's Fort,,4.252E1,-7.086194444E1,1629-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Miller_(Massachusetts)
+http://www.wikidata.org/entity/Q25241170,Fort Alexander,,Hawaii,2.2221388888889E1,-1.5949694444444E2,,,,https://en.wikipedia.org/wiki/Fort_Alexander_(Hawaii)
+http://www.wikidata.org/entity/Q25247549,Fort St. Michael,,Nome Census Area,6.347833E1,-1.6203968E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_St._Michael
+http://www.wikidata.org/entity/Q25830836,Fort Dinwiddie,Warwick's Fort; Byrd's Fort,Virginia,3.808125E1,-7.9844787E1,,,,https://en.wikipedia.org/wiki/Fort_Dinwiddie
+http://www.wikidata.org/entity/Q27957588,Fort Spokane,,Lincoln County,4.791305556E1,-1.1830611111E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Spokane
+http://www.wikidata.org/entity/Q28207046,Fort Gansevoort,,New York City,4.073972222E1,-7.400888889E1,1812-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gansevoort
+http://www.wikidata.org/entity/Q28231586,Fort Atkinson,,Kansas,3.7753E1,-1.000833E2,1850-08-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Atkinson_(Kansas)
+http://www.wikidata.org/entity/Q28231776,Fort Mann,,Kansas,3.77744E1,-1.00164E2,1847-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mann
+http://www.wikidata.org/entity/Q28447975,Fort Saunders,,Kansas,3.7753E1,-1.000833E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Saunders
+http://www.wikidata.org/entity/Q28451502,Camp Smith,,Green Bay,4.447472222E1,-8.803416667E1,1820-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Smith_(Wisconsin)
+http://www.wikidata.org/entity/Q28457899,Fort Massachusetts,,,3.7488333333333E1,-1.0540055555556E2,,,,https://en.wikipedia.org/wiki/Fort_Massachusetts_(Colorado)
+http://www.wikidata.org/entity/Q28873543,Fort Bainbridge,,Alabama,3.2318888888889E1,-8.5435E1,,,,https://en.wikipedia.org/wiki/Fort_Bainbridge
+http://www.wikidata.org/entity/Q29649437,Fort Benton,Fort Hill,Wayne County,3.718388889E1,-9.055388889E1,1863-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Benton_(Patterson,_Missouri)"
+http://www.wikidata.org/entity/Q30622189,Fort Tyson,,La Paz County,3.3665E1,-1.1422083333E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Tyson
+http://www.wikidata.org/entity/Q30623566,Fort Titus,,Kansas,3.90114E1,-9.5394E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Titus
+http://www.wikidata.org/entity/Q30624541,Cantonment Martin,,,3.94431E1,-9.49988E1,1818-09-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Cantonment_Martin
+http://www.wikidata.org/entity/Q37451384,Fort Johnson,Fort Johnson/Powder Magazine; Fort Johnson (South Carolina),Charleston County,3.27522E1,-7.98986E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Johnson_(South_Carolina)
+http://www.wikidata.org/entity/Q39078626,Fort Raymond,,,6.01263E1,-1.494413E2,,,,https://en.wikipedia.org/wiki/Fort_Raymond_(Alaska)
+http://www.wikidata.org/entity/Q46996795,Fort au Fer,,,4.4944248767427E1,-7.3352471624038E1,,,,https://en.wikipedia.org/wiki/Fort_au_Fer_(New_York)
+http://www.wikidata.org/entity/Q48770225,Fort Perry,,,3.247805556E1,-8.454416667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Perry
+http://www.wikidata.org/entity/Q48796800,Fort Mitchell,,Hilton Head Island,3.224333333E1,-8.074361111E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mitchell_(South_Carolina)
+http://www.wikidata.org/entity/Q48812878,Fort Farnsworth,,Arlington County,3.8794065E1,-7.7075261E1,1862-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Farnsworth
+http://www.wikidata.org/entity/Q49490784,Fort Travis,Fort Travis Seashore Park,Galveston County,2.936512105E1,-9.475800188E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Travis_Seashore_Park
+http://www.wikidata.org/entity/Q49911352,Fort Pearce,,Washington County,3.70077919E1,-1.134118465E2,1866-01-01T00:00:00Z,,Cebuano Wikipedia,"https://en.wikipedia.org/wiki/Fort_Pearce_(Washington,_Utah)"
+http://www.wikidata.org/entity/Q54322496,Fort Early,,,3.18592E1,-8.39288E1,,,,https://en.wikipedia.org/wiki/Fort_Early
+http://www.wikidata.org/entity/Q54871450,Fort Stockton Historic District,,Fort Stockton,3.088749755E1,-1.0287612266E2,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Stockton_Historic_District
+http://www.wikidata.org/entity/Q54871450,Fort Stockton Historic District,,Fort Stockton,3.08875E1,-1.02875556E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stockton_Historic_District
+http://www.wikidata.org/entity/Q54933359,Fort Saratoga,,"Washington, D.C.",3.8929444444444E1,-7.6978333333333E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/e81a501dae67a5cf9d7493f5e768a45b,GeoNames,https://en.wikipedia.org/wiki/Fort_Saratoga
+http://www.wikidata.org/entity/Q55611915,Fort Hughes,,,3.0908055555556E1,-8.4579166666667E1,,,,https://en.wikipedia.org/wiki/Fort_Hughes_(Georgia)
+http://www.wikidata.org/entity/Q55611918,Fort Morgan,Camp Wardwell; Camp Tyler,Fort Morgan,4.026138889E1,-1.038E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Morgan_(Colorado)
+http://www.wikidata.org/entity/Q55611922,Fort Slemmer,,"Washington, D.C.",3.89397222E1,-7.70013889E1,1861-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Slemmer
+http://www.wikidata.org/entity/Q55611923,Fort Slocum,,"Washington, D.C.",3.89597222E1,-7.70144444E1,1861-01-01T00:00:00Z,,Geographic Names Information System,"https://en.wikipedia.org/wiki/Fort_Slocum_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q55611920,Fort Reynolds,Fort Reynolds (Colorado),Colorado,3.823064722E1,-1.0430328333E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Reynolds_(Colorado)
+http://www.wikidata.org/entity/Q55611921,Fort San Francisco de Pupo,,,2.9938611111111E1,-8.1603888888889E1,1734-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_San_Francisco_de_Pupo
+http://www.wikidata.org/entity/Q55611925,Fort Thayer,,"Washington, D.C.",3.8928836E1,-7.6971674E1,1861-01-01T00:00:00Z,1908-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Thayer
+http://www.wikidata.org/entity/Q56278729,Fort Picolata,,,2.9923055555556E1,-8.1600833333333E1,1734-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Picolata
+http://www.wikidata.org/entity/Q56281983,Fort James,,Hanson County,4.3699336111111E1,-9.79719E1,1865-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_James_(South_Dakota)
+http://www.wikidata.org/entity/Q60754508,Fort Sherman,,Coeur d'Alene,4.7678186E1,-1.16797464E2,,,,https://en.wikipedia.org/wiki/Fort_Sherman_(Idaho)
+http://www.wikidata.org/entity/Q61784495,Fort Marcy,,Fairfax County,3.8934E1,-7.7126E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Marcy_(Virginia)
+http://www.wikidata.org/entity/Q61793385,Fort Reno,Fort Pennsylvania,"Washington, D.C.",3.8950555555556E1,-7.7080555555556E1,1861-01-01T00:00:00Z,,Geographic Names Information System; GeoNames,"https://en.wikipedia.org/wiki/Fort_Reno_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q61793385,Fort Reno,Fort Pennsylvania,"Washington, D.C.",3.8952E1,-7.70759E1,1861-01-01T00:00:00Z,,,"https://en.wikipedia.org/wiki/Fort_Reno_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q983761,Fort Dodge,"Fort Dodge, IA; Fort Dodge, Iowa",Webster County,4.2506666666667E1,-9.4180277777778E1,1869-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Dodge,_Iowa"
+http://www.wikidata.org/entity/Q991369,Fort Bragg,"Fort Liberty, North Carolina; Fort Liberty, NC",Cumberland County,3.5139166666667E1,-7.8999166666667E1,1918-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bragg
+http://www.wikidata.org/entity/Q1018681,Fort Sill,,Comanche County,3.4704166666667E1,-9.8508333333333E1,1869-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sill
+http://www.wikidata.org/entity/Q1029839,Camp H. M. Smith,,Honolulu County,2.1385833333333E1,-1.5790638888889E2,,,,https://en.wikipedia.org/wiki/Camp_H._M._Smith
+http://www.wikidata.org/entity/Q1147514,Fort Mandan,,North Dakota,4.729611E1,-1.0128599E2,,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Mandan
+http://www.wikidata.org/entity/Q1162281,Fort Zachary Taylor Historic State Park,Fort Zachary Taylor; Fort Zach; Fort Taylor,Monroe County,2.4547778E1,-8.1809722E1,1845-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Zachary_Taylor
+http://www.wikidata.org/entity/Q1190346,Fort Tryon Park,Fort Tryon Park and the Cloisters,Manhattan,4.0860833E1,-7.39325E1,1935-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Tryon_Park
+http://www.wikidata.org/entity/Q1190346,Fort Tryon Park,Fort Tryon Park and the Cloisters,Manhattan,4.086204E1,-7.39318E1,1935-01-01T00:00:00Z,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Tryon_Park
+http://www.wikidata.org/entity/Q1278115,Fort Ross,"Fortress Ross; Fort Ross, California",California,3.8514444444444E1,-1.2324361111111E2,1812-01-01T00:00:00Z,,,"https://en.wikipedia.org/wiki/Fort_Ross,_California"
+http://www.wikidata.org/entity/Q1292067,Fort Rucker,"Fort Novosel; Fort Rucker, Alabama; Fort Rucker, AL; Camp Rucker, Alabama",Dale County,3.134E1,-8.571E1,1942-05-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Rucker
+http://www.wikidata.org/entity/Q1327004,Fort Huachuca,,Sierra Vista,3.15554E1,-1.1035E2,1877-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Huachuca
+http://www.wikidata.org/entity/Q5471959,Fort Runyon,,Arlington County,3.8865277777778E1,-7.7051666666667E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/63dc55d0e1bbdc2034ea7d47a28524d1,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Runyon
+http://www.wikidata.org/entity/Q5471978,Fort Sanders,,Wyoming,4.1268333E1,-1.05598056E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sanders_(Wyoming)
+http://www.wikidata.org/entity/Q5471979,Fort Sanders,,Knoxville,3.5960278E1,-8.3931667E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Sanders,_Knoxville"
+http://www.wikidata.org/entity/Q5471994,Fort Schuyler,,The Bronx,4.0805556E1,-7.3791944E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Schuyler
+http://www.wikidata.org/entity/Q5471993,Fort Schlosser,,,4.307753889E1,-7.901556111E1,1760-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Schlosser
+http://www.wikidata.org/entity/Q5471997,Fort Scott,,Arlington County,3.8846E1,-7.7059E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/639a7cdb4ed4b31b267a3a757a210797,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Scott_(Arlington,_Virginia)"
+http://www.wikidata.org/entity/Q5472007,Fort Selden,,New Mexico,3.2483611E1,-1.06919444E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Selden
+http://www.wikidata.org/entity/Q5472011,Fort Sellers,,,3.95758E1,-7.879012E1,,,,https://en.wikipedia.org/wiki/Fort_Sellers
+http://www.wikidata.org/entity/Q5472013,Fort Severn,,Annapolis,3.89818E1,-7.64812E1,1808-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Severn
+http://www.wikidata.org/entity/Q5472018,Fort Seybert,,,3.869513E1,-7.919011E1,,,,https://en.wikipedia.org/wiki/Fort_Seybert
+http://www.wikidata.org/entity/Q5472019,Fort Shafter,Ft. Shafter,Honolulu,2.135E1,-1.57890278E2,1905-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Shafter
+http://www.wikidata.org/entity/Q5472016,Fort Sewall,,Marblehead,4.2508557E1,-7.0841583E1,,,English Wikivoyage,https://en.wikipedia.org/wiki/Fort_Sewall
+http://www.wikidata.org/entity/Q5472021,Fort Shaw,,Montana,4.75089E1,-1.1182E2,1867-08-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Shaw
+http://www.wikidata.org/entity/Q5472025,Fort Shelby,Fort McKay,Prairie du Chien,4.3043611111111E1,-9.1146944444444E1,,,,https://en.wikipedia.org/wiki/Fort_Shelby_(Wisconsin)
+http://www.wikidata.org/entity/Q5472031,Fort Shirley,,Pennsylvania,4.0296944444444E1,-7.7874722222222E1,,,,https://en.wikipedia.org/wiki/Fort_Shirley
+http://www.wikidata.org/entity/Q5472028,Fort Shelby,Fort Lernoult; Fort Detroit,Detroit,4.2330139E1,-8.3048722E1,1778-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Shelby_(Michigan)
+http://www.wikidata.org/entity/Q5472032,Fort Sidney,,Cheyenne County,4.11428E1,-1.02972E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sidney
+http://www.wikidata.org/entity/Q5472038,Fort Simple,,Kansas,3.90517E1,-9.56733E1,,,,https://en.wikipedia.org/wiki/Fort_Simple
+http://www.wikidata.org/entity/Q5472036,Fort Simcoe,Fort Simcoe State Park,Yakima County,4.6341388888889E1,-1.2083611111111E2,,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Simcoe
+http://www.wikidata.org/entity/Q5472042,Fort Sinquefield,,Clarke County,3.1661111E1,-8.7706111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sinquefield
+http://www.wikidata.org/entity/Q5472043,Fort Sisseton,Fort Wadsworth (Dakota Territory); Fort Sisseton Historic State Park; Fort Wadsworth,Fort Township,4.565777778E1,-9.753055556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sisseton
+http://www.wikidata.org/entity/Q5472044,Fort Smallwood Park,Fort Smallwood,Anne Arundel County,3.9164375E1,-7.647686667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Smallwood_Park
+http://www.wikidata.org/entity/Q5472045,Fort Slocum,"Slocum Air Force Base; Slocum AFB; Fort Slocum, New York",,4.0884E1,-7.377E1,1862-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Slocum
+http://www.wikidata.org/entity/Q5472086,Fort Stamford,,Stamford,4.1085E1,-7.3578333E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stamford_Site
+http://www.wikidata.org/entity/Q5472085,Fort St. Philip,Spanish XVIII century fort,Louisiana,2.93639E1,-8.94628E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_St._Philip
+http://www.wikidata.org/entity/Q5472089,Fort Stanton,"Fort Stanton, NM; Fort Stanton, New Mexico",Lincoln County,3.3496083E1,-1.055239E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stanton_(New_Mexico)
+http://www.wikidata.org/entity/Q5472092,Fort Stanton,,"Washington, D.C.",3.886E1,-7.69772E1,1861-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Stanton_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q5472108,Fort Steuben,Historic Fort Steuben,Ohio,4.03578E1,-8.06133E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Steuben
+http://www.wikidata.org/entity/Q5472119,Fort Stevenson,,North Dakota,4.75672E1,-1.01431E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stevenson
+http://www.wikidata.org/entity/Q5472116,Fort Stevens,Fort Stevens Park; Fort Massachusetts,"Washington, D.C.",3.8964444444444E1,-7.7028888888889E1,1861-01-01T00:00:00Z,,Geographic Names Information System,"https://en.wikipedia.org/wiki/Fort_Stevens_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q5472123,Fort Stoddert,Fort Stoddart,Alabama,3.10864E1,-8.79792E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stoddert
+http://www.wikidata.org/entity/Q5472134,Fort Street Presbyterian Church,,Detroit,4.23275E1,-8.3053889E1,1855-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Street_Presbyterian_Church_(Detroit)
+http://www.wikidata.org/entity/Q5472132,Fort Street Presbyterian Church,,San Marcos,2.988188958E1,-9.794679573E1,,,Texas Historic Sites Atlas,"https://en.wikipedia.org/wiki/Fort_Street_Presbyterian_Church_(San_Marcos,_Texas)"
+http://www.wikidata.org/entity/Q5472132,Fort Street Presbyterian Church,,San Marcos,2.9881944E1,-9.7946667E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Street_Presbyterian_Church_(San_Marcos,_Texas)"
+http://www.wikidata.org/entity/Q5472132,Fort Street Presbyterian Church,,Texas,2.988188958E1,-9.794679573E1,,,Texas Historic Sites Atlas,"https://en.wikipedia.org/wiki/Fort_Street_Presbyterian_Church_(San_Marcos,_Texas)"
+http://www.wikidata.org/entity/Q5472132,Fort Street Presbyterian Church,,Texas,2.9881944E1,-9.7946667E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Street_Presbyterian_Church_(San_Marcos,_Texas)"
+http://www.wikidata.org/entity/Q5472138,Fort Strong,,,4.232998889E1,-7.095598056E1,1899-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Strong
+http://www.wikidata.org/entity/Q5472139,Fort Strother,,Alabama,3.37636E1,-8.60475E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Strother
+http://www.wikidata.org/entity/Q5472143,Fort Sullivan,,Maine,4.49075E1,-6.6988611E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sullivan_(Maine)
+http://www.wikidata.org/entity/Q5472146,Fort Sully,,Kansas,3.937E1,-9.49392E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sully_(Fort_Leavenworth)
+http://www.wikidata.org/entity/Q5472149,Fort Sumner,,Montgomery County,3.89554E1,-7.7124E1,1861-01-01T00:00:00Z,1953-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sumner_(Maryland)
+http://www.wikidata.org/entity/Q5472153,Fort Supply,,Oklahoma,3.6576389E1,-9.956E1,1868-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Supply_(Oklahoma)
+http://www.wikidata.org/entity/Q5472165,Fort Taylor,,Washington,4.6555E1,-1.18174E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Taylor_(Washington)
+http://www.wikidata.org/entity/Q5472171,Fort Terán,Fort Teran,Texas,3.10289E1,-9.44681E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ter%C3%A1n
+http://www.wikidata.org/entity/Q5472169,Fort Ter-Waw,,California,4.15099E1,-1.23989E2,1857-01-01T00:00:00Z,1862-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ter-Waw
+http://www.wikidata.org/entity/Q5472172,Fort Terry,,,4.118E1,-7.2195E1,1897-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Terry
+http://www.wikidata.org/entity/Q5472178,Fort Tilden,Camp Rockaway Beach,Queens,4.0561111111111E1,-7.3895833333333E1,1917-04-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Tilden
+http://www.wikidata.org/entity/Q5472179,Fort Tompkins,,,4.2910666666667E1,-7.8900183333333E1,,,,"https://en.wikipedia.org/wiki/Fort_Tompkins_(Buffalo,_New_York)"
+http://www.wikidata.org/entity/Q5472176,Fort Thorn,,,3.2781666666667E1,-1.0734694444444E2,,,,"https://en.wikipedia.org/wiki/Fort_Thorn,_New_Mexico"
+http://www.wikidata.org/entity/Q5472183,Fort Tompkins,,,4.3950166666667E1,-7.6125366666667E1,,,,"https://en.wikipedia.org/wiki/Fort_Tompkins_(Sackets_Harbor,_New_York)"
+http://www.wikidata.org/entity/Q5472181,Fort Tompkins,,Plattsburgh,4.06049E1,-7.40567E1,,,,"https://en.wikipedia.org/wiki/Fort_Tompkins_(Plattsburgh,_New_York)"
+http://www.wikidata.org/entity/Q5472193,Fort Towson,,Choctaw County,3.4027778E1,-9.5256389E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Towson
+http://www.wikidata.org/entity/Q5472197,Fort Trumbull,,Connecticut,4.13437E1,-7.20934E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Trumbull
+http://www.wikidata.org/entity/Q5472200,Fort Umpqua,,Douglas County,4.36333E1,-1.23571E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Umpqua
+http://www.wikidata.org/entity/Q5472207,Fort Utah,,Provo,4.02379E1,-1.116889E2,,,,https://en.wikipedia.org/wiki/Fort_Utah
+http://www.wikidata.org/entity/Q5472204,Fort Union,,Wisconsin,4.29163E1,-9.0118066666667E1,,,,https://en.wikipedia.org/wiki/Fort_Union_(Wisconsin)
+http://www.wikidata.org/entity/Q5472218,Fort Verde State Historic Park,,Q816,3.4565278E1,-1.118525E2,1970-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Verde_State_Historic_Park
+http://www.wikidata.org/entity/Q5472223,Fort Venango,,,4.138932E1,-7.982217E1,1760-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Venango
+http://www.wikidata.org/entity/Q5472228,Fort Vinton,,Florida,2.75972E1,-8.06022E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Vinton
+http://www.wikidata.org/entity/Q5472234,Fort Wallace,,Wallace County,3.8905E1,-1.01559E2,1865-01-01T00:00:00Z,1882-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wallace
+http://www.wikidata.org/entity/Q5472232,Fort Walker,,Georgia,3.37306E1,-8.43688E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Walker_(Grant_Park)
+http://www.wikidata.org/entity/Q5472233,Fort Wadsworth,,Staten Island,4.0605277777778E1,-7.4054166666667E1,1663-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Wadsworth
+http://www.wikidata.org/entity/Q5472237,Fort Walla Walla,,Washington,4.60474E1,-1.18357E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Walla_Walla
+http://www.wikidata.org/entity/Q5472242,Fort Ward,,Florida,3.01521E1,-8.42109E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ward_(Florida)
+http://www.wikidata.org/entity/Q5472243,Fort Ward,Fort Ward Museum and Park; Fort Ward Museum and Historic Site; Fort Ward Museum & Historic Site; Fort Ward Museum,Alexandria,3.8830806E1,-7.7101833E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ward_(Virginia)
+http://www.wikidata.org/entity/Q5472247,Fort Ward,,Bainbridge Island,4.7581111E1,-1.22528333E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ward_(Washington)
+http://www.wikidata.org/entity/Q5472249,Fort Warren,,,4.361388889E1,-7.316611111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Warren_(Vermont)
+http://www.wikidata.org/entity/Q1438618,Fort McClary,,Kittery,4.30831445E1,-7.07089412E1,1808-01-01T00:00:00Z,,German Wikipedia,https://en.wikipedia.org/wiki/Fort_McClary
+http://www.wikidata.org/entity/Q1438620,Fort McRee,,Florida,3.0325833333333E1,-8.7316944444444E1,,,,https://en.wikipedia.org/wiki/Fort_McRee
+http://www.wikidata.org/entity/Q1438627,Fort Montgomery,,Highlands,4.1325E1,-7.39875E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Montgomery_(Hudson_River)
+http://www.wikidata.org/entity/Q1438624,Fort Matanzas National Monument,FOMA,Florida,2.9715278E1,-8.1239167E1,1924-10-15T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Matanzas_National_Monument
+http://www.wikidata.org/entity/Q1438639,Fort Monroe,Fort Monroe National Monument,Hampton,3.7003611E1,-7.63075E1,1834-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Monroe
+http://www.wikidata.org/entity/Q1438645,Fort Moultrie,,Sullivan's Island,3.2759391666667E1,-7.9857791666667E1,,,,https://en.wikipedia.org/wiki/Fort_Moultrie
+http://www.wikidata.org/entity/Q1438650,Fort Pickens,,Escambia County,3.032694444E1,-8.729055556E1,,,German Wikipedia,https://en.wikipedia.org/wiki/Fort_Pickens
+http://www.wikidata.org/entity/Q1438661,Fort Polk,Fort Johnson,Leesville,3.10726E1,-9.30806E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Polk
+http://www.wikidata.org/entity/Q1438683,Fort Pulaski National Monument,FOPU,Savannah,3.202708E1,-8.0890487E1,1829-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Pulaski_National_Monument
+http://www.wikidata.org/entity/Q1438701,Fort Riley,"Fort Riley, KS",Geary County,3.91E1,-9.6816666666667E1,1853-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Riley
+http://www.wikidata.org/entity/Q1438701,Fort Riley,"Fort Riley, KS",Riley County,3.91E1,-9.6816666666667E1,1853-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Riley
+http://www.wikidata.org/entity/Q1438706,Fort Sam Houston,,Texas,2.94575E1,-9.844E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Sam_Houston
+http://www.wikidata.org/entity/Q1438706,Fort Sam Houston,,Q975,2.94575E1,-9.844E1,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Sam_Houston
+http://www.wikidata.org/entity/Q1438726,Fort Stark,Fort Stark State Historical Site,Rockingham County,4.30575E1,-7.0713333333333E1,,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Stark
+http://www.wikidata.org/entity/Q1438734,Fort Stevens,,Warrenton,4.62019E1,-1.23963E2,1863-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Stevens_(Oregon)
+http://www.wikidata.org/entity/Q1438763,Fort Tompkins,Fort Tompkins,Staten Island,4.06E1,-7.4061111E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Tompkins_(Staten_Island)
+http://www.wikidata.org/entity/Q1438765,Fort Townsend State Park,Fort Townsend,Washington,4.8073E1,-1.22789E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Townsend_State_Park
+http://www.wikidata.org/entity/Q1438793,Fort Wagner,,Charleston County,3.2718611111111E1,-7.9884722222222E1,,,,https://en.wikipedia.org/wiki/Fort_Wagner
+http://www.wikidata.org/entity/Q1438804,Fort Vancouver,,Vancouver,4.56225E1,-1.226625E2,1824-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Vancouver
+http://www.wikidata.org/entity/Q1438805,Fort Washakie,Fort Washakie Historic District,Fremont County,4.3006389E1,-1.08882222E2,1869-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Washakie
+http://www.wikidata.org/entity/Q1438808,Fort Washington,Fort Knyphausen,Manhattan,4.0853E1,-7.3938E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Washington_(Manhattan)
+http://www.wikidata.org/entity/Q1438820,Fort Wingate,"Fort Wingate, NM; Fort Wingate, New Mexico; Fort Fauntleroy",McKinley County,3.5467777777778E1,-1.0854055555556E2,1862-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Wingate
+http://www.wikidata.org/entity/Q1514927,Fort Sumner,,Fort Sumner,3.4401944444444E1,-1.0419472222222E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Sumner
+http://www.wikidata.org/entity/Q1773741,Fort Christian,,Charlotte Amalie,1.834083333E1,-6.492972222E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Christian
+http://www.wikidata.org/entity/Q1799276,Camp Gilbert H. Johnson,,,3.47357E1,-7.74072E1,1942-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Gilbert_H._Johnson
+http://www.wikidata.org/entity/Q1898344,Camp Geiger,,North Carolina,3.47329E1,-7.74543E1,1953-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Geiger
+http://www.wikidata.org/entity/Q1988949,Camp Toccoa,Camp Toombs,Georgia,3.45504E1,-8.33973E1,1940-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Toccoa
+http://www.wikidata.org/entity/Q2063470,Fort Christina,Fort Kristina; Fort Christina National Historic Landmark; Fort Altena,Wilmington,3.9737122E1,-7.5538461E1,1638-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Christina
+http://www.wikidata.org/entity/Q2256755,Fort Nassau,fort Nassau,Albany,4.26357E1,-7.37546E1,1614-01-01T00:00:00Z,,Atlas of Mutual Heritage,https://en.wikipedia.org/wiki/Fort_Nassau_(North_River)
+http://www.wikidata.org/entity/Q2287837,Fort Warren,,Boston,4.232028E1,-7.092778E1,1833-01-01T00:00:00Z,,Dutch Wikipedia,https://en.wikipedia.org/wiki/Fort_Warren_(Massachusetts)
+http://www.wikidata.org/entity/Q5472332,Fort William,,Oregon,4.56539E1,-1.2283E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_William_(Oregon)
+http://www.wikidata.org/entity/Q5472342,Fort William Henry Harrison,Fort Harrison,Lewis and Clark County,4.66236E1,-1.12097E2,1892-05-12T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_William_Henry_Harrison
+http://www.wikidata.org/entity/Q5472341,Fort William H. Seward,,Alaska,5.92267E1,-1.35444E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_William_H._Seward
+http://www.wikidata.org/entity/Q5472349,Fort William Henry,,Maine,4.38775E1,-6.9524722E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_William_Henry_(Maine)
+http://www.wikidata.org/entity/Q5472355,Fort Williams,,Alabama,3.31339E1,-8.64602E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Williams_(Alabama)
+http://www.wikidata.org/entity/Q5472353,Fort Williams,,Alexandria,3.88118E1,-7.709E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/f787e1701431c1de6d10120aac02a1ab,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Williams_(Virginia)
+http://www.wikidata.org/entity/Q5472357,Fort Winnebago,,,4.355450278E1,-8.943284722E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Winnebago
+http://www.wikidata.org/entity/Q5472363,Fort Wolcott,,Rhode Island,4.14852E1,-7.1328E1,1702-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wolcott
+http://www.wikidata.org/entity/Q5472360,Fort Winthrop,,Boston,4.235194444E1,-7.101194444E1,1808-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Winthrop
+http://www.wikidata.org/entity/Q5472366,Fort Wood,,,4.0689166666667E1,-7.4044444444444E1,1806-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Wood_(New_York)
+http://www.wikidata.org/entity/Q5472364,Fort Wolters,,Palo Pinto County,3.28525E1,-9.80311E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wolters
+http://www.wikidata.org/entity/Q5472368,Fort Woodbury,,Arlington County,3.888975E1,-7.70838667E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Woodbury
+http://www.wikidata.org/entity/Q5472369,Fort Worth,"Fort Worth, Virginia",Alexandria,3.8815E1,-7.7099E1,1861-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/6c8d61ad8600830364274c02a20543b7,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Worth_(Virginia)
+http://www.wikidata.org/entity/Q5472418,Fort Wright,,,3.98158E1,-1.232653E2,,,,https://en.wikipedia.org/wiki/Fort_Wright_(California)
+http://www.wikidata.org/entity/Q5472433,Fort Yukon Air Force Station,Fort Yukon Long Rade Radar site,Alaska,6.656083333E1,-1.4520944444E2,1958-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Yukon_Long_Range_Radar_Site
+http://www.wikidata.org/entity/Q5472438,Fort Yuma,,California,3.27317E1,-1.14616E2,1851-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Yuma
+http://www.wikidata.org/entity/Q5472436,Fort Zarah,,Kansas,3.84028E1,-9.87306E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Zarah
+http://www.wikidata.org/entity/Q6269192,Fort Story,Joint Expeditionary Base East,Virginia Beach,3.69273E1,-7.60164E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Joint_Expeditionary_Base_Fort_Story
+http://www.wikidata.org/entity/Q7886287,Fort Casimir,Fort Trinity,,3.966166667E1,-7.555888889E1,1651-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Casimir
+http://www.wikidata.org/entity/Q7887590,Fort Pierre Congregational Church,"United Church of Christ, Congregational",Fort Pierre,4.4353611E1,-1.00374722E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Pierre_Congregational_Church
+http://www.wikidata.org/entity/Q8564703,Fort Baldwin,Fort Baldwin State Historic Site,Phippsburg,4.375E1,-6.9785E1,1905-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Baldwin
+http://www.wikidata.org/entity/Q8564701,Fort Albany,,Arlington County,3.8865833333333E1,-7.7066666666667E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Albany_(Arlington,_Virginia)"
+http://www.wikidata.org/entity/Q8564705,Fort Banks,,Massachusetts,4.17042E1,-7.05417E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Banks_(Massachusetts)
+http://www.wikidata.org/entity/Q8564712,Fort Carondelet,,Vernon County,3.80370052E1,-9.42111969E1,1795-01-01T00:00:00Z,1802-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Carondelet
+http://www.wikidata.org/entity/Q8564716,Fort Collier,,Virginia,3.920059E1,-7.8155007E1,1861-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Collier
+http://www.wikidata.org/entity/Q8564722,Fort Date Creek,,Yavapai County,3.42641906E1,-1.129251849E2,1867-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Date_Creek
+http://www.wikidata.org/entity/Q8564728,Fort Ethan Allen,Fort Ethan Allen Park,Arlington County,3.89244444E1,-7.71236111E1,1861-09-01T00:00:00Z,,Geographic Names Information System,"https://en.wikipedia.org/wiki/Fort_Ethan_Allen_(Arlington,_Virginia)"
+http://www.wikidata.org/entity/Q8564771,Fort Randolph,,Louisiana,3.1314722E1,-9.2448333E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Randolph_(Pineville,_Louisiana)"
+http://www.wikidata.org/entity/Q8564795,Fort Williams,"Fort Williams, Maine",Cape Elizabeth,4.36233E1,-7.02111E1,1898-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Williams_(Maine)
+http://www.wikidata.org/entity/Q12054109,Camp Randall,,Madison,4.3069722E1,-8.9409444E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Randall
+http://www.wikidata.org/entity/Q13634816,Fort Buford,,Williams County,4.79864E1,-1.04001E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Buford
+http://www.wikidata.org/entity/Q14689507,Fort Aubrey,,Kansas,3.79861E1,-1.01671E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Aubrey
+http://www.wikidata.org/entity/Q14691625,Fort DeRussy,Fort DeRussy (Louisiana); Fort De Russy,Avoyelles Parish,3.11838E1,-9.20544E1,1862-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_DeRussy_(Louisiana)
+http://www.wikidata.org/entity/Q14691922,Fort Foote,,Prince George's County,3.8766666666667E1,-7.7027777777778E1,1862-01-01T00:00:00Z,1878-11-10T00:00:00Z,Geographic Names Information System; GeoNames,https://en.wikipedia.org/wiki/Fort_Foote
+http://www.wikidata.org/entity/Q14706273,Fort Washington Presbyterian Church,Iglesia Presbiteriana Fort Washington Heights,Manhattan,4.08454E1,-7.39378E1,1914-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Washington_Presbyterian_Church
+http://www.wikidata.org/entity/Q14707925,Fort San Juan,,North Carolina,3.58242E1,-8.17336E1,1567-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_San_Juan_(Joara)
+http://www.wikidata.org/entity/Q14712327,Fort Colvin,,Frederick County,3.91406E1,-7.82253E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Colvin
+http://www.wikidata.org/entity/Q14715467,Fort Defiance,,Massachusetts,4.26087E1,-7.0664E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Defiance_(Massachusetts)
+http://www.wikidata.org/entity/Q14715471,Fort Nichols,,Massachusetts,4.28364E1,-7.09106E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Nichols_(Massachusetts)
+http://www.wikidata.org/entity/Q14715468,Fort Glover,,Massachusetts,4.24947E1,-7.08563E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Glover
+http://www.wikidata.org/entity/Q15218099,Fort Fred Steele State Historic Site,Fort Steele; Fort Fred Steele,Carbon County,4.177833333E1,-1.069475E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Fred_Steele_State_Historic_Site
+http://www.wikidata.org/entity/Q15218109,Fort Juniper,,,4.253365278E1,-7.086513889E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Juniper
+http://www.wikidata.org/entity/Q15218128,Fort Niobrara,,,4.289298611E1,-1.00477125E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Niobrara
+http://www.wikidata.org/entity/Q682161,Fort Pentagouet,,Castine,4.4387777777778E1,-6.8799722222222E1,,,French Wikipedia,https://en.wikipedia.org/wiki/Fort_Pentagouet
+http://www.wikidata.org/entity/Q707110,Fort Bliss,"Fort Bliss, TX; Fort Bliss, Texas",Otero County,3.18298759E1,-1.063696437E2,1849-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Bliss
+http://www.wikidata.org/entity/Q707110,Fort Bliss,"Fort Bliss, TX; Fort Bliss, Texas",El Paso County,3.18298759E1,-1.063696437E2,1849-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Bliss
+http://www.wikidata.org/entity/Q707110,Fort Bliss,"Fort Bliss, TX; Fort Bliss, Texas",El Paso,3.18298759E1,-1.063696437E2,1849-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Bliss
+http://www.wikidata.org/entity/Q707110,Fort Bliss,"Fort Bliss, TX; Fort Bliss, Texas",New Mexico,3.18298759E1,-1.063696437E2,1849-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Bliss
+http://www.wikidata.org/entity/Q707110,Fort Bliss,"Fort Bliss, TX; Fort Bliss, Texas",Texas,3.18298759E1,-1.063696437E2,1849-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Bliss
+http://www.wikidata.org/entity/Q742101,Fort Montgomery,,Rouses Point,4.50056E1,-7.3349E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Montgomery_(Lake_Champlain)
+http://www.wikidata.org/entity/Q768492,Fort Machault,,Pennsylvania,4.13861E1,-7.98217E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Machault
+http://www.wikidata.org/entity/Q783854,Fort Hood,"Camp Hood; Fort Hood, TX; Fort Cavazos, TX; Fort Cavazos, Texas",Coryell County,3.1139722222222E1,-9.7765833333333E1,1942-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Hood
+http://www.wikidata.org/entity/Q783854,Fort Hood,"Camp Hood; Fort Hood, TX; Fort Cavazos, TX; Fort Cavazos, Texas",Bell County,3.1139722222222E1,-9.7765833333333E1,1942-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Hood
+http://www.wikidata.org/entity/Q785384,Camp Nichols,,Cimarron County,3.6754469E1,-1.02926269E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Camp_Nichols
+http://www.wikidata.org/entity/Q824960,Fort Barrancas,,Pensacola,3.0347839E1,-8.7297561E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Barrancas
+http://www.wikidata.org/entity/Q5470759,Fort Atkinson,Fort Atkinson State Preserve,Fort Atkinson,4.31453E1,-9.19394E1,1968-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Atkinson_State_Preserve
+http://www.wikidata.org/entity/Q5470771,Fort Banks Mortar Battery,,Massachusetts,4.2384306E1,-7.0980278E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Banks_Mortar_Battery
+http://www.wikidata.org/entity/Q5470775,Fort Barton Site,,Rhode Island,4.16253E1,-7.1207E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Barton_Site
+http://www.wikidata.org/entity/Q5470773,Fort Barrett,,Q816,3.312027778E1,-1.1188805556E2,1862-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Barrett
+http://www.wikidata.org/entity/Q5470778,Fort Baxter,,Kansas,3.70296E1,-9.47339E1,,,,https://en.wikipedia.org/wiki/Fort_Baxter_(Kansas)
+http://www.wikidata.org/entity/Q5470776,Fort Bascom,,New Mexico,3.53178E1,-1.03703E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bascom
+http://www.wikidata.org/entity/Q5470781,Fort Bayard,Fort Bayard Historic District,Grant County,3.2796389E1,-1.08148889E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bayard_Historic_District
+http://www.wikidata.org/entity/Q5470787,Fort Beauregard,,Virginia,3.90953E1,-7.75502E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Beauregard_(Virginia)
+http://www.wikidata.org/entity/Q5470791,Fort Beggs,,Illinois,4.16014E1,-8.82105E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Beggs
+http://www.wikidata.org/entity/Q5470788,Fort Beauregard,,Louisiana,3.17744E1,-9.18207E1,1862-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Beauregard
+http://www.wikidata.org/entity/Q5470794,Fort Belknap,,Newcastle,3.315083647E1,-9.874110915E1,1851-06-24T00:00:00Z,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Belknap_(Texas)
+http://www.wikidata.org/entity/Q5470794,Fort Belknap,,Young County,3.315083647E1,-9.874110915E1,1851-06-24T00:00:00Z,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Belknap_(Texas)
+http://www.wikidata.org/entity/Q5470794,Fort Belknap,,Texas,3.315083647E1,-9.874110915E1,1851-06-24T00:00:00Z,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_Belknap_(Texas)
+http://www.wikidata.org/entity/Q5470799,Fort Bellingham,,Washington,4.87833E1,-1.22556E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bellingham
+http://www.wikidata.org/entity/Q5470796,Fort Belmont,,Kansas,3.78314E1,-9.5788E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Belmont
+http://www.wikidata.org/entity/Q5470800,Fort Bend,,Fort Bend County,2.95772E1,-9.57517E1,,,,https://en.wikipedia.org/wiki/Fort_Bend
+http://www.wikidata.org/entity/Q5470807,Fort Benjamin Harrison,,Indiana,3.9863889E1,-8.6010556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Benjamin_Harrison
+http://www.wikidata.org/entity/Q5470809,Fort Bennett,,South Dakota,4.46717E1,-1.00641E2,1870-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bennett
+http://www.wikidata.org/entity/Q5470815,Fort Berthold,,North Dakota,4.75125E1,-1.0181333333333E2,,,,https://en.wikipedia.org/wiki/Fort_Berthold
+http://www.wikidata.org/entity/Q5470823,Fort Blair,,Kansas,3.78431E1,-9.47036E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Blair_(Fort_Scott)
+http://www.wikidata.org/entity/Q5470820,Fort Billingsport,,New Jersey,3.98477E1,-7.52515E1,1776-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Billingsport
+http://www.wikidata.org/entity/Q5470835,Fort Boreman,,West Virginia,3.92614E1,-8.15683E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Boreman
+http://www.wikidata.org/entity/Q5470832,Fort Bonneville,,Sublette County,4.2894444E1,-1.10134167E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bonneville
+http://www.wikidata.org/entity/Q5470841,Fort Brady,,Sault Ste. Marie,4.6498889E1,-8.43425E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Brady
+http://www.wikidata.org/entity/Q5470847,Fort Branch,,North Carolina,3.59284E1,-7.71716E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Branch
+http://www.wikidata.org/entity/Q5470844,Fort Bowyer,,,3.022805556E1,-8.802305556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Bowyer
+http://www.wikidata.org/entity/Q5470850,Fort Brewerton,,New York,4.3242222E1,-7.6141389E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Brewerton
+http://www.wikidata.org/entity/Q5470854,"Fort Brooke, Puerto Rico",Ft. Brooke; Fort Brooke,Puerto Rico,1.8470833333333E1,-6.6124166666667E1,,,,"https://en.wikipedia.org/wiki/Fort_Brooke,_Puerto_Rico"
+http://www.wikidata.org/entity/Q5470861,Fort Buchanan,,San Juan,1.8410555555556E1,-6.6120555555556E1,1923-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Buchanan_(Puerto_Rico)
+http://www.wikidata.org/entity/Q5470866,Fort Buhlow,,Louisiana,3.1318611E1,-9.2448889E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Buhlow
+http://www.wikidata.org/entity/Q5470867,Fort Bunker Hill,,"Washington, D.C.",3.8935277777778E1,-7.6988055555556E1,1861-01-01T00:00:00Z,,Geographic Names Information System; GeoNames,https://en.wikipedia.org/wiki/Fort_Bunker_Hill
+http://www.wikidata.org/entity/Q5470865,Fort Bull,,,4.3224166666667E1,-7.55025E1,,,,https://en.wikipedia.org/wiki/Fort_Bull
+http://www.wikidata.org/entity/Q5470874,Fort Butler,,North Carolina,3.50842E1,-8.40408E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Butler_(Murphy,_North_Carolina)"
+http://www.wikidata.org/entity/Q5470877,Fort C. F. Smith,Fort C F Smith,Arlington County,3.89008333E1,-7.70905556E1,1863-01-01T00:00:00Z,,Geographic Names Information System,"https://en.wikipedia.org/wiki/Fort_C._F._Smith_(Arlington,_Virginia)"
+http://www.wikidata.org/entity/Q5470882,Fort Cameron,,Beaver County,3.8278889E1,-1.12600556E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cameron
+http://www.wikidata.org/entity/Q5470880,Fort C. F. Smith,Fort Smith,Big Horn County,4.5299722E1,-1.07916389E2,1866-08-12T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_C._F._Smith_(Fort_Smith,_Montana)"
+http://www.wikidata.org/entity/Q5470887,Fort Cap au Gris,Capo Gray,,3.89958333E1,-9.06844444E1,,,,https://en.wikipedia.org/wiki/Fort_Cap_au_Gris
+http://www.wikidata.org/entity/Q5470895,Fort Cascades,,,4.56404268E1,-1.219640766E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cascades
+http://www.wikidata.org/entity/Q5470898,Fort Cass,,Tennessee,3.52866E1,-8.4755E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cass
+http://www.wikidata.org/entity/Q5470897,Fort Caspar,,Wyoming,4.2836667E1,-1.06371111E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Caspar
+http://www.wikidata.org/entity/Q5470902,Fort Chadbourne,,Texas,3.20346E1,-1.00245E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Chadbourne
+http://www.wikidata.org/entity/Q5470910,Fort Charlotte,,Georgia,3.3945E1,-8.25544E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Charlotte_(South_Carolina)
+http://www.wikidata.org/entity/Q5471154,Fort Foster,Fort Foster State Historic Site,Pasco County,2.8150278E1,-8.2220556E1,1972-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Foster_(Florida)
+http://www.wikidata.org/entity/Q5471215,Fort George,Fort Penobscot; Fort Majabigwaduce; Fort Castine,Castine,4.4391E1,-6.88056E1,1779-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_George_(Castine,_Maine)"
+http://www.wikidata.org/entity/Q5471216,Fort George,,Florida,3.0418611E1,-8.7217222E1,1778-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_George_(Pensacola,_Florida)"
+http://www.wikidata.org/entity/Q5471220,Fort George Wright,,Washington,4.76783E1,-1.17474E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_George_Wright
+http://www.wikidata.org/entity/Q5471221,Fort Gibson,,Oklahoma,3.58039E1,-9.52572E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gibson
+http://www.wikidata.org/entity/Q5471225,Fort Getty,,Jamestown,4.149055556E1,-7.139888889E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Getty
+http://www.wikidata.org/entity/Q5471229,Fort Gillem,,Georgia,3.36202E1,-8.43289E1,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gillem
+http://www.wikidata.org/entity/Q5471234,Fort Gorges,,Portland,4.3663056E1,-7.0221389E1,1865-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gorges
+http://www.wikidata.org/entity/Q5471237,Fort Granville,,Mifflin County,4.05883E1,-7.76016E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Granville
+http://www.wikidata.org/entity/Q5471243,Fort Greble,,"Washington, D.C.",3.88272E1,-7.70147E1,1861-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Greble
+http://www.wikidata.org/entity/Q5471240,Fort Granger,,Tennessee,3.5925833E1,-8.6860556E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Granger
+http://www.wikidata.org/entity/Q5471246,Fort Greely,,Southeast Fairbanks Census Area,6.3908333333333E1,-1.4624916666667E2,,,,https://en.wikipedia.org/wiki/Fort_Greely
+http://www.wikidata.org/entity/Q5471246,Fort Greely,,Alaska,6.3908333333333E1,-1.4624916666667E2,,,,https://en.wikipedia.org/wiki/Fort_Greely
+http://www.wikidata.org/entity/Q5471247,Fort Green,"Fort Green, Florida",Fort Green,2.76256E1,-8.19397E1,,,Spanish Wikipedia,https://en.wikipedia.org/wiki/Fort_Green
+http://www.wikidata.org/entity/Q5471247,Fort Green,"Fort Green, Florida",Fort Green,2.761253E1,-8.194342E1,,,Cebuano Wikipedia,https://en.wikipedia.org/wiki/Fort_Green
+http://www.wikidata.org/entity/Q5471244,Fort Grant,"Fort Grant, Arizona",Q816,3.26228E1,-1.09946E2,1872-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Grant,_Arizona"
+http://www.wikidata.org/entity/Q5471256,Fort Greene Ville,,Ohio,4.01099E1,-8.463E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Greene_Ville
+http://www.wikidata.org/entity/Q5471257,Fort Gregg,,Petersburg,3.71981E1,-7.74502E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gregg
+http://www.wikidata.org/entity/Q5471261,Fort Guijarros,,,3.267E1,-1.17241944E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Guijarros
+http://www.wikidata.org/entity/Q5471267,Fort Hall,Old Fort Hall; Fort Hall Historic Monument,Bannock County,4.3020277777778E1,-1.1263472222222E2,1834-07-15T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Hall
+http://www.wikidata.org/entity/Q5471267,Fort Hall,Old Fort Hall; Fort Hall Historic Monument,Bannock County,4.30202E1,-1.12635E2,1834-07-15T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hall
+http://www.wikidata.org/entity/Q5471265,Fort H. G. Wright,,Southold,4.12536E1,-7.20303E1,1898-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_H._G._Wright
+http://www.wikidata.org/entity/Q5471271,Fort Halleck,,Wyoming,4.1698056E1,-1.06515278E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Halleck_(Wyoming)
+http://www.wikidata.org/entity/Q5471274,Fort Hamilton,,,4.2636683333333E1,-8.9952716666667E1,,,,https://en.wikipedia.org/wiki/Fort_Hamilton_(Wisconsin)
+http://www.wikidata.org/entity/Q5471273,Fort Hamilton,"Fort Hamilton, New York; Fort Hamilton (N.Y.)",Brooklyn,4.0606111111111E1,-7.4030833333333E1,1825-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Hamilton
+http://www.wikidata.org/entity/Q5471282,Fort Hancock,"Fort Hancock, New Jersey",Middletown,4.04639E1,-7.40028E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hancock_(New_Jersey)
+http://www.wikidata.org/entity/Q5471295,Fort Harker,,Kanopolis,3.8709722E1,-9.8156944E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Harker_(Kansas)
+http://www.wikidata.org/entity/Q5471298,Fort Harney,,Oregon,4.36675E1,-1.18808E2,1867-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Harney
+http://www.wikidata.org/entity/Q5471008,Fort Cumberland,Fort Mount Pleasant,Maryland,3.96511E1,-7.87653E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Cumberland_(Maryland)
+http://www.wikidata.org/entity/Q5471009,Fort D,,Cape Girardeau,3.72909E1,-8.95263E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_D
+http://www.wikidata.org/entity/Q5471014,Fort Darling,,,3.7421111111111E1,-7.7426388888889E1,,,,https://en.wikipedia.org/wiki/Fort_Darling
+http://www.wikidata.org/entity/Q5471012,Fort D. A. Russell,,Marfa,3.02957312E1,-1.0402930885E2,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_D._A._Russell_(Texas)
+http://www.wikidata.org/entity/Q5471012,Fort D. A. Russell,,Marfa,3.029611111E1,-1.0402972222E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_D._A._Russell_(Texas)
+http://www.wikidata.org/entity/Q5471013,Fort Dalles,Camp Drum; Fort Drum,The Dalles,4.5599722E1,-1.21184167E2,1850-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dalles
+http://www.wikidata.org/entity/Q5471019,Fort Davis,"Fort Davis, Alaska",Alaska,6.448333333E1,-1.6531666667E2,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Davis,_Alaska"
+http://www.wikidata.org/entity/Q5471026,Fort DeRussy Military Reservation,Fort De Russy,Honolulu,2.1278889E1,-1.57833611E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_DeRussy_Military_Reservation
+http://www.wikidata.org/entity/Q5471024,Fort DeRussy,Fort DeRussey; Fort De Russey; Camp Holt; Fort De Russy,"Washington, D.C.",3.8963055555556E1,-7.7051111111111E1,1861-01-01T00:00:00Z,,GeoNames,"https://en.wikipedia.org/wiki/Fort_DeRussy_(Washington,_D.C.)"
+http://www.wikidata.org/entity/Q5471028,Fort DeWolf,,,3.7983777777778E1,-8.5717416666667E1,,,,https://en.wikipedia.org/wiki/Fort_DeWolf
+http://www.wikidata.org/entity/Q5471036,Fort Defiance,,,3.65406E1,-8.73725E1,,,,https://en.wikipedia.org/wiki/Fort_Defiance_(Tennessee)
+http://www.wikidata.org/entity/Q5471043,Fort Defiance,,Wisconsin,4.27964E1,-9.01295E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Defiance_(Wisconsin)
+http://www.wikidata.org/entity/Q5471040,Fort Defiance,,Maryland,3.95921E1,-7.58566E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Defiance_(Maryland)
+http://www.wikidata.org/entity/Q5471041,Fort Defiance,,Ohio,4.12875E1,-8.4356944E1,1794-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Defiance_(Ohio)
+http://www.wikidata.org/entity/Q5471051,Fort Dent,,Tukwila,4.74667E1,-1.22248E2,1856-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Dent
+http://www.wikidata.org/entity/Q5471049,Fort Delaware,,New Castle County,3.959E1,-7.557194444E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Delaware
+http://www.wikidata.org/entity/Q5471052,Fort Denonville,,New York City,4.3262777777778E1,-7.9063055555556E1,1687-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Denonville
+http://www.wikidata.org/entity/Q5471059,Fort Devens-Sudbury Training Annex,,Massachusetts,4.24088E1,-7.1472E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Devens-Sudbury_Training_Annex
+http://www.wikidata.org/entity/Q5471056,Fort Deshler,,Pennsylvania,4.0672E1,-7.552E1,1760-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Deshler
+http://www.wikidata.org/entity/Q5471057,Fort Deseret,,Utah,3.9265E1,-1.12653611E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Deseret
+http://www.wikidata.org/entity/Q5471076,Fort Donelson,,Tennessee,3.6493808E1,-8.7856014E1,1862-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Donelson
+http://www.wikidata.org/entity/Q5471086,Fort Douglas,"Fort Douglas, Utah",Salt Lake City,4.0765278E1,-1.11833056E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Douglas
+http://www.wikidata.org/entity/Q5471091,Fort Drummond,Fort Colyer,Michigan,4.5977778E1,-8.3861111E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Drummond_(Drummond_Island,_Michigan)"
+http://www.wikidata.org/entity/Q1438434,Fort Armstrong,,Illinois,4.15165E1,-9.05639E1,1816-01-01T00:00:00Z,1836-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Armstrong_(Illinois)
+http://www.wikidata.org/entity/Q1438483,Fort Caroline,Fort San Mateo; FOCA,New Spain,3.03869E1,-8.15006E1,1953-01-16T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Caroline
+http://www.wikidata.org/entity/Q1438483,Fort Caroline,Fort San Mateo; FOCA,Q16568,3.03869E1,-8.15006E1,1953-01-16T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Caroline
+http://www.wikidata.org/entity/Q1438485,Fort William and Mary,Fort Constitution; Fort Castle; Castle Fort; The Castle,New Castle,4.3071319E1,-7.0710206E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_William_and_Mary
+http://www.wikidata.org/entity/Q1438494,Fort Crown Point,,Crown Point,4.4029167E1,-7.3431111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Crown_Point
+http://www.wikidata.org/entity/Q1438504,Fort Detrick,Detrick base,Frederick County,3.94356E1,-7.74272E1,1931-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Detrick
+http://www.wikidata.org/entity/Q1438504,Fort Detrick,Detrick base,Frederick,3.94356E1,-7.74272E1,1931-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Detrick
+http://www.wikidata.org/entity/Q1438504,Fort Detrick,Detrick base,Maryland,3.94356E1,-7.74272E1,1931-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Detrick
+http://www.wikidata.org/entity/Q1438527,Fort Frederica National Monument,FOFR,Glynn County,3.1223117E1,-8.1389282E1,1936-05-26T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Frederica_National_Monument
+http://www.wikidata.org/entity/Q1438535,Fort George,,New York,4.0703888888889E1,-7.4013611111111E1,,,,https://en.wikipedia.org/wiki/Fort_George_(New_York)
+http://www.wikidata.org/entity/Q1438578,Fort James Jackson,,Chatham County,3.2081944E1,-8.1036111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_James_Jackson
+http://www.wikidata.org/entity/Q1438579,Fort Independence,fortIndependence; CastleIsland; Castle Island,Boston,4.2338056E1,-7.1011667E1,1643-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Independence_(Massachusetts)
+http://www.wikidata.org/entity/Q1438599,Fort Lesley J. McNair,Fort McNair,"Washington, D.C.",3.8867E1,-7.7016E1,1791-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Lesley_J._McNair
+http://www.wikidata.org/entity/Q1438613,Fort Massachusetts,Fort Massachusetts on Ship Island,Harrison County,3.021222222E1,-8.897194444E1,1861-01-01T00:00:00Z,,German Wikipedia,https://en.wikipedia.org/wiki/Fort_Massachusetts_(Mississippi)
+http://www.wikidata.org/entity/Q1368958,Fort Gordon,"Fort Gordon, Georgia; Fort Eisenhower; Camp Gordon",Georgia,3.3413333333333E1,-8.2135277777778E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Gordon
+http://www.wikidata.org/entity/Q1370920,Fort Baker,,San Francisco,3.78359E1,-1.22477E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Baker
+http://www.wikidata.org/entity/Q1375324,Fort Clatsop,,Clatsop County,4.6133611E1,-1.23880278E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Clatsop
+http://www.wikidata.org/entity/Q1375761,Fort Belvoir,"Fort Belvoir, VA; Camp A. A. Humphreys",Fairfax County,3.87197E1,-7.71546E1,1917-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Belvoir
+http://www.wikidata.org/entity/Q1376750,Fort Lee,"Camp Lee; Fort Lee, VA; Fort Gregg-Adams",Petersburg,3.7235E1,-7.7332777777778E1,1917-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Lee_(military_base)
+http://www.wikidata.org/entity/Q1376750,Fort Lee,"Camp Lee; Fort Lee, VA; Fort Gregg-Adams",Prince George County,3.7235E1,-7.7332777777778E1,1917-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Lee_(military_base)
+http://www.wikidata.org/entity/Q1376750,Fort Lee,"Camp Lee; Fort Lee, VA; Fort Gregg-Adams",Virginia,3.7235E1,-7.7332777777778E1,1917-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Lee_(military_base)
+http://www.wikidata.org/entity/Q1385040,Fort Campbell,"Fort Campbell, KY; Fort Campbell, Kentucky; Camp Campbell",Christian County,3.665E1,-8.74667E1,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Campbell
+http://www.wikidata.org/entity/Q1417713,Fort Dayton,,New York,4.3029166666667E1,-7.499E1,,,,https://en.wikipedia.org/wiki/Fort_Dayton
+http://www.wikidata.org/entity/Q1427401,Fort Yellowstone,Fort Yellowstone Historic District,Park County,4.4975E1,-1.10698E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Yellowstone
+http://www.wikidata.org/entity/Q1438422,Fort Allen,,Juana Díaz,1.800694444E1,-6.65E1,1941-01-01T00:00:00Z,,German Wikipedia,https://en.wikipedia.org/wiki/Fort_Allen_(Puerto_Rico)
+http://www.wikidata.org/entity/Q1438420,Fort Frederick,,New York,4.26507E1,-7.37545E1,1676-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Frederick_(Albany)
+http://www.wikidata.org/entity/Q1438425,Fort Abraham Lincoln,Fort McKeen; Fort Abraham Lincoln State Park; Fort Abraham Lincoln,Morton County,4.67642E1,-1.0085E2,1907-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln
+http://www.wikidata.org/entity/Q5471596,Fort Maso,,,3.14436E1,-1.109638E2,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Mason,_Arizona_Territory"
+http://www.wikidata.org/entity/Q5471608,Fort McAllister,,Georgia,3.189111111E1,-8.119611111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McAllister
+http://www.wikidata.org/entity/Q5471614,Fort McCoy,"Fort McCoy, Wisconsin",Monroe County,4.40099E1,-9.06832E1,1909-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McCoy_(Wisconsin)
+http://www.wikidata.org/entity/Q5471619,Fort McCulloch,,Oklahoma,3.4131389E1,-9.6395833E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McCulloch
+http://www.wikidata.org/entity/Q5471617,Fort McClellan,,Alabama,3.37108E1,-8.57372E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McClellan
+http://www.wikidata.org/entity/Q5471620,Fort McDermit,,Nevada,4.1972183E1,-1.17622318E2,1866-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McDermit
+http://www.wikidata.org/entity/Q5471624,Fort McGilvray,,Alaska,5.998666667E1,-1.4939027778E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McGilvray
+http://www.wikidata.org/entity/Q5471630,Fort McIntosh,,Georgia,3.12218E1,-8.18532E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_McIntosh_(Georgia)
+http://www.wikidata.org/entity/Q5471628,Fort McIntosh,,Webb County,2.750829002E1,-9.952233569E1,1849-01-01T00:00:00Z,,Texas Historic Sites Atlas,"https://en.wikipedia.org/wiki/Fort_McIntosh,_Texas"
+http://www.wikidata.org/entity/Q5471628,Fort McIntosh,,Webb County,2.7505278E1,-9.9520556E1,1849-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_McIntosh,_Texas"
+http://www.wikidata.org/entity/Q5471628,Fort McIntosh,,Laredo,2.750829002E1,-9.952233569E1,1849-01-01T00:00:00Z,,Texas Historic Sites Atlas,"https://en.wikipedia.org/wiki/Fort_McIntosh,_Texas"
+http://www.wikidata.org/entity/Q5471628,Fort McIntosh,,Laredo,2.7505278E1,-9.9520556E1,1849-01-01T00:00:00Z,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_McIntosh,_Texas"
+http://www.wikidata.org/entity/Q5471634,Fort McKavett,Fort McKavett State Historic Site; Fort McKavett Historic District,Menard County,3.082725646E1,-1.0011106915E2,,,Texas Historic Sites Atlas,https://en.wikipedia.org/wiki/Fort_McKavett_State_Historic_Site
+http://www.wikidata.org/entity/Q5471659,Fort McPherson,,Lincoln County,4.1016419E1,-1.00517794E2,,,,"https://en.wikipedia.org/wiki/Fort_McPherson,_Nebraska"
+http://www.wikidata.org/entity/Q5471670,Fort Meigs,,Perrysburg,4.1552778E1,-8.3651667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Meigs
+http://www.wikidata.org/entity/Q5471674,Fort Mercer,,National Park,3.98692E1,-7.51874E1,1777-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mercer
+http://www.wikidata.org/entity/Q5471673,Fort Miami,Fort Miamis,Maumee,4.15725E1,-8.3626111E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Miami_(Ohio)
+http://www.wikidata.org/entity/Q5471676,Fort Michie,,,4.120222222E1,-7.211861111E1,1897-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Michie
+http://www.wikidata.org/entity/Q5471680,Fort Miley Military Reservation,Fort Miley,San Francisco,3.7782144E1,-1.22505542E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Miley_Military_Reservation
+http://www.wikidata.org/entity/Q5471685,Fort Miller Reformed Church Complex,,New York,4.3163611E1,-7.3581944E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Miller_Reformed_Church_Complex
+http://www.wikidata.org/entity/Q5471688,Fort Missoula,,Missoula,4.684277778E1,-1.1405805556E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Missoula
+http://www.wikidata.org/entity/Q5471689,Fort Missoula Internment Camp,,Montana,4.68428E1,-1.14058E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Missoula_Internment_Camp
+http://www.wikidata.org/entity/Q5472252,Fort Washington,,Ohio,3.90995E1,-8.45074E1,1789-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Washington_(Ohio)
+http://www.wikidata.org/entity/Q5472257,Fort Washington,Fort Washington Park,Cambridge,4.2356388888889E1,-7.1104444444444E1,,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Washington_(Massachusetts)
+http://www.wikidata.org/entity/Q5472261,Fort Washington Park,FOWA; Fort Washington National Park; Fort Washington Military Historical Park; Fort Washington Historical Park; Fort Warburton,Prince George's County,3.87137E1,-7.7031E1,1808-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Washington_Park
+http://www.wikidata.org/entity/Q5472267,Fort Washita,,Oklahoma,3.4103611E1,-9.6548333E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Washita
+http://www.wikidata.org/entity/Q5472268,Fort Watauga,Fort Caswell,Tennessee,3.63441E1,-8.22542E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Watauga
+http://www.wikidata.org/entity/Q5472269,Fort Wayne,"Fort Wayne, Detroit",Detroit,4.2299167E1,-8.3097222E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wayne_(Detroit)
+http://www.wikidata.org/entity/Q5472273,Fort Wayne Air National Guard Station,Fort Wayne ANGS; Baer Field; Baer Army Air Base; Baer AAB,Indiana,4.09783E1,-8.5195E1,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wayne_Air_National_Guard_Base
+http://www.wikidata.org/entity/Q5472310,Fort Wentworth,,New Hampshire,4.4585E1,-7.15333E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wentworth
+http://www.wikidata.org/entity/Q5472312,Fort Wetherill,,Jamestown,4.1477325E1,-7.135783E1,1895-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Wetherill
+http://www.wikidata.org/entity/Q5472326,Fort Willard,Fort Willard Park; Fort Willard Historic Site,Fairfax County,3.8782777777778E1,-7.7066388888889E1,1862-01-01T00:00:00Z,,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Willard
+http://www.wikidata.org/entity/Q5472329,Fort William,,,3.82487E1,-8.56033E1,,,,https://en.wikipedia.org/wiki/Fort_William_(Kentucky)
+http://www.wikidata.org/entity/Q65054502,Fort McRae,,,3.3191111111111E1,-1.0714388888889E2,,,,https://en.wikipedia.org/wiki/Fort_McRae
+http://www.wikidata.org/entity/Q65065698,Fort Powhatan,,,3.727E1,-7.70775E1,1776-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Powhatan
+http://www.wikidata.org/entity/Q65075644,Fort San Fernando De Las Barrancas,,Memphis,3.5157E1,-9.0048E1,1795-01-01T00:00:00Z,1797-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_San_Fernando_De_Las_Barrancas
+http://www.wikidata.org/entity/Q65082380,Fort Conrad,,,3.37624E1,-1.069085E2,,,,https://en.wikipedia.org/wiki/Fort_Conrad
+http://www.wikidata.org/entity/Q65090255,Fort Ripley,,Morrison County,4.6175556E1,-9.4373056E1,1848-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Ripley_(Minnesota_fort)
+http://www.wikidata.org/entity/Q65117989,Fort Lowell,,,3.6720633333333E1,-1.0655388888889E2,,,,"https://en.wikipedia.org/wiki/Fort_Lowell_(Los_Ojos,_New_Mexico)"
+http://www.wikidata.org/entity/Q85761694,Fort Benson,Homestead of Jerome Benson,,3.40614E1,-1.172877E2,,,,https://en.wikipedia.org/wiki/Fort_Benson
+http://www.wikidata.org/entity/Q85761708,Fort Harmony,,,3.7479444444444E1,-1.1323472222222E2,,,,https://en.wikipedia.org/wiki/Fort_Harmony_Site
+http://www.wikidata.org/entity/Q85761733,Fort Weld,,,3.9729444444444E1,-1.0501277777778E2,,,,https://en.wikipedia.org/wiki/Fort_Weld
+http://www.wikidata.org/entity/Q96378203,Fort Basinger,,,2.7362777777778E1,-8.1052777777778E1,,,,https://en.wikipedia.org/wiki/Fort_Basinger_(Seminole_War_Fort)
+http://www.wikidata.org/entity/Q96378206,Fort Caben,,,2.9674452777778E1,-8.1254236111111E1,,,,https://en.wikipedia.org/wiki/Fort_Caben
+http://www.wikidata.org/entity/Q96378214,Fort Fulton,,,2.9674452777778E1,-8.1254236111111E1,,,,https://en.wikipedia.org/wiki/Fort_Fulton
+http://www.wikidata.org/entity/Q96378215,Fort Gardiner,,,2.7904722222222E1,-8.1584166666667E1,,,,https://en.wikipedia.org/wiki/Fort_Gardiner
+http://www.wikidata.org/entity/Q96378212,Fort Decatur,"Fort Decatur, Alabama",Alabama,3.2447194444444E1,-8.5884722222222E1,1814-03-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Decatur_(Alabama)
+http://www.wikidata.org/entity/Q96378216,Fort Hanson,,,2.9824722222222E1,-8.136E1,,,,https://en.wikipedia.org/wiki/Fort_Hanson
+http://www.wikidata.org/entity/Q96378221,Fort Shannon,,Florida,2.9647777777778E1,-8.1651388888889E1,1838-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Shannon
+http://www.wikidata.org/entity/Q104840924,Fort Tyler,,,4.1141388888889E1,-7.2146111111111E1,,,,https://en.wikipedia.org/wiki/Fort_Tyler
+http://www.wikidata.org/entity/Q104855881,Fort Armstrong,,,3.42E1,-8.5591388888889E1,,,,https://en.wikipedia.org/wiki/Fort_Armstrong_(Alabama)
+http://www.wikidata.org/entity/Q104862302,Fort Bibb,,,3.1838888888889E1,-8.6883333333333E1,,,,https://en.wikipedia.org/wiki/Fort_Bibb
+http://www.wikidata.org/entity/Q104865565,Fort Daniel,,,3.404692E1,-8.393386E1,,,,https://en.wikipedia.org/wiki/Fort_Daniel
+http://www.wikidata.org/entity/Q104870627,Fort Carney,,,3.1405E1,-8.7904444444444E1,,,,https://en.wikipedia.org/wiki/Fort_Carney
+http://www.wikidata.org/entity/Q105742647,Fort Dale,,,3.18925E1,-8.6649444444444E1,,,,https://en.wikipedia.org/wiki/Fort_Dale
+http://www.wikidata.org/entity/Q106153688,Fort Easley,,,3.1935833333333E1,-8.8061666666667E1,,,,https://en.wikipedia.org/wiki/Fort_Easley
+http://www.wikidata.org/entity/Q106726618,Fort Harrison,,,2.7957222222222E1,-8.2804166666667E1,,,,"https://en.wikipedia.org/wiki/Fort_Harrison,_Florida"
+http://www.wikidata.org/entity/Q106764206,Fort Glass,,,3.1521944444444E1,-8.7718888888889E1,,,,https://en.wikipedia.org/wiki/Fort_Glass
+http://www.wikidata.org/entity/Q107556574,Fort Hampton,Fort Hampton (Alabama),,3.4806388888889E1,-8.7198611111111E1,,,,https://en.wikipedia.org/wiki/Fort_Hampton_(Alabama)
+http://www.wikidata.org/entity/Q108782503,Fort Hull,,,3.2353888888889E1,-8.5703611111111E1,,,,https://en.wikipedia.org/wiki/Fort_Hull
+http://www.wikidata.org/entity/Q109236553,Fort Landrum,,,3.1667777777778E1,-8.7911666666667E1,,,,https://en.wikipedia.org/wiki/Fort_Landrum
+http://www.wikidata.org/entity/Q109255373,Fort Swatara,,,4.0566666666667E1,-7.6683611111111E1,,,,https://en.wikipedia.org/wiki/Fort_Swatara
+http://www.wikidata.org/entity/Q112633371,Fort Supply,"Fort Supply, Wyoming; Fort Supply, Utah Territory",Uinta County,4.116697E1,-1.1043778E2,1853-11-01T00:00:00Z,1857-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Supply_(Utah_Territory)
+http://www.wikidata.org/entity/Q112633371,Fort Supply,"Fort Supply, Wyoming; Fort Supply, Utah Territory",Wyoming,4.116697E1,-1.1043778E2,1853-11-01T00:00:00Z,1857-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Supply_(Utah_Territory)
+http://www.wikidata.org/entity/Q112980588,Fort Leslie,,,3.3421666666667E1,-8.6111944444444E1,,,,https://en.wikipedia.org/wiki/Fort_Leslie
+http://www.wikidata.org/entity/Q113903765,Fort Likens,,,3.4434166666667E1,-8.5511666666667E1,,,,https://en.wikipedia.org/wiki/Fort_Likens
+http://www.wikidata.org/entity/Q114135241,Fort Andross,Fort Andross Mill Complex; Cabot Mill; Fort George,Brunswick,4.3919166666667E1,-6.9966944444444E1,1688-01-01T00:00:00Z,1694-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Andross
+http://www.wikidata.org/entity/Q114135241,Fort Andross,Fort Andross Mill Complex; Cabot Mill; Fort George,Maine,4.3919166666667E1,-6.9966944444444E1,1688-01-01T00:00:00Z,1694-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Andross
+http://www.wikidata.org/entity/Q116909989,Fort Montgomery,,,3.1155555555556E1,-8.7808888888889E1,,,,https://en.wikipedia.org/wiki/Fort_Montgomery_(Alabama)
+http://www.wikidata.org/entity/Q117475544,Fort Okfuskee,,,3.2808888888889E1,-8.5898333333333E1,,,,https://en.wikipedia.org/wiki/Fort_Okfuskee
+http://www.wikidata.org/entity/Q118905923,Fort Pierce,Fort Pierce (Alabama),,3.1149444444444E1,-8.7818055555556E1,,,,https://en.wikipedia.org/wiki/Fort_Pierce_(Alabama)
+http://www.wikidata.org/entity/Q122212277,Fort Allen,,,4.082938E1,-7.570281E1,,,,"https://en.wikipedia.org/wiki/Fort_Allen_(Carbon_County,_Pennsylvania)"
+http://www.wikidata.org/entity/Q123221429,Fort Stonewall,,,3.1358888888889E1,-8.7768055555556E1,,,,https://en.wikipedia.org/wiki/Fort_Stonewall
+http://www.wikidata.org/entity/Q123334079,Fort White,,,3.1727777777778E1,-8.7753888888889E1,,,,https://en.wikipedia.org/wiki/Fort_White_(Alabama)
+http://www.wikidata.org/entity/Q124045498,Fort No. 5,Confederate Breastwork,Phenix City,3.2483333333333E1,-8.5034444444444E1,,,,https://en.wikipedia.org/wiki/Fort_No._5
+http://www.wikidata.org/entity/Q125167093,Fort Nash,,,3.5676999833333E1,-8.6171E1,,,,https://en.wikipedia.org/wiki/Fort_Nash
+http://www.wikidata.org/entity/Q125727552,Camp Johnson,,,4.44999853E1,-7.31648935E1,,,,https://en.wikipedia.org/wiki/Camp_Johnson_(Vermont)
+http://www.wikidata.org/entity/Q130974786,Fort Stevens,,,4.0777777777778E1,-7.3934722222222E1,,,,https://en.wikipedia.org/wiki/Fort_Stevens_(New_York)
+http://www.wikidata.org/entity/Q131573249,Fort Nogales,,Vicksburg,3.237182E1,-9.087179E1,1791-01-01T00:00:00Z,1798-01-01T00:00:00Z,,https://en.wikipedia.org/wiki/Fort_Nogales
+http://www.wikidata.org/entity/Q131742738,Fort Franklin,,,4.0714166666667E1,-7.5841944444444E1,,,,"https://en.wikipedia.org/wiki/Fort_Franklin_(Schuylkill_County,_Pennsylvania)"
+http://www.wikidata.org/entity/Q131860663,Fort Norris,,,4.0896944444444E1,-7.5503055555556E1,,,,https://en.wikipedia.org/wiki/Fort_Norris
+http://www.wikidata.org/entity/Q132156670,Fort Franklin,,,4.138932E1,-7.982217E1,,,,"https://en.wikipedia.org/wiki/Fort_Franklin_(Venango_County,_Pennsylvania)"
+http://www.wikidata.org/entity/Q132398410,Fort Morris,,,4.0053333333333E1,-7.7507222222222E1,,,,https://en.wikipedia.org/wiki/Fort_Morris_(Pennsylvania)
+http://www.wikidata.org/entity/Q132645569,Fort Chambers,,,3.99375E1,-7.7661111111111E1,,,,https://en.wikipedia.org/wiki/Fort_Chambers_(Pennsylvania)
+http://www.wikidata.org/entity/Q138304063,Fort Orford,,,4.2745833333333E1,-1.2449611111111E2,,,,https://en.wikipedia.org/wiki/Fort_Orford
+http://www.wikidata.org/entity/Q140073420,Fort San Bernardino,Mormon Stockade,San Bernardino,3.41055E1,-1.172895E2,1851-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_San_Bernardino
+http://www.wikidata.org/entity/Q140073420,Fort San Bernardino,Mormon Stockade,California,3.41055E1,-1.172895E2,1851-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_San_Bernardino
+http://www.wikidata.org/entity/Q56671,Fort Chaffee Maneuver Training Center,Fort Chaffee Military Reservation; Camp Chaffee; Fort Chaffee,Sebastian County,3.527E1,-9.4202E1,1941-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Chaffee_Maneuver_Training_Center
+http://www.wikidata.org/entity/Q5471299,Fort Harrison,,Virginia,3.74278E1,-7.73733E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Harrison
+http://www.wikidata.org/entity/Q5471296,Fort Harmar,,Ohio,3.9409828E1,-8.14577E1,1785-01-01T00:00:00Z,1791-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Harmar
+http://www.wikidata.org/entity/Q5471307,Fort Hayes,,Columbus,3.9973889E1,-8.2988333E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hayes
+http://www.wikidata.org/entity/Q5471314,Fort Henning,,Kansas,3.784E1,-9.47075E1,,,,https://en.wikipedia.org/wiki/Fort_Henning
+http://www.wikidata.org/entity/Q5471315,Fort Hays,Fort Hays State Historic Site; Fort Fletcher,Ellis County,3.88617E1,-9.93422E1,1867-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Hays
+http://www.wikidata.org/entity/Q5471317,Fort Henry,,Wheeling,4.0063888888889E1,-8.0725E1,1774-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Henry_(West_Virginia)
+http://www.wikidata.org/entity/Q5471699,Fort Monmouth,,Monmouth County,4.0314E1,-7.4045E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Monmouth
+http://www.wikidata.org/entity/Q5471697,Fort Mohave,,Q816,3.50431E1,-1.14622E2,1859-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Mohave
+http://www.wikidata.org/entity/Q5471706,Fort Moore,,California,3.405818E1,-1.1824174E2,1847-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Moore_(California)
+http://www.wikidata.org/entity/Q5471706,Fort Moore,,Los Angeles,3.405818E1,-1.1824174E2,1847-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Moore_(California)
+http://www.wikidata.org/entity/Q5471704,Fort Montgomery,,Greenwood County,3.78193E1,-9.62953E1,,,,https://en.wikipedia.org/wiki/Fort_Montgomery_(Eureka)
+http://www.wikidata.org/entity/Q5471717,Fort Mott,,Vermont,4.35799E1,-7.30364E1,,,,https://en.wikipedia.org/wiki/Fort_Mott_(Vermont)
+http://www.wikidata.org/entity/Q5471720,Fort Motte,,Calhoun County,3.37392E1,-8.06925E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Motte
+http://www.wikidata.org/entity/Q5471739,Fort Nashborough,French Lick Fort; Cumberland River Fort; Bluff Station; Fort Bluff,Tennessee,3.6164167E1,-8.6774444E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Nashborough
+http://www.wikidata.org/entity/Q5471737,Fort Naco,Fort Newell; Camp Naco,Naco,3.13409E1,-1.099515E2,1917-01-01T00:00:00Z,,,https://en.wikipedia.org/wiki/Fort_Naco
+http://www.wikidata.org/entity/Q5471740,Fort Nathan Hale,,Connecticut,4.1270556E1,-7.2904167E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Nathan_Hale
+http://www.wikidata.org/entity/Q5471744,Fort Negley,Fort Negley Park,Nashville,3.6145097E1,-8.6774658E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Negley
+http://www.wikidata.org/entity/Q5471750,Fort New Richmond,,Baton Rouge,3.04542E1,-9.11884E1,1779-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_New_Richmond
+http://www.wikidata.org/entity/Q5471758,Fort Nez Percés,Fort Nez Perces,Washington,4.60842E1,-1.18909E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Nez_Perc%C3%A9s
+http://www.wikidata.org/entity/Q5471760,Fort Ninigret,,Charlestown,4.1381111E1,-7.1648333E1,1637-01-01T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ninigret
+http://www.wikidata.org/entity/Q5471766,Fort Nonsense,,Anne Arundel County,3.89874E1,-7.64698E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Nonsense_(Annapolis,_Maryland)"
+http://www.wikidata.org/entity/Q5471767,Fort Nonsense,,Morristown,4.07936E1,-7.44883E1,,,English Wikipedia,"https://en.wikipedia.org/wiki/Fort_Nonsense_(Morristown,_New_Jersey)"
+http://www.wikidata.org/entity/Q5471770,Fort O'Brien,,Maine,4.4689444E1,-6.7396667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_O%27Brien
+http://www.wikidata.org/entity/Q5471771,Fort O'Rourke,,Fairfax County,3.87828E1,-7.70661E1,1862-01-01T00:00:00Z,http://www.wikidata.org/.well-known/genid/63156b21e83709c1574a0206e9cb200f,English Wikipedia,https://en.wikipedia.org/wiki/Fort_O%27Rourke
+http://www.wikidata.org/entity/Q5471774,Fort Oglethorpe,,Catoosa County,3.4942973E1,-8.5260566E1,,,,"https://en.wikipedia.org/wiki/Fort_Oglethorpe_(Fort_Oglethorpe,_Georgia)"
+http://www.wikidata.org/entity/Q5471778,Fort Omaha,,Omaha,4.13069E1,-9.59572E1,1868-12-05T00:00:00Z,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Omaha
+http://www.wikidata.org/entity/Q5471776,Fort Ohio,,West Virginia,3.96472E1,-7.87667E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ohio
+http://www.wikidata.org/entity/Q5471777,Fort Omaha Guardhouse,,Nebraska,4.13069E1,-9.59572E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Omaha_Guardhouse
+http://www.wikidata.org/entity/Q5471786,Fort Parker,,Montana,4.57133E1,-1.104E2,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Parker
+http://www.wikidata.org/entity/Q825070,Fort Abercrombie,,Abercrombie,4.64448E1,-9.67186E1,,,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Abercrombie
+http://www.wikidata.org/entity/Q943136,Fort Ord,,Monterey County,3.6639166666667E1,-1.2173527777778E2,1917-01-01T00:00:00Z,1994-01-01T00:00:00Z,English Wikipedia,https://en.wikipedia.org/wiki/Fort_Ord
+http://www.wikidata.org/entity/Q943136,Fort Ord,,Monterey County,3.6652777777778E1,-1.2180055555556E2,1917-01-01T00:00:00Z,1994-01-01T00:00:00Z,Geographic Names Information System,https://en.wikipedia.org/wiki/Fort_Ord
+http://www.wikidata.org/entity/Q1438835,Fort Zachary Taylor,,Florida,2.45475E1,-8.181E1,,,German Wikipedia,
+http://www.wikidata.org/entity/Q2702214,Fort Henry,,Tennessee,3.650651948352E1,-8.802737272117E1,,,,
+http://www.wikidata.org/entity/Q3077904,Fort La Pointe,,La Pointe,4.64902E1,-9.04149E1,,,French Wikipedia,
+http://www.wikidata.org/entity/Q3077927,Fort Laramie,,Goshen County,4.22092E1,-1.04536E2,1849-06-16T00:00:00Z,,English Wikipedia,
+http://www.wikidata.org/entity/Q3077927,Fort Laramie,,Goshen County,4.220302E1,-1.0454591E2,1849-06-16T00:00:00Z,,Cebuano Wikipedia,
+http://www.wikidata.org/entity/Q3078056,Fort Saint-Nicolas,,Prairie du Chien,4.30224E1,-9.10824E1,,,French Wikipedia,
+http://www.wikidata.org/entity/Q3078063,Fort Sainte-Croix,,St. Croix County,4.54902E1,-9.24149E1,,,French Wikipedia,
+http://www.wikidata.org/entity/Q4994731,Fort Christiansværn,,Christiansted,1.77471E1,-6.47017E1,,,,
+http://www.wikidata.org/entity/Q10498199,Fort New Gothenburg,,New Netherland,3.986111111E1,-7.530305556E1,,,Swedish Wikipedia,
+http://www.wikidata.org/entity/Q10498199,Fort New Gothenburg,,New Sweden,3.986111111E1,-7.530305556E1,,,Swedish Wikipedia,
+http://www.wikidata.org/entity/Q12312087,Fort Humboldt,,Eureka,4.07766667E1,-1.241875E2,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q16507922,Fort Pimiteoui,Old Fort Peoria; Fort St. Louis II; Fort St. Louis du Pimiteoui; Fort Saint-Louis No. 2; Fort Saint-Louis du Pimiteoui; Fort Peoria; Fort Illinois,Peoria,4.132138889E1,-8.899027778E1,,,,
+http://www.wikidata.org/entity/Q18450526,Fort McKenzie,,Montana,4.78722E1,-1.1050611E2,,,,
+http://www.wikidata.org/entity/Q26442368,Fort Saint-Louis du Rocher,,North Utica,4.1203288E1,-8.9005178E1,,,,
+http://www.wikidata.org/entity/Q36710357,Fort Necessity,,Fayette County,3.9815213E1,-7.9589405E1,,,,
+http://www.wikidata.org/entity/Q49490405,Fort Anahuac,Fort Anahuac Park,Anahuac,2.9756388888889E1,-9.4685555555556E1,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q49490405,Fort Anahuac,Fort Anahuac Park,Anahuac,2.975657214E1,-9.468803259E1,,,Texas Historic Sites Atlas,
+http://www.wikidata.org/entity/Q49490405,Fort Anahuac,Fort Anahuac Park,Chambers County,2.9756388888889E1,-9.4685555555556E1,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q49490405,Fort Anahuac,Fort Anahuac Park,Chambers County,2.975657214E1,-9.468803259E1,,,Texas Historic Sites Atlas,
+http://www.wikidata.org/entity/Q49490531,Fort Fisher State Historic Site,,New Hanover County,3.397E1,-7.7918055555556E1,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q49490585,Fort Hunt,P.O. Box 1142,Fort Hunt,3.8714722222222E1,-7.7053055555556E1,1930-01-01T00:00:00Z,1980-01-01T00:00:00Z,,
+http://www.wikidata.org/entity/Q49490705,Fort Ringgold Historic Site,Fort Ringold; Fort Ringgold,Rio Grande City,2.6373611111111E1,-9.8808611111111E1,1848-10-26T00:00:00Z,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q49490705,Fort Ringgold Historic Site,Fort Ringold; Fort Ringgold,Starr County,2.6373611111111E1,-9.8808611111111E1,1848-10-26T00:00:00Z,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q49490839,Fort Yates Recreation Area,Fort Yates,Sioux County,4.6103333333333E1,-1.0063E2,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q54889318,Fort Mims,,Baldwin County,3.11805E1,-8.7838E1,,,English Wikipedia,
+http://www.wikidata.org/entity/Q57449241,Fort Frey,,Palatine Bridge,4.2910207E1,-7.458168E1,,,,
+http://www.wikidata.org/entity/Q61833160,Fort Totten,Fort Totten State Historic Site,Benson County,4.79775E1,-9.8993056E1,,,English Wikipedia,
+http://www.wikidata.org/entity/Q61837662,Fort Mahan,,"Washington, D.C.",3.8895167E1,-7.6944889E1,,,English Wikipedia,
+http://www.wikidata.org/entity/Q61861574,Fort Chaplin,,"Washington, D.C.",3.8888611E1,-7.6942778E1,,,English Wikipedia,
+http://www.wikidata.org/entity/Q61863438,Fort Dupont,,"Washington, D.C.",3.8872806E1,-7.6940639E1,1861-01-01T00:00:00Z,,English Wikipedia,
+http://www.wikidata.org/entity/Q61874792,Fort Davis,,"Washington, D.C.",3.8866556E1,-7.6951861E1,1861-08-01T00:00:00Z,,English Wikipedia,
+http://www.wikidata.org/entity/Q99675222,Fort Raleigh,Lane's Fort; English Explorers' Earthwork,Dare County,3.5938185E1,-7.5708883E1,1680-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q104534106,Fort Huis ter Hope,,,4.175E1,-7.27E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534110,Fort Wilhelmus,,,4.00839E1,-7.48558E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534108,Fort Nya Korsholm,,,3.98965E1,-7.52129E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534238,Fort Schenectady,,,4.28233E1,-7.39712E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534239,Fort Governors Island,,,4.06912E1,-7.40162E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534237,Fort Massapeage,,,4.06529E1,-7.34611E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534242,Fort Swanendael,,,3.8774E1,-7.51391E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534243,Fort Communipaw,,,4.0714E1,-7.40667E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534240,Fort Wadsworth,,,4.0605E1,-7.40567E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534241,Fort Gravesend,,,4.05952E1,-7.39735E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534246,Fort New Utrecht,,,4.06972E1,-7.39984E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534244,Fort Bergen,,,4.07294E1,-7.4066E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534245,Fort Flatbush,,,4.06498E1,-7.39595E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534250,Fort Middletown,,,4.0387E1,-7.39899E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534251,Fort Mecoponacka,,,3.98536E1,-7.5383E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534249,Fort Oyster Bay,,,4.08749E1,-7.35311E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534255,Fort Rensselaersstein,,,4.24643E1,-7.37855E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534252,Fort Nya Gothenborgh,,,3.98547E1,-7.53034E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534253,Fort Elfsborg,,,3.95483E1,-7.55256E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534259,Fort Kingston,,,4.19309E1,-7.40185E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534256,Fort Redoubt at the Fifth Kill,,,4.26597E1,-7.37374E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534257,Fort Beverwijck,,,4.26488E1,-7.37508E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534262,Fort Hurley,,,4.19257E1,-7.40616E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534260,Fort Rondout,,,4.19274E1,-7.3966E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104534261,Fort Greenbush,,,4.26346E1,-7.37494E1,,,Atlas of Mutual Heritage,
+http://www.wikidata.org/entity/Q104828437,Fort Davis,,Jeff Davis County,3.0598527131538E1,-1.0389234581152E2,1854-10-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q104968978,Fort St. Louis,,,4.672781E1,-9.207683E1,1793-01-01T00:00:00Z,1817-01-01T00:00:00Z,,
+http://www.wikidata.org/entity/Q106635799,Fort Macon,,Carteret County,3.46966667E1,-7.66802778E1,1826-01-01T00:00:00Z,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q107320061,Fort Mason,,Texas,3.0739852677E1,-9.92341190986E1,,,Buildings of Texas collection,
+http://www.wikidata.org/entity/Q107322778,Fort Stockton,Fort Stockton State Historic Site,Texas,3.08872900255E1,-1.02876959891E2,,,Buildings of Texas collection,
+http://www.wikidata.org/entity/Q107689386,Fort Augusta,Fort Cornwallis; Colonial Fort Augusta,Augusta,3.34763781E1,-8.19612972E1,1735-01-01T00:00:00Z,1786-01-01T00:00:00Z,,
+http://www.wikidata.org/entity/Q109322948,Fort Pendleton,"Fort Pendleton, Maryland",Garrett County,3.92953813E1,-7.93742125E1,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q110071186,Fort San Jacinto,,Galveston,2.933619E1,-9.475677E1,1901-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q110071186,Fort San Jacinto,,Galveston County,2.933619E1,-9.475677E1,1901-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q110071186,Fort San Jacinto,,Texas,2.933619E1,-9.475677E1,1901-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q113474452,Fort Flagler,,Jefferson County,4.809053E1,-1.227038E2,1897-01-01T00:00:00Z,1937-01-01T00:00:00Z,Washington Place Names,
+http://www.wikidata.org/entity/Q114347978,Fort Mahone,Fort Damnation; Battery No. 29,Petersburg,3.720205E1,-7.7384433333333E1,1864-01-01T00:00:00Z,1865-04-02T00:00:00Z,,
+http://www.wikidata.org/entity/Q115201364,Fort Harrison,,,3.9507977E1,-8.7412429E1,1811-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q120687369,Fort Haggerty,,Arlington County,3.889611E1,-7.706863E1,1861-01-01T00:00:00Z,1865-01-01T00:00:00Z,,
+http://www.wikidata.org/entity/Q121599050,Fort Cosmos,,Alaska,6.686667E1,-1.573E2,1885-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q122566778,Fort Winfield Scott,"Fort Winfield Scott, California; Fort Winfield Scott, CA",San Francisco County,3.78015957E1,-1.224735831E2,,,Geographic Names Information System,
+http://www.wikidata.org/entity/Q123195234,Fort Gower,,,3.919E1,-8.176E1,,,,
+http://www.wikidata.org/entity/Q124719077,Fort Mackenzie,,Sheridan,4.4831127E1,-1.06990206E2,1899-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q130284478,Fort McCord,,,3.99849E1,-7.77735E1,,,,
+http://www.wikidata.org/entity/Q132544625,Fort Fisher,,,3.717503E1,-7.74535E1,,,,
+http://www.wikidata.org/entity/Q138603300,Fort Deposit United Methodist Church,,Fort Deposit,3.1984927225435E1,-8.658064878618E1,,,,
+http://www.wikidata.org/entity/Q141598904,Fort Totten,"Fort Totten, North Carolina; Fort Totten (North Carolina)",North Carolina,3.5106666666667E1,-7.70576E1,1862-01-01T00:00:00Z,,,
+http://www.wikidata.org/entity/Q141680814,Fort Point,Castillo de San Joaquín,San Francisco,3.781055556E1,-1.2247722222E2,1848-01-01T00:00:00Z,,English Wikipedia,

@@ -1,0 +1,21 @@
+act_date,citation,route_element,reason_not_drawn
+1852-06-10,10 Stat. 8,St. Louis to the western boundary of Missouri,western endpoint is a point to be designated by the State
+1853-02-09,10 Stat. 155,Little Rock to the Mississippi River,point on the Mississippi not named
+1856-06-03,11 Stat. 17,"Gadsden to the Georgia and Tennessee lines, through Chattooga, Wills, and Lookout Valleys",connecting point not named
+1856-06-03,11 Stat. 17,Elyton to the Tennessee River at or near Beard's Bluff,Beard's Bluff not found in GNIS
+1856-06-03,11 Stat. 18,New Orleans by Opelousas to the Texas line,point on the Texas line not named and no direction given
+1856-06-03,11 Stat. 20,"Portage to the St. Croix River or Lake, thence to the west end of Lake Superior, and to Bayfield",St. Croix point given only as between townships 25 and 31; Bayfield branch start not named
+1856-06-03,11 Stat. 21,Marquette and Ontonagon to the Wisconsin State line,points on the State line not named
+1856-08-11,11 Stat. 30,Jackson to the Alabama line; Tuscaloosa to the Mobile railroad; Brandon to the Gulf,endpoints not named
+1857-03-03,11 Stat. 195,St. Cloud and Crow Wing branch to the Red River; Faribault branch to the Iowa line west of range 16; Winona and St. Peter road to the Big Sioux south of 45 degrees; La Crescent road up the Root River,endpoints left to the Legislature or not named; only the named sections are drawn
+1857-03-03,11 Stat. 195,Alabama road from the Georgia line on the Chattahoochee to Mobile,point on the Georgia line not named
+1862-07-01,12 Stat. 489,"Union Pacific main line, Kansas line, Iowa branch, Sioux City branch, Central Pacific","initial point on the 100th meridian and the points on the Iowa, Nevada and California boundaries were to be fixed by the President or by survey"
+1863-03-03,12 Stat. 772,Lawrence branch by the Wakarusa to the Neosho; Atchison road from Topeka to the western line toward Fort Union; Neosho valley branch,"junction points not named; a straight line from Topeka toward Fort Union leaves Kansas through its southern line, not the western line the statute names"
+1864-05-05,13 Stat. 66,Wisconsin roads from the St. Croix to Lake Superior and to Bayfield,St. Croix point and Bayfield junction not named
+1864-05-12,13 Stat. 72,Sioux City to the Minnesota line; McGregor Western to O'Brien County,points on the Minnesota line and the junction were to be selected by the State
+1864-07-02,13 Stat. 356,Burlington and Missouri River in Nebraska,point on the Missouri and point on the 100th meridian not named
+1864-07-02,13 Stat. 365,Northern Pacific,"point on Lake Superior, point on Puget's Sound and the Columbia branch junction left to the company"
+1866-07-04,14 Stat. 87,Houston and Hastings roads to the western boundary of Minnesota,western endpoints not named; drawn through the centroids of the named counties only
+1866-07-23,14 Stat. 210,Marysville to the Union Pacific,junction point not named
+1866-07-25,14 Stat. 239,California and Oregon line,point on the Central Pacific not named; GNIS has no Umpqua or Rogue River valley features to follow
+1866-07-27,14 Stat. 292,Atlantic and Pacific from Springfield to Albuquerque and from the Colorado to the Pacific; Van Buren branch; Southern Pacific connection,"Canadian River point, Agua Frio pass, Colorado crossing and Pacific terminus left to the company"

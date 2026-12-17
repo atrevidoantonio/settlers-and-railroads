@@ -1,0 +1,459 @@
+#690|California
+1861|Jan. 16-May 18|Operations|near Fort Humboldt|UNITED STATES—4th and 6th Infantry (Detachments).
+1861|April 14-15|Skirmishes|Van Deusen Creek, near Mad River|UNITED STATES—4th and 7th Infantry (Detachments) and Volunteers.
+1861|May 23|Skirmish|Larabee's Ranch|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|May 26-June 17|Operations|on Mad and Eel Rivers|UNITED STATES—4th and 7th Infantry (Detachments) and Volunteers.
+1861|May 26|Skirmish|South Fork, Eel River|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|May 28|Skirmish|South Fork, Eel River|UNITED STATES—7th Infantry (Detachment) and Volunteers.
+1861|May 30|Skirmish|Keatuck Creek|UNITED STATES—7th Infantry (Detachment) and Volunteers.
+1861|June 2|Skirmish|Larabee's House|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|June 4|Skirmish|Eel River, opposite Bell Spring|UNITED STATES—7th Infantry (Detachment) and Volunteers.
+1861|June 8|Skirmish|Larabee's House|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|June 14|Skirmish|South Fork, Eel River|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|June 16|Skirmish|South Fork, Eel River|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|June 17|Skirmish|Kettenshaw|UNITED STATES—4th Infantry (Detachment) and Volunteers.
+1861|July 21|Skirmish|South Fork, Eel River|UNITED STATES—6th Infantry (Detachment) and Volunteers.
+1861|Aug. 3-12|Scout|from Fort Crook, to Round Valley|UNITED STATES—1st Dragoons (Detachment Co. "F").
+1861|Aug. 5|Skirmish|Pitt Valley|UNITED STATES—1st Dragoons (Detachment Co. "F").
+1861|Aug. 15-22|Expedition|from Fort Crook, to Pitt River|UNITED STATES—1st Dragoons (Detachment Co. "F").
+1861|Aug. 19|Skirmish|Kellogg's Lake|UNITED STATES—1st Dragoons (Detachment Co. "F").
+1861|Sept. 7|Skirmish|Santa Ana Canon|Citizens.
+1861|Sept. 25-Oct. 1|Expedition|from San Bernardino to Temicula Ranch and Oak Grove|UNITED STATES—4th Infantry (Co. "D").
+1861|Nov. 20-29|Pursuit and capture|Showalter's Party, at Warner's Ranch, San Jose Valley|CALIFORNIA—1st Cavalry (Detachment).
+1862|Mch. 19-Apr. 28|Expedition|from Camp Latham to Owens River|CALIFORNIA—2d Cavalry (Cos. "D," "G," "I").
+1862|April 4|Affair|Table Bluff|Indian Attack on Settler.
+1862|April 6|Skirmish|near Fort Anderson|CALIFORNIA—2d Infantry (Detachment Co. "F").
+1862|April 6-18|Expedition|from Camp Bidwell to Antelope Creek|CALIFORNIA—2d Cavalry (Detachment Co. "I").
+1862|April 8|Skirmish|Arcata|Indian Attack on Train.
+1862|April 9|Skirmish|Owens River Valley|CALIFORNIA—2d Cavalry (Co. "D"). Union loss, 1 killed, 2 wounded. Total, 3.
+1862|April 9|Skirmish|Bishop's Creek|CALIFORNIA—2d Cavalry (Co. "D").
+1862|April 13-Sept. 20|Expedition|from Southern California through Arizona to New Mexico, Texas and Indian Ter. (Carleton's)|CALIFORNIA—1st Cavalry; 1st and 5th Infantry. UNITED STATES—Battery "A," 3d Arty.
+1862|April 26|Skirmish|near Fort Baker, on Eel River|CALIFORNIA—2d Cavalry (Detachment Co. "F").
+1862|May 7|Skirmish|Crogan's Ranch|CALIFORNIA—2d Infantry (Detachment Co. "F").
+1862|May 14|Skirmish|Angels' Ranch, Mad River|CALIFORNIA—2d Infantry (Detachment Co. "E").
+1862|May 31|Skirmish|Van Dusen's Creek, near Eel River|CALIFORNIA—3d Infantry (Detachment).
+1862|June 6-7|Skirmishes|Daley's Farm, Mad River, near Arcata|CALIFORNIA—2d Cavalry (Detachment Co. "E"); 2d Infantry (Detachment Co. "E").
+1862|June 7|Skirmish|Mattole Valley|CALIFORNIA—2d Infantry (Detachment).
+1862|June 8|Skirmish|Fawn Prairie, near Liscombe's Hill|CALIFORNIA—2d Infantry (Detachment).
+1862|June 11-Oct. 8|Expedition|from Camp Latham to Owens River|CALIFORNIA—2d Cavalry (Co. "G").
+1862|June 24|Skirmish|Owens' Lake|CALIFORNIA—2d Cavalry (Cos. "D," "G," "I").
+1862|July 2|Skirmish|Cutterback's House, on Van Dusen Creek|CALIFORNIA—2d Infantry (Detachment Co. "E").
+1862|July 9|Skirmish|Weaverville Crossing, Mad River|CALIFORNIA—2d Infantry (Detachment Co. "K").
+1862|July 28|Skirmish|Whitney's Ranch near Fort Anderson|CALIFORNIA—2d Infantry (Detachment).
+1862|July 29|Skirmish|Albee's Ranch|CALIFORNIA—2d Infantry (Detachment Co. "F").
+1862|July 30|Affair|Miller's Ranch near Elk Camp|CALIFORNIA 3d Infantry (Detachment) and Citizens.
+1862|Aug. 6|Skirmish|Fort Gaston|CALIFORNIA—2d Infantry (Detachment).
+1862|Aug. 21|Skirmish|Arcata, near Light Prairie|CALIFORNIA—2d Cavalry (Detachment Co. "F"); 3d Infantry (Detachment Co. "D"), and Citizens.
+1862|Aug. 23|Affair|Little River|CALIFORNIA—2d Infantry (Detachment Co. "I").
+1862|Sept. 8|Skirmish|Redwood Creek|CALIFORNIA—2d Infantry (Detachment Co. "F").
+1862|Sept. 21|Affair|Yreka Road, near Fort Crook|CALIFORNIA—2d Infantry (Detachment).
+1862|Oct. 21|Skirmish|Simmons' Ranch, near Hydeville|CALIFORNIA—2d Infantry (Detachment).
+1862|Nov. 3-29|Scout|from Fort Crook to Honey Lake Valley|CALIFORNIA—2d Cavalry (Detachment).
+1863|March 21|Skirmish|Eel River|CALIFORNIA—2d Infantry (Detachment Co. "A").
+1863|March 24|Skirmish|Eel River|CALIFORNIA—2d Infantry (Detachment Co. "A").
+1863|April 7-11|Expedition|from Fort Wright to Williams Valley|CALIFORNIA—2d Infantry (Detachment).
+1863|April 9|Skirmish|Williams Valley|CALIFORNIA—2d Infantry (Detachment).
+1863|April 12-24|Expedition|from Camp Babbitt to Keyesville|CALIFORNIA—2d Infantry (Detachments Cos. "D," "E").
+1863|April 24-May 26|Operations|in Owens Valley|CALIFORNIA—2d Cavalry.
+1863|April 30|Attack|near Oak Camp|CALIFORNIA—2d Infantry (2 men).
+1863|May 3|Skirmish|Eel River|CALIFORNIA—2d Infantry (Detachment).
+1863|May 9|Skirmish|Shelter Cove|CALIFORNIA—2d Infantry (Detachment Co. "D").
+1863|June 6|Skirmish|Oak Camp|Citizens, with Train.
+1863|July 9|Attack|on Redwood Creek|CALIFORNIA—1st Battalion Mountaineers (Detachment of Recruits).
+1863|July 20-26|Operations|in Round Valley|CALIFORNIA—2d Infantry.
+1863|Sept. 3|Skirmish|Hoopa Valley|CALIFORNIA—1st Battalion Mountaineers (Detachment). Union loss, 10 wounded.
+1863|Nov. 13-14|Skirmishes|Big Bar on South Fork Trinity River|CALIFORNIA—1st Battalion Mountaineers (Detachments Cos. "B," "C"). Union loss, 2 wounded.
+1863|Nov. 17|Skirmish|Willow Creek, on Trinity River|CALIFORNIA—1st Battalion Mountaineers (Detachment). Union loss, 5 wounded.
+#691|California
+1863|Dec. 25|Skirmish|Fort Gaston|CALIFORNIA—1st Battalion Mountaineers (Cos. "B," "C").
+1863|Dec. 26|Skirmish|Fort Gaston|CALIFORNIA—1st Battalion Mountaineers (Cos. "B," "C").
+1864|Jan. 2|Occupation|of Santa Catalina Island|CALIFORNIA—4th Infantry (Co. "C").
+1864|Feb. 29|Skirmish|Redwood Creek|CALIFORNIA—1st Battalion Mountaineers (Co. "A").
+1864|March 1|Skirmish|Redwood Mts.|CALIFORNIA—1st Battalion Mountaineers (Detachment).
+1864|March 17|Skirmish|on Red Mountain near Blue Rock Station|CALIFORNIA—2d Infantry (Co. "D").
+1864|March 19|Skirmish|Eel River|CALIFORNIA—2d Infantry (Detachment Co. "D").
+1864|March 22|Skirmish|Bald Spring Canon, Eel River|CALIFORNIA—2d Infantry (Co. "D").
+1864|March 27|Skirmish|Eel River|CALIFORNIA—2d Infantry (Co. "D").
+1864|April 28|Skirmish|Big Bend, Eel River|CALIFORNIA—2d Infantry (Detachment Co. "D").
+1864|April 28|Skirmish|Eel River|CALIFORNIA—2d Infantry (Detachment Co. "D").
+1864|May 1|Affair|Booth's Ranch|CALIFORNIA—6th Infantry (Detachment Co. "E").
+1864|May 2|Skirmish|Kneeland's Prairie|CALIFORNIA—6th Infantry (Detachment Co. "E").
+1864|May 6|Skirmish|Boynton's Prairie|CALIFORNIA—1st Battalion Mountaineers (Co. "B").
+1864|May 26|Skirmish|Grouse Creek|CALIFORNIA—1st Battalion Mountaineers (Detachment Co. "E").
+1864|May 27|Skirmish|Thomas' House, on Trinity River|CALIFORNIA—1st Battalion Mountaineers (Detachment).
+1864|May 27|Skirmish|San Carlos River|CALIFORNIA—5th Infantry (Co. "K"). Union loss, 1 killed.
+1864|May 28|Skirmish|Big Flat|CALIFORNIA—1st Battalion Mountaineers (Co. "E").
+1864|Aug. 8-12|Scout|from Camp Anderson to Bald Mountain|CALIFORNIA—1st Battalion Mountaineers (Co. "B").
+1864|Sept. 1-29|Scout|from Camp Grant to N. Fork Eel River|CALIFORNIA—1st Battalion Mountaineers (Co. "E").
+1864|Sept. 1-Dec. 3|Operations|in Trinity River Valley|CALIFORNIA—1st Battalion Mountaineers (Co. "C").
+#689|California index only
+1862|May 28|Attack|on Fort Anderson|(index only)
+1864|March 28|Engagement|Eel River|(index only)
+#725|Kansas
+1861|May 4|Seizure|of Ordnance Stores|
+1861|Sept. 1|Skirmish|Fort Scott|KANSAS—5th Cavalry.
+1862|Sept. 8-23|Expedition|from Fort Leavenworth through Jackson, Cass, Johnson and LaFayette Counties, Mo.|KANSAS—6th Cavalry (1 Co.); 8th Infantry (Cos. "C" and "F"). WISCONSIN—3d Cavalry (Cos. "B" and "L").
+1862|Nov. 6-11|Expedition|from Fort Scott|WISCONSIN—3d Cavalry.
+1862|Nov. 8|Skirmish|Cato|WISCONSIN—3d Cavalry.
+1863|Jan. 20-24|Operations|about Atchison|MISSOURI—1st Cavalry (Co. "E").
+1863|March 12|Skirmish|near Aubrey|KANSAS—8th Infantry (Co. "E"). Union loss, 1 wounded.
+1863|April 10|Expedition|from Humboldt to Cottonwood|KANSAS—9th Cavalry (Detachment Co. "G").
+1863|May 5-9|Scout|from Fort Scott to Sherwood, Mo.|KANSAS—2d Cavalry (Detachment); Colored Infantry (Detachment).
+1863|June 6|Skirmish|Shawneetown|(No Reports.)
+1863|June 8|Affair|near Fort Scott|KANSAS—2d Battery Light Arty. (Detachment); 1st Colored Infantry (Detachment).
+1863|July 27|Skirmish|Lawrence|(No Reports.)
+1863|July 27-29|Expedition|from Baxter Springs to Grand River|(No Reports.)
+1863|Aug. 21|Massacre|Lawrence (Quantrell)|COLORADO—2d Infantry (Detachment). KANSAS—14th Infantry (Detachment). Union loss, 140 killed, 24 wounded. Total, 164.
+1863|Aug. 20-28|Operations|against Quantrell on his raid into Kansas|KANSAS—5th and 9th Cavalry (Detachments); 11th and 12th Infantry. MISSOURI—1st and 4th State Militia Cavalry; 5th Enrolled Militia Infantry.
+1863|Aug. 21|Skirmish|Brooklyn|KANSAS—9th Cavalry.
+1863|Aug. 21|Skirmish|Paoli|KANSAS—9th Cavalry (Detachment); 10th Infantry (Detachment); Citizens.
+1863|Aug. 22|Skirmish|Honey Springs|WISCONSIN—3d Cavalry.
+1863|Aug. 31|Skirmish|Marias des Cygnes|WISCONSIN—3d Cavalry.
+1863|Sept. 6|Attack|on train between Fort Scott and Carthage, Mo.|MISSOURI—8th State Militia Cavalry (Detachment).
+1863|Sept. 13-14|Skirmishes|Booth's Ranch|(No Reports.)
+1863|Oct. 6|Action|Baxter Springs|KANSAS—9th and 14th Cavalry; 2d (Colored) and 12th Infantry. WISCONSIN—3d Cavalry. Union loss, 80 killed, 18 wounded, 5 missing. Total, 103.
+1864|April 14-18|Expedition|from Camp Sanborn to Beaver Creek|COLORADO—1st Cavalry (Cos. "C" and "H").
+1864|May 16|Action|Big Bushes near Smoky Hills|COLORADO—1st Cavalry (Detachment); McLane's Battery Light Arty. Union loss, 4 killed, 3 wounded. Total, 7.
+1864|June 13-16|Expedition|from Fort Leavenworth to Western Missouri|KANSAS—15th and 16th Cavalry (Detachments).
+1864|June 16-20|Expedition|from Kansas into Missouri|KANSAS—5th (Co. "L"), 11th (Cos. "B," "F," "I" and "K") and 15th (Cos. "B," "C," "F" and "G") Cavalry.
+1864|Aug. 1|Scout|to Baxter Springs|MISSOURI—7th Enrolled Militia Infantry (Detachment).
+1864|Aug. 1-5|Scout|on Smoky Hills Fork|IOWA—7th Cavalry (Co. "H").
+1864|Aug. 8-11|Scout|from Salem to Mulberry Creek|KANSAS—11th Cavalry (Detachment). MISSOURI—4th State Militia Cavalry.
+1864|Aug. 16|Skirmish|Smoky Hills Crossing|IOWA—7th Cavalry (Co. "H"). Union loss, 4 killed.
+1864|Aug. 19-24|Scout|on Republican River|KANSAS—11th Cavalry (Detachment); 14th and 15th Militia (Detachments).
+1864|Sept. 21|Affair|near Council Grove|KANSAS—17th Cavalry (1 man, Co. "C").
+1864|Sept. 25|Skirmish|Walnut Creek|COLORADO—2d Cavalry. Union loss, 2 killed, 7 wounded. Total, 9.
+1864|Sept. 26|Skirmish|Osage Mission|WISCONSIN—3d Cavalry.
+1864|Oct. 22|Skirmish|Fort Scott|KANSAS—6th Cavalry.
+1864|Oct. 23|Skirmish|Cow Creek|KANSAS—6th Cavalry.
+1864|Oct. 25|Engagement|Mine Creek, Little Osage River, Marias des Cygnes|ARKANSAS—2d Cavalry. COLORADO—2d Cavalry; 1st Battery Light Arty. INDIANA—7th Cavalry. IOWA—1st, 3d and 4th Cavalry. KANSAS—5th, 7th, 11th, 14th, 15th and 16th Cavalry. MISSOURI—1st, 2d, 4th, 10th, 13th, 15th and 16th Cavalry; 2d, 4th, 5th, 6th, 7th and 8th State Militia Cavalry. WISCONSIN—3d Cavalry; 9th Indpt. Battery Light Arty.
+1864|Oct. 25|Skirmishes|Mound City and Fort Lincoln|KANSAS—16th Cavalry (Cos. "A" and "D").
+1864|Oct. 28|Skirmish|Fort Scott|MISSOURI—1st State Militia Cavalry.
+1864|Nov. 13|Skirmish|Ash Creek, near Fort Larned|WISCONSIN—3d Cavalry (Detachment).
+1864|Nov. 14|Action|Cow Creek|KANSAS—3d Indian Home Guard. UNITED STATES—54th Colored Infantry. Union loss, 4 killed.
+1864|Nov. 20|Skirmish|Fort Zarah|Capt. Henry Booth, District Inspector, and Lieut. A. Hillewell, Ordnance Officer, with Indians.
+1864|Nov. 25|Skirmish|Pawnee Forks|COLORADO—1st Cavalry (1 Co.). Union loss, 1 killed, 5 wounded. Total, 6.
+1864|Nov. 28|Skirmish|Cow Creek|KANSAS—3d Indian Home Guard. UNITED STATES—54th Colored Infantry. Union loss included in Cow Creek, Nov. 14.
+1864|Dec. 4|Skirmish|Cow Creek near Fort Zarah|IOWA—7th Cavalry (Detachment).
+1865|Jan. 7-11|Scout|from Fort Ellsworth|INDEPENDENT SCOUTS (Detachment).
+1865|Jan. 15-21|Scout|from Fort Larned to Pawnee Fork, Walnut Creek and Smoky Hill River|INDEPENDENT SCOUTS.
+1865|Jan. 20|Skirmish|Point of Rocks or Nine Mile Ridge near Fort Larned|COLORADO—1st and 2d Cavalry (Detachments).
+1865|Jan. 31|Skirmish|near Oxford|KANSAS—5th Cavalry (Detachment).
+1865|Feb. 1|Skirmish|Fort Zarah|COLORADO—2d Cavalry (Co. "C").
+1865|Feb. 3-8|Scout|from Fort Larned to South Fork Pawnee Creek and Buckner's Ranch|INDEPENDENT SCOUTS (Detachment).
+1865|Feb. 12-20|Operations|about Forts Riley and Larned|INDEPENDENT SCOUTS.
+1865|Feb. 16-21|Scout|from Fort Larned|INDEPENDENT SCOUTS.
+1865|March 7|Skirmish|near Fort Larned|Attack on train.
+1865|March 9-15|Scout|from Fort Larned to Crooked Creek|COLORADO—2d Cavalry (Detachment).
+1865|April 22|Affair|near Fort Zarah|COLORADO—2d Cavalry (Detachment).
+1865|May 20|Affair|near Pawnee Rock|COLORADO—2d Cavalry (Detachment).
+1865|June 8|Skirmish|Fort Dodge|UNITED STATES—2d Vols. (Detachment) and Cattle Herders.
+#726|Kansas
+1865|June 9|Skirmish|Chavis Creek near Cow Creek Station|UNITED STATES—2d Vols. (Detachment Co. "K").
+1865|June 12|Action|Cow Creek Station|COLORADO—2d Cavalry (Detachment Co. "I"). IOWA—7th Cavalry (Detachment Co. "G").
+1865|June 12|Skirmish|Fort Dodge|UNITED STATES—2d Vols. (Detachment).
+1865|June 12|Skirmish|Plum Butte|COLORADO—2d Cavalry (Detachment).
+1865|June 12|Skirmish|Pawnee Rock|COLORADO—2d Cavalry (Detachment).
+1865|June 20-Oct. 7|Expedition|to Powder River against Indians|MISSOURI—12th Cavalry; 2d Artillery.
+1865|June 29|Skirmish|Fort Dodge|UNITED STATES—2d Vols. (Detachment).
+#724|Kansas index only
+1864|April 8-23|Expedition|to Republican River|(index only)
+#765|Minnesota
+1862|Aug. 18|Action|Redwood|MINNESOTA—5th Infantry (Co. "B"). Massacre by Indians. Union loss, 23 killed, 4 wounded. Total, 27.
+1862|Aug. 20-22|Action|Fort Ridgely|MINNESOTA—5th (Cos. "B" and "C") and 10th (Co. "I") Infantry, Renville Rangers. Union loss, 3 killed, 13 wounded. Total, 16.
+1862|Aug. 25-26|Action|New Ulm|MINNESOTA—10th Infantry (Co. "I"). Union loss, 10 killed, 50 wounded. Total, 60.
+1862|Sept. 2|Action|Birch Coolie|MINNESOTA—6th Infantry (Co. "A").
+1862|Sept. 2-3|Action|Birch Coolie|MINNESOTA—6th, 7th, 9th and 10th Infantry. Indian fight.
+1862|Sept. 4|Action|Hutchinson|MINNESOTA—9th Infantry.
+1862|Sept. 10|Action|Sauk Centre|MINNESOTA—9th Infantry.
+1862|Sept. 23|Action|Wood Lake, Yellow Medicine|MINNESOTA—3d, 6th, 7th and 10th (Co. "I") Infantry, Renville Home Guard. Union loss, 3 killed.
+1862|Dec. 4|Affair|Mankato|Attack by Citizens on Indian prisoners.
+1863|April 16|Skirmish|Medalia, South Branch Watonwan|MINNESOTA—7th Infantry (Detachment of 18 Soldiers). Union loss, 4 killed, 2 wounded. Total, 6.
+1864|May 16|Affair|Spirit Lake|Indian attack.
+1865|May 2|Affair|Blue Earth Run|
+1865|May 8|Skirmish|Coteau|Indian Scouts.
+#880|Texas (Indian-related rows only; table has 87 rows, tabular total 90)
+1861|Aug. —|Operations|at Fort Bliss|Confederate Forces, against Indians.
+1861|Oct. 11-16|Operations|at Fort Inge|Confederate Forces, against Indians.
+1861|Nov. 1|Skirmish|Peosi River|Confederate Forces, with Indians.
+1863|Feb. 10|Affair|Wachita Indian Agency|Loyal Delawares and Shawnees.
+#881|Texas
+1864|Oct. 13|Skirmish|Elm Creek|TEXAS—Border Regiment Cavalry.
+1864|Oct. 13-20|Operations|against Indians near Fort Belknap|TEXAS—Border Regiment Cavalry.
+1864|Nov. 24|Skirmish|Brent's Old Fort|CALIFORNIA—1st Cavalry (1 Co.). Union loss, 10 wounded, 2 missing. Total, 12.
+1865|Jan. 8|Action|Dove Creek|TEXAS—State Troops, with Indians.
+#984|Arizona
+1862|April 15|Affair|Picacho Pass|(No Reports.)
+1862|May 20|Occupation|of Tucson|CALIFORNIA—1st Infantry.
+1862|Sept. 21|Affair|San Pedro Crossing|CALIFORNIA—1st Cavalry (Detachment).
+1863|April 25|Skirmish|near Fort Bowie|CALIFORNIA—1st Cavalry (Detachment).
+1863|Aug. 22|Affair|San Pedro Crossing|CALIFORNIA—1st Cavalry (Detachment).
+1863|Aug. 27|Affair|Fort Bowie|CALIFORNIA—1st Cavalry (Co. "E").
+1863|Sept. 8-9|Skirmishes|Chiricahua Mts.|CALIFORNIA—5th Infantry (Detachments).
+1864|Feb. 27|Skirmish|Pinos Altos|CALIFORNIA—5th Infantry.
+1864|May 25-July 13|Expedition|to Gila River|CALIFORNIA—1st Cavalry (Detachments Cos. "C," "F" and "L"); 5th Infantry (Detachments Cos. "E," "I" and "K").
+1864|June 7-8|Skirmishes|San Carlos River|NEW MEXICO—1st Cavalry (Cos. "B" and "F").
+1864|July 6-24|Scout|in Southeastern Arizona|CALIFORNIA—1st Cavalry (Co. "C"); 1st (Co. "D") and 5th (Co. "A") Infantry.
+1864|July 18-Aug. 17|Expedition|to Pinal Mountains|CALIFORNIA—1st Cavalry (Co. "E"); 5th Infantry (Co. "E"). NEW MEXICO—1st Infantry (Co. "I").
+1864|Aug. 1-5|Expedition|to Pinal Creek|NEW MEXICO—1st Infantry.
+1864|Dec. 10-23|Expedition|in Central Arizona|NEW MEXICO—1st Cavalry (Co. "K").
+1864|Dec. 15|Skirmish|Hassayampa Creek|NEW MEXICO—1st Cavalry (Co. "K").
+1864|Dec. 26-Jan. 1, '65|Expedition|in Central Arizona|NEW MEXICO—1st Cavalry (Detachment). UNITED STATES—5th Infantry (Co. "F").
+1865|Jan. 1|Skirmish|Sycamore Springs|NEW MEXICO—1st Cavalry (Detachment). UNITED STATES—5th Infantry (Co. "F").
+1865|Feb. 17|Skirmish|Fort Buchanan|CALIFORNIA—1st Cavalry (Detachment).
+1865|June 26-July 6|Expedition|from Fort Bowie to Gila River|CALIFORNIA—1st Cavalry (Detachments Cos. "F," "L" and "M").
+1865|July 3|Skirmish|Cottonwood Creek|CALIFORNIA—1st Cavalry (Detachments Cos. "F," "L" and "M").
+1865|July 4|Skirmish|Cavalry Canon|CALIFORNIA—1st Cavalry (Detachments Cos. "F," "L" and "M").
+1865|July 10-21|Expedition|from Fort Bowie to Maricopa Wells|CALIFORNIA—1st Cavalry (Detachment).
+#984|Colorado
+1863|April 11|Skirmish|near Squirrel River Crossing|COLORADO—3d Infantry (Detachment).
+1863|Oct. 12-16|Scout|from Fort Garland|COLORADO—McLane's Battery Light Arty. (Detachment).
+1864|April 8-23|Expedition|from Denver to Republican River, Kansas|COLORADO—1st Cavalry (Co. "D"); McLane's Battery Light Arty.
+1864|April 12|Skirmish|Fremont's Orchard|COLORADO—1st Cavalry (Cos. "C" and "H"). Union loss, 2 killed, 4 wounded. Total, 6.
+1864|April 14|Expedition|from Camp Sanborn to Beaver Creek, Kansas|COLORADO—1st Cavalry (Cos. "C" and "H").
+1864|May 3|Skirmish|Cedar Bluffs|COLORADO—1st Cavalry (Cos. "C" and "H"). Union loss, 1 killed, 1 wounded. Total, 2.
+1864|May 9-10|Scout|from American Ranch to Cedar Bluffs|COLORADO—1st Cavalry.
+1864|July 17-28|Scout|on South Platte River|COLORADO—2d Cavalry.
+1864|Aug. 7|Affair|near Fort Lyon|COLORADO—1st Cavalry (Cos. "D," "G" and "K").
+1864|Aug. 11|Skirmish|near Sand Creek|COLORADO—1st Cavalry (Cos. "D," "G" and "K").
+1864|Aug. 12-16|Scout|on Fort Union Road, near Fort Garland|COLORADO—1st Cavalry (Detachment).
+1864|Aug. 22|Skirmish|Atkins' Ranch|COLORADO—1st Cavalry.
+1864|Oct. 10|Skirmish|near Valley Station|COLORADO—3d Cavalry (Detachment).
+1864|Nov. 6-16|Affairs|near Fort Lyon|COLORADO—1st Cavalry.
+1864|Nov. 29|Engagement|on Sand Creek|COLORADO—1st and 3d Cavalry. Union loss, 3 killed, 21 wounded. Total, 24.
+1865|Jan. 7|Skirmish|Valley Station|COLORADO—1st Cavalry.
+1865|Jan. 7|Skirmish|Julesburg|IOWA—7th Cavalry (1 Co.). Union loss, 14 killed, 2 wounded. Total, 16.
+1865|Jan. 14|Skirmish|Godfrey's Ranch|COLORADO—2d Cavalry (Detachment).
+1865|Jan. 14|Skirmish|Valley Station|COLORADO—1st Cavalry (Co. "C").
+1865|Jan. 14|Skirmish|Morrison's, or American Ranch|COLORADO—1st Cavalry (Co. "C").
+1865|Jan. 14-25|Operations|on Overland Stage Route between Denver and Julesburg|COLORADO—1st and 2d (Detachment) Cavalry. NEBRASKA—1st Cavalry. OHIO—11th Cavalry.
+1865|Jan. 15|Skirmish|Wisconsin Ranch|COLORADO—1st Cavalry (Co. "C").
+1865|Jan. 15|Skirmish|Gittrell's Ranch|Ranchmen.
+1865|Jan. 25|Skirmish|Moore's Ranch|Ranchmen.
+1865|Jan. 26|Skirmish|Lillian Springs Ranch|Ranchmen.
+1865|Jan. 28|Skirmish|near Valley Station|Ranchmen.
+1865|Feb. 2|Affair|Julesburg|IOWA—7th Cavalry (1 Co.). Attack on Overland Stage Station.
+1865|Feb. 2-18|Operations|on North Platte River|NEBRASKA—1st Cavalry. OHIO—11th Cavalry.
+1865|April 1|Affair|Fort Garland|Indian attack.
+1865|May 13|Skirmish|Dan Smith's Ranch, near Julesburg|Indian attack.
+1865|June 4-10|Operations|near Fort Collins|COLORADO—1st Cavalry.
+1865|June 8|Skirmish|Sage Creek|OHIO—11th Cavalry (Detachment).
+#984|Dakota
+1862|June 23|Action|Fort Abercrombie|MINNESOTA—5th Infantry (Co. "D").
+1862|Sept. 3|Skirmish|Fort Abercrombie|(No Reports.)
+1862|Sept. 6|Action|Fort Abercrombie|MINNESOTA—5th Infantry. Union loss, 1 killed, 2 wounded. Total, 3.
+1862|Sept. 26|Action|Fort Abercrombie|MINNESOTA—9th Infantry.
+1863|Feb. 20|Skirmish|Fort Halleck|KANSAS—9th Cavalry. Union loss, 1 killed.
+1863|June 16-Sept. 3|Operations|against Sioux Indians|MINNESOTA—1st Cavalry; Mounted Rangers; 3d Battery Light Arty.; 6th, 7th, 9th (Detachment) and 10th Infantry.
+#985|Dakota
+1863|July 24|Action|Big Mound|MINNESOTA—1st Cavalry; Mounted Rangers; 3d Battery Light Arty.; 6th, 7th, 9th (Detachment) and 10th Infantry. Union loss, 4 killed, 4 wounded. Total, 8.
+1863|July 26|Engagement|Dead Buffalo Lake|MINNESOTA—1st Cavalry; Mounted Rangers; 3d Battery Light Arty.; 6th, 7th, 9th (Detachment) and 10th Infantry. Union loss, 1 killed.
+1863|July 28|Action|Stony Lake|MINNESOTA—1st Cavalry; Mounted Rangers; 3d Battery Light Arty.; 6th, 7th, 9th (Detachment) and 10th Infantry. Union loss, 1 killed, 2 wounded. Total, 3.
+1863|July 29-30|Actions|Missouri River|MINNESOTA—1st Cavalry; Mounted Rangers; 3d Battery Light Arty.; 6th Infantry.
+1863|Aug. 13-Sept. 11|Expedition|against Sioux Indians in Dakota (Sully's)|IOWA—6th and 7th (Detachment) Cavalry. NEBRASKA—2d Cavalry.
+1863|Sept. 3 and 5|Engagement|Whitestone Hill|IOWA—6th and 7th (Detachment) Cavalry. NEBRASKA—2d Cavalry. Union loss, 20 killed, 38 wounded. Total, 58.
+1863|Dec. 1|Affair|with Ponca Indians|IOWA—7th Cavalry (Detachment).
+1864|July 25-Aug. 1|Expedition|up James River|MINNESOTA—3d Battery Light Arty. (Detachment). WISCONSIN—2d Cavalry (Co. "M"); 30th Infantry (Detachment).
+1864|July 25-Oct. 8|Expedition|against Sioux Indians (Sully's)|DAKOTA—1st Battalion Cavalry. IOWA—6th and 7th Cavalry. MINNESOTA—2d Cavalry; Indpt. Battalion Cavalry; Brackett's Battalion Cavalry; 3d Battery Light Arty.; 8th Infantry (Mounted), Pope's Prairie Battery; Indpt. Company Indian Scouts.
+1864|July 28|Action|Tah kah a kuty|DAKOTA—1st Battalion Cavalry; Pope's Prairie Battery. IOWA—6th and 7th Cavalry. MINNESOTA—2d Cavalry; Brackett's Battalion Cavalry; 3d Battery Light Arty.; 8th Infantry (Mounted). Union loss, 5 killed, 10 wounded. Total, 15.
+1864|Aug. 8|Action|Two Hills, Bad Lands, Little Missouri River|DAKOTA—1st Battalion Cavalry; Pope's Prairie Battery. IOWA—6th and 7th Cavalry. MINNESOTA—2d Cavalry; Brackett's Battalion Cavalry; 3d Battery Light Arty.; 8th Infantry (Mounted).
+1864|Aug. 12|Skirmish|Little Blue|IOWA—7th Cavalry. Union loss, 2 killed.
+1864|Sept. 11-30|Expedition|from Fort Rice to relief of Fiske's Emigrant Train|IOWA—6th Cavalry. MINNESOTA—2d Cavalry; Brackett's Battalion Cavalry.
+1864|Sept. 27|Skirmish|Fort Rice|IOWA—6th Cavalry.
+1865|April 22-23|Scout|from Deer Creek to Sage Creek|KANSAS—11th Cavalry (Detachment).
+1865|April 26|Affair|Fort Rice|UNITED STATES—1st Infantry Vols. (Detachment).
+1865|May 19-20|Scout|from Sweetwater Bridge to Whiskey Gap|KANSAS—11th Cavalry (Detachment).
+1865|May 20|Skirmish|Deer Creek Station|KANSAS—11th Cavalry (Detachment).
+1865|May 20-22|Expedition|from Camp Plumb|KANSAS—11th Cavalry (Detachment).
+1865|May 20-22|Operations|Three Crossings Station|KANSAS—11th Cavalry (Detachment).
+1865|May 26-June 9|Operations|on Platte and Sweetwater Rivers|OHIO—11th Cavalry (Detachment).
+1865|May 27|Skirmish|St. Mary's Station|OHIO—11th Cavalry (Detachment).
+1865|June 2|Operations|Fort Rice|UNITED STATES—1st Infantry Vols.
+1865|June 3|Skirmish|Platte River Bridge, Dry Creek|KANSAS—11th Cavalry (Detachment).
+1865|June 14|Action|Horse Creek|IOWA—7th Cavalry (Cos. "A," "B" and "D").
+1865|June 17|Skirmish|Dead Man's Fork|CALIFORNIA—2d Cavalry (Cos. "L" and "M"). KANSAS—11th (Co. "L") and 16th (Detachment) Cavalry. OHIO—11th Cavalry (Detachment).
+1865|June 17-19|Expedition|to Fort Halleck|COLORADO—1st Cavalry (Detachment).
+1865|June 20-Oct. 7|Expedition|to Powder River|KANSAS—16th Cavalry. MISSOURI—12th Cavalry; 2d Heavy Arty.
+1865|June 24-30|Operations|about Rock Creek Station, Seven Mile Creek|COLORADO—1st Cavalry (Detachment). KANSAS—11th Cavalry. OHIO—11th Cavalry.
+1865|June 30|Skirmish|Rock Creek|KANSAS—11th Cavalry.
+1865|July 26|Action|Platte Bridge|KANSAS—11th Cavalry. OHIO—11th Cavalry.
+1865|Aug. 13|Skirmish|Powder River|Pawnee Scouts.
+1865|Aug. 16|Skirmish|Powder River|Pawnee Scouts.
+1865|Sept. 1-8|Skirmishes|Powder River|KANSAS—16th Cavalry. MISSOURI—12th Cavalry; 2d Heavy Arty.
+#985|Idaho
+1862|Aug. 19-Oct. 11|Expedition|against Snake Indians|OREGON—1st Cavalry.
+1863|May 4-Oct. 20|Expedition|against Snake Indians|OREGON—1st Cavalry. WASHINGTON—1st Infantry (Cos. "H" and "I").
+1863|July 7|Skirmish|Grand Pass (Fort Halleck)|COLORADO—2d Cavalry (Detachment). KANSAS—9th Cavalry (Detachment). Union loss, 1 killed, 6 wounded. Total, 7.
+1863|Aug. 22-Sept. 20|Expedition|from Fort Lapwai to the Meadows|OREGON—1st Cavalry (Co. "F").
+1864|July 20-Aug. 17|Expedition|from Fort Boise to Booneville|OREGON—1st Cavalry.
+1864|Aug. 27-Oct. 5|Expedition|from Fort Boise to Salmon Falls|OREGON—1st Cavalry (Detachment). WASHINGTON—1st Infantry (Detachment).
+1865|Feb. 1-20|Operations|about Fort Boise|WASHINGTON—1st Infantry.
+1865|Feb. 15|Skirmish|Bruneaux Valley|WASHINGTON—1st Infantry (Detachment).
+1865|March 8|Skirmish|Poison Springs|(No Reports.)
+1865|July 2-13|Expedition|from Camp Lyon to Malheur River|OREGON—1st Cavalry (Detachments Cos. "A," "B" and "D").
+1865|July 9|Skirmish|Malheur River|OREGON—1st Cavalry (Detachments Cos. "A," "B" and "D").
+1865|July 17|Skirmish|on Owyhee River|OREGON—1st Cavalry (Detachment).
+#986|Indian Territory (Indian-war candidates only; section otherwise Civil War, excluded by scope)
+1862|Oct. 21|Skirmish|Fort Cobb|Loyal Indians.
+1863|July 19|Skirmish|Cheyenne Fork|OHIO—11th Cavalry.
+#987|Indian Territory
+1864|July 19|Skirmish|Cheyenne Fork|OHIO—11th Cavalry.
+1864|July 26|Skirmish|Deer Creek Telegraph Station|OHIO—11th Cavalry.
+1864|Aug. 14|Skirmish|LaBonti Creek|OHIO—11th Cavalry.
+1864|Aug. 21|Engagement|Canadian River|COLORADO—2d Cavalry.
+1864|Dec. 9|Skirmish|Fort Lyons|COLORADO—1st Cavalry (Detachment). Union loss, 9 killed, 40 wounded. Total, 49.
+#987|Nebraska
+1863|April 3|Attack|on Sweetwater Station|(No Reports.)
+1863|June 23|Attack|on Pawnee Agency|NEBRASKA—2d Cavalry (Co. "D"). Union loss, 1 killed, 2 wounded. Total, 3.
+1863|Dec. 4|Skirmish|Niobrara|IOWA—7th Cavalry (1 Co.).
+1864|May 12|Skirmish|Smith's Station|NEBRASKA—1st Battalion Cavalry. Union loss, 1 killed, 4 wounded. Total, 5.
+1864|Aug. 11-Nov. 28|Operations|against Indians in Nebraska Territory|IOWA—7th Cavalry. KANSAS—11th Cavalry (1 Co.). NEBRASKA—1st Cavalry; Arty. Detachment; Indian Scouts. OHIO—11th Cavalry.
+1864|Aug. 28|Skirmish|Fort Cottonwood|IOWA—7th Cavalry (Detachment).
+1864|Sept. 20|Skirmish|Fort Cottonwood|IOWA—7th Cavalry (Detachment). Union loss, 3 wounded.
+1864|Sept. 29-Nov. 30|Operations|against Indians in Nebraska and Colorado Territory|IOWA—7th Cavalry (1st Battalion). NEBRASKA—1st Cavalry.
+1864|Dec. 8|Skirmish|Plum Creek|Indian attack on Train.
+1865|Feb. 4-6|Action|Mud Springs Station|IOWA—7th Cavalry (Detachment). OHIO—11th Cavalry.
+1865|Feb. 8-9|Action|Rush Creek|IOWA—7th Cavalry (Detachment). OHIO—11th Cavalry.
+1865|April 1-May 27|Operations|about Fort Laramie|KANSAS—11th Cavalry.
+1865|April 12-16|Scout|from Dakota City|NEBRASKA—1st Cavalry (Detachment).
+1865|April 22-27|Scout|from Dakota City to Middle Bow River|NEBRASKA—1st Cavalry (Detachment).
+1865|May 3-21|Scout|from Fort Laramie to Wind River|IOWA—7th Cavalry (Detachment). NEBRASKA—1st Cavalry (Detachment). OHIO—11th Cavalry (Detachment).
+1865|May 5|Affair|Mullahla's Station|Attack on Wagon Train.
+1865|May 8-20|Scout|from Plum Creek to Midway Station, Wind River|NEBRASKA—1st Cavalry (Detachment).
+1865|May 9-June 2|Scout|from Fort Kearney to Little Blue River|NEBRASKA—1st Cavalry (Detachment).
+1865|May 18|Skirmish|near Fort Kearney|UNITED STATES—3d Volunteers (Detachment).
+1865|May 12-14|Scout|from Cottonwood|NEBRASKA—1st Cavalry (1st Battalion).
+1865|May 19-26|Scout|from Fort Kearney|NEBRASKA—Omaha Scouts (Co. "A").
+1865|May 26|Skirmish|Sweetwater|OHIO—11th Cavalry (Detachment).
+1865|May 26-27|Scout|from Plum Creek|NEBRASKA—1st Cavalry (Detachment Co. "A").
+1865|May 26-June 5|Operations|on Platte and Sweetwater Rivers, Overland Stage Route|OHIO—11th Cavalry (Detachment).
+1865|May 28|Skirmish|Sweetwater Station|OHIO—11th Cavalry (Detachment).
+1865|June 1|Skirmish|Sweetwater Station|OHIO—11th Cavalry (Detachment).
+1865|June 12-July 5|Expedition|to Platte and Niobrara Rivers|NEBRASKA—1st Cavalry (Detachment).
+#987|Nevada
+1862|Sept. 30-Oct. 29|Expedition|from Fort Ruby to Camp Douglass, Utah|California—2d Cavalry (Detachment).
+1862|Oct. 11|Affair|Humboldt River|CALIFORNIA—2d Cavalry (2 Cos.).
+1862|Oct. 15|Affair|Humboldt River|CALIFORNIA—2d Cavalry (2 Cos.).
+1862|Nov. 3-29|Scouts|from Fort Churchill to Honey Lake Valley, Cali.|CALIFORNIA—3d Infantry.
+1862|Nov. 22-27|Expedition|from Fort Ruby to Sierra Nevada Mountains|CALIFORNIA—3d Infantry (Co. "F").
+1863|April 17|Skirmish|Platte River Bridge|OHIO—11th Cavalry (Detachment).
+1863|June 23|Affair|Canon Station|CALIFORNIA—3d Infantry (3 men).
+1864|June 8-Aug. 9|Expedition|from Fort Churchill to Humboldt River|NEVADA—1st Cavalry (Co. "D").
+1864|Aug. 15|Skirmish|Elk Creek|NEBRASKA—1st Veteran Cavalry.
+1865|March 12-19|Expedition|from Fort Churchill to Pyramid and Walker's Lakes|NEVADA—1st Cavalry (Co. "D").
+1865|March 14|Skirmish|Mud Lake|NEVADA—1st Cavalry (Co. "D").
+1865|March 16|Affair|Walker's Lake|NEVADA—1st Cavalry (Co. "C").
+1865|May 3-June 15|Expedition|Fort Churchill to Carson Lake and Truckee and Humboldt Rivers|NEVADA—1st Cavalry (Co. "E"); 1st Infantry (Co. "C").
+1865|May 29|Skirmish|Austin|NEVADA—1st Infantry (Detachment).
+1865|May 25-June 15|Expedition|from Fort Ruby to Humboldt River|NEVADA—1st Infantry (Co. "B").
+1865|June 13-26|Expedition|from Dun Glen to Fairbank's Station|CALIFORNIA—2d Cavalry (Co. "B").
+#988|New Mexico
+1861|Jan. 2|Skirmish|Cimarron River|Col. Crittenden and U. S. Riflemen.
+1861|July 3|Abandonment|of Fort McLane|U. S. Forces.
+1861|July 10|Abandonment|of Fort Breckenridge|U. S. Forces.
+1861|July 23|Abandonment|of Fort Buchanan|U. S. Forces.
+1861|July 25|Skirmish|Mesilla|UNITED STATES—Mounted Rifles (2 Cos.); 7th Infantry. Union loss, 3 killed, 6 wounded. Total, 9.
+1861|July 26|Abandonment|of Fort Fillmore|U. S. Forces.
+1861|July 27|Surrender|of San Augustine Springs|UNITED STATES—Mounted Rifles (2 Cos.); 7th Infantry.
+1861|Aug. 2|Surrender|Fort Stanton|U. S. Forces.
+1861|Aug. 23|Skirmish|Fort Craig|NEW MEXICO—Hubbell's Cavalry Company.
+1861|Aug. 25-Sept. 8|Operations|about Fort Stanton|Confederate forces with Indians.
+1861|Sept. 25|Skirmish|Canada Alamosa|NEW MEXICO—Mink's Cavalry Company.
+1861|Sept. 26|Skirmish|Fort Craig|NEW MEXICO—Hubbell's Cavalry Company.
+1861|Sept. 26|Skirmish|near Fort Thorne|UNITED STATES—3d Cavalry Companies "C," "G," "K."
+1861|Sept. 30-Oct. 7|Operations|about Camp Robledo|Confederate Forces against Indians.
+1861|Oct. 4|Skirmish|Alamosa, near Fort Craig|NEW MEXICO—Mink's Cavalry Company. UNITED STATES—Regulars.
+1862|Feb. 20|Skirmish|Fort Craig|COLORADO—2d Infantry.
+1862|Feb. 21|Engagement|Valverde|COLORADO—Dodd's Company Volunteers. NEW MEXICO—Graydon's Company Volunteers. UNITED STATES—1st (Cos. "D," "G"); 2d (Co. "G") and 3d (Cos. "C," "D," "G," "I," "K") Cavalry; Hall's and McRea's Batteries Arty.; 5th (Cos. "B," "D," "F," "I," "K"); 7th (Cos. "C," "F," "H") and 10th (Cos. "A," "F," "H") Infantry. Union loss, 68 killed, 160 wounded. Total, 228.
+1862|March 2-4|Evacuation|of Albuquerque and Santa Fe|COLORADO—Ford's Company Volunteers. UNITED STATES—2d Cavalry (1 Co.); 3d Cavalry (Co. "E"); 5th Infantry (1 Co.).
+1862|March 3|Capture|of Cubero|(No Reports.)
+1862|March 26|Skirmish|Apache Canon, near Santa Fe|COLORADO—1st Cavalry (Co. "C"); 1st Infantry (Cos. "A," "D," "E"). UNITED STATES—1st (Cos. "B," "G") and 3d (Cos. "C," "D," "E," "K") Cavalry. Union losses included in Glorietta, March 28.
+1862|March 28|Engagement|Glorietta, or Pigeon Ranch|COLORADO—1st Infantry (Battalion). NEW MEXICO—4th and 5th Infantry (Detachment). UNITED STATES—1st and 3d Cavalry (Detachments); Ritter's and Claflin's Batteries Arty. Union loss, 32 killed, 75 wounded, 35 missing. Total, 142 (Includes Apache Canon, March 26.)
+1862|March 31|Skirmish|Comanche Canyon or Pass|Confederate Forces with Indians.
+1862|April 8|Skirmish|Albuquerque|COLORADO—2d Infantry. NEW MEXICO—Graydon's Spy Company. UNITED STATES—3d Cavalry.
+1862|April 13-22|Pursuit|of Confederates|UNITED STATES—3d Cavalry.
+1862|April 15|Action|Peralta|COLORADO—1st and 2d Cavalry. NEW MEXICO—2d Infantry. UNITED STATES—5th Infantry.
+1862|April 25|Affair|Socorro|NEW MEXICO—2d Infantry (Detachment).
+1862|May 21|Affair|Peraje|UNITED STATES—3d Cavalry.
+1862|May 23|Skirmish|near Fort Craig|UNITED STATES—3d Cavalry. Union loss, 3 wounded.
+1862|July 15|Skirmish|Apache Canon|COLORADO—2d Cavalry.
+1862|Oct. 29-Nov. 25|Expedition|from Fort Union to Canadian River and Utah Creek|COLORADO—2d Infantry (Co. "C").
+1863|Jan. 29|Skirmish|Pinos Altos Mines|CALIFORNIA—1st (1 Co.) and 5th Infantry.
+1863|March 27|Skirmish|Bonito Rio|CALIFORNIA—1st Cavalry (Cos. "A," "B," "L").
+1863|April 25|Skirmish|Apache Pass|CALIFORNIA—5th Infantry (Detachment). Union loss, 1 wounded.
+1863|May 7|Skirmish|Cajou de Arivaypa|CALIFORNIA—5th Infantry (Detachment).
+1863|June 16|Skirmish|Jornado del Muerta|NEW MEXICO—1st Cavalry (1 Co.). Union loss, 2 wounded.
+1863|June 20|Skirmish|Warm Springs, Fort McRae|NEW MEXICO—1st Cavalry (Detachment). Union loss, 2 killed, 6 wounded. Total, 8.
+1863|July 4|Skirmish|near Fort Craig|(No Reports.)
+1863|July 17-Aug. 19|Operations|against Navajo Indians|NEW MEXICO—1st Cavalry.
+1863|July 10|Skirmish|Cook's Canon|With Indians.
+1863|July 18|Skirmish|Rio Hondo|NEW MEXICO—1st Cavalry (1 Co.). Union loss, 1 killed, 4 wounded. Total, 5.
+1863|July 19|Skirmish|Rio de las Animos|CALIFORNIA—1st Infantry.
+1863|July 24|Skirmish|Cook's Canon|(No Reports).
+1863|July 29|Skirmish|Concha's Springs|NEW MEXICO—1st Cavalry (1 Co.). Union loss, 2 killed, 3 wounded. Total, 5.
+1863|Aug. 18|Skirmish|Pueblo, Colorado|NEW MEXICO—(3 Cos.) 1st Cavalry. Union loss, 2 killed, 3 wounded. Total, 5.
+1863|Aug. 20-Dec. 16|Operations|against Navajo Indians|CALIFORNIA—1st Cavalry; 1st Infantry.
+1863|Sept. 15-Oct. 5|Scout|from Fort Wingate to Ojo Redondo, Jacob's Well|NEW MEXICO—1st Cavalry. CALIFORNIA—1st Infantry (2 Cos.).
+1863|Nov. 5|Skirmish|Gila River|CALIFORNIA—5th Infantry.
+1863|Dec. 11|Skirmish|Riconde Mascaras|NEW MEXICO—1st Cavalry.
+1864|Jan. 4|Skirmish|Fort Sumner|CALIFORNIA—2d Infantry (Co. "B"); Apaches and Citizens.
+1864|Jan. 5|Action|Pecos River, near Fort Sumner|CALIFORNIA—2d Cavalry (Detachment). UNITED STATES—5th Infantry (Co. "D").
+1864|Jan. 26|Skirmish|San Andres Mts.|CALIFORNIA—5th Infantry (Detachment).
+1864|Jan. 6-21|Expedition|against Navajo Indians|NEW MEXICO—1st Cavalry.
+1864|Feb. 24-29|Expedition|from Camp Mimbres|CALIFORNIA—5th Infantry (Detachment).
+1864|April 7|Skirmish|foot of Sierra Bonito|CALIFORNIA—1st Cavalry (Detachment Co. "C"); 5th Infantry (Detachments Cos. "F," "I").
+1864|May 4|Skirmish|Spencer's Ranch, near Presidio del Norte, Mexico|CALIFORNIA—1st Cavalry (Co. "A").
+1864|May 15|Skirmish|Doubtful Canon|CALIFORNIA—5th Infantry (Co. "I"). Union loss, 1 killed, 6 wounded, 1 missing. Total, 8.
+1864|May 16-Aug. 2|Expedition|from Fort Craig to Fort Goodwin, Arizona|CALIFORNIA—1st Cavalry (Co. "C").
+1864|May 27-July 13|Expedition|from Fort Wingate to Gila and St. Francis Rivers, Arizona|NEW MEXICO—1st Cavalry (Cos. "B," "F").
+1864|July 23-Oct. 10|Expedition|to Southwestern New Mexico|CALIFORNIA—1st Cavalry; 5th Infantry (Cos. "A," "B," "F," "G," "M").
+#989|New Mexico
+1864|Aug. 3-Nov. 4|Scouts|from Fort Sumner|COLORADO—1st Cavalry (Cos. "A," "B," "G"). NEW MEXICO—1st Cavalry (Co. "L").
+1864|Aug. 4-Sept. 15|Scouts|from Fort Union|CALIFORNIA—1st Infantry (Detachment).
+1864|Aug. 12|Affair|in St. Andres Mts.|CALIFORNIA—1st Infantry (Detachment).
+1864|Aug. 25|Skirmish|Sacramento Mts.|NEW MEXICO—1st Cavalry (Co. "L"). Union loss, 2 killed, 2 wounded. Total, 4.
+1864|Sept. 18-Nov. 5|Scout|on Cimarron River|CALIFORNIA—1st Infantry.
+1864|Oct. 1-Nov. 27|Expedition|from Fort Craig to Fort Goodwin, Arizona|CALIFORNIA—1st Cavalry (Detachment). NEW MEXICO—1st Cavalry (Detachment); 1st Infantry (Detachment).
+1864|Oct. 13-21|Scout|in Sacramento Mountains|NEW MEXICO—1st Cavalry (Cos. "A," "L"). UNITED STATES—5th Infantry (Detachment).
+1864|Nov. 23-Dec. 20|Expedition|from Fort Wingate|NEW MEXICO—1st Cavalry.
+1864|Nov. 25|Engagement|St. Vrain's Old Fort, Adobe Fort, Canadian River|CALIFORNIA—1st Cavalry (Cos. "B," "K," "M"); 1st Infantry (Co. "A"). NEW MEXICO—1st Cavalry (Cos. "D," "M"). Union loss, 3 killed, 15 wounded. Total, 18.
+1864|Dec. 1|Skirmish|Red River|NEW MEXICO—1st Cavalry.
+1865|Jan. 2-10|Expedition|from Fort Wingate to Sierra del Datil|NEW MEXICO—1st Cavalry (Detachment).
+1865|Jan. 11-21|Expedition|from Fort Wingate to Sierra del Datil|NEW MEXICO—1st Cavalry (Detachment).
+1865|March 15-21|Scout|from Fort Sumner|NEW MEXICO—1st Cavalry (Detachment).
+1865|April 12-25|Scout|from Fort Stanton|NEW MEXICO—1st Cavalry (Cos. "A," "H").
+1865|April 28-May 13|Scout|from Fort Cummings|CALIFORNIA—1st Infantry (Co. "G").
+1865|May 10-19|Scout|from Fort Sumner|CALIFORNIA—1st Cavalry (Detachment).
+1865|June 13-17|Scout|from Camp Nichols|CALIFORNIA—1st Cavalry (Co. "F").
+1865|June 14|Action|Santa Fe Road|CALIFORNIA—1st Cavalry (Co. "F").
+1865|June 15-22|Scout|from Fort Sumner to Oscura Mountains|CALIFORNIA—1st Cavalry (Detachment).
+#989|Oregon
+1864|Jan. 28|Skirmish|Oregon Mountains|CALIFORNIA—1st Cavalry. Union loss, 4 wounded.
+1864|March 24-April 16|Expedition|from Camp Lincoln, near Canon City to Harney Lake Valley|OREGON—1st Cavalry (Detachment).
+1864|April 7|Skirmish|Harney Lake Valley|OREGON—1st Cavalry (Detachment). Union loss, 3 missing.
+1864|April 20-Oct. 26|Expedition|from Fort Dalles to S. E. Oregon|OREGON—1st Cavalry (Detachment).
+1864|April 21-May 12|Expedition|from Siletz Block House to Coos Bay|CALIFORNIA—4th Infantry (Detachment Co. "D").
+1864|May 8|Skirmish|Crooked River|OREGON—1st Cavalry. Union loss, 3 killed, 5 wounded. Total, 8.
+1864|June 24|Skirmish|John Day's Road, near Fort Klamath|OREGON—1st Cavalry (Detachment).
+1864|Sept. 23|Skirmish|Harney Lake Valley|OREGON—1st Cavalry (Detachments Cos. "F" and "H").
+1865|Jan. 1-Nov. 30|Operations|on Canyon City Road|OREGON—1st Cavalry (Detachments).
+#989|Utah
+1862|Nov. 20-27|Expedition|from Camp Douglass to Cache Valley|CALIFORNIA—2d Cavalry.
+1862|Nov. 23|Skirmish|Cache Valley|CALIFORNIA—2d Cavalry.
+1863|Jan. 26|Skirmish|Bear River|CALIFORNIA—2d Cavalry (Cos. "A," "H," "K," "M"); 3d Infantry (Co. "K"). Union loss, 14 killed, 49 wounded. Total, 63.
+1863|Jan. 29|Engagement|Bear River|CALIFORNIA—2d Cavalry (Cos. "A," "H," "K," "M"); 3d Infantry (Co. "K").
+1863|March 26-April 3|Expedition|from Camp Douglass to Cedar Mountain|CALIFORNIA—2d Cavalry (Co. "A").
+1863|April 1|Skirmish|Cedar Fort|CALIFORNIA—2d Cavalry (Detachment).
+1863|April 2-6|Expedition|from Camp Douglass to Spanish Fork|CALIFORNIA—2d Cavalry (Co. "M").
+1863|April 4|Skirmish|Spanish Fork Canon|CALIFORNIA—2d Cavalry (Co. "M").
+1863|April 11-20|Expedition|from Camp Douglass to Spanish Fork|CALIFORNIA—2d Cavalry (Cos. "A," "H").
+1863|April 12|Skirmish|Pleasant Grove|CALIFORNIA—2d Cavalry (Cos. "A," "H").
+1863|April 15|Skirmish|Spanish Fork Canon|CALIFORNIA—2d Cavalry (Cos. "A," "H"). Union loss, 1 killed, 4 wounded. Total, 5.
+1863|May 5-30|Expedition|from Camp Douglass to Soda Springs on Bear River|CALIFORNIA—2d Cavalry (Co. "H"); 3d Infantry (Co. "H").
+1863|June 20|Skirmish|Government Springs|CALIFORNIA—2d Cavalry (Detachment).
+1864|May 9-June 22|Expedition|from Fort Crittenden to Fort Mojave, Arizona|CALIFORNIA—2d Cavalry (Detachment).
+#989|Washington
+1862|Aug. 10-22|Expedition|from Fort Walla Walla to Grande Ronde Prairie|OREGON—1st Cavalry (Co. "E").
+1862|Aug. 14|Affair|Grande Ronde Prairie|OREGON—1st Cavalry (Co. "E").
+1864|Feb. 16-23|Expedition|from Fort Walla Walla to Snake River|OREGON—1st Cavalry (Cos. "A," "E").
+1864|April 30-Oct. 26|Expedition|from Fort Walla Walla to S. E. Oregon|OREGON—1st Cavalry (Detachment).

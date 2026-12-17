@@ -1,0 +1,340 @@
+report_year,table,table_number,state,agency,tribe,level,column,variable,value,footnote,raw,check_raw,ocr_agreement,source,consistency,page,agency_as_printed,tribe_as_printed,row_occurrence
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,population,population,2700,,"2,700",,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,wealth_individual_property,wealth_individual_property,85000,,"$85,000",,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,schools,schools,1,,1,,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,school_location,school_location,,,Fort Simcoe,,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,scholars_male,scholars_male,10,,10,,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,denomination,denomination,,,Catholic since 1848 and up to 1867; Protestant since 1867.,,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Yakama Agency,tribe,missionaries,missionaries,,,"Geo. Waters, Methodist; Thomas Vearn, Methodist, (an Indian.)",,,manual_transcription,,330,,Yakama agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,male,male,1735,,"1,735",,,manual_transcription,sex_sum_mismatch(male+female=3378),330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,female,female,1643,,"1,643",,,manual_transcription,sex_sum_mismatch(male+female=3378),330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,population,population,3383,,"3,383",,,manual_transcription,sex_sum_mismatch(male+female=3378),330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,schools,schools,1,,1,,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,school_location,school_location,,,Tulalip Indian Mission,,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,scholars_male,scholars_male,30,,30,,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,scholars_female,scholars_female,27,,27,,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,teachers_male,teachers_male,3,,3,,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,teachers_female,teachers_female,4,,4,,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,Tulalip Agency,tribe,missionaries,missionaries,,,"2. Rev. Father Chirouse, Rev. Father Richard, Mr. E. B. McStay, Sister Hiacinthe, Sister Blandina, Sister Mary and Sister Raphia, Catholic.",,,manual_transcription,,330,,Tulalip agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,male,male,435,,435,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,female,female,494,,494,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,population,population,929,,929,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,wealth_individual_property,wealth_individual_property,15000,,"15,000",,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,schools,schools,1,,1,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,school_location,school_location,,,Skokomish reserve,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,scholars_male,scholars_male,16,,16,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,scholars_female,scholars_female,6,,6,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,S'Klallam and S'Kokomish Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,330,,Sklallam and Skokomish agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,male,male,240,,240,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,female,female,292,,292,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,population,population,532,,532,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,schools,schools,1,,1,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,school_location,school_location,,,Quinaielt agency,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,scholars_male,scholars_male,9,,9,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,scholars_female,scholars_female,3,,3,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Quinaielt Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,330,,Quinaielt agency,1
+1870,education,124,WASHINGTON,,Neah Bay Agency,tribe,population,population,600,report_of_1869,‡600,,,manual_transcription,,330,,Neah Bay agency,1
+1870,education,124,WASHINGTON,,Puyallup Agency,tribe,population,population,750,report_of_1869,‡750,,,manual_transcription,,330,,Puyallup agency,1
+1870,education,124,WASHINGTON,,Chehalis Agency,tribe,population,population,900,report_of_1869,‡900,,,manual_transcription,,330,,Chehallis agency,1
+1870,education,124,WASHINGTON,,Colville,tribe,population,population,3000,report_of_1869,"‡3,000",,,manual_transcription,,330,,Colville,1
+1870,education,124,CALIFORNIA,,Round Valley Agency,tribe,population,population,902,,902,,,manual_transcription,,330,,Round Valley agency,1
+1870,education,124,CALIFORNIA,,Hoopa Valley Agency,tribe,population,population,975,report_of_1869,‡975,,,manual_transcription,,330,,Hoopa Valley agency,1
+1870,education,124,CALIFORNIA,,Tule River Agency,tribe,population,population,550,report_of_1869,‡550,,,manual_transcription,,330,,Tule River agency,1
+1870,education,124,CALIFORNIA,,Mission Indian Agency,tribe,population,population,3300,report_of_1869,"‡3,300",,,manual_transcription,,330,,Mission Indian agency,1
+1870,education,124,CALIFORNIA,,"Coahuila, (no Agency)",tribe,population,population,4000,report_of_1869,"‡4,000",,,manual_transcription,,330,,"Coahuillas, (no agency)",1
+1870,education,124,CALIFORNIA,,"King's River, (no Agency)",tribe,population,population,12000,report_of_1869,"‡12,000",,,manual_transcription,,330,,"King's River, (no agency)",1
+1870,education,124,ARIZONA,,Gila River reservation,tribe,population,population,1052,,"1,052",,,manual_transcription,,330,,Gila River reservation,1
+1870,education,124,ARIZONA,,Gila River reservation,tribe,wealth_individual_property,wealth_individual_property,97465,,"§97,465",,,manual_transcription,,330,,Gila River reservation,1
+1870,education,124,ARIZONA,,Colorado River reservation,tribe,population,population,6000,,"6,000",,,manual_transcription,,330,,Colorado River reservation,1
+1870,education,124,ARIZONA,,Colorado River reservation,tribe,wealth_individual_property,wealth_individual_property,2000,,"2,000",,,manual_transcription,,330,,Colorado River reservation,1
+1870,education,124,ARIZONA,,Moqui Pueblo Agency,tribe,population,population,4000,report_of_1869,"‡4,000",,,manual_transcription,,331,,Moquis Pueblo agency,1
+1870,education,124,ARIZONA,,Apache Agency,tribe,population,population,8000,report_of_1869,"‡8,000",,,manual_transcription,,331,,Apache agency,1
+1870,education,124,ARIZONA,,Papago Agency,tribe,population,population,5000,report_of_1869,"‡5,000",,,manual_transcription,,331,,Papagos agency,1
+1870,education,124,ARIZONA,,Mohave and other tribes,tribe,population,population,8000,report_of_1869,"‡8,000",,,manual_transcription,,331,,Mohaves and other tribes,1
+1870,education,124,OREGON,,Warm Springs Agency,tribe,population,population,1025,,"1,025",,,manual_transcription,,331,,Warm Springs agency,1
+1870,education,124,OREGON,,Grande Ronde Agency,tribe,population,population,1100,,"1,100",,,manual_transcription,,331,,Grande Ronde agency,1
+1870,education,124,OREGON,,Siletz Agency,tribe,population,population,2300,,"2,300",,,manual_transcription,,331,,Siletz agency,1
+1870,education,124,OREGON,,Umatilla Agency,tribe,population,population,850,,850,,,manual_transcription,,331,,Umatilla agency,1
+1870,education,124,OREGON,,Klamath Agency,tribe,population,population,4000,,"4,000",,,manual_transcription,,331,,Klamath agency,1
+1870,education,124,OREGON,,Alsea Agency,tribe,population,population,500,,500,,,manual_transcription,,331,,Alsea agency,1
+1870,education,124,OREGON,,Indians scattered on Columbia and other rivers,tribe,population,population,1200,,"1,200",,,manual_transcription,,331,,Indians scattered on Columbia and other rivers,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,male,male,1328,,"1,328",,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,female,female,1465,,"1,465",,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,population,population,2793,,"2,793",,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,wealth_individual_property,wealth_individual_property,159230,,"159,230",,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,schools,schools,1,,1,,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,school_location,school_location,,,Lapwai agency,,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,scholars_male,scholars_male,21,,21,,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Nez Percé Agency,tribe,teachers_female,teachers_female,3,,3,,,manual_transcription,,331,,Nez Percé agency,1
+1870,education,124,IDAHO,,Bannock and Shoshone Agency,tribe,male,male,386,,386,,,manual_transcription,,331,,Bannock and Shoshone agency,1
+1870,education,124,IDAHO,,Bannock and Shoshone Agency,tribe,female,female,390,,390,,,manual_transcription,,331,,Bannock and Shoshone agency,1
+1870,education,124,IDAHO,,Bannock and Shoshone Agency,tribe,population,population,776,,776,,,manual_transcription,,331,,Bannock and Shoshone agency,1
+1870,education,124,IDAHO,,Bannock and Shoshone Agency,tribe,wealth_individual_property,wealth_individual_property,17250,,"17,250",,,manual_transcription,,331,,Bannock and Shoshone agency,1
+1870,education,124,IDAHO,,Pend d'Oreilles,tribe,population,population,700,report_of_1869,‡700,,,manual_transcription,,331,,Pend d'Oreilles,1
+1870,education,124,IDAHO,,Spokane and other tribes,tribe,population,population,1400,report_of_1869,"‡1,400",,,manual_transcription,,331,,Spokanes and other tribes,1
+1870,education,124,NEVADA,,Walker River and Pyramid Lake reservations,tribe,population,population,6000,,"6,000",,,manual_transcription,,331,,Walker River and Pyramid Lake reservations,1
+1870,education,124,NEVADA,,"Paiute, Southeastern Nevada",tribe,population,population,3500,,"3,500",,,manual_transcription,,331,,"Pah Ute, Southeastern Nevada",1
+1870,education,124,NEVADA,,Washoes,tribe,population,population,500,,500,,,manual_transcription,,331,,Washoes,1
+1870,education,124,NEVADA,,Goshute,tribe,population,population,895,,895,,,manual_transcription,,331,,Goshutes,1
+1870,education,124,NEVADA,,Western Shoshone,tribe,population,population,5325,,"5,325",,,manual_transcription,,331,,Western Shoshones,1
+1870,education,124,UTAH,,Uintah Valley Agency,tribe,population,population,12800,report_of_1869,"‡12,800",,,manual_transcription,,331,,Uinta Valley agency,1
+1870,education,124,WYOMING,,Shoshone and Bannock Agency,tribe,population,population,2400,report_of_1869,"‡2,400",,,manual_transcription,,331,,Shoshone and Bannock agency,1
+1870,education,124,COLORADO,,Lower Agency,tribe,population,population,1500,report_of_1869,"‡1,500",,,manual_transcription,,332,,Lower agency,1
+1870,education,124,COLORADO,,White River Agency,tribe,population,population,5800,report_of_1869,"‡5,800",,,manual_transcription,,332,,White River agency,1
+1870,education,124,NEW MEXICO,,Abiquiu Agency,tribe,male,male,410,,410,,,manual_transcription,,332,,Abiquiu agency,1
+1870,education,124,NEW MEXICO,,Abiquiu Agency,tribe,female,female,490,,490,,,manual_transcription,,332,,Abiquiu agency,1
+1870,education,124,NEW MEXICO,,Abiquiu Agency,tribe,population,population,900,,900,,,manual_transcription,,332,,Abiquiu agency,1
+1870,education,124,NEW MEXICO,,Abiquiu Agency,tribe,wealth_individual_property,wealth_individual_property,26800,,"$26,800",,,manual_transcription,,332,,Abiquiu agency,1
+1870,education,124,NEW MEXICO,,Cimarron Agency,tribe,male,male,400,,400,,,manual_transcription,,332,,Cimarron agency,1
+1870,education,124,NEW MEXICO,,Cimarron Agency,tribe,female,female,500,,500,,,manual_transcription,,332,,Cimarron agency,1
+1870,education,124,NEW MEXICO,,Cimarron Agency,tribe,population,population,900,,900,,,manual_transcription,,332,,Cimarron agency,1
+1870,education,124,NEW MEXICO,,Gila Apache Agency,tribe,male,male,215,,215,,,manual_transcription,,332,,Gila Apache agency,1
+1870,education,124,NEW MEXICO,,Gila Apache Agency,tribe,female,female,325,,325,,,manual_transcription,,332,,Gila Apache agency,1
+1870,education,124,NEW MEXICO,,Gila Apache Agency,tribe,population,population,540,,540,,,manual_transcription,,332,,Gila Apache agency,1
+1870,education,124,NEW MEXICO,,Gila Apache Agency,tribe,wealth_individual_property,wealth_individual_property,7100,,"7,100",,,manual_transcription,,332,,Gila Apache agency,1
+1870,education,124,NEW MEXICO,,Navajo Agency,tribe,population,population,7790,report_of_1869,"‡7,790",,,manual_transcription,,332,,Navajo agency,1
+1870,education,124,NEW MEXICO,,Navajo Agency,tribe,schools,schools,1,,1,,,manual_transcription,,332,,Navajo agency,1
+1870,education,124,NEW MEXICO,,Navajo Agency,tribe,school_location,school_location,,,Navajo agency,,,manual_transcription,,332,,Navajo agency,1
+1870,education,124,NEW MEXICO,,Navajo Agency,tribe,scholars_male,scholars_male,20,,20,,,manual_transcription,,332,,Navajo agency,1
+1870,education,124,NEW MEXICO,,Navajo Agency,tribe,scholars_female,scholars_female,10,,10,,,manual_transcription,,332,,Navajo agency,1
+1870,education,124,NEW MEXICO,,Navajo Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,332,,Navajo agency,1
+1870,education,124,NEW MEXICO,,Pueblo Agency,tribe,population,population,7000,report_of_1869,"‡7,000",,,manual_transcription,,332,,Pueblo agency,1
+1870,education,124,NEW MEXICO,,Mescalero Agency,tribe,population,population,1300,report_of_1869,"‡1,300",,,manual_transcription,,332,,Mescalero agency,1
+1870,education,124,NEW MEXICO,,Navajo roaming with other tribes,tribe,population,population,2000,report_of_1869,"‡2,000",,,manual_transcription,,332,,Navajoes roaming with other tribes,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,male,male,393,,393,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,female,female,354,,354,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,population,population,747,,747,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,schools,schools,1,,1,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,school_location,school_location,,,Ponca agency,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,scholars_male,scholars_male,20,,20,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Ponca Agency,tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,332,,Ponca agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,male,male,907,,907,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,female,female,979,,979,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,population,population,1886,,"1,886",,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,schools,schools,1,,1,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,school_location,school_location,,,Agency,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,scholars_male,scholars_male,47,,47,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,scholars_female,scholars_female,36,,36,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,denomination,denomination,,,A. B. C. F. Missions,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,1400,,"$1,400",,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,missionaries,missionaries,,,Rev. J. P. Williamson.,,,manual_transcription,,332,,Yancton agency,1
+1870,education,124,DAKOTA,,Yankton Agency,tribe,schools,schools,1,,1,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,school_location,school_location,,,White Swan village,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,scholars_male,scholars_male,36,,36,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,scholars_female,scholars_female,24,,24,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,denomination,denomination,,,A. B. C. F. Missions,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,100,,100,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,missionaries,missionaries,,,Mrs. Mary M. Pond.,,,manual_transcription,,332,,Yancton agency (school: White Swan village),2
+1870,education,124,DAKOTA,,Yankton Agency,tribe,schools,schools,1,,1,,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,school_location,school_location,,,Agency,,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,scholars_male,scholars_male,15,,15,,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,scholars_female,scholars_female,12,,12,,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,teachers_female,teachers_female,3,,3,,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,denomination,denomination,,,Episcopalian,,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,3500,,"3,500",,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,missionaries,missionaries,,,"Rev. Joseph W. Hinman, Mr. Walter Hall, Miss Julia C. Cook.",,,manual_transcription,,332,,"Yancton agency (school: Agency, Episcopal)",3
+1870,education,124,DAKOTA,,Yankton Agency,tribe,schools,schools,1,,1,,,manual_transcription,,332,,Yancton agency (school: Choteau Creek),4
+1870,education,124,DAKOTA,,Yankton Agency,tribe,school_location,school_location,,,Choteau Creek,,,manual_transcription,,332,,Yancton agency (school: Choteau Creek),4
+1870,education,124,DAKOTA,,Yankton Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,900,,900,,,manual_transcription,,332,,Yancton agency (school: Choteau Creek),4
+1870,education,124,DAKOTA,,Yankton Agency,tribe,missionaries,missionaries,,,"Rev. Paul Marzakute, Mrs. Magdalene Marzakute.",,,manual_transcription,,332,,Yancton agency (school: Choteau Creek),4
+1870,education,124,DAKOTA,,"Crow Creek, &c., Agency; Whetstone Agency; Grand River Agency; Cheyenne Agency (bracketed)",tribe,population,population,17980,report_of_1869,"‡17,980",,,manual_transcription,,333,,"Crow Creek, &c., agency; Whetstone agency; Grand River agency; Cheyenne agency (bracketed)",1
+1870,education,124,DAKOTA,,Upper Missouria Agency; Sisseton Agency (bracketed),tribe,population,population,7308,,"7,308",,,manual_transcription,,333,,Upper Missouria agency; Sisseton agency (bracketed),1
+1870,education,124,MONTANA,,Gros Ventre Agency,tribe,population,population,5839,,"5,839",,,manual_transcription,,333,,Gros Ventres agency,1
+1870,education,124,MONTANA,,Crow Agency,tribe,population,population,2330,,"2,330",,,manual_transcription,,333,,Crow agency,1
+1870,education,124,MONTANA,,Flathead Agency,tribe,population,population,1450,,"1,450",,,manual_transcription,,333,,Flathead agency,1
+1870,education,124,MONTANA,,Blackfeet Agency,tribe,population,population,9216,,"9,216",,,manual_transcription,,333,,Blackfeet agency,1
+1870,education,124,MONTANA,,Bannock and Shoshone,tribe,population,population,500,report_of_1869,‡500,,,manual_transcription,,333,,Bannocks and Shoshones,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,male,male,1100,,"1,100",,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,female,female,860,,860,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,population,population,1960,,"1,960",,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,wealth_individual_property,wealth_individual_property,814000,,"814,000",,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,schools,schools,1,,‖1,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,school_location,school_location,,,St. Mary's,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,scholars_male,scholars_male,79,,79,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,scholars_female,scholars_female,71,,71,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,teachers_male,teachers_male,6,,6,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,teachers_female,teachers_female,6,,6,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,denomination,denomination,,,Catholic,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Pottawatomie Agency,tribe,missionaries,missionaries,,,12. Catholic.,,,manual_transcription,,333,,Pottawatomie agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,male,male,153,,153,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,female,female,143,,143,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,population,population,296,,296,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,wealth_individual_property,wealth_individual_property,35420,,"35,420",,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,schools,schools,2,,2,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,school_location,school_location,,,Kennebec and Walnut Creek,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,scholars_male,scholars_male,20,,20,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Kickapoo Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,50,,50,,,manual_transcription,,333,,Kickapoo agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,male,male,78,,78,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,female,female,83,,83,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,population,population,161,,161,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,wealth_individual_property,wealth_individual_property,63120,,"63,120",,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,schools,schools,1,,1,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,school_location,school_location,,,Miamiville,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,scholars_male,scholars_male,25,,25,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,scholars_female,scholars_female,13,,13,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Osage River Agency,tribe,missionaries,missionaries,,,No mission.,,,manual_transcription,,333,,Osage River agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,male,male,302,,302,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,female,female,272,,272,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,population,population,574,,574,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,wealth_individual_property,wealth_individual_property,11370,,"11,370",,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,schools,schools,1,,¶1,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,school_location,school_location,,,Agency,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,scholars_male,scholars_male,40,,40,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,scholars_female,scholars_female,5,,5,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,125,,125,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Kansas Agency,tribe,missionaries,missionaries,,,1. Friend.,,,manual_transcription,,333,,Kansas agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,population,population,5352,,"5,352",,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,wealth_individual_property,wealth_individual_property,153224,,"153,224",,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,schools,schools,1,,1,,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,school_location,school_location,,,On reservation,,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,scholars_male,scholars_male,23,,23,,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,scholars_female,scholars_female,21,,21,,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,denomination,denomination,,,Friends,,,manual_transcription,,333,,Neosho agency,1
+1870,education,124,CENTRAL,,Neosho Agency,tribe,schools,schools,1,,¶1,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),2
+1870,education,124,CENTRAL,,Neosho Agency,tribe,school_location,school_location,,,Osage reservation,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),2
+1870,education,124,CENTRAL,,Neosho Agency,tribe,scholars_male,scholars_male,42,,42,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),2
+1870,education,124,CENTRAL,,Neosho Agency,tribe,scholars_female,scholars_female,40,,40,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),2
+1870,education,124,CENTRAL,,Neosho Agency,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),2
+1870,education,124,CENTRAL,,Neosho Agency,tribe,denomination,denomination,,,Catholic,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),2
+1870,education,124,CENTRAL,,Neosho Agency,tribe,missionaries,missionaries,,,2. Catholic.,,,manual_transcription,,333,,Neosho agency (school: Osage reservation),1
+1870,education,124,CENTRAL,,Sac and Fox Agency,tribe,population,population,722,,722,,,manual_transcription,,333,,Sac and Fox agency,1
+1870,education,124,CENTRAL,,Kiowa and Comanche Agency,tribe,population,population,4754,report_of_1869,"‡4,754",,,manual_transcription,,333,,Kiowa and Comanche agency,1
+1870,education,124,CENTRAL,,Wichita Agency,tribe,population,population,1016,report_of_1869,"‡1,016",,,manual_transcription,,333,,Wichita agency,1
+1870,education,124,CENTRAL,,Upper Arkansas Agency,tribe,population,population,3390,report_of_1869,"‡3,390",,,manual_transcription,,333,,Upper Arkansas agency,1
+1870,education,124,CENTRAL,,Shawnee Agency,tribe,population,population,527,,††527,,,manual_transcription,,333,,Shawnee agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,male,male,652,,652,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,female,female,681,,681,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,population,population,1333,,"1,333",,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,wealth_individual_property,wealth_individual_property,35000,,"35,000",,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,schools,schools,3,,3,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,school_location,school_location,,,Winnebago reserve,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,scholars_male,scholars_male,160,,160,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,scholars_female,scholars_female,80,,80,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,teachers_male,teachers_male,4,,4,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,denomination,denomination,,,Friends,,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Winnebago Agency,tribe,religious_contributions_society,religious_contributions_society,1739,,"$1,739",,,manual_transcription,,333,,Winnebago agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,male,male,479,,479,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,female,female,505,,505,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,population,population,984,,984,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,wealth_individual_property,wealth_individual_property,75000,,"75,000",,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,schools,schools,1,,1,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,school_location,school_location,,,Omaha reserve,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,scholars_male,scholars_male,39,,39,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,scholars_female,scholars_female,37,,37,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,denomination,denomination,,,Fr'ds and Presb.,,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,religious_contributions_society,religious_contributions_society,1250,,"1,250",,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Omaha Agency,tribe,missionaries,missionaries,,,"W. Hamilton, Presb'n.",,,manual_transcription,,333,,Omaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,male,male,148,,148,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,female,female,146,,146,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,population,population,294,,294,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,wealth_individual_property,wealth_individual_property,13000,,"13,000",,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,schools,schools,1,,1,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,school_location,school_location,,,At agency,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,scholars_male,scholars_male,30,,30,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,scholars_female,scholars_female,33,,33,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Great Nemaha Agency,tribe,denomination,denomination,,,Friends,,,manual_transcription,,333,,Great Nemaha agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,male,male,216,,216,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,female,female,218,,218,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,population,population,434,,434,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,wealth_individual_property,wealth_individual_property,13000,,"$13,000",,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,schools,schools,1,,1,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,school_location,school_location,,,At their village,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,scholars_male,scholars_male,38,,38,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,scholars_female,scholars_female,49,,49,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,denomination,denomination,,,Friends,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Otoe and Missouria Agency,tribe,religious_contributions_society,religious_contributions_society,320,,$320,,,manual_transcription,,334,,Otoe and Missouria agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,male,male,427,,427,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,female,female,540,,540,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,population,population,967,,967,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,wealth_individual_property,wealth_individual_property,8080,,"8,080",,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,schools,schools,1,,1,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,school_location,school_location,,,At agency,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,scholars_male,scholars_male,52,,52,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,scholars_female,scholars_female,58,,58,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,denomination,denomination,,,Congregational and Presbyterian,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,religious_contributions_society,religious_contributions_society,4600,,"4,600",,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,240,,$240,,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,missionaries,missionaries,,,"Mr. and Mrs. E. R. Pond, Julia La Framboise, Rev. A. L. Riggs and wife, missionaries of American Board of Commissioners for Foreign Missions.",,,manual_transcription,,334,,Santee Sioux agency,1
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,schools,schools,1,,1,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,school_location,school_location,,,At agency,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,scholars_male,scholars_male,78,,78,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,scholars_female,scholars_female,82,,82,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,denomination,denomination,,,Protestant Episcopal,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,religious_contributions_society,religious_contributions_society,7500,,"7,500",,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,230,,230,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Santee Sioux Agency,tribe,missionaries,missionaries,,,Rev. Sam'l D. Hinman.,,,manual_transcription,,334,,Santee Sioux agency (school: Episcopal),2
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,male,male,932,,932,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,female,female,1466,,"1,466",,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,population,population,2398,,"2,398",,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,schools,schools,1,,1,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,school_location,school_location,,,On reserve,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,scholars_male,scholars_male,43,,43,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,scholars_female,scholars_female,36,,36,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,NORTHERN,,Pawnee Agency‡,tribe,denomination,denomination,,,Friends,,,manual_transcription,,334,,Pawnee agency‡,1
+1870,education,124,SOUTHERN,,Creek Agency†,tribe,population,population,12294,,"12,294",,,manual_transcription,,334,,Creek agency†,1
+1870,education,124,SOUTHERN,,Cherokee Agency,tribe,population,population,14000,,"14,000",,,manual_transcription,,334,,Cherokee agency,1
+1870,education,124,SOUTHERN,,Choctaw and Chickasaw Agency,tribe,population,population,17000,,"17,000",,,manual_transcription,,334,,Choctaw and Chickasaw agency,1
+1870,education,124,SOUTHERN,,Seminole Agency§,tribe,population,population,2136,,"2,136",,,manual_transcription,,334,,Seminole agency§,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,male,male,1332,,"1,332",,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,female,female,1364,,"1,364",,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,population,population,2696,,"2,696",,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,schools,schools,5,,5,,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,school_location,school_location,,,"Oconto, Keshena, Red Springs, Episcopal Mission & Methodist Mission",,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,scholars_male,scholars_male,235,,235,,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,scholars_female,scholars_female,183,,183,,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,teachers_male,teachers_male,5,,5,,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,denomination,denomination,,,Presbyterian; Episcopal; Methodist,,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Green Bay Agency,tribe,missionaries,missionaries,,,"3. J. Slingerland, E. A. Goodnough, Thomas Orbison.",,,manual_transcription,,334,,Green Bay agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,male,male,2348,,"2,348",,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,female,female,2456,,"2,456",,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,population,population,4804,,"4,804",,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,wealth_individual_property,wealth_individual_property,286950,,"286,950",,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,schools,schools,26,,26,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,scholars_male,scholars_male,513,,513,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,scholars_female,scholars_female,513,,513,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,teachers_male,teachers_male,6,,6,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,teachers_female,teachers_female,26,,26,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,religious_contributions_society,religious_contributions_society,200,,200,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,500,,500,,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,New York Agency,tribe,missionaries,missionaries,,,"9. Rev. Geo. Ford, Rev. Asher Wright, Presbyterian; Rev. C. D. Burlingham, Methodist; Rev. Mr. Hull, Presbyterian; Rev. I. Howel, Methodist; Rev. Mr. Foster, Episcopal; Rev. Thomas Laforte, Methodist; Rev. H. H. Cutler, Baptist.",,,manual_transcription,,335,,New York agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,male,male,2951,,"2,951",,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,female,female,3416,,"3,416",,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,population,population,6367,,"6,367",,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,wealth_individual_property,wealth_individual_property,23000,,"23,000",,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,schools,schools,2,,2,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,school_location,school_location,,,White Earth and Leech Lake,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,scholars_male,scholars_male,35,,35,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,scholars_female,scholars_female,35,,35,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,denomination,denomination,,,Episcopal,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,religious_contributions_society,religious_contributions_society,400,,400,,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of the Mississippi Agency,tribe,missionaries,missionaries,,,"Rev. J. Johnson, Episcopal, and Rev. S. G. Wright, Congregational.",,,manual_transcription,,335,,Chippewas of the Mississippi agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Chippewa of Lake Superior,tribe,population,population,4757,"report_of_1869,report_of_1869","*‡4,757",,,manual_transcription,,335,,Chippewas of Lake Superior,1
+1870,education,124,INDEPENDENT AGENCIES,,Mackinac Agency,tribe,population,population,8099,"report_of_1869,report_of_1869","**8,099",,,manual_transcription,,335,,Mackinac agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Sac and Fox special Agency,tribe,male,male,140,,140,,,manual_transcription,,335,,Sac and Fox special agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Sac and Fox special Agency,tribe,female,female,155,,155,,,manual_transcription,,335,,Sac and Fox special agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Sac and Fox special Agency,tribe,population,population,295,,295,,,manual_transcription,,335,,Sac and Fox special agency,1
+1870,education,124,INDEPENDENT AGENCIES,,Winnebago and Pottawatomie special Agency,tribe,population,population,1693,,"1,693",,,manual_transcription,,335,,Winnebago and Pottawatomie special agency,1

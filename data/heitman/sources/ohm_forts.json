@@ -1,0 +1,2390 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-23T03:24:28Z",
+    "copyright": "The data included in this document is from www.openhistoricalmap.org. The data is made available under CC0."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2088640129,
+  "lat": 47.6588527,
+  "lon": -122.4144421,
+  "tags": {
+    "end_date": "2011-11-14",
+    "landuse": "military",
+    "military": "office",
+    "name": "Fort Lawton",
+    "start_date": "1897",
+    "wikidata": "Q5471489",
+    "wikipedia": "en:Fort Lawton"
+  }
+},
+{
+  "type": "node",
+  "id": 2091792784,
+  "lat": 27.6023769,
+  "lon": -82.7619219,
+  "tags": {
+    "end_date": "1901-03-01",
+    "historic": "fort",
+    "name": "Mellon Battery",
+    "source": "https://scholarcommons.usf.edu/cgi/viewcontent.cgi?article=1303&context=sunlandtribune;Location:OpenStreetMap"
+  }
+},
+{
+  "type": "node",
+  "id": 2091792785,
+  "lat": 27.6011861,
+  "lon": -82.7629431,
+  "tags": {
+    "end_date": "1904-08-01",
+    "historic": "fort",
+    "name": "Guy Howard Battery",
+    "source": "https://scholarcommons.usf.edu/cgi/viewcontent.cgi?article=1303&context=sunlandtribune;Location:OpenStreetMap"
+  }
+},
+{
+  "type": "node",
+  "id": 2093450281,
+  "lat": 39.7375934,
+  "lon": -75.5381784,
+  "tags": {
+    "end_date": "1664",
+    "historic": "fort",
+    "name": "Fort Christina",
+    "place": "town",
+    "source:1": "Johnson, Amandus. The Swedish Settlements on the Delaware 1638–1664 Volume I, 1911, 183-184.",
+    "start_date": "1638-03-29",
+    "wikidata": "Q2063470",
+    "wikipedia": "en:Fort Christina"
+  }
+},
+{
+  "type": "node",
+  "id": 2094518458,
+  "lat": 43.2242838,
+  "lon": -75.5021856,
+  "tags": {
+    "end_date": "1756-03",
+    "historic": "fort",
+    "name": "Fort Bull",
+    "note": "location approximate",
+    "start_date": "1755",
+    "wikidata": "Q5470865",
+    "wikipedia": "en:Fort Bull"
+  }
+},
+{
+  "type": "node",
+  "id": 2095947563,
+  "lat": 47.1054008,
+  "lon": -122.6434462,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Nisqually",
+    "start_date": "1843",
+    "wikidata": "Q3077966",
+    "wikipedia": "en:Fort Nisqually"
+  }
+},
+{
+  "type": "node",
+  "id": 2095947565,
+  "lat": 47.1095042,
+  "lon": -122.6645297,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Nisqually",
+    "start_date": "1833",
+    "wikidata": "Q3077966",
+    "wikipedia": "en:Fort Nisqually"
+  }
+},
+{
+  "type": "node",
+  "id": 2101307142,
+  "lat": 34.6775532,
+  "lon": -98.4064110,
+  "tags": {
+    "historic": "fort",
+    "military_service": "army",
+    "name": "Fort Sill",
+    "start_date": "1869"
+  }
+},
+{
+  "type": "node",
+  "id": 2101320596,
+  "lat": 35.5621724,
+  "lon": -98.0351412,
+  "tags": {
+    "end_date": "1908-02-24",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Reno",
+    "start_date": "1874-07-15"
+  }
+},
+{
+  "type": "node",
+  "id": 2101320599,
+  "lat": 35.5621160,
+  "lon": -98.0350423,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Reno",
+    "start_date": "1908-02-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2105928791,
+  "lat": 46.1882065,
+  "lon": -123.8274702,
+  "tags": {
+    "alt_name": "Fort George",
+    "historic": "fort",
+    "name": "Fort Astoria",
+    "start_date": "1811",
+    "wikidata": "Q3499810",
+    "wikipedia": "en:Fort Astoria"
+  }
+},
+{
+  "type": "node",
+  "id": 2106090333,
+  "lat": 29.1225000,
+  "lon": -89.1072222,
+  "tags": {
+    "historic": "fort",
+    "name": "La Balize",
+    "ruins": "yes",
+    "start_date": "1721",
+    "wikidata": "Q6461082",
+    "wikipedia": "en:La Balize, Louisiana"
+  }
+},
+{
+  "type": "node",
+  "id": 2109053755,
+  "lat": 35.0944724,
+  "lon": -98.4278687,
+  "tags": {
+    "end_date": "1869",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Cobb",
+    "source": "OHS",
+    "start_date": "1859"
+  }
+},
+{
+  "type": "node",
+  "id": 2111038078,
+  "lat": 34.0272624,
+  "lon": -95.2569546,
+  "tags": {
+    "end_date": "1854",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Towson",
+    "source": "OHS",
+    "start_date": "1824"
+  }
+},
+{
+  "type": "node",
+  "id": 2120988006,
+  "lat": 44.4586074,
+  "lon": -83.3627844,
+  "tags": {
+    "aeroway": "aerodrome",
+    "end_date": "1942-08-01",
+    "landuse": "military",
+    "military": "airfield",
+    "name": "Camp Skeel",
+    "source": "Wikipedia",
+    "start_date": "1931-11-01"
+  }
+},
+{
+  "type": "node",
+  "id": 2125335556,
+  "lat": 43.5545074,
+  "lon": -89.4323295,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Winnebago",
+    "start_date": "1828",
+    "start_date:source": "Wikipedia"
+  }
+},
+{
+  "type": "node",
+  "id": 2126957350,
+  "lat": 38.2676245,
+  "lon": -104.6107750,
+  "tags": {
+    "alt_name": "Fort Pueblo",
+    "amenity": "trading_post",
+    "end_date": "1854-12",
+    "historic": "fort",
+    "name": "El Pueblo",
+    "source:url": "https://en.wikipedia.org/wiki/El_Pueblo_(Colorado)",
+    "start_date": "1842",
+    "wikidata": "Q55610650",
+    "wikipedia": "en:El Pueblo (Colorado)"
+  }
+},
+{
+  "type": "node",
+  "id": 2132009279,
+  "lat": 32.7736307,
+  "lon": -79.9108770,
+  "tags": {
+    "end_date": "1804-09-07",
+    "historic": "fort",
+    "name": "Fort Pinckney",
+    "start_date": "1797",
+    "wikidata": "Q1049463",
+    "wikipedia": "en:Castle Pinckney"
+  }
+},
+{
+  "type": "node",
+  "id": 2134989743,
+  "lat": 38.2781432,
+  "lon": -105.1006954,
+  "tags": {
+    "alt_name": "Fort De Luc;Buzzard's Roost;Maurice's Fort;Crow's Nest",
+    "end_date": "1848",
+    "historic": "fort",
+    "name": "Fort DeLuc",
+    "note": "Dates on Wikipedia are incredibly vague",
+    "source:url": "https://en.wikipedia.org/wiki/Fort_Le_Duc",
+    "start_date": "1835"
+  }
+},
+{
+  "type": "node",
+  "id": 2135968963,
+  "lat": 38.0765370,
+  "lon": -84.4152269,
+  "tags": {
+    "end_date": "1782-08",
+    "end_date:source": "https://explorekyhistory.ky.gov/items/show/592",
+    "historic": "fort",
+    "name": "Bryan Station",
+    "start_date": "1776-04",
+    "start_date:source": "https://explorekyhistory.ky.gov/items/show/592"
+  }
+},
+{
+  "type": "node",
+  "id": 2141499468,
+  "lat": 31.6114186,
+  "lon": -93.4007350,
+  "tags": {
+    "end_date": "1846",
+    "historic": "fort",
+    "name": "Fort Jesup",
+    "note": "Abandoned in 1846; only kitchen remains; officer’s quarters reconstructed",
+    "ruins": "yes",
+    "source": "From January 26, 1836 Diary Entry",
+    "source:date": "1/26/1836",
+    "source:name": "From Virginia to Texas, 1835 by William Fairfax Gray",
+    "source:url": "https://theseusviewer.org/?iiif-content=https://tamulib-dc-labs.github.io/custom-iiif-manifests/manifests/gray-diary/gray-v3.json",
+    "start_date": "1822",
+    "wikidata": "Q3885416",
+    "wikipedia": "en:Fort Jesup"
+  }
+},
+{
+  "type": "node",
+  "id": 2142117492,
+  "lat": 40.6479478,
+  "lon": -89.6051150,
+  "tags": {
+    "end_date": "1680-04-16",
+    "historic": "fort",
+    "name": "Fort  de  Crevecoeur ?",
+    "source:url": "https://archive.org/stream/siteoffortdecr00illi/siteoffortdecr00illi_djvu.txt",
+    "start_date": "1680-01-15"
+  }
+},
+{
+  "type": "node",
+  "id": 2142117503,
+  "lat": 41.3213375,
+  "lon": -88.9901336,
+  "tags": {
+    "end_date": "1718",
+    "historic": "fort",
+    "name": "Fort Saint Louis du Rocher",
+    "start_date": "1683-03"
+  }
+},
+{
+  "type": "node",
+  "id": 2142117505,
+  "lat": 40.7178174,
+  "lon": -89.5601704,
+  "tags": {
+    "end_date": "1710",
+    "historic": "fort",
+    "name": "Fort St Louis du Pimiteoui ?",
+    "start_date": "1691"
+  }
+},
+{
+  "type": "node",
+  "id": 2142117506,
+  "lat": 40.6929087,
+  "lon": -89.5895000,
+  "tags": {
+    "end_date": "1815",
+    "historic": "fort",
+    "name": "Fort Clark",
+    "start_date": "1813"
+  }
+},
+{
+  "type": "node",
+  "id": 2144961076,
+  "lat": 31.5570506,
+  "lon": -91.4107074,
+  "tags": {
+    "end_date": "1729-11-28",
+    "historic": "fort",
+    "name": "Fort Rosalie",
+    "start_date": "1716",
+    "wikidata": "Q3078002",
+    "wikipedia": "en:Fort Rosalie"
+  }
+},
+{
+  "type": "node",
+  "id": 2144961350,
+  "lat": 32.4958456,
+  "lon": -90.7987079,
+  "tags": {
+    "end_date": "1729",
+    "historic": "fort",
+    "name": "Fort St. Pierre",
+    "source:name": "Wikipedia",
+    "start_date": "1719",
+    "wikidata": "Q5472082",
+    "wikipedia": "en:Fort St. Pierre Site"
+  }
+},
+{
+  "type": "node",
+  "id": 2150835609,
+  "lat": 40.5902115,
+  "lon": -105.0728479,
+  "tags": {
+    "end_date": "1866-09",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Camp Collins",
+    "source:url": "https://en.wikipedia.org/wiki/Camp_Collins",
+    "start_date": "1864-08-20"
+  }
+},
+{
+  "type": "node",
+  "id": 2180735023,
+  "lat": 47.6762111,
+  "lon": -117.4755781,
+  "tags": {
+    "construction_date": "1897",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort George Wright",
+    "start_date": "1899"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395559,
+  "lat": 30.3268419,
+  "lon": -87.2936647,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Cullum",
+    "start_date": "1898"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395560,
+  "lat": 30.3270551,
+  "lon": -87.2944284,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Sevier",
+    "start_date": "1898"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395561,
+  "lat": 30.3273418,
+  "lon": -87.2952622,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Van Swearingen",
+    "start_date": "1898"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395562,
+  "lat": 30.3280707,
+  "lon": -87.2961456,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Payne",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395563,
+  "lat": 30.3305809,
+  "lon": -87.2953109,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Trueman",
+    "start_date": "1905"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395625,
+  "lat": 30.3205319,
+  "lon": -87.2822820,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Cooper",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "node",
+  "id": 2183395653,
+  "lat": 30.3187643,
+  "lon": -87.2625190,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Langdon",
+    "start_date": "1923"
+  }
+},
+{
+  "type": "node",
+  "id": 2187772295,
+  "lat": 42.3983534,
+  "lon": -120.1375761,
+  "tags": {
+    "end_date": "1874",
+    "image": "https://commons.wikimedia.org/wiki/File:Fort_Warner,_Lake_County,_Oregon,_1873.jpg",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Camp Warner",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1867",
+    "wikidata": "Q5027661",
+    "wikipedia": "en:Camp Warner"
+  }
+},
+{
+  "type": "node",
+  "id": 2187923788,
+  "lat": 38.8406466,
+  "lon": -99.9779502,
+  "tags": {
+    "end_date": "1868",
+    "historic": "fort",
+    "name": "Fort Downer",
+    "start_date": "1867"
+  }
+},
+{
+  "type": "way",
+  "id": 198283339,
+  "center": {
+    "lat": 29.4243713,
+    "lon": -83.1356263
+  },
+  "tags": {
+    "end_date": "1850",
+    "military": "fort",
+    "name": "Fort Griffin",
+    "note": "dates approximate",
+    "source": "T11SR12E survey map of 1829",
+    "start_date": "1822"
+  }
+},
+{
+  "type": "way",
+  "id": 198283345,
+  "center": {
+    "lat": 29.9074503,
+    "lon": -82.7714735
+  },
+  "tags": {
+    "military": "fort",
+    "name": "Fort White",
+    "source": "T07SR15E survey map of 1826-1850"
+  }
+},
+{
+  "type": "way",
+  "id": 198308775,
+  "center": {
+    "lat": 42.6509070,
+    "lon": -73.7545011
+  },
+  "tags": {
+    "end_date": "1789",
+    "historic": "fort",
+    "license": "CC0",
+    "name": "Fort Fredrick",
+    "start_date": "1676",
+    "wikipedia": "en:Fort Frederick (Albany)"
+  }
+},
+{
+  "type": "way",
+  "id": 198309229,
+  "center": {
+    "lat": 42.6449154,
+    "lon": -73.7498126
+  },
+  "tags": {
+    "end_date": "1676",
+    "historic": "fort",
+    "material": "wood",
+    "name": "Fort Orange",
+    "note": "abandoned 1676, remnants were visible as late as 1812 although the bulk of the fort area ended up under Broadway and the Simon Dewitt mansion (later the Fort Orange Hotel)",
+    "start_date": "1624"
+  }
+},
+{
+  "type": "way",
+  "id": 198732406,
+  "center": {
+    "lat": 43.2234502,
+    "lon": -75.5020032
+  },
+  "tags": {
+    "construction:start_date": "1756-05",
+    "end_date": "1756-08-20",
+    "historic": "fort",
+    "name": "Fort Wood Creek",
+    "note": "location approximate",
+    "start_date": "1756-08"
+  }
+},
+{
+  "type": "way",
+  "id": 198811641,
+  "center": {
+    "lat": 41.4032045,
+    "lon": -73.9585076
+  },
+  "tags": {
+    "fort": "redoubt",
+    "historic": "fort",
+    "name": "Redoubt 7",
+    "start_date": "1778"
+  }
+},
+{
+  "type": "way",
+  "id": 198811642,
+  "center": {
+    "lat": 41.3900647,
+    "lon": -73.9638662
+  },
+  "tags": {
+    "historic": "fort",
+    "image:0": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ft._Putnam%27s_West_Wall_and_Guns_May_2010.JPG",
+    "image:0:caption": "Fort Putnam's west wall and guns, facing the Hudson River, looking south, 1 May 2010",
+    "image:0:license": "CC-BY-SA-3.0",
+    "name": "Fort Putnam",
+    "start_date": "1778",
+    "wikidata": "Q5471878",
+    "wikipedia": "en:Fort Putnam"
+  }
+},
+{
+  "type": "way",
+  "id": 198831457,
+  "center": {
+    "lat": 48.7807140,
+    "lon": -122.5504794
+  },
+  "tags": {
+    "building": "fort",
+    "end_date": "1860",
+    "fixme": "rersurvey",
+    "historic": "fort",
+    "name": "Fort Bellingham",
+    "start_date": "1856",
+    "wikidata": "Q5470799",
+    "wikipedia": "en:Fort Bellingham"
+  }
+},
+{
+  "type": "way",
+  "id": 198832318,
+  "center": {
+    "lat": 48.4643289,
+    "lon": -123.0203397
+  },
+  "tags": {
+    "building": "fort",
+    "end_date": "1895",
+    "fortwiki": "http://www.fortwiki.com/American_Camp",
+    "historic": "fort",
+    "start_date": "1865",
+    "wikipedia": "en:Pig War (1859)"
+  }
+},
+{
+  "type": "way",
+  "id": 198832327,
+  "center": {
+    "lat": 48.4632690,
+    "lon": -123.0159592
+  },
+  "tags": {
+    "embankment": "yes",
+    "end_date": "1895",
+    "fortwiki": "http://www.fortwiki.com/American_Camp",
+    "historic": "fort",
+    "start_date": "1865",
+    "wikipedia": "en:Pig War (1859)"
+  }
+},
+{
+  "type": "way",
+  "id": 198836932,
+  "center": {
+    "lat": 41.3436997,
+    "lon": -72.0934127
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Trumbull",
+    "start_date": "1839",
+    "wikidata": "Q5472197",
+    "wikimedia_commons": "2013-07-28_Fort_Trumbull_-_Thames_Baseball_Club.jpg",
+    "wikipedia": "en:Fort Trumbull"
+  }
+},
+{
+  "type": "way",
+  "id": 199393790,
+  "center": {
+    "lat": 34.7846056,
+    "lon": -92.3063135
+  },
+  "tags": {
+    "admin_level": "2",
+    "base_function": "headquarters",
+    "end_date": "1925",
+    "end_date:edtf": "1925~",
+    "end_date:raw": "~1925",
+    "fixme": "Need to confirm end date.",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "Army",
+    "name": "Fort Logan H Roots",
+    "start_date": "1893"
+  }
+},
+{
+  "type": "way",
+  "id": 199427396,
+  "center": {
+    "lat": 38.9002639,
+    "lon": -101.5585399
+  },
+  "tags": {
+    "end_date": "1886",
+    "end_date:edtf": "1886",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Wallace",
+    "source": "USGS topographic maps",
+    "start_date:edtf": "1865",
+    "wikidata": "Q5472234",
+    "wikipedia": "en:Fort Wallace"
+  }
+},
+{
+  "type": "way",
+  "id": 199433200,
+  "center": {
+    "lat": 37.8267227,
+    "lon": -122.4229895
+  },
+  "tags": {
+    "end_date": "1933",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Alcatraz",
+    "start_date": "1859",
+    "wikidata": "Q4712966",
+    "wikipedia": "en:Fort Alcatraz"
+  }
+},
+{
+  "type": "way",
+  "id": 199443125,
+  "center": {
+    "lat": 37.7824844,
+    "lon": -122.5053912
+  },
+  "tags": {
+    "end_date": "1948",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Miley",
+    "start_date": "1899",
+    "wikidata": "Q5471680",
+    "wikipedia": "en:Fort Miley Military Reservation"
+  }
+},
+{
+  "type": "way",
+  "id": 199444326,
+  "center": {
+    "lat": 37.8063291,
+    "lon": -122.4289986
+  },
+  "tags": {
+    "end_date": "1970",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Mason",
+    "start_date": "1912"
+  }
+},
+{
+  "type": "way",
+  "id": 199601778,
+  "center": {
+    "lat": 37.4447423,
+    "lon": -122.1877250
+  },
+  "tags": {
+    "addr:city": "Menlo Park",
+    "addr:state": "CA",
+    "description": "Camp Fremont trained approximately 43,000 soldiers here during its two year time of operation. At it's peak the camp contained more than 6000 tents and 1000 temporary buildings, as well as some 10,000 horses and mules.",
+    "end_date": "1919-10-01",
+    "landuse": "military",
+    "military": "training_area",
+    "name": "Camp Fremont",
+    "source": "https://en.wikipedia.org/wiki/Camp_Fremont",
+    "start_date": "1917-07-01"
+  }
+},
+{
+  "type": "way",
+  "id": 199857599,
+  "center": {
+    "lat": 37.9640737,
+    "lon": -89.9068001
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1790",
+    "historic": "fort",
+    "name": "Fort Kaskaskia",
+    "start_date": "1759-01-01",
+    "wikidata": "Q8564751",
+    "wikipedia": "en:Fort Kaskaskia State Historic Site"
+  }
+},
+{
+  "type": "way",
+  "id": 199857605,
+  "center": {
+    "lat": 38.0845762,
+    "lon": -90.1582000
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort de Chartres",
+    "start_date": "1754-01-01",
+    "wikidata": "Q3078159",
+    "wikipedia": "en:Fort de Chartres"
+  }
+},
+{
+  "type": "way",
+  "id": 199857606,
+  "center": {
+    "lat": 37.1430780,
+    "lon": -88.7118258
+  },
+  "tags": {
+    "building": "yes",
+    "description": "reproduction of original Fort Massac built in the 1970's",
+    "historic": "fort",
+    "start_date": "1970-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 199857607,
+  "center": {
+    "lat": 37.1424742,
+    "lon": -88.7125372
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Massac",
+    "start_date": "1794-01-01",
+    "wikidata": "Q3077937",
+    "wikipedia": "en:Fort Massac"
+  }
+},
+{
+  "type": "way",
+  "id": 199954677,
+  "center": {
+    "lat": 34.0288937,
+    "lon": -95.2564977
+  },
+  "tags": {
+    "end_date": "1854",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Towson",
+    "source": "OHS",
+    "start_date": "1824"
+  }
+},
+{
+  "type": "way",
+  "id": 199989053,
+  "center": {
+    "lat": 47.5834613,
+    "lon": -122.5284980
+  },
+  "tags": {
+    "building": "barracks",
+    "fixme:sd": "Needs research for the proper start_date value",
+    "military": "barracks",
+    "name": "Fort Ward Barracks",
+    "start_date": "1844-02-29",
+    "start_date:source": "arbitrary & needs validation; date selected as roughly aligning with the settling of Bainbridge"
+  }
+},
+{
+  "type": "way",
+  "id": 200177982,
+  "center": {
+    "lat": 34.5890075,
+    "lon": -104.0083350
+  },
+  "tags": {
+    "aeroway": "aerodrome",
+    "end_date": "1968-12-31",
+    "landuse": "military",
+    "military": "airfield",
+    "name": "Fort Sumner Auxiallry Airfield 5",
+    "source": "http://www.airfields-freeman.com/NM/Airfields_NM_E.htm",
+    "start_date": "1943-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 200451904,
+  "center": {
+    "lat": 40.4416232,
+    "lon": -80.0109442
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1758-11-25",
+    "historic": "fort",
+    "name": "Fort Duquesne",
+    "start_date": "1754",
+    "wikidata": "Q209679",
+    "wikipedia": "en:Fort Duquesne"
+  }
+},
+{
+  "type": "way",
+  "id": 200514297,
+  "center": {
+    "lat": 39.0998541,
+    "lon": -84.5048471
+  },
+  "tags": {
+    "end_date": "1806",
+    "fixme": "Outline is a very rough estimate",
+    "historic": "fort",
+    "name": "Fort Washington",
+    "source": "https://www.google.com/books/edition/Ohio_Lands_and_Their_Subdivision/HiApAAAAYAAJ?q=&gbpv=1#f=false",
+    "start_date": "1789",
+    "wikidata": "Q5472252",
+    "wikipedia": "en:Fort Washington (Ohio)"
+  }
+},
+{
+  "type": "way",
+  "id": 200580307,
+  "center": {
+    "lat": 43.1453798,
+    "lon": -91.9395406
+  },
+  "tags": {
+    "end_date": "1849-02-24",
+    "historic": "fort",
+    "name": "Fort Atkinson",
+    "source:name": "Wikipedia",
+    "start_date": "1842-10"
+  }
+},
+{
+  "type": "way",
+  "id": 200935760,
+  "center": {
+    "lat": 36.6036932,
+    "lon": -121.9114681
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1800",
+    "historic": "fort",
+    "name": "El Presidio Real Del San Carlos de Monterey",
+    "source": "Monterey Presidio",
+    "source:name": "Military Museum",
+    "source:url": "https://www.militarymuseum.org/PSCM.html",
+    "start_date": "1770"
+  }
+},
+{
+  "type": "way",
+  "id": 200935761,
+  "center": {
+    "lat": 36.6039295,
+    "lon": -121.9115187
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1826",
+    "historic": "fort",
+    "name": "El Presidio Real Del San Carlos de Monterey",
+    "source": "Monterey Presidio",
+    "source:name": "Military Museum",
+    "source:url": "https://www.militarymuseum.org/PSCM.html",
+    "start_date": "1800"
+  }
+},
+{
+  "type": "way",
+  "id": 200935762,
+  "center": {
+    "lat": 36.6039551,
+    "lon": -121.9116638
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1900",
+    "historic": "fort",
+    "name": "Monterey Presidio",
+    "source": "Monterey Presidio",
+    "source:name": "Military Museum",
+    "source:url": "https://www.militarymuseum.org/PSCM.html",
+    "start_date": "1826"
+  }
+},
+{
+  "type": "way",
+  "id": 200956212,
+  "center": {
+    "lat": 36.1805230,
+    "lon": -115.1337484
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Old Mormon Fort",
+    "start_date": "1972-02-01"
+  }
+},
+{
+  "type": "way",
+  "id": 201071114,
+  "center": {
+    "lat": 38.0474051,
+    "lon": -84.4770712
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1866",
+    "historic": "fort",
+    "name": "Fort Crittenden",
+    "source": "Lexington, Kentucky and its Defences",
+    "source:date": "June 1865",
+    "source:name": "Office U.S. Engineers",
+    "source:url": "https://catalog.archives.gov/id/301095149",
+    "start_date": "1864"
+  }
+},
+{
+  "type": "way",
+  "id": 201071115,
+  "center": {
+    "lat": 38.0489460,
+    "lon": -84.5144600
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1866",
+    "historic": "fort",
+    "name": "Fort Clay",
+    "source": "Lexington, Kentucky and its Defences",
+    "source:date": "June 1865",
+    "source:name": "Office U.S. Engineers",
+    "source:url": "https://catalog.archives.gov/id/301095149",
+    "start_date": "1863"
+  }
+},
+{
+  "type": "way",
+  "id": 201263392,
+  "center": {
+    "lat": 33.9624229,
+    "lon": -81.0378759
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1756",
+    "historic": "fort",
+    "military_service": "army",
+    "name": "New Fort Congaree",
+    "start_date": "1748"
+  }
+},
+{
+  "type": "way",
+  "id": 201266654,
+  "center": {
+    "lat": 33.9403199,
+    "lon": -81.0274045
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1721",
+    "historic": "fort",
+    "military_service": "army",
+    "name": "Old Fort Congaree",
+    "start_date": "1718"
+  }
+},
+{
+  "type": "way",
+  "id": 201480644,
+  "center": {
+    "lat": 30.6995263,
+    "lon": -81.4436400
+  },
+  "tags": {
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Clinch Military Reservation",
+    "start_date": "1847"
+  }
+},
+{
+  "type": "way",
+  "id": 201822973,
+  "center": {
+    "lat": 36.4920928,
+    "lon": -87.8559130
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Donelson",
+    "start_date": "1862",
+    "wikidata": "Q5471076",
+    "wikipedia": "en:Fort Donelson"
+  }
+},
+{
+  "type": "way",
+  "id": 201825337,
+  "center": {
+    "lat": 37.1340081,
+    "lon": -88.4016721
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Smith",
+    "start_date": "1861"
+  }
+},
+{
+  "type": "way",
+  "id": 201826523,
+  "center": {
+    "lat": 31.5490863,
+    "lon": -87.5067437
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Claiborne",
+    "source:name": "USGS 3DEP",
+    "start_date": "1813",
+    "wikidata": "Q105070561",
+    "wikipedia": "en:Fort Claiborne"
+  }
+},
+{
+  "type": "way",
+  "id": 201895916,
+  "center": {
+    "lat": 29.1880550,
+    "lon": -82.0827106
+  },
+  "tags": {
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort King",
+    "source": "https://en.wikipedia.org/wiki/Fort_King",
+    "start_date": "1827"
+  }
+},
+{
+  "type": "way",
+  "id": 202064330,
+  "center": {
+    "lat": 47.9876134,
+    "lon": -104.0005959
+  },
+  "tags": {
+    "end_date": "1895-10-01",
+    "end_date:source": "Wikipedia",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Buford",
+    "start_date": "1866",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q13634816",
+    "wikipedia": "en:Fort Buford"
+  }
+},
+{
+  "type": "way",
+  "id": 202218712,
+  "center": {
+    "lat": 42.8730320,
+    "lon": -97.5000881
+  },
+  "tags": {
+    "end_date": "1880",
+    "end_date:source": "arbitrary",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Yankton",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1862",
+    "start_date:source": "Wikipedia"
+  }
+},
+{
+  "type": "way",
+  "id": 202415624,
+  "center": {
+    "lat": 40.9429614,
+    "lon": -102.3807524
+  },
+  "tags": {
+    "end_date": "1871",
+    "end_date:source": "Wikipedia",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Sedgwick",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1864",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q55138682",
+    "wikipedia": "en:Fort Sedgwick"
+  }
+},
+{
+  "type": "way",
+  "id": 202421695,
+  "center": {
+    "lat": 42.2025531,
+    "lon": -104.5577848
+  },
+  "tags": {
+    "end_date": "1890",
+    "end_date:source": "Wikipedia",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Laramie",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1849",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q67202805",
+    "wikipedia": "en:Fort Laramie National Historic Site"
+  }
+},
+{
+  "type": "way",
+  "id": 202422024,
+  "center": {
+    "lat": 41.1444249,
+    "lon": -102.9717370
+  },
+  "tags": {
+    "end_date": "1890",
+    "end_date:source": "arbitrary",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Sidney",
+    "start_date": "1867",
+    "start_date:source": "approximate"
+  }
+},
+{
+  "type": "way",
+  "id": 202439041,
+  "center": {
+    "lat": 38.8578579,
+    "lon": -76.9817267
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1925",
+    "historic": "fort",
+    "start_date": "1861-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 202439702,
+  "center": {
+    "lat": 38.9521588,
+    "lon": -77.0781751
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1895-12-31",
+    "historic": "fort",
+    "name": "Fort Reno",
+    "start_date": "1861-08-01"
+  }
+},
+{
+  "type": "way",
+  "id": 202439703,
+  "center": {
+    "lat": 38.9633570,
+    "lon": -77.0509334
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Reno",
+    "start_date": "1861-01-01"
+  }
+},
+{
+  "type": "way",
+  "id": 202443078,
+  "center": {
+    "lat": 39.0936421,
+    "lon": -97.6820279
+  },
+  "tags": {
+    "building": "yes",
+    "description": "location is approximate",
+    "end_date": "1870",
+    "end_date:source": "approximate",
+    "historic": "fort",
+    "name": "Fort Solomon",
+    "start_date": "1864",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q5472065",
+    "wikipedia": "en:Fort Solomon"
+  }
+},
+{
+  "type": "way",
+  "id": 202447739,
+  "center": {
+    "lat": 33.2062893,
+    "lon": -87.5322644
+  },
+  "tags": {
+    "alt_name": "Tuscaloosa Armory",
+    "end_date": "1981",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort W. W. Brandon Armory",
+    "source:1:url": "http://cartweb.geography.ua.edu/lizardtech/iserv/calcrgn?cat=Special%20Topics&item=Aerials/Tuscaloosa/Tuscaloosa%20University%20of%20Alabama%20East%201974.jp2&wid=1000&hei=900&rops=item(Name,Description),cat(Name,Description)&style=default/view.xsl&plugin",
+    "source:name": "Historical marker DB",
+    "source:url": "https://www.hmdb.org/m.asp?m=235520",
+    "start_date": "1938"
+  }
+},
+{
+  "type": "way",
+  "id": 202452360,
+  "center": {
+    "lat": 39.0516531,
+    "lon": -96.7628014
+  },
+  "tags": {
+    "aeroway": "aerodrome",
+    "landuse": "military",
+    "military": "airfield",
+    "name": "Fort Riley Flying Field",
+    "start_date": "1921",
+    "start_date:source": "Wikipedia"
+  }
+},
+{
+  "type": "way",
+  "id": 205072099,
+  "center": {
+    "lat": 42.5038359,
+    "lon": -108.6812836
+  },
+  "tags": {
+    "end_date": "1878",
+    "end_date:source": "Wikipedia",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Camp Stambaugh",
+    "source:name": "Wikipedia",
+    "start_date": "1870-06",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q5027609",
+    "wikipedia": "en:Camp Stambaugh (Wyoming)"
+  }
+},
+{
+  "type": "way",
+  "id": 205108592,
+  "center": {
+    "lat": 37.8435165,
+    "lon": -94.7045724
+  },
+  "tags": {
+    "end_date": "1853",
+    "end_date:source": "Wikipedia",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Scott",
+    "source:name": "Bing",
+    "start_date": "1842",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q5472003",
+    "wikipedia": "en:Fort Scott National Historic Site"
+  }
+},
+{
+  "type": "way",
+  "id": 205115233,
+  "center": {
+    "lat": 37.8203563,
+    "lon": -94.2914208
+  },
+  "tags": {
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Camp Clark",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1908",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q130633448",
+    "wikipedia": "en:Camp Clark, Missouri"
+  }
+},
+{
+  "type": "way",
+  "id": 205163113,
+  "center": {
+    "lat": 41.8882380,
+    "lon": -87.6245195
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1812",
+    "historic": "fort",
+    "name": "Fort Dearborn",
+    "start_date": "1800"
+  }
+},
+{
+  "type": "way",
+  "id": 205196750,
+  "center": {
+    "lat": 30.3270016,
+    "lon": -87.2904540
+  },
+  "tags": {
+    "building": "yes",
+    "height": "11",
+    "historic": "fort",
+    "name": "Fort Pickens",
+    "start_date": "1834"
+  }
+},
+{
+  "type": "way",
+  "id": 205196752,
+  "center": {
+    "lat": 30.3280666,
+    "lon": -87.2904818
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1899-06-20",
+    "height": "11",
+    "historic": "fort",
+    "start_date": "1834"
+  }
+},
+{
+  "type": "way",
+  "id": 205196753,
+  "center": {
+    "lat": 30.3213425,
+    "lon": -87.2849196
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery 234",
+    "start_date": "1943"
+  }
+},
+{
+  "type": "way",
+  "id": 205196754,
+  "center": {
+    "lat": 30.3188347,
+    "lon": -87.2625030
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "start_date": "1943"
+  }
+},
+{
+  "type": "way",
+  "id": 205265719,
+  "center": {
+    "lat": 42.4291243,
+    "lon": -122.8730475
+  },
+  "tags": {
+    "end_date": "1946-04",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Camp White",
+    "start_date": "1942-09-15",
+    "wikidata": "Q5027679",
+    "wikipedia": "en:Camp White"
+  }
+},
+{
+  "type": "way",
+  "id": 205426609,
+  "center": {
+    "lat": 36.7539738,
+    "lon": -102.9262724
+  },
+  "tags": {
+    "alt_name": "Camp Nichols",
+    "end_date": "1865-09",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Nichols",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1865-05",
+    "wikidata": "Q785384",
+    "wikipedia": "en:Camp Nichols"
+  }
+},
+{
+  "type": "way",
+  "id": 205427556,
+  "center": {
+    "lat": 35.9037575,
+    "lon": -105.0149383
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "start_date": "1863"
+  }
+},
+{
+  "type": "way",
+  "id": 205427557,
+  "center": {
+    "lat": 35.9076444,
+    "lon": -105.0130083
+  },
+  "tags": {
+    "end_date": "1891",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Union",
+    "start_date": "1863",
+    "wikidata": "Q623124",
+    "wikipedia": "en:Fort Union National Monument"
+  }
+},
+{
+  "type": "way",
+  "id": 205427558,
+  "center": {
+    "lat": 35.9041863,
+    "lon": -105.0334394
+  },
+  "tags": {
+    "end_date": "1863",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Union",
+    "start_date": "1851"
+  }
+},
+{
+  "type": "way",
+  "id": 205450115,
+  "center": {
+    "lat": 37.7311851,
+    "lon": -99.9371394
+  },
+  "tags": {
+    "end_date": "1882",
+    "end_date:source": "Wikipedia",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Dodge",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1865",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q3887900",
+    "wikipedia": "en:Fort Dodge, Kansas"
+  }
+},
+{
+  "type": "way",
+  "id": 205452673,
+  "center": {
+    "lat": 37.0245157,
+    "lon": -99.7656573
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Cimarron Redoubt",
+    "source:name": "USGS 3DEP;Wikipedia",
+    "start_date": "1870",
+    "wikidata": "Q5120099",
+    "wikipedia": "en:Cimarron Redoubt"
+  }
+},
+{
+  "type": "way",
+  "id": 205452681,
+  "center": {
+    "lat": 37.2617513,
+    "lon": -99.8043507
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Bear Creek Redoubt",
+    "source:name": "Bing;Wikipedia",
+    "start_date": "1870",
+    "wikidata": "Q48847196",
+    "wikipedia": "en:Bear Creek Redoubt"
+  }
+},
+{
+  "type": "way",
+  "id": 205759681,
+  "center": {
+    "lat": 38.0747730,
+    "lon": -103.1320894
+  },
+  "tags": {
+    "end_date": "1897",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Lyon",
+    "source:name": "Bing;USGS Topographic Maps",
+    "start_date": "1867",
+    "start_date:source": "https://en.wikipedia.org/wiki/Fort_Lyon"
+  }
+},
+{
+  "type": "way",
+  "id": 205759682,
+  "center": {
+    "lat": 38.0937110,
+    "lon": -102.7604805
+  },
+  "tags": {
+    "description": "Walls built by US Army in 1860 around pre-existing earlier trading post",
+    "historic": "fort",
+    "name": "Bent's New Fort",
+    "source:name": "USGS 3DEP;USGS Topographic Maps",
+    "start_date": "1860",
+    "start_date:source": "https://en.wikipedia.org/wiki/Bent's_New_Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 205759683,
+  "center": {
+    "lat": 38.0958042,
+    "lon": -102.7728676
+  },
+  "tags": {
+    "end_date": "1867",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Lyon",
+    "source:name": "USGS Topographic Maps",
+    "start_date": "1862",
+    "start_date:source": "https://en.wikipedia.org/wiki/Fort_Lyon"
+  }
+},
+{
+  "type": "way",
+  "id": 205769327,
+  "center": {
+    "lat": 38.7109143,
+    "lon": -98.1606265
+  },
+  "tags": {
+    "end_date": "1872-10-05",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Harker",
+    "source:name": "Wikipedia",
+    "source:url": "https://en.wikipedia.org/wiki/Fort_Harker_(Kansas)",
+    "start_date": "1867-06",
+    "wikidata": "Q5471295",
+    "wikipedia": "en:Fort Harker (Kansas)"
+  }
+},
+{
+  "type": "way",
+  "id": 205769328,
+  "center": {
+    "lat": 38.6893639,
+    "lon": -98.1700565
+  },
+  "tags": {
+    "description": "Location is Approximate",
+    "end_date": "1867",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Ellsworth",
+    "source:name": "USGS 3DEP",
+    "start_date": "1864",
+    "wikidata": "Q5471126",
+    "wikipedia": "en:Fort Ellsworth (Kansas)"
+  }
+},
+{
+  "type": "way",
+  "id": 205769329,
+  "center": {
+    "lat": 38.3664634,
+    "lon": -98.7141053
+  },
+  "tags": {
+    "end_date": "1869",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Zarah",
+    "start_date": "1866",
+    "start_date:source": "Wikipedia",
+    "wikidata": "Q5472436",
+    "wikipedia": "en:Fort Zarah"
+  }
+},
+{
+  "type": "way",
+  "id": 205769331,
+  "center": {
+    "lat": 38.8622486,
+    "lon": -99.3433347
+  },
+  "tags": {
+    "end_date": "1889-11-08",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Hays",
+    "source:name": "Bing",
+    "start_date": "1867-06-23",
+    "wikidata": "Q5471315",
+    "wikipedia": "en:Fort Hays"
+  }
+},
+{
+  "type": "way",
+  "id": 205769335,
+  "center": {
+    "lat": 38.7980460,
+    "lon": -99.0821719
+  },
+  "tags": {
+    "end_date": "1867-06",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Hays",
+    "source:name": "USGS 3DEP;approximate",
+    "source:url": "https://en.wikipedia.org/wiki/Fort_Hays",
+    "start_date": "1866-10"
+  }
+},
+{
+  "type": "way",
+  "id": 205769336,
+  "center": {
+    "lat": 38.7985319,
+    "lon": -99.0708784
+  },
+  "tags": {
+    "end_date": "1866-03-05",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Fletcher",
+    "source:name": "USGS 3DEP;approximate",
+    "source:url": "https://en.wikipedia.org/wiki/Fort_Hays",
+    "start_date": "1865-10-11"
+  }
+},
+{
+  "type": "relation",
+  "id": 2690937,
+  "center": {
+    "lat": 40.7041682,
+    "lon": -74.0140302
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1788",
+    "historic": "fort",
+    "name": "Fort George",
+    "start_date": "1783",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2690938,
+  "center": {
+    "lat": 40.7041682,
+    "lon": -74.0140302
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1783",
+    "historic": "fort",
+    "name": "Fort William Henry",
+    "start_date": "1691",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2690939,
+  "center": {
+    "lat": 40.7041682,
+    "lon": -74.0140302
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1691",
+    "historic": "fort",
+    "name": "Fort James",
+    "start_date": "1674",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2690940,
+  "center": {
+    "lat": 40.7041682,
+    "lon": -74.0140302
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1674",
+    "historic": "fort",
+    "name": "Fort William Hendrick",
+    "start_date": "1673",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2690941,
+  "center": {
+    "lat": 40.7041682,
+    "lon": -74.0140302
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1673",
+    "historic": "fort",
+    "name": "Fort James",
+    "start_date": "1664",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2690942,
+  "center": {
+    "lat": 40.7041682,
+    "lon": -74.0140302
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1664",
+    "historic": "fort",
+    "name": "Fort Amsterdam",
+    "start_date": "1626",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2691395,
+  "center": {
+    "lat": 40.7034611,
+    "lon": -74.0167608
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1823",
+    "historic": "fort",
+    "name": "Castle Clinton",
+    "start_date": "1810",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2691689,
+  "center": {
+    "lat": 29.8978277,
+    "lon": -81.3114928
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Castillo de San Marcos",
+    "start_date": "1695",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2694022,
+  "center": {
+    "lat": 40.6928428,
+    "lon": -74.0193405
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Castle Williams",
+    "start_date": "1811",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2694061,
+  "center": {
+    "lat": 40.7034611,
+    "lon": -74.0167608
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Castle Clinton",
+    "start_date": "1942",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2694879,
+  "center": {
+    "lat": 43.2637307,
+    "lon": -73.5830958
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Edward",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697424,
+  "center": {
+    "lat": 40.6914456,
+    "lon": -74.0159921
+  },
+  "tags": {
+    "building": "yes",
+    "end_date": "1904",
+    "historic": "fort",
+    "name": "Fort Columbus",
+    "start_date": "1806",
+    "type": "multipolygon",
+    "wikidata": "Q5470967",
+    "wikipedia": "en:Fort Jay"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697425,
+  "center": {
+    "lat": 40.6892388,
+    "lon": -74.0445336
+  },
+  "tags": {
+    "building": "yes",
+    "building:colour": "#C1BA9D",
+    "building:material": "stone",
+    "height": "10",
+    "historic": "fort",
+    "name": "Fort Wood",
+    "start_date": "1811",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697426,
+  "center": {
+    "lat": 40.6914456,
+    "lon": -74.0159921
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Jay",
+    "start_date": "1905",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697921,
+  "center": {
+    "lat": 43.8417615,
+    "lon": -73.3876996
+  },
+  "tags": {
+    "end_date": "1909",
+    "historic": "fort",
+    "name": "Fort Ticonderoga",
+    "ruins": "yes",
+    "start_date": "1781",
+    "type": "multipolygon",
+    "wikidata": "Q1438776",
+    "wikipedia": "en:Fort Ticonderoga"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697922,
+  "center": {
+    "lat": 43.8417615,
+    "lon": -73.3876996
+  },
+  "tags": {
+    "end_date": "1759",
+    "historic": "fort",
+    "name": "Fort Carillon",
+    "start_date": "1755",
+    "type": "multipolygon",
+    "wikidata": "Q1438776",
+    "wikipedia": "en:Fort Ticonderoga"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697923,
+  "center": {
+    "lat": 43.8417615,
+    "lon": -73.3876996
+  },
+  "tags": {
+    "end_date": "1781",
+    "historic": "fort",
+    "name": "Fort Ticonderoga",
+    "start_date": "1759",
+    "type": "multipolygon",
+    "wikidata": "Q1438776",
+    "wikipedia": "en:Fort Ticonderoga"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697931,
+  "center": {
+    "lat": 44.0286702,
+    "lon": -73.4293851
+  },
+  "tags": {
+    "end_date": "1773",
+    "historic": "fort",
+    "name": "Fort Crown Point",
+    "start_date": "1759",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697932,
+  "center": {
+    "lat": 44.0286702,
+    "lon": -73.4293851
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Crown Point",
+    "ruins": "yes",
+    "start_date": "1773",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697933,
+  "center": {
+    "lat": 44.0303459,
+    "lon": -73.4261825
+  },
+  "tags": {
+    "historic": "fort",
+    "image:0": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Crown_Pt_NY_foreground_French_Fort_St_Frederic.jpg",
+    "image:0:caption": "Crown Point, NY, foreground: French Fort St. Frédéric",
+    "image:0:license": "Public Domain",
+    "name": "Fort Saint-Frédéric",
+    "ruins": "yes",
+    "start_date": "1759",
+    "type": "multipolygon",
+    "wikidata": "Q3078036",
+    "wikipedia": "en:Fort Saint-Frédéric"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697934,
+  "center": {
+    "lat": 44.0303459,
+    "lon": -73.4261825
+  },
+  "tags": {
+    "end_date": "1759",
+    "historic": "fort",
+    "image:0": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Crown_Pt_NY_foreground_French_Fort_St_Frederic.jpg",
+    "image:0:caption": "Crown Point, NY, foreground: French Fort St. Frédéric",
+    "image:0:license": "Public Domain",
+    "name": "Fort Saint-Frédéric",
+    "start_date": "1734",
+    "type": "multipolygon",
+    "wikidata": "Q3078036",
+    "wikipedia": "en:Fort Saint-Frédéric"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697969,
+  "center": {
+    "lat": 43.4202666,
+    "lon": -73.7110238
+  },
+  "tags": {
+    "end_date": "1955",
+    "end_date_edtf": "1950/1959",
+    "historic": "fort",
+    "name": "Fort William Henry",
+    "ruins": "yes",
+    "start_date": "1757-08-09",
+    "type": "multipolygon",
+    "wikidata": "Q519254",
+    "wikipedia": "en:Fort William Henry"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697970,
+  "center": {
+    "lat": 43.4202666,
+    "lon": -73.7110238
+  },
+  "tags": {
+    "end_date": "1757-08-09",
+    "historic": "fort",
+    "name": "Fort William Henry",
+    "start_date": "1755",
+    "type": "multipolygon",
+    "wikidata": "Q519254",
+    "wikipedia": "en:Fort William Henry"
+  }
+},
+{
+  "type": "relation",
+  "id": 2697975,
+  "center": {
+    "lat": 42.6772931,
+    "lon": -74.3019531
+  },
+  "tags": {
+    "end_date": "1785",
+    "historic": "fort",
+    "name": "Lower Fort",
+    "start_date": "1777",
+    "type": "multipolygon",
+    "wikidata": "Q7085110",
+    "wikipedia": "en:Old Stone Fort (Schoharie, New York)"
+  }
+},
+{
+  "type": "relation",
+  "id": 2698037,
+  "center": {
+    "lat": 43.4166630,
+    "lon": -73.4874657
+  },
+  "tags": {
+    "end_date": "1777",
+    "historic": "fort",
+    "name": "Fort Anne",
+    "start_date": "1711",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2741712,
+  "center": {
+    "lat": 34.6785833,
+    "lon": -98.4113506
+  },
+  "tags": {
+    "end_date": "1906-01-01",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Sill",
+    "source": "USGS",
+    "start_date": "1869",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2741713,
+  "center": {
+    "lat": 34.7027285,
+    "lon": -98.5191381
+  },
+  "tags": {
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Sill",
+    "start_date": "1906-01-01",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2741760,
+  "center": {
+    "lat": 35.5513530,
+    "lon": -98.0277624
+  },
+  "tags": {
+    "end_date": "1908-02-24",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Reno",
+    "start_date": "1874-07-15",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2741761,
+  "center": {
+    "lat": 35.5513530,
+    "lon": -98.0277624
+  },
+  "tags": {
+    "end_date": "1933-04-04",
+    "landuse": "military",
+    "military": "base",
+    "name": "Fort Reno Quartermaster Remount Depot",
+    "start_date": "1908-02-24",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2741762,
+  "center": {
+    "lat": 35.5586534,
+    "lon": -98.0277906
+  },
+  "tags": {
+    "end_date": "1949-01-01",
+    "landuse": "military",
+    "military": "base",
+    "military_service": "army",
+    "name": "Fort Reno Quartermaster Remount Depot",
+    "start_date": "1933-04-04",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2796084,
+  "center": {
+    "lat": 38.5723182,
+    "lon": -121.4712090
+  },
+  "tags": {
+    "building": "yes",
+    "height": "5.5",
+    "historic": "fort",
+    "levels": "2",
+    "material": "adobe",
+    "name": "Sutter's Fort",
+    "operator": "John Sutter",
+    "source": "Wikipedia",
+    "start_date": "1839",
+    "type": "multipolygon",
+    "wikidata": "Q2792626",
+    "wikipedia": "en:Sutter's Fort"
+  }
+},
+{
+  "type": "relation",
+  "id": 2871735,
+  "center": {
+    "lat": 47.8213082,
+    "lon": -110.6636027
+  },
+  "tags": {
+    "charge": "15.00 USD",
+    "email": "office@fortbentonmuseums.com",
+    "end_date": "1900",
+    "fee": "yes",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Old Fort Benton",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "reservation": "no",
+    "start_date": "1846",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "version": "1",
+    "website": "http://www.fortbentonmuseums.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 2931847,
+  "center": {
+    "lat": 38.0405282,
+    "lon": -103.4295962
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Bent's Old Fort",
+    "operator": "National Park Service",
+    "start_date": "1976",
+    "start_date:edtf": "1976",
+    "start_date:source": "https://en.wikipedia.org/wiki/Bent%27s_Old_Fort_National_Historic_Site",
+    "type": "multipolygon",
+    "wikidata": "Q120405",
+    "wikipedia": "en:Bent's Old Fort National Historic Site"
+  }
+},
+{
+  "type": "relation",
+  "id": 2931848,
+  "center": {
+    "lat": 38.0405282,
+    "lon": -103.4295962
+  },
+  "tags": {
+    "end_date": "1849",
+    "end_date:edtf": "1849",
+    "end_date:source": "https://en.wikipedia.org/wiki/Bent%27s_Old_Fort_National_Historic_Site",
+    "historic": "fort",
+    "name": "Bent's Old Fort",
+    "start_date": "1833",
+    "start_date:edtf": "1833",
+    "start_date:source": "https://en.wikipedia.org/wiki/Bent%27s_Old_Fort_National_Historic_Site",
+    "type": "multipolygon",
+    "wikidata": "Q120405",
+    "wikipedia": "en:Bent's Old Fort National Historic Site"
+  }
+}
+
+  ]
+}

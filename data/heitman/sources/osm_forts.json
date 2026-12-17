@@ -1,0 +1,8893 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-23T03:32:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 140982962,
+  "lat": 37.8016381,
+  "lon": -122.4746105,
+  "tags": {
+    "ele": "71",
+    "gnis:feature_id": "1658567",
+    "historic": "fort",
+    "name": "Fort Winfield Scott",
+    "wikidata": "Q122566778"
+  }
+},
+{
+  "type": "node",
+  "id": 150966904,
+  "lat": 45.6535676,
+  "lon": -121.9190810,
+  "tags": {
+    "access": "private",
+    "ele": "26",
+    "gnis:feature_id": "1504971",
+    "historic": "fort",
+    "name": "Fort Raines"
+  }
+},
+{
+  "type": "node",
+  "id": 153914052,
+  "lat": 27.5861442,
+  "lon": -81.1603453,
+  "tags": {
+    "ele": "16",
+    "gnis:feature_id": "294777",
+    "historic": "fort",
+    "name": "Fort Kissimmee",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 153923179,
+  "lat": 31.8908351,
+  "lon": -81.1960562,
+  "tags": {
+    "access": "customers",
+    "ele": "4",
+    "gnis:feature_id": "355879",
+    "historic": "fort",
+    "name": "Fort McAllister"
+  }
+},
+{
+  "type": "node",
+  "id": 154051253,
+  "lat": 35.6388264,
+  "lon": -83.4742024,
+  "tags": {
+    "ele": "1006",
+    "fixme": "confirm location if possible.",
+    "gnis:feature_id": "1315069",
+    "historic": "fort",
+    "name": "Fort Harry",
+    "source": "NPS",
+    "wikidata": "Q122594941"
+  }
+},
+{
+  "type": "node",
+  "id": 158652377,
+  "lat": 39.0781622,
+  "lon": -78.3255596,
+  "tags": {
+    "ele": "203",
+    "gnis:feature_id": "1496257",
+    "historic": "fort",
+    "name": "Stephens Fort",
+    "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 356709726,
+  "lat": 27.5070331,
+  "lon": -99.5216764,
+  "tags": {
+    "access": "yes",
+    "ele": "128",
+    "gnis:feature_id": "1378313",
+    "historic": "fort",
+    "name": "Fort McIntosh",
+    "start_date": "1849",
+    "wikidata": "Q5471628"
+  }
+},
+{
+  "type": "node",
+  "id": 356846708,
+  "lat": 32.0362857,
+  "lon": -100.2474242,
+  "tags": {
+    "access": "yes",
+    "contact:website": "https://fortchadbourne.org",
+    "ele": "605",
+    "gnis:feature_id": "2028364",
+    "historic": "fort",
+    "name": "Fort Chadbourne"
+  }
+},
+{
+  "type": "node",
+  "id": 357741191,
+  "lat": 42.8110085,
+  "lon": -72.5283197,
+  "tags": {
+    "gnis:feature_id": "1917861",
+    "historic": "fort",
+    "name": "Hinsdale Raceway",
+    "was:leisure": "pitch",
+    "was:sport": "dog_racing",
+    "wikidata": "Q14935716",
+    "wikipedia": "en:Hinsdale Greyhound Park"
+  }
+},
+{
+  "type": "node",
+  "id": 368052016,
+  "lat": 43.0030556,
+  "lon": -74.3708333,
+  "tags": {
+    "amenity": "prison",
+    "ele": "230",
+    "gnis:feature_id": "2416753",
+    "historic": "fort",
+    "name": "Fulton County Jail (historic)",
+    "note": "This is both a former fort and a former prison, I'm not sure what it is now.",
+    "old_name": "Fort Johnstown",
+    "source": "USGS Geonames",
+    "wikidata": "Q5508419",
+    "wikipedia": "en:Fulton County Jail (Johnstown, New York)"
+  }
+},
+{
+  "type": "node",
+  "id": 368159966,
+  "lat": 30.8878795,
+  "lon": -102.8756957,
+  "tags": {
+    "addr:state": "TX",
+    "ele": "895",
+    "gnis:feature_id": "2014526",
+    "historic": "fort",
+    "name": "Historic Fort Stockton",
+    "source": "USGS Geonames",
+    "wikidata": "Q107322778"
+  }
+},
+{
+  "type": "node",
+  "id": 369044908,
+  "lat": 40.6861727,
+  "lon": -73.5303675,
+  "tags": {
+    "addr:state": "NY",
+    "ele": "11",
+    "gnis:feature_id": "2512045",
+    "historic": "fort",
+    "landuse": "military",
+    "name": "Bellmore Maintenance Facility"
+  }
+},
+{
+  "type": "node",
+  "id": 667201582,
+  "lat": 46.2844682,
+  "lon": -124.0660440,
+  "tags": {
+    "bunker_type": "pillbox",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery 247",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "1975-08-15",
+    "protection_title": "Washington State Parks",
+    "ref:nrhp": "75001864",
+    "source": "local_knowledge",
+    "source_ref": "https://catalog.archives.gov/id/75612869"
+  }
+},
+{
+  "type": "node",
+  "id": 1052984614,
+  "lat": 32.8446578,
+  "lon": -115.6922515,
+  "tags": {
+    "historic": "fort",
+    "name": "Site of Fort Romulado Pacheco",
+    "note": "Plaque has been stolen",
+    "ref": "California Registered Historical Landmark 944"
+  }
+},
+{
+  "type": "node",
+  "id": 1148222790,
+  "lat": 42.3298322,
+  "lon": -70.9559361,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Strong",
+    "source": "bing",
+    "wikidata": "Q5472138"
+  }
+},
+{
+  "type": "node",
+  "id": 1148222839,
+  "lat": 42.3003162,
+  "lon": -70.9301516,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Andrews",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1207643511,
+  "lat": 37.8552631,
+  "lon": -122.4344417,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Drew",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1243877574,
+  "lat": 37.8352929,
+  "lon": -122.4729631,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Cavallo",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485099,
+  "lat": 37.8020072,
+  "lon": -122.4618405,
+  "tags": {
+    "access": "private",
+    "historic": "fort",
+    "name": "Battery Blaney",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485117,
+  "lat": 37.7949447,
+  "lon": -122.4745880,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery McKinnon-Stotsenberg",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485130,
+  "lat": 37.7997984,
+  "lon": -122.4774577,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Saffold",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485137,
+  "lat": 37.8013922,
+  "lon": -122.4768041,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Dynamite",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485175,
+  "lat": 37.8023372,
+  "lon": -122.4778172,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery West",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485194,
+  "lat": 37.8024898,
+  "lon": -122.4721800,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Howe-Wagner",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278485223,
+  "lat": 37.8024476,
+  "lon": -122.4641655,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Sherwood",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1278512853,
+  "lat": 37.8081678,
+  "lon": -122.4757517,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Lancaster",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 1399391654,
+  "lat": 44.4681158,
+  "lon": -68.8118687,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Pownall",
+    "ruins": "yes",
+    "source": "Bing",
+    "wikidata": "Q5471870",
+    "wikipedia": "en:Fort Pownall"
+  }
+},
+{
+  "type": "node",
+  "id": 1756443400,
+  "lat": 44.4530080,
+  "lon": -94.7342761,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Ridgely"
+  }
+},
+{
+  "type": "node",
+  "id": 1942351975,
+  "lat": 40.5606353,
+  "lon": -73.8877616,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Construction 220",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2000414695,
+  "lat": 44.8312660,
+  "lon": -92.9711450,
+  "tags": {
+    "historic": "fort",
+    "name": "Cottage Grove Armory - Minnesota National Guard"
+  }
+},
+{
+  "type": "node",
+  "id": 2459691639,
+  "lat": 48.4638866,
+  "lon": -123.0207391,
+  "tags": {
+    "access": "yes",
+    "alt_name": "Camp San Juan Island",
+    "historic": "fort",
+    "name": "American Camp",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 3615177024,
+  "lat": 37.5305257,
+  "lon": -84.6779648,
+  "tags": {
+    "historic": "fort",
+    "name": "Site of Historic Stanford Fort",
+    "note": "Historic fort replica, still under construction"
+  }
+},
+{
+  "type": "node",
+  "id": 4002975486,
+  "lat": 45.4937127,
+  "lon": -73.5847409,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort La Montagne",
+    "wikidata": "Q3078306",
+    "wikipedia": "fr:Fort de la Montagne"
+  }
+},
+{
+  "type": "node",
+  "id": 4239526821,
+  "lat": 40.3579336,
+  "lon": -80.6133085,
+  "tags": {
+    "addr:city": "Steubenville",
+    "addr:housenumber": "120",
+    "addr:postcode": "43952",
+    "addr:state": "OH",
+    "addr:street": "South 3rd Street",
+    "historic": "fort",
+    "name": "Fort Steuben",
+    "tourism": "attraction",
+    "website": "https://www.oldfortsteuben.com/",
+    "wikidata": "Q5472108",
+    "wikipedia": "en:Fort Steuben"
+  }
+},
+{
+  "type": "node",
+  "id": 4595580291,
+  "lat": 25.7763389,
+  "lon": -80.2016657,
+  "tags": {
+    "alt_name": "Old Fort Dallas",
+    "historic": "fort",
+    "name": "Fort Dallas",
+    "wikidata": "Q3077836",
+    "wikipedia": "en:Fort Dallas"
+  }
+},
+{
+  "type": "node",
+  "id": 5077750811,
+  "lat": 35.8607602,
+  "lon": -84.5291988,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Southwest Point",
+    "website": "http://www.southwestpoint.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5361391858,
+  "lat": 46.2808335,
+  "lon": -124.0546500,
+  "tags": {
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Guenther",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "1975-08-15",
+    "protection_title": "Washington State Parks",
+    "ref:nrhp": "75001864",
+    "source_ref": "https://catalog.archives.gov/id/75612869",
+    "start_date": "1918"
+  }
+},
+{
+  "type": "node",
+  "id": 5700467963,
+  "lat": 38.7358531,
+  "lon": -77.5166032,
+  "tags": {
+    "access": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/99001004",
+    "historic": "fort",
+    "name": "Cannon Branch Redoubt",
+    "ref:nrhp": "99001004",
+    "ruins": "yes",
+    "start_date": "1863...1864",
+    "wikidata": "Q16851563",
+    "wikipedia": "en:Cannon Branch Fort"
+  }
+},
+{
+  "type": "node",
+  "id": 5774403706,
+  "lat": 41.2035175,
+  "lon": -72.1157753,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Michie",
+    "type": "fortifications",
+    "wikidata": "Q5471676",
+    "wikipedia": "en:Fort Michie"
+  }
+},
+{
+  "type": "node",
+  "id": 5774408710,
+  "lat": 41.1842959,
+  "lon": -72.1876850,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Terry",
+    "wikidata": "Q5472172",
+    "wikipedia": "en:Fort Terry"
+  }
+},
+{
+  "type": "node",
+  "id": 6053164323,
+  "lat": 36.3229546,
+  "lon": -86.6900811,
+  "tags": {
+    "historic": "fort",
+    "inscription": "Mansker's Fort"
+  }
+},
+{
+  "type": "node",
+  "id": 6168936981,
+  "lat": 38.3132404,
+  "lon": -79.3826603,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Edward Johnson (1862)",
+    "old_name": "Fort Edward Johnson (1862)",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6184536652,
+  "lat": 43.6251661,
+  "lon": -70.2116311,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Hobart"
+  }
+},
+{
+  "type": "node",
+  "id": 6184536653,
+  "lat": 43.6240015,
+  "lon": -70.2102620,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Sullivan"
+  }
+},
+{
+  "type": "node",
+  "id": 6184536654,
+  "lat": 43.6232569,
+  "lon": -70.2095810,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery DeHart"
+  }
+},
+{
+  "type": "node",
+  "id": 6184536655,
+  "lat": 43.6224490,
+  "lon": -70.2098048,
+  "tags": {
+    "historic": "fort",
+    "inscription": "Battery Blair was completed in 1903. It was named for Francis P. Blair Jr. a veteran of the Mexican and Civil Wars who rose to rank of major general and later represented Missouri in the U.S. Senate. The Battery consisted of two twelve-inch guns, the larg",
+    "name": "Battery Blair"
+  }
+},
+{
+  "type": "node",
+  "id": 6184829348,
+  "lat": 43.6270993,
+  "lon": -70.2130022,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Keyes"
+  }
+},
+{
+  "type": "node",
+  "id": 6184830170,
+  "lat": 43.6208359,
+  "lon": -70.2103333,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Garesche"
+  }
+},
+{
+  "type": "node",
+  "id": 6254896744,
+  "lat": 33.7890664,
+  "lon": -89.7675076,
+  "tags": {
+    "historic": "fort",
+    "name": "Confederate fort"
+  }
+},
+{
+  "type": "node",
+  "id": 6254915993,
+  "lat": 33.7987473,
+  "lon": -89.7705960,
+  "tags": {
+    "historic": "fort",
+    "name": "Confederate redoubt"
+  }
+},
+{
+  "type": "node",
+  "id": 6392735520,
+  "lat": 33.7448941,
+  "lon": -118.4070650,
+  "tags": {
+    "bunker_type": "gun_emplacement",
+    "historic": "fort",
+    "landuse": "military",
+    "name": "Battery Barnes 240",
+    "website": "http://www.ftmac.org/Battery240.htm"
+  }
+},
+{
+  "type": "node",
+  "id": 6517942833,
+  "lat": 39.1291388,
+  "lon": -77.5843568,
+  "tags": {
+    "access": "private",
+    "historic": "fort",
+    "name": "Fort Johnston",
+    "ruins": "yes",
+    "wikidata": "Q14712329",
+    "wikipedia": "en:Fort Johnston (Leesburg, Virginia)"
+  }
+},
+{
+  "type": "node",
+  "id": 6546583181,
+  "lat": 44.5661515,
+  "lon": -68.8024269,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Knox",
+    "start_date": "1844",
+    "wikidata": "Q4492003",
+    "wikipedia": "en:Fort Knox (Maine)"
+  }
+},
+{
+  "type": "node",
+  "id": 6550530688,
+  "lat": 35.3192566,
+  "lon": -104.9477283,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Hatch",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6652440571,
+  "lat": 35.5156748,
+  "lon": -108.5879859,
+  "tags": {
+    "construction_date": "1868",
+    "end_date": "1993",
+    "historic": "fort",
+    "name": "Fort Wingate Army Depot"
+  }
+},
+{
+  "type": "node",
+  "id": 6778556804,
+  "lat": 48.3646436,
+  "lon": -122.5346657,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Fort Whitman",
+    "wikidata": "Q22073415",
+    "wikipedia": "en:Fort Whitman"
+  }
+},
+{
+  "type": "node",
+  "id": 6781451898,
+  "lat": 48.2174779,
+  "lon": -122.7617588,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Ebey"
+  }
+},
+{
+  "type": "node",
+  "id": 6781451899,
+  "lat": 48.1568656,
+  "lon": -122.6770130,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Fort Casey",
+    "wikidata": "Q261208",
+    "wikipedia": "en:Fort Casey"
+  }
+},
+{
+  "type": "node",
+  "id": 7084187057,
+  "lat": 42.5086353,
+  "lon": -70.8415081,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Sewall"
+  }
+},
+{
+  "type": "node",
+  "id": 7101728774,
+  "lat": 37.7964147,
+  "lon": -84.5967182,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Putnam"
+  }
+},
+{
+  "type": "node",
+  "id": 7101728775,
+  "lat": 37.7986486,
+  "lon": -84.5983651,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Jackson"
+  }
+},
+{
+  "type": "node",
+  "id": 7101737386,
+  "lat": 37.7965970,
+  "lon": -84.5933547,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Pope"
+  }
+},
+{
+  "type": "node",
+  "id": 7101737387,
+  "lat": 37.7969869,
+  "lon": -84.5897338,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Taylor"
+  }
+},
+{
+  "type": "node",
+  "id": 7101737388,
+  "lat": 37.7943545,
+  "lon": -84.5882854,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort McKee"
+  }
+},
+{
+  "type": "node",
+  "id": 7101737392,
+  "lat": 37.7899800,
+  "lon": -84.5874015,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Jones"
+  }
+},
+{
+  "type": "node",
+  "id": 7103222611,
+  "lat": 27.6011817,
+  "lon": -82.7630061,
+  "tags": {
+    "access": "yes",
+    "defensive_works": "battery",
+    "description": "Artillery Battery \"Howard\"",
+    "historic": "fort",
+    "name": "Battery Howard",
+    "ruins": "yes",
+    "wikipedia": "en:Egmont Key Light"
+  }
+},
+{
+  "type": "node",
+  "id": 7260068189,
+  "lat": 36.2755948,
+  "lon": -105.5785474,
+  "tags": {
+    "alt_name": "Cantonment Burgwin",
+    "historic": "fort",
+    "name": "Fort Burgwin"
+  }
+},
+{
+  "type": "node",
+  "id": 7344912210,
+  "lat": 42.5271310,
+  "lon": -70.8669864,
+  "tags": {
+    "description": "The fort site, which occupies roughly two acres, commands the western approach to the Harbor. The present structures were built in 1863 by the Department of War. Previously forts were built here in 1644, 1706, and 1794.",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Pickering",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "Town of Salem, Massachusetts",
+    "ref:nrhp": "73000320",
+    "source_ref": "https://catalog.archives.gov/id/63795033",
+    "start_date": "1863"
+  }
+},
+{
+  "type": "node",
+  "id": 7551926551,
+  "lat": 40.0371533,
+  "lon": -77.3392261,
+  "tags": {
+    "description": "POW camp during WWII",
+    "historic": "fort",
+    "name": "Camp Michaux"
+  }
+},
+{
+  "type": "node",
+  "id": 7606427444,
+  "lat": 42.4409509,
+  "lon": -107.2211085,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Seminoe"
+  }
+},
+{
+  "type": "node",
+  "id": 7616159719,
+  "lat": 42.3203532,
+  "lon": -70.9278038,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Warren",
+    "wikidata": "Q2287837",
+    "wikipedia": "en:Fort Warren (Massachusetts)"
+  }
+},
+{
+  "type": "node",
+  "id": 7616223314,
+  "lat": 42.3304596,
+  "lon": -70.9554761,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Basinger",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 7616223316,
+  "lat": 42.3284849,
+  "lon": -70.9569640,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Smyth",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 7616223317,
+  "lat": 42.3297526,
+  "lon": -70.9552809,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Hitchcock",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 7616223318,
+  "lat": 42.3301588,
+  "lon": -70.9563419,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Drum",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 7616223319,
+  "lat": 42.3259396,
+  "lon": -70.9598339,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Stevens",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 7616223320,
+  "lat": 42.3296042,
+  "lon": -70.9550304,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Ward",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 7693232933,
+  "lat": 40.0473008,
+  "lon": -78.7630754,
+  "tags": {
+    "alt_name": "Fort Duart",
+    "historic": "fort",
+    "name": "Fort Dewart",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7907263229,
+  "lat": 32.7548637,
+  "lon": -117.1974555,
+  "tags": {
+    "building:use": "public",
+    "historic": "fort",
+    "name": "Plaza de las Armas",
+    "wikidata": "Q123000211"
+  }
+},
+{
+  "type": "node",
+  "id": 8397883013,
+  "lat": 41.5951689,
+  "lon": -70.9090519,
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Milliken",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 8455898653,
+  "lat": 32.0822441,
+  "lon": -81.0362065,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Jackson"
+  }
+},
+{
+  "type": "node",
+  "id": 8557269003,
+  "lat": 32.0409964,
+  "lon": -80.9866882,
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 8636437116,
+  "lat": 32.7626756,
+  "lon": -79.8396741,
+  "tags": {
+    "description": "Historical manmade hill/bunker. Largest terrain feature in area by far. Locally known as Mount Sullivan.",
+    "historic": "fort",
+    "loc_name": "Mount Sullivan",
+    "name": "Battery Capron"
+  }
+},
+{
+  "type": "node",
+  "id": 9012640535,
+  "lat": 36.7950685,
+  "lon": -76.4336927,
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 9023060788,
+  "lat": 35.8530008,
+  "lon": -86.4122847,
+  "tags": {
+    "historic": "fort",
+    "name": "Fortress Rosecrans"
+  }
+},
+{
+  "type": "node",
+  "id": 9589860176,
+  "lat": 28.9421578,
+  "lon": -95.3002549,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Velasco",
+    "source_ref": "http://fortvelasco.org/wp-content/uploads/2013/08/Fort-Velasco-Park_Page_2.jpg",
+    "website": "https://www.fortvelasco.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 9664486739,
+  "lat": 37.8022630,
+  "lon": -122.4652281,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Baldwin",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 9776711464,
+  "lat": 41.2542377,
+  "lon": -72.0303154,
+  "tags": {
+    "defensive_works": "battery",
+    "ele": "02",
+    "gnis:feature_id": "2090452",
+    "historic": "fort",
+    "name": "Battery Dutton (historical)"
+  }
+},
+{
+  "type": "node",
+  "id": 9790933786,
+  "lat": 41.5915616,
+  "lon": -85.0321421,
+  "tags": {
+    "group_only": "yes",
+    "historic": "fort",
+    "name": "Fort Cooper",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 9811237939,
+  "lat": 43.4166838,
+  "lon": -73.4876306,
+  "tags": {
+    "disused:man_made": "water_well",
+    "historic": "fort",
+    "name": "Fort Anne",
+    "ohm:name": "Fort Anne"
+  }
+},
+{
+  "type": "node",
+  "id": 9846279909,
+  "lat": 43.6763279,
+  "lon": -70.0978397,
+  "tags": {
+    "abandoned": "yes",
+    "historic": "fort",
+    "name": "Jewell Island Military Reservation",
+    "note": "access at own risk"
+  }
+},
+{
+  "type": "node",
+  "id": 9859474754,
+  "lat": 43.0516001,
+  "lon": -70.7202318,
+  "tags": {
+    "building": "ruins",
+    "historic": "fort",
+    "name": "Fort Dearborn"
+  }
+},
+{
+  "type": "node",
+  "id": 9913555057,
+  "lat": 45.9506123,
+  "lon": -77.2707582,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort William",
+    "source": "NRCan-CanVec-10.0",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 10270733535,
+  "lat": 48.4323357,
+  "lon": -123.4503614,
+  "tags": {
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Lower Battery",
+    "start_date": "1895"
+  }
+},
+{
+  "type": "node",
+  "id": 10270745801,
+  "lat": 48.4327566,
+  "lon": -123.4542682,
+  "tags": {
+    "access": "customers",
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Upper Battery",
+    "start_date": "1895"
+  }
+},
+{
+  "type": "node",
+  "id": 10270775820,
+  "lat": 48.4311179,
+  "lon": -123.4516495,
+  "tags": {
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Belmont Battery",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "node",
+  "id": 10683608963,
+  "lat": 35.8783375,
+  "lon": -84.3232159,
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 10739428835,
+  "lat": 48.5312506,
+  "lon": -67.4559350,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Matapeguia"
+  }
+},
+{
+  "type": "node",
+  "id": 10777037531,
+  "lat": 37.8892805,
+  "lon": -84.2586533,
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 10851158514,
+  "lat": 33.7119914,
+  "lon": -118.2959581,
+  "tags": {
+    "addr:state": "CA",
+    "building": "bunker",
+    "ele": "74",
+    "gnis:feature_id": "1733508",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "military": "bunker",
+    "name": "Fort MacArthur Museum",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-10-16",
+    "protection_title": "Fort MacArthur Museum Association",
+    "ref:nrhp": "74000526",
+    "source": "USGS Geonames",
+    "source_ref": "https://catalog.archives.gov/id/123858951",
+    "start_date": "1916",
+    "tourism": "museum",
+    "website": "http://ftmac.org/",
+    "wikidata": "Q5471564"
+  }
+},
+{
+  "type": "node",
+  "id": 11244299927,
+  "lat": 25.4339815,
+  "lon": -103.7535231,
+  "tags": {
+    "historic": "fort",
+    "name": "El Cuartel 1892"
+  }
+},
+{
+  "type": "node",
+  "id": 11244724661,
+  "lat": 38.8308084,
+  "lon": -77.1025176,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Fort Ward - Northwest Bastion"
+  }
+},
+{
+  "type": "node",
+  "id": 11329442811,
+  "lat": 33.9668664,
+  "lon": -82.5739671,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort James"
+  }
+},
+{
+  "type": "node",
+  "id": 11388313607,
+  "lat": 32.9247955,
+  "lon": -79.5869325,
+  "tags": {
+    "access": "yes",
+    "fixme": "not super sure of how best to map this or the history of the fort",
+    "historic": "fort",
+    "name": "Old Fort"
+  }
+},
+{
+  "type": "node",
+  "id": 11401424222,
+  "lat": 48.4207693,
+  "lon": -123.4015106,
+  "tags": {
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Golf Hill Battery"
+  }
+},
+{
+  "type": "node",
+  "id": 11743351247,
+  "lat": 36.7120584,
+  "lon": -82.7375711,
+  "tags": {
+    "historic": "fort",
+    "name": "The Wilderness Road Blockhouse"
+  }
+},
+{
+  "type": "node",
+  "id": 11865366691,
+  "lat": 25.6737876,
+  "lon": -100.3424971,
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 11933257297,
+  "lat": 28.1491120,
+  "lon": -82.2197074,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Foster State Historic Site"
+  }
+},
+{
+  "type": "node",
+  "id": 12003646664,
+  "lat": 43.7459899,
+  "lon": -79.1921421,
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 12095759236,
+  "lat": 42.0985050,
+  "lon": -71.8466243,
+  "tags": {
+    "historic": "fort",
+    "name": "Huguenot Fort",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12108692001,
+  "lat": 40.5622640,
+  "lon": -73.8817159,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Fergusson",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12295270908,
+  "lat": 27.5144990,
+  "lon": -99.5227399,
+  "tags": {
+    "historic": "fort",
+    "image": "https://texashistory.unt.edu/ark:/67531/metapth677258/m1/1/high_res_d/",
+    "name": "Star Fort, Fort McIntosh",
+    "source": "https://texashistory.unt.edu/ark:/67531/metapth677258/#coverage-map;https://www.laredo.edu/about/;https://scholarworks.sfasu.edu/cgi/viewcontent.cgi?article=1323&context=ita",
+    "start_date": "1850s"
+  }
+},
+{
+  "type": "node",
+  "id": 12310567656,
+  "lat": 44.2294379,
+  "lon": -76.4794598,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Market Street Battery"
+  }
+},
+{
+  "type": "node",
+  "id": 12388782761,
+  "lat": 26.2326764,
+  "lon": -111.3982528,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "historic:civilization": "nueva_españa",
+    "name": "San Bruno",
+    "ruins": "fort"
+  }
+},
+{
+  "type": "node",
+  "id": 12552437010,
+  "lat": 38.4179735,
+  "lon": -78.9358092,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Fort Harrison"
+  }
+},
+{
+  "type": "node",
+  "id": 12557130801,
+  "lat": 31.1804612,
+  "lon": -87.8379259,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Mims"
+  }
+},
+{
+  "type": "node",
+  "id": 12599781909,
+  "lat": 43.6132569,
+  "lon": -80.0856085,
+  "tags": {
+    "addr:housenumber": "14045",
+    "building": "bunker",
+    "historic": "fort",
+    "name": "Blockhouse"
+  }
+},
+{
+  "type": "node",
+  "id": 12603839002,
+  "lat": 32.3160950,
+  "lon": -90.8985211,
+  "tags": {
+    "historic": "fort",
+    "name": "South Fort"
+  }
+},
+{
+  "type": "node",
+  "id": 12654372248,
+  "lat": 44.0245020,
+  "lon": -73.4323124,
+  "tags": {
+    "historic": "fort",
+    "name": "Gage's Redoubt"
+  }
+},
+{
+  "type": "node",
+  "id": 12654372249,
+  "lat": 44.0215724,
+  "lon": -73.4283872,
+  "tags": {
+    "historic": "fort",
+    "name": "Historic Redoubt"
+  }
+},
+{
+  "type": "node",
+  "id": 12674230238,
+  "lat": 38.2363768,
+  "lon": -94.4409808,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Africa (Toothman Farm)",
+    "start_date": "1862"
+  }
+},
+{
+  "type": "node",
+  "id": 12757400243,
+  "lat": 32.7736672,
+  "lon": -79.9109396,
+  "tags": {
+    "access": "no",
+    "disused:tourism": "attraction",
+    "historic": "fort",
+    "historic:civilization": "modern",
+    "name": "Castle Pinckney",
+    "ref:nrhp": "70000574",
+    "ruins": "fort",
+    "start_date": "1808",
+    "wikidata": "Q1049463",
+    "wikimedia_commons": "File:Castle-pinckney-cruise-ship-sc1.jpg",
+    "wikipedia": "en:Castle Pinckney"
+  }
+},
+{
+  "type": "node",
+  "id": 12837061606,
+  "lat": 37.9943165,
+  "lon": -85.9427099,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Duffield"
+  }
+},
+{
+  "type": "node",
+  "id": 12874023528,
+  "lat": 41.5219816,
+  "lon": -71.7777060,
+  "tags": {
+    "historic": "fort",
+    "name": "H. Cushman Anthony Stockade"
+  }
+},
+{
+  "type": "node",
+  "id": 13336758266,
+  "lat": 38.5376445,
+  "lon": -79.7734583,
+  "tags": {
+    "historic": "fort",
+    "name": "Camp Bartow Historic Site"
+  }
+},
+{
+  "type": "node",
+  "id": 13459421648,
+  "lat": 32.7571429,
+  "lon": -117.1942223,
+  "tags": {
+    "historic": "fort",
+    "memorial": "plaque",
+    "name": "Fort Stockton"
+  }
+},
+{
+  "type": "node",
+  "id": 13465419213,
+  "lat": 38.9157892,
+  "lon": -85.2797125,
+  "tags": {
+    "historic": "fort",
+    "name": "Buchanan's Station"
+  }
+},
+{
+  "type": "node",
+  "id": 13472639549,
+  "lat": 39.6960787,
+  "lon": -105.7281309,
+  "tags": {
+    "historic": "fort",
+    "name": "Brewery Spring"
+  }
+},
+{
+  "type": "node",
+  "id": 13833342792,
+  "lat": 39.7726883,
+  "lon": -94.8628793,
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Smtih"
+  }
+},
+{
+  "type": "node",
+  "id": 13938746641,
+  "lat": 41.2952528,
+  "lon": -73.9250585,
+  "tags": {
+    "historic": "fort",
+    "name": "East Redoubt"
+  }
+},
+{
+  "type": "node",
+  "id": 13956609502,
+  "lat": 41.2951575,
+  "lon": -73.9293485,
+  "tags": {
+    "historic": "fort",
+    "name": "West Redoubt"
+  }
+},
+{
+  "type": "node",
+  "id": 14080633452,
+  "lat": 38.7894612,
+  "lon": -77.4277805,
+  "tags": {
+    "historic": "fort",
+    "wikidata": "Q14560090",
+    "wikipedia": "en:\"A\" Fort and Battery Hill Redoubt-Camp Early"
+  }
+},
+{
+  "type": "node",
+  "id": 14350735429,
+  "lat": 30.3268715,
+  "lon": -87.2937041,
+  "tags": {
+    "access": "no",
+    "historic": "fort",
+    "name": "Battery Cullum"
+  }
+},
+{
+  "type": "node",
+  "id": 14350735430,
+  "lat": 30.3271070,
+  "lon": -87.2945418,
+  "tags": {
+    "access": "no",
+    "historic": "fort",
+    "name": "Battery Servier"
+  }
+},
+{
+  "type": "node",
+  "id": 14350839723,
+  "lat": 30.3234572,
+  "lon": -87.2793659,
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Worth"
+  }
+},
+{
+  "type": "way",
+  "id": 30793947,
+  "center": {
+    "lat": 41.0849961,
+    "lon": -85.1364912
+  },
+  "tags": {
+    "addr:city": "Fort Wayne",
+    "addr:housenumber": "1201, 1249",
+    "addr:postcode": "46805",
+    "addr:street": "Spy Run Avenue",
+    "historic": "fort",
+    "leisure": "park",
+    "loc_name": "Fort Wayne",
+    "name": "Fort Wayne",
+    "name:es": "Fortaleza Wayne",
+    "name:etymology:wikidata": "Q574116",
+    "name:etymology:wikipedia": "en:Anthony Wayne",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "ruins": "no",
+    "start_date": "1976-7-4",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikimedia_commons": "File:Historic Fort Wayne, Fort Wayne, Indiana, May 2014.jpg",
+    "wikipedia": "en:Fort Wayne (fort)"
+  }
+},
+{
+  "type": "way",
+  "id": 35098857,
+  "center": {
+    "lat": 40.6066942,
+    "lon": -74.0564610
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Catlin",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35098861,
+  "center": {
+    "lat": 40.6035457,
+    "lon": -74.0539503
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Turnbull",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35098919,
+  "center": {
+    "lat": 40.6043278,
+    "lon": -74.0542019
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Bacon",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35098920,
+  "center": {
+    "lat": 40.6008881,
+    "lon": -74.0552634
+  },
+  "tags": {
+    "building": "military",
+    "description": "source is NPS GNRA \"Self Guided Tour\" walking map",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Mills",
+    "source": "historical",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35098921,
+  "center": {
+    "lat": 40.6027358,
+    "lon": -74.0538616
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Barbour",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35099109,
+  "center": {
+    "lat": 40.6011749,
+    "lon": -74.0542337
+  },
+  "tags": {
+    "building": "military",
+    "description": "source is NPS GNRA \"Self Guided Tour\" walking map",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Hudson",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35099149,
+  "center": {
+    "lat": 40.6006421,
+    "lon": -74.0570297
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Upton",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35099150,
+  "center": {
+    "lat": 40.5995637,
+    "lon": -74.0580657
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Barry",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35099151,
+  "center": {
+    "lat": 40.5985194,
+    "lon": -74.0595621
+  },
+  "tags": {
+    "building": "military",
+    "bunker_type": "pillbox",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Richmond",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35099171,
+  "center": {
+    "lat": 40.5977080,
+    "lon": -74.0605849
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Ayres",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 35099186,
+  "center": {
+    "lat": 40.5993471,
+    "lon": -74.0561131
+  },
+  "tags": {
+    "building": "military",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Dix",
+    "source": "Yahoo",
+    "source_ref": "http://www.dmna.state.ny.us/forts/fortsT_Z/wadsworthFort.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 39243913,
+  "center": {
+    "lat": 40.7986699,
+    "lon": -73.9562876
+  },
+  "tags": {
+    "building": "fort",
+    "building:colour": "gray",
+    "building:levels": "1",
+    "building:material": "stone",
+    "historic": "fort",
+    "name": "Blockhouse No. 1",
+    "name:be": "Блокхаўз №1",
+    "name:en": "Blockhouse No. 1",
+    "name:pl": "Blokhauz № 1",
+    "name:ru": "Блокгауз № 1",
+    "ref": "1",
+    "start_date": "1814",
+    "tourism": "attraction",
+    "war_memorial": "yes",
+    "website": "https://www.centralparknyc.org/locations/blockhouse",
+    "website:alternate": "https://www.nycgovparks.org/parks/central-park/monuments/123",
+    "wikidata": "Q4927275",
+    "wikipedia": "en:Blockhouse No. 1"
+  }
+},
+{
+  "type": "way",
+  "id": 39680626,
+  "center": {
+    "lat": 40.4340071,
+    "lon": -73.9857590
+  },
+  "tags": {
+    "access": "private",
+    "historic": "fort",
+    "name": "Nike Missile Launch Site NY-56",
+    "source": "NJ2002LULC"
+  }
+},
+{
+  "type": "way",
+  "id": 40477221,
+  "center": {
+    "lat": 45.8521593,
+    "lon": -84.6174060
+  },
+  "tags": {
+    "access": "customers",
+    "ele": "225",
+    "gnis:feature_id": "1617567",
+    "historic": "fort",
+    "name": "Fort Mackinac",
+    "place": "hamlet",
+    "source": "Yahoo imagery",
+    "website": "https://www.mackinacparks.com/",
+    "wikidata": "Q1417860",
+    "wikipedia": "en:Fort Mackinac"
+  }
+},
+{
+  "type": "way",
+  "id": 41965357,
+  "center": {
+    "lat": 38.9643645,
+    "lon": -77.0291892
+  },
+  "tags": {
+    "ele": "97",
+    "gnis:feature_id": "528747",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Stevens Park",
+    "name:en": "Fort Stevens Park",
+    "ref:DCDPR": "358",
+    "was:military": "fort",
+    "website": "https://www.nps.gov/places/fort-stevens.htm",
+    "wikidata": "Q5472116",
+    "wikipedia": "en:Fort Stevens (Washington, D.C.)"
+  }
+},
+{
+  "type": "way",
+  "id": 42392859,
+  "center": {
+    "lat": 44.2304467,
+    "lon": -76.4602060
+  },
+  "tags": {
+    "attribution": "Natural Resources Canada",
+    "fortification_type": "moat",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 47091894,
+  "center": {
+    "lat": 40.7952855,
+    "lon": -73.9521501
+  },
+  "tags": {
+    "area": "yes",
+    "bicycle": "no",
+    "highway": "pedestrian",
+    "historic": "fort",
+    "lit": "yes",
+    "memorial:conflict": "War_of_1812",
+    "name": "Fort Clinton",
+    "name:be": "Форт Клінтан",
+    "name:en": "Fort Clinton",
+    "name:pl": "Fort Clinton",
+    "name:ru": "Форт Клинтон",
+    "start_date": "1814",
+    "tourism": "attraction",
+    "war_memorial": "yes",
+    "website": "https://www.centralparknyc.org/locations/fort-clinton",
+    "wikidata": "Q5470941",
+    "wikipedia": "en:Fort Clinton (Central Park)"
+  }
+},
+{
+  "type": "way",
+  "id": 50114315,
+  "center": {
+    "lat": 39.8754485,
+    "lon": -75.2128863
+  },
+  "tags": {
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "name": "Fort Mifflin",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1970-08-29",
+    "nrhp:nhl": "yes",
+    "protection_title": "City of Philadelphia",
+    "ref:nrhp": "70000554",
+    "source_ref": "https://catalog.archives.gov/id/71996924",
+    "start_date": "~1775",
+    "tourism": "museum",
+    "website": "https://www.fortmifflin.us/",
+    "wikidata": "Q3077947",
+    "wikipedia": "en:Fort Mifflin"
+  }
+},
+{
+  "type": "way",
+  "id": 51064272,
+  "center": {
+    "lat": 37.0042035,
+    "lon": -76.3072949
+  },
+  "tags": {
+    "addr:street": "Ruckman Road",
+    "barrier": "wall",
+    "historic": "fort",
+    "name": "Fort Monroe",
+    "opening_hours": "24/7",
+    "tourism": "attraction",
+    "wikidata": "Q1438639"
+  }
+},
+{
+  "type": "way",
+  "id": 60012012,
+  "center": {
+    "lat": 44.0286635,
+    "lon": -73.4293987
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "fort",
+    "name": "Fort Crown Point",
+    "ohm:name": "Fort Crown Point",
+    "ruins": "yes",
+    "source": "Yahoo; NYDEC"
+  }
+},
+{
+  "type": "way",
+  "id": 60012060,
+  "center": {
+    "lat": 44.0303454,
+    "lon": -73.4261908
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "fort",
+    "name": "Fort Saint-Frédéric",
+    "ohm:name": "Fort Saint-Frédéric",
+    "ruins": "yes",
+    "source": "Yahoo; NYDEC",
+    "wikidata": "Q3078036",
+    "wikipedia": "en:Fort Saint-Frédéric"
+  }
+},
+{
+  "type": "way",
+  "id": 61008735,
+  "center": {
+    "lat": 35.0890701,
+    "lon": -116.1297958
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Rasor Ranch"
+  }
+},
+{
+  "type": "way",
+  "id": 62412785,
+  "center": {
+    "lat": 43.0335251,
+    "lon": -70.7204085
+  },
+  "tags": {
+    "access": "private",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "man_made": "tower",
+    "name": "Pulpit Rock Tower",
+    "ref:nrhp": "10000188",
+    "tower:type": "observation",
+    "wikidata": "Q18157054",
+    "wikipedia": "en:Pulpit Rock Tower"
+  }
+},
+{
+  "type": "way",
+  "id": 67969591,
+  "center": {
+    "lat": 42.8933212,
+    "lon": -78.9239798
+  },
+  "tags": {
+    "addr:city": "Erie",
+    "addr:housenumber": "350",
+    "addr:postcode": "L2A 1B2",
+    "addr:street": "Lakeshore Road",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Old Fort Erie",
+    "phone": "+1-905-871-0540",
+    "source": "CanVec 6.0 - NRCan",
+    "toilets:wheelchair": "yes",
+    "tourism": "attraction",
+    "website": "https://www.niagaraparks.com/visit/heritage/old-fort-erie/",
+    "wheelchair": "yes",
+    "wikidata": "Q1099589",
+    "wikipedia": "en:Old Fort Erie"
+  }
+},
+{
+  "type": "way",
+  "id": 79636331,
+  "center": {
+    "lat": 45.7865142,
+    "lon": -84.7360004
+  },
+  "tags": {
+    "barrier": "wall",
+    "ele": "178",
+    "gnis:feature_id": "1619957",
+    "historic": "fort",
+    "name": "Colonial Fort Michilimackinac",
+    "tourism": "museum",
+    "website": "https://www.mackinacparks.com/parks-and-attractions/colonial-michilimackinac/",
+    "wikidata": "Q370648",
+    "wikipedia": "en:Fort Michilimackinac"
+  }
+},
+{
+  "type": "way",
+  "id": 80673679,
+  "center": {
+    "lat": 48.4643526,
+    "lon": -123.0203489
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "landuse": "meadow",
+    "name": "American Camp",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "November 5, 1961",
+    "nrhp:nhl": "yes",
+    "ref:nrhp": "66000369"
+  }
+},
+{
+  "type": "way",
+  "id": 89761724,
+  "center": {
+    "lat": 47.3033350,
+    "lon": -122.5323934
+  },
+  "tags": {
+    "barrier": "fence",
+    "historic": "fort",
+    "name": "Fort Nisqually",
+    "source": "bing",
+    "wikidata": "Q3077966",
+    "wikipedia": "en:Fort Nisqually"
+  }
+},
+{
+  "type": "way",
+  "id": 96522253,
+  "center": {
+    "lat": 49.8993153,
+    "lon": -97.1256588
+  },
+  "tags": {
+    "addr:housenumber": "866",
+    "addr:street": "St. Joseph Street",
+    "barrier": "city_wall",
+    "height": "6 m",
+    "historic": "fort",
+    "name": "Fort Gibraltar",
+    "tourism": "attraction",
+    "website": "https://www.fortgibraltar.com/",
+    "wikidata": "Q5471222",
+    "wikipedia:en": "Fort Gibraltar"
+  }
+},
+{
+  "type": "way",
+  "id": 97051564,
+  "center": {
+    "lat": 49.8877199,
+    "lon": -97.1350305
+  },
+  "tags": {
+    "addr:housenumber": "100",
+    "addr:street": "Main Street",
+    "boundary": "protected_area",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Upper Fort Garry Provincial Heritage Park",
+    "source": "Bing",
+    "website": "https://www.upperfortgarry.com/",
+    "wikidata": "Q689727",
+    "wikipedia": "en:Fort Garry"
+  }
+},
+{
+  "type": "way",
+  "id": 99961517,
+  "center": {
+    "lat": 43.0703699,
+    "lon": -89.4098041
+  },
+  "tags": {
+    "alt_name": "G.A.R. Park",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/71000036",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Camp Randall Memorial Park",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "1971-06-07",
+    "ref:nrhp": "71000036",
+    "wikidata": "Q12054109",
+    "wikimedia_commons": "File:Camp_Randall_arch_(2).jpg",
+    "wikipedia": "en:Camp Randall"
+  }
+},
+{
+  "type": "way",
+  "id": 101134878,
+  "center": {
+    "lat": 36.9865774,
+    "lon": -76.3011817
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Wool",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 103080492,
+  "center": {
+    "lat": 35.9037567,
+    "lon": -105.0149588
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 103080497,
+  "center": {
+    "lat": 35.9037462,
+    "lon": -105.0149617
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 103869685,
+  "center": {
+    "lat": 46.8145434,
+    "lon": -71.1580945
+  },
+  "tags": {
+    "area": "yes",
+    "barrier": "wall",
+    "historic": "fort",
+    "name": "Fort numéro 1",
+    "name:en": "Fort number 1",
+    "source": "NRCan-CanVec-7.0",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 106283810,
+  "center": {
+    "lat": 42.2977767,
+    "lon": -83.0975823
+  },
+  "tags": {
+    "addr:city": "Detroit",
+    "addr:housenumber": "6053",
+    "addr:state": "MI",
+    "addr:street": "Jefferson Avenue West",
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "leisure": "park",
+    "name": "Fort Wayne",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1971-05-06",
+    "operator": "City of Detroit",
+    "operator:type": "government",
+    "operator:wikidata": "Q2824588",
+    "operator:wikipedia": "en:Detroit",
+    "protect_class": "22",
+    "protection_title": "City of Detroit",
+    "ref:nrhp": "71000425",
+    "source_ref": "https://npgallery.nps.gov/NRHP/AssetDetail/86854796-2bc8-4bc5-878e-862546a8231b",
+    "start_date": "1845",
+    "tourism": "attraction",
+    "wikidata": "Q5472269",
+    "wikipedia": "en:Fort Wayne (Detroit)"
+  }
+},
+{
+  "type": "way",
+  "id": 106546730,
+  "center": {
+    "lat": 32.7585016,
+    "lon": -79.8551120
+  },
+  "tags": {
+    "building": "yes",
+    "designation": "Endicott Style Battery",
+    "historic": "fort",
+    "name": "Battery Jasper",
+    "wikidata": "Q101252456",
+    "wikipedia": "en:Battery Jasper"
+  }
+},
+{
+  "type": "way",
+  "id": 109499957,
+  "center": {
+    "lat": 40.4416311,
+    "lon": -80.0109422
+  },
+  "tags": {
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "footway",
+    "historic": "fort",
+    "lit": "no",
+    "name": "Fort Duquesne Tracery",
+    "smoothness": "good",
+    "source": "bing",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 111530592,
+  "center": {
+    "lat": 37.8280188,
+    "lon": -122.4818737
+  },
+  "tags": {
+    "access": "yes",
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Battery Spencer",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 112515244,
+  "center": {
+    "lat": 38.5142518,
+    "lon": -123.2435636
+  },
+  "tags": {
+    "area": "yes",
+    "barrier": "wall",
+    "historic": "fort",
+    "name": "Fort Ross",
+    "wikidata": "Q1278115",
+    "wikipedia": "en:Fort Ross, California"
+  }
+},
+{
+  "type": "way",
+  "id": 115813650,
+  "center": {
+    "lat": 45.5198144,
+    "lon": -73.5364857
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort de l'île Sainte-Hélène",
+    "source": "NRCan-CanVec-7.0",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 117976496,
+  "center": {
+    "lat": 30.2484373,
+    "lon": -88.0756398
+  },
+  "tags": {
+    "barrier": "wall",
+    "historic": "fort",
+    "name": "Fort Gaines",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 120584006,
+  "center": {
+    "lat": 43.2105753,
+    "lon": -75.4552817
+  },
+  "tags": {
+    "addr:city": "Rome",
+    "addr:postcode": "13440",
+    "addr:state": "NY",
+    "addr:street": "nrhp",
+    "barrier": "wall",
+    "heritage": "2",
+    "heritage:ref": "66000057",
+    "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/66000057",
+    "historic": "fort",
+    "name": "Fort Stanwix",
+    "nrhp:inscription_date": "1966-08",
+    "operator": "United States National Park Service",
+    "ref:nrhp": "66000057",
+    "start_date": "1758",
+    "website": "https://www.nps.gov/fost/index.htm",
+    "wikidata": "Q566356",
+    "wikimedia_commons": "File:Fost_areal_image007.jpg",
+    "wikipedia": "en:Fort Stanwix"
+  }
+},
+{
+  "type": "way",
+  "id": 121500082,
+  "center": {
+    "lat": 40.3868504,
+    "lon": -121.3033913
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Maxwell"
+  }
+},
+{
+  "type": "way",
+  "id": 122164228,
+  "center": {
+    "lat": 49.8592376,
+    "lon": -93.3839193
+  },
+  "tags": {
+    "historic": "fort",
+    "source": "NRCan-CanVec-7.0",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 125119975,
+  "center": {
+    "lat": 35.3877041,
+    "lon": -94.4325257
+  },
+  "tags": {
+    "access": "yes",
+    "building": "no",
+    "historic": "fort",
+    "name": "First Fort Smith",
+    "start_date": "1817-12-25",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 126205924,
+  "center": {
+    "lat": 49.6221374,
+    "lon": -115.6309479
+  },
+  "tags": {
+    "access": "customers",
+    "alt_name": "Fort Steele Heritage Town",
+    "historic": "fort",
+    "name": "Fort Steele",
+    "website": "https://www.fortsteele.ca/",
+    "wikidata": "Q5472101",
+    "wikipedia": "en:Fort Steele, British Columbia"
+  }
+},
+{
+  "type": "way",
+  "id": 130174093,
+  "center": {
+    "lat": 32.0756123,
+    "lon": -81.0995435
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "fort",
+    "name": "Spring Hill Redoubt reconstruction",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 130910783,
+  "center": {
+    "lat": 36.1641921,
+    "lon": -86.7753645
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Nashborough",
+    "source": "Bing",
+    "tourism": "attraction",
+    "wikidata": "Q5471739"
+  }
+},
+{
+  "type": "way",
+  "id": 130914045,
+  "center": {
+    "lat": 36.1450236,
+    "lon": -86.7746290
+  },
+  "tags": {
+    "building": "ruins",
+    "historic": "fort",
+    "name": "Fort Negley",
+    "note": "https://www.nashville.gov/Parks-and-Recreation/Historic-Sites/Fort-Negley/Photo-Gallery.aspx",
+    "ruins": "military",
+    "wikidata": "Q5471744"
+  }
+},
+{
+  "type": "way",
+  "id": 135048007,
+  "center": {
+    "lat": 45.2772697,
+    "lon": -66.0719558
+  },
+  "tags": {
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Howe",
+    "wikidata": "Q960026",
+    "wikipedia": "en:Fort Howe"
+  }
+},
+{
+  "type": "way",
+  "id": 137364896,
+  "center": {
+    "lat": 43.2628552,
+    "lon": -79.0631617
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "communication:amateur_radio:pota": "US-10033",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Old Fort Niagara",
+    "source": "survey",
+    "tourism": "attraction",
+    "wikidata": "Q362553",
+    "wikipedia": "en:Fort Niagara"
+  }
+},
+{
+  "type": "way",
+  "id": 154133281,
+  "center": {
+    "lat": 44.8926614,
+    "lon": -93.1808749
+  },
+  "tags": {
+    "area": "yes",
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Historic Fort Snelling",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "February 19, 1960",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000401",
+    "tourism": "attraction",
+    "wikidata": "Q480993",
+    "wikipedia": "en:Fort Snelling"
+  }
+},
+{
+  "type": "way",
+  "id": 158117178,
+  "center": {
+    "lat": 40.2409502,
+    "lon": -79.2378912
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Ligonier",
+    "wikidata": "Q5471515",
+    "wikipedia": "en:Fort Ligonier"
+  }
+},
+{
+  "type": "way",
+  "id": 165846665,
+  "center": {
+    "lat": 45.2958112,
+    "lon": -73.2529576
+  },
+  "tags": {
+    "addr:city": "Saint-Jean-sur-Richelieu",
+    "addr:housenumber": "15",
+    "addr:postcode": "J3B 8R8",
+    "addr:province": "Québec",
+    "addr:street": "Rue Jacques-Cartier Nord",
+    "amenity": "college",
+    "education": "college",
+    "historic": "fort",
+    "military": "base",
+    "name": "Collège militaire royal de Saint-Jean-sur-Richelieu",
+    "name:en": "Royal Military College Saint-Jean",
+    "website": "https://www.cmrsj-rmcsj.forces.gc.ca/index-fra.asp",
+    "wikidata": "Q2983872",
+    "wikipedia": "fr:Collège militaire royal de Saint-Jean"
+  }
+},
+{
+  "type": "way",
+  "id": 170684230,
+  "center": {
+    "lat": 44.3159609,
+    "lon": -69.7710203
+  },
+  "tags": {
+    "addr:city": "Augusta",
+    "addr:housenumber": "8",
+    "addr:postcode": "04330",
+    "addr:state": "ME",
+    "addr:street": "Cony Street",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Old Fort Western",
+    "note": "Old Fort Western"
+  }
+},
+{
+  "type": "way",
+  "id": 179550763,
+  "center": {
+    "lat": 43.2507294,
+    "lon": -79.0610817
+  },
+  "tags": {
+    "addr:city": "Niagara-on-the-Lake",
+    "addr:country": "CA",
+    "addr:housenumber": "26",
+    "addr:province": "ON",
+    "addr:street": "Queen Street East",
+    "barrier": "city_wall",
+    "ele": "2",
+    "fee": "yes",
+    "historic": "fort",
+    "name": "Fort George"
+  }
+},
+{
+  "type": "way",
+  "id": 185378466,
+  "center": {
+    "lat": 45.0060406,
+    "lon": -73.3488932
+  },
+  "tags": {
+    "alt_name": "Fort Blunder",
+    "historic": "fort",
+    "name": "Fort Montgomery",
+    "source": "bing;survey;local knowledge;gps;aerial imagery",
+    "tourism": "ruins",
+    "wikidata": "Q742101",
+    "wikipedia": "en:Fort Montgomery (Lake Champlain)"
+  }
+},
+{
+  "type": "way",
+  "id": 188304363,
+  "center": {
+    "lat": 31.7508307,
+    "lon": -93.0871075
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304365,
+  "center": {
+    "lat": 31.7506781,
+    "lon": -93.0870480
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304367,
+  "center": {
+    "lat": 31.7505856,
+    "lon": -93.0870374
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304369,
+  "center": {
+    "lat": 31.7505976,
+    "lon": -93.0872359
+  },
+  "tags": {
+    "building": "church",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304370,
+  "center": {
+    "lat": 31.7506571,
+    "lon": -93.0873065
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304371,
+  "center": {
+    "lat": 31.7505829,
+    "lon": -93.0869348
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304372,
+  "center": {
+    "lat": 31.7505868,
+    "lon": -93.0873104
+  },
+  "tags": {
+    "building": "hut",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304373,
+  "center": {
+    "lat": 31.7507251,
+    "lon": -93.0869232
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 188304374,
+  "center": {
+    "lat": 31.7507442,
+    "lon": -93.0872650
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 189302807,
+  "center": {
+    "lat": 31.7505851,
+    "lon": -93.0871318
+  },
+  "tags": {
+    "building": "hut",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 191808714,
+  "center": {
+    "lat": 25.0736607,
+    "lon": -77.3066200
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Montagu",
+    "source": "Bing",
+    "wikidata": "Q5471701",
+    "wikimedia_commons": "Category:Fort Montagu",
+    "wikipedia": "en:Fort Montagu"
+  }
+},
+{
+  "type": "way",
+  "id": 191813517,
+  "center": {
+    "lat": 25.0736097,
+    "lon": -77.3384808
+  },
+  "tags": {
+    "building": "fort",
+    "historic": "fort",
+    "name": "Fort Fincastle",
+    "wikidata": "Q5471144",
+    "wikimedia_commons": "Category:Fort Fincastle",
+    "wikipedia": "en:Fort Fincastle (Bahamas)"
+  }
+},
+{
+  "type": "way",
+  "id": 196344666,
+  "center": {
+    "lat": 49.5728101,
+    "lon": -109.8813996
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Walsh",
+    "source": "NRCan-CanVec-10.0",
+    "wikidata": "Q3078102",
+    "wikipedia": "en:Fort Walsh"
+  }
+},
+{
+  "type": "way",
+  "id": 202321937,
+  "center": {
+    "lat": 30.7047081,
+    "lon": -81.4542255
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Fernandina Beach",
+    "addr:postcode": "32034",
+    "addr:state": "FL",
+    "barrier": "wall",
+    "building:material": "brick",
+    "check_date": "2024-11-14",
+    "ele": "2",
+    "gnis:feature_id": "1951522",
+    "historic": "fort",
+    "name": "Fort Clinch",
+    "source": "USGS Geonames"
+  }
+},
+{
+  "type": "way",
+  "id": 210573312,
+  "center": {
+    "lat": 35.8043849,
+    "lon": -95.2571148
+  },
+  "tags": {
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Gibson State Historic Site",
+    "name:chr": "ᏧᏍᏆᎧᏟ ᏗᏐᏴ",
+    "tourism": "museum",
+    "website": "https://www.okhistory.org/sites/fortgibson"
+  }
+},
+{
+  "type": "way",
+  "id": 214655008,
+  "center": {
+    "lat": 41.5939863,
+    "lon": -70.9009296
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Walcott",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 214655010,
+  "center": {
+    "lat": 41.5935858,
+    "lon": -70.9009723
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Gaston",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 214655115,
+  "center": {
+    "lat": 41.5931279,
+    "lon": -70.9037723
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Cross",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 214655263,
+  "center": {
+    "lat": 41.5931904,
+    "lon": -70.9050079
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Craig",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 214655578,
+  "center": {
+    "lat": 41.5933175,
+    "lon": -70.9060953
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Barton",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 220488395,
+  "center": {
+    "lat": 43.6631193,
+    "lon": -70.2216353
+  },
+  "tags": {
+    "access": "yes",
+    "camping": "no",
+    "fire": "no",
+    "gnis:feature_id": "579317",
+    "historic": "fort",
+    "material": "stone",
+    "name": "Fort Gorges",
+    "operator": "Friends of Fort Gorges",
+    "owner": "City of Portland",
+    "start_date": "1629",
+    "toilets": "no",
+    "tourism": "attraction",
+    "wikidata": "Q5471234"
+  }
+},
+{
+  "type": "way",
+  "id": 220591110,
+  "center": {
+    "lat": 44.5314852,
+    "lon": -106.8252265
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Phil Kearny",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "December 19, 1960",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000756",
+    "wikipedia": "en:Fort Phil Kearny"
+  }
+},
+{
+  "type": "way",
+  "id": 221295352,
+  "center": {
+    "lat": 30.2495049,
+    "lon": -88.0754677
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 224194063,
+  "center": {
+    "lat": 30.4525646,
+    "lon": -84.3202713
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "fort",
+    "name": "Blockhouse",
+    "roof:shape": "gabled",
+    "source": "bing"
+  }
+},
+{
+  "type": "way",
+  "id": 224762178,
+  "center": {
+    "lat": 46.8145611,
+    "lon": -71.1573001
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Gun Casemate Platform",
+    "surface": "compacted"
+  }
+},
+{
+  "type": "way",
+  "id": 226940581,
+  "center": {
+    "lat": 37.0019548,
+    "lon": -76.3050776
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Parrot"
+  }
+},
+{
+  "type": "way",
+  "id": 227026930,
+  "center": {
+    "lat": 37.0122993,
+    "lon": -76.3005625
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery DeRussy"
+  }
+},
+{
+  "type": "way",
+  "id": 227026936,
+  "center": {
+    "lat": 37.0158744,
+    "lon": -76.2989305
+  },
+  "tags": {
+    "addr:city": "Hampton",
+    "addr:postcode": "23651",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Church"
+  }
+},
+{
+  "type": "way",
+  "id": 227026937,
+  "center": {
+    "lat": 37.0190199,
+    "lon": -76.2980543
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Anderson-Ruggles"
+  }
+},
+{
+  "type": "way",
+  "id": 229889896,
+  "center": {
+    "lat": 32.0270593,
+    "lon": -80.8908655
+  },
+  "tags": {
+    "ele": "1",
+    "gnis:feature_id": "314296",
+    "historic": "fort",
+    "name": "Fort Pulaski",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikipedia": "en:Fort Pulaski National Monument"
+  }
+},
+{
+  "type": "way",
+  "id": 241850426,
+  "center": {
+    "lat": 40.6040342,
+    "lon": -74.0556985
+  },
+  "tags": {
+    "building": "military",
+    "height": "4.1",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Duane",
+    "nycdoitt:bin": "5000000",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 243688407,
+  "center": {
+    "lat": 34.4229577,
+    "lon": -119.6984032
+  },
+  "tags": {
+    "addr:city": "Santa Barbara",
+    "addr:housenumber": "900",
+    "addr:postcode": "93101",
+    "addr:street": "Santa Barbara Street",
+    "building": "yes",
+    "historic": "fort",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 243688409,
+  "center": {
+    "lat": 34.4225778,
+    "lon": -119.6988976
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 245830633,
+  "center": {
+    "lat": 33.8927110,
+    "lon": -78.0153480
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery McDonough",
+    "source_ref": "http://www.fortwiki.com/images/9/90/Fort_Caswell_Plan_1921.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 245831214,
+  "center": {
+    "lat": 33.8927488,
+    "lon": -78.0169787
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Caswell",
+    "source_ref": "http://www.fortwiki.com/images/9/90/Fort_Caswell_Plan_1921.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 245831542,
+  "center": {
+    "lat": 33.8921409,
+    "lon": -78.0184928
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Madison",
+    "source_ref": "http://www.fortwiki.com/images/9/90/Fort_Caswell_Plan_1921.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 245831955,
+  "center": {
+    "lat": 33.8910767,
+    "lon": -78.0214824
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Swift",
+    "source_ref": "http://www.fortwiki.com/images/9/90/Fort_Caswell_Plan_1921.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 245843228,
+  "center": {
+    "lat": 33.8908785,
+    "lon": -78.0243359
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Bagley",
+    "source_ref": "http://www.fortwiki.com/images/9/90/Fort_Caswell_Plan_1921.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 245843230,
+  "center": {
+    "lat": 33.8910221,
+    "lon": -78.0267499
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Shipp",
+    "source_ref": "http://www.fortwiki.com/images/9/90/Fort_Caswell_Plan_1921.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 246845463,
+  "center": {
+    "lat": 29.7152429,
+    "lon": -81.2390160
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Matanzas"
+  }
+},
+{
+  "type": "way",
+  "id": 249054334,
+  "center": {
+    "lat": 40.6087103,
+    "lon": -74.0325805
+  },
+  "tags": {
+    "addr:housenumber": "207",
+    "addr:postcode": "11209",
+    "addr:street": "Sterling Drive",
+    "amenity": "community_centre",
+    "building": "yes",
+    "height": "15.1",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "name": "Fort Hamilton Community Club",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-08-07",
+    "nycdoitt:bin": "3345704",
+    "old_name:1826-1938": "Old Casemate Fort",
+    "phone": "+1 718-765-7368",
+    "protection_title": "U.S. Army",
+    "ref:nrhp": "74001249",
+    "source_ref": "https://catalog.archives.gov/id/75318341",
+    "start_date": "1826",
+    "website": "https://hamilton.armymwr.com/programs/fort-hamilton-community-club-1"
+  }
+},
+{
+  "type": "way",
+  "id": 251208516,
+  "center": {
+    "lat": 30.2123354,
+    "lon": -88.9721223
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Massachusetts",
+    "wikidata": "Q1438613",
+    "wikipedia": "en:Fort Massachusetts (Mississippi)"
+  }
+},
+{
+  "type": "way",
+  "id": 257774842,
+  "center": {
+    "lat": 39.6037851,
+    "lon": -75.5523223
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Fort Mott",
+    "wikimedia_commons": "File:Fort mott nj 01.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 262459202,
+  "center": {
+    "lat": 35.3888126,
+    "lon": -94.4289067
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 262459204,
+  "center": {
+    "lat": 35.3877298,
+    "lon": -94.4289428
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 265305673,
+  "center": {
+    "lat": 46.7592866,
+    "lon": -100.8455913
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Cavalry Post",
+    "start_date": "1873",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 265315810,
+  "center": {
+    "lat": 46.7705266,
+    "lon": -100.8528874
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Abraham Lincoln Infantry Post",
+    "start_date": "1872",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 265671218,
+  "center": {
+    "lat": 40.8498813,
+    "lon": -73.9628685
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery 4"
+  }
+},
+{
+  "type": "way",
+  "id": 265671221,
+  "center": {
+    "lat": 40.8473718,
+    "lon": -73.9644337
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery 1"
+  }
+},
+{
+  "type": "way",
+  "id": 265893625,
+  "center": {
+    "lat": 40.8486856,
+    "lon": -73.9635819
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery 2"
+  }
+},
+{
+  "type": "way",
+  "id": 265894051,
+  "center": {
+    "lat": 40.8498551,
+    "lon": -73.9633974
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Magazine"
+  }
+},
+{
+  "type": "way",
+  "id": 271160776,
+  "center": {
+    "lat": 30.3240490,
+    "lon": -87.2411725
+  },
+  "tags": {
+    "ele": "1",
+    "gnis:feature_id": "282706",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Pickens",
+    "website": "https://www.nps.gov/guis/planyourvisit/fort-pickens.htm",
+    "wikidata": "Q1438650",
+    "wikipedia": "en:Fort Pickens"
+  }
+},
+{
+  "type": "way",
+  "id": 273720758,
+  "center": {
+    "lat": 37.8272846,
+    "lon": -122.4902687
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Kirby",
+    "source": "Bing aerial map",
+    "url": "http://fortwiki.com/Battery_Kirby"
+  }
+},
+{
+  "type": "way",
+  "id": 273736768,
+  "center": {
+    "lat": 37.8595422,
+    "lon": -122.4416660
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Camp Reynolds (West Garrison)",
+    "note": "Historic infantry camp with army barracks, parade grounds, an historic bake house, and a museum",
+    "tourism": "ruins",
+    "website": "http://angelisland.org/history/camp-reynolds/"
+  }
+},
+{
+  "type": "way",
+  "id": 279669030,
+  "center": {
+    "lat": 39.2146849,
+    "lon": -76.5192071
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Carroll",
+    "natural": "coastline",
+    "place": "islet",
+    "ruins": "yes",
+    "wikidata": "Q5470892",
+    "wikipedia": "en:Fort Carroll"
+  }
+},
+{
+  "type": "way",
+  "id": 284637779,
+  "center": {
+    "lat": 40.7963902,
+    "lon": -73.7792056
+  },
+  "tags": {
+    "building": "yes",
+    "height": "9.3",
+    "historic": "fort",
+    "nycdoitt:bin": "4539894"
+  }
+},
+{
+  "type": "way",
+  "id": 284637850,
+  "center": {
+    "lat": 40.7956920,
+    "lon": -73.7789920
+  },
+  "tags": {
+    "building": "yes",
+    "height": "6.6",
+    "historic": "fort",
+    "nycdoitt:bin": "4539901"
+  }
+},
+{
+  "type": "way",
+  "id": 285103783,
+  "center": {
+    "lat": 40.5580622,
+    "lon": -73.8968222
+  },
+  "tags": {
+    "building": "bunker",
+    "defensive_works": "battery",
+    "height": "0.7",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Kessler",
+    "nycdoitt:bin": "4000000",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 290406979,
+  "center": {
+    "lat": 37.8936220,
+    "lon": -84.2697719
+  },
+  "tags": {
+    "fee": "yes",
+    "historic": "fort",
+    "name": "Fort Boonesborough",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 291686827,
+  "center": {
+    "lat": 37.8335697,
+    "lon": -122.4732762
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Yates",
+    "wikidata": "Q104787328"
+  }
+},
+{
+  "type": "way",
+  "id": 301682170,
+  "center": {
+    "lat": 37.2226830,
+    "lon": -76.7863286
+  },
+  "tags": {
+    "barrier": "fence",
+    "historic": "fort",
+    "name": "James Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 302015352,
+  "center": {
+    "lat": 25.0770279,
+    "lon": -77.3588201
+  },
+  "tags": {
+    "addr:city": "Nassau",
+    "addr:street": "West Bay Street",
+    "building": "bunker",
+    "description": "Built in 1788 by Lord Dunmore, the fort was named after the wife of King George III, Queen Saharia Charlotte. The fort has a moat, dungeons, underground passageways, and 42 cannons, which have never been fired in an act of aggression.",
+    "historic": "fort",
+    "name": "Fort Charlotte",
+    "operator": "Bahamas Government",
+    "source": "local knowledge;aerial imagery",
+    "tourism": "attraction",
+    "wikidata": "Q5470909",
+    "wikimedia_commons": "Category:Fort Charlotte (Nassau, Bahamas)"
+  }
+},
+{
+  "type": "way",
+  "id": 307235590,
+  "center": {
+    "lat": 47.2527872,
+    "lon": -68.5952482
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Kent",
+    "ref:nrhp": "69000005",
+    "wikidata": "Q5471429",
+    "wikipedia": "en:Fort Kent (fort)"
+  }
+},
+{
+  "type": "way",
+  "id": 309974197,
+  "center": {
+    "lat": 41.4784421,
+    "lon": -71.3668064
+  },
+  "tags": {
+    "access": "yes",
+    "building": "ruins",
+    "historic": "fort",
+    "historic:civilization": "modern",
+    "name": "Fort Wetherill"
+  }
+},
+{
+  "type": "way",
+  "id": 309984002,
+  "center": {
+    "lat": 41.4778236,
+    "lon": -71.3585645
+  },
+  "tags": {
+    "building": "ruins",
+    "historic": "fort",
+    "historic:civilization": "modern",
+    "name": "Battery Varnum",
+    "wikidata": "Q5472312"
+  }
+},
+{
+  "type": "way",
+  "id": 316130903,
+  "center": {
+    "lat": 37.1978174,
+    "lon": -77.4505410
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Gregg, Petersburg National Battlefield"
+  }
+},
+{
+  "type": "way",
+  "id": 316618385,
+  "center": {
+    "lat": 43.7549943,
+    "lon": -69.7837280
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "ele": "03",
+    "gnis:feature_id": "1907804",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Popham (historical)",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1969-10-01",
+    "protection_title": "Maine State Parks",
+    "ref:nrhp": "69000012",
+    "source_ref": "https://catalog.archives.gov/id/88687164",
+    "start_date": "1861"
+  }
+},
+{
+  "type": "way",
+  "id": 316618386,
+  "center": {
+    "lat": 43.7537716,
+    "lon": -69.7841346
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1969-10-01",
+    "protection_title": "Maine State Parks",
+    "ref:nrhp": "69000012",
+    "source_ref": "https://catalog.archives.gov/id/88687164",
+    "start_date": "1861"
+  }
+},
+{
+  "type": "way",
+  "id": 317583820,
+  "center": {
+    "lat": 36.7539648,
+    "lon": -102.9264302
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Site of Old Fort Nichols",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "May 23, 1963",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000628",
+    "wikidata": "Q785384",
+    "wikipedia": "en:Camp Nichols"
+  }
+},
+{
+  "type": "way",
+  "id": 317696492,
+  "center": {
+    "lat": 30.4055241,
+    "lon": -88.8290073
+  },
+  "tags": {
+    "ele": "1",
+    "gnis:feature_id": "688990",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Maurepas Park"
+  }
+},
+{
+  "type": "way",
+  "id": 325103554,
+  "center": {
+    "lat": 40.1944230,
+    "lon": -104.8208571
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Old Fort Vasquez",
+    "tourism": "museum",
+    "wikipedia": "en:Fort Vasquez"
+  }
+},
+{
+  "type": "way",
+  "id": 334541288,
+  "center": {
+    "lat": 30.3188331,
+    "lon": -87.2625034
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Langdon (1923, Casemated 1943)",
+    "opening_hours": "sunrise-sunset",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 334867430,
+  "center": {
+    "lat": 30.3205484,
+    "lon": -87.2822600
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Cooper",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "way",
+  "id": 334867449,
+  "center": {
+    "lat": 30.3205266,
+    "lon": -87.2822638
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "layer": "3",
+    "roof": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 335229898,
+  "center": {
+    "lat": 30.3280716,
+    "lon": -87.2961442
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Payne",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "way",
+  "id": 335229900,
+  "center": {
+    "lat": 30.3306183,
+    "lon": -87.2953220
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Trueman",
+    "start_date": "1905"
+  }
+},
+{
+  "type": "way",
+  "id": 336166667,
+  "center": {
+    "lat": 39.2090128,
+    "lon": -76.5340349
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Armistead",
+    "wikidata": "Q22022567",
+    "wikipedia": "en:Fort Armistead"
+  }
+},
+{
+  "type": "way",
+  "id": 343005133,
+  "center": {
+    "lat": 32.3890622,
+    "lon": -80.6817615
+  },
+  "tags": {
+    "addr:city": "Beaufort",
+    "addr:housenumber": "1",
+    "addr:postcode": "29902",
+    "addr:state": "SC",
+    "addr:street": "Pinkney Boulevard",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "historic": "fort",
+    "landuse": "military",
+    "name": "Naval Hospital Beaufort",
+    "old_name": "Fort Frederick",
+    "operator": "United States Navy",
+    "operator:wikidata": "Q11220",
+    "phone": "+1 843 228 5600",
+    "website": "https://beaufort.tricare.mil/",
+    "wikidata": "Q163304",
+    "wikipedia": "en:United States Naval Hospital Beaufort"
+  }
+},
+{
+  "type": "way",
+  "id": 344182934,
+  "center": {
+    "lat": 34.1461144,
+    "lon": -82.0183544
+  },
+  "tags": {
+    "building": "ruins",
+    "historic": "fort",
+    "name": "Star Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 345074546,
+  "center": {
+    "lat": 37.0042035,
+    "lon": -76.3072949
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Exterior Fort Wall"
+  }
+},
+{
+  "type": "way",
+  "id": 355557886,
+  "center": {
+    "lat": 30.6887348,
+    "lon": -88.0400725
+  },
+  "tags": {
+    "addr:city": "Mobile",
+    "addr:housenumber": "150",
+    "addr:state": "AL",
+    "addr:street": "South Royal Street",
+    "building": "yes",
+    "end_date": "18320",
+    "historic": "fort",
+    "name": "Fort Conde",
+    "start_date": "1976-07-04",
+    "start_date_1": "1723",
+    "tourism": "museum",
+    "wikidata": "Q3077819"
+  }
+},
+{
+  "type": "way",
+  "id": 362632959,
+  "center": {
+    "lat": 30.7489451,
+    "lon": -87.9066705
+  },
+  "tags": {
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "15th Massachusetts Battery",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 362632961,
+  "center": {
+    "lat": 30.7489688,
+    "lon": -87.9120910
+  },
+  "tags": {
+    "access": "yes",
+    "defensive_works": "redoubt",
+    "historic": "fort",
+    "name": "Redoubt 4"
+  }
+},
+{
+  "type": "way",
+  "id": 364278403,
+  "center": {
+    "lat": 45.8581253,
+    "lon": -84.6163551
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Holmes",
+    "wikidata": "Q3077888",
+    "wikipedia": "en:Fort Holmes"
+  }
+},
+{
+  "type": "way",
+  "id": 368377034,
+  "center": {
+    "lat": 38.0485271,
+    "lon": -76.3260143
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Lincoln"
+  }
+},
+{
+  "type": "way",
+  "id": 373356989,
+  "center": {
+    "lat": 37.8219765,
+    "lon": -122.5314710
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Mendell"
+  }
+},
+{
+  "type": "way",
+  "id": 382598128,
+  "center": {
+    "lat": 48.2015441,
+    "lon": -122.7103666
+  },
+  "tags": {
+    "building": "fort",
+    "historic": "fort",
+    "image": "https://www.nps.gov/common/uploads/cropped_image/primary/380A7981-0EA0-F21B-1E70CA5086E99726.jpg",
+    "name": "Jacob and Sarah Ebey Blockhouse",
+    "website": "https://www.nps.gov/thingstodo/ebey-s-reserve-the-jacob-sarah-ebey-house.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 390143699,
+  "center": {
+    "lat": 41.2712484,
+    "lon": -105.5982640
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Sanders Guardhouse",
+    "ref:nrhp": "80004300",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q5471978",
+    "wikipedia": "en:Fort Sanders (Wyoming)"
+  }
+},
+{
+  "type": "way",
+  "id": 405975382,
+  "center": {
+    "lat": 46.2071666,
+    "lon": -123.9716148
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery 245",
+    "ref": "6",
+    "source:name": "OR State Parks",
+    "start_date": "1944"
+  }
+},
+{
+  "type": "way",
+  "id": 405975386,
+  "center": {
+    "lat": 46.2034511,
+    "lon": -123.9653138
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Clark",
+    "source": "Bing",
+    "source:name": "OR State Parks",
+    "start_date": "1898"
+  }
+},
+{
+  "type": "way",
+  "id": 405975395,
+  "center": {
+    "lat": 46.2071902,
+    "lon": -123.9705175
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Mishler",
+    "source:name": "OR State Parks",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 405975401,
+  "center": {
+    "lat": 46.2071696,
+    "lon": -123.9669363
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Pratt",
+    "ref": "3",
+    "source:name": "OR State Parks",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 405975403,
+  "center": {
+    "lat": 46.1924751,
+    "lon": -123.9754233
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Russell",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "way",
+  "id": 405975404,
+  "center": {
+    "lat": 46.2064271,
+    "lon": -123.9588768
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Smur",
+    "ref": "34",
+    "source": "Bing",
+    "source:name": "OR State Parks",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 405975410,
+  "center": {
+    "lat": 46.2066517,
+    "lon": -123.9624977
+  },
+  "tags": {
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Earthworks Fort",
+    "start_date": "1867"
+  }
+},
+{
+  "type": "way",
+  "id": 406855284,
+  "center": {
+    "lat": 49.6919094,
+    "lon": -112.8567307
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Whoop-Up",
+    "tourism": "museum",
+    "wall": "yes",
+    "website": "https://fort.galtmuseum.com/",
+    "wikidata": "Q5472322",
+    "wikipedia": "en:Fort Whoop-Up"
+  }
+},
+{
+  "type": "way",
+  "id": 407386580,
+  "center": {
+    "lat": 33.7118840,
+    "lon": -118.2966444
+  },
+  "tags": {
+    "building": "bunker",
+    "bunker_type": "pillbox",
+    "ele": "75.2",
+    "height": "0.9",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "lacounty:ain": "7469018904",
+    "lacounty:bld_id": "471371717711",
+    "name": "Battery Osgood",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-10-16",
+    "protection_title": "Fort MacArthur Museum Association",
+    "ref:nrhp": "74000526",
+    "source_ref": "https://catalog.archives.gov/id/123858951",
+    "start_date": "1916"
+  }
+},
+{
+  "type": "way",
+  "id": 407386581,
+  "center": {
+    "lat": 33.7114557,
+    "lon": -118.2955879
+  },
+  "tags": {
+    "building": "bunker",
+    "bunker_type": "pillbox",
+    "ele": "75.5",
+    "height": "4.7",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "lacounty:ain": "7469018904",
+    "lacounty:bld_id": "471690717537",
+    "name": "Battery Farley",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-10-16",
+    "protection_title": "Fort MacArthur Museum Association",
+    "ref:nrhp": "74000526",
+    "source_ref": "https://catalog.archives.gov/id/123858951",
+    "start_date": "1916"
+  }
+},
+{
+  "type": "way",
+  "id": 408606881,
+  "center": {
+    "lat": 33.9179863,
+    "lon": -78.0174182
+  },
+  "tags": {
+    "addr:city": "Southport",
+    "addr:country": "US",
+    "addr:housenumber": "203",
+    "addr:postcode": "28461",
+    "addr:state": "NC",
+    "addr:street": "East Bay Street",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "name": "Fort Johnston",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-07",
+    "opening_hours": "Mo-Sa 09:00-17:00; Su 12:00-17:00",
+    "operator": "City of Southport",
+    "protection_title": "Southport Historical Society",
+    "ref:nrhp": "74001327",
+    "source_ref": "https://catalog.archives.gov/id/47719117",
+    "start_date": "~1800",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 413214916,
+  "center": {
+    "lat": 40.4700778,
+    "lon": -74.0034581
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "9-Gun Battery"
+  }
+},
+{
+  "type": "way",
+  "id": 413214922,
+  "center": {
+    "lat": 40.4643938,
+    "lon": -74.0005312
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Granger"
+  }
+},
+{
+  "type": "way",
+  "id": 413214930,
+  "center": {
+    "lat": 40.4668217,
+    "lon": -74.0019562
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Potter"
+  }
+},
+{
+  "type": "way",
+  "id": 415179237,
+  "center": {
+    "lat": 40.4601307,
+    "lon": -73.9950492
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Gunnison"
+  }
+},
+{
+  "type": "way",
+  "id": 415179238,
+  "center": {
+    "lat": 40.4597994,
+    "lon": -73.9950577
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Gunnison"
+  }
+},
+{
+  "type": "way",
+  "id": 415179239,
+  "center": {
+    "lat": 40.4599623,
+    "lon": -73.9951135
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Gunnison"
+  }
+},
+{
+  "type": "way",
+  "id": 415923205,
+  "center": {
+    "lat": 46.1882377,
+    "lon": -123.8275069
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 417340469,
+  "center": {
+    "lat": 40.4711415,
+    "lon": -74.0079633
+  },
+  "tags": {
+    "building": "yes",
+    "description": "Four three-inch rapid-fire gun emplacements.",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Morris",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1982-12-17",
+    "nrhp:nhl": "yes",
+    "protection_title": "U.S. Coast Guard",
+    "ref:nrhp": "80002505",
+    "source_ref": "https://npgallery.nps.gov/pdfhost/docs/NHLS/Text/80002505.pdf",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "way",
+  "id": 417340472,
+  "center": {
+    "lat": 40.4714119,
+    "lon": -74.0057740
+  },
+  "tags": {
+    "access": "no",
+    "building": "ruins",
+    "historic": "fort",
+    "name": "Battery Peck"
+  }
+},
+{
+  "type": "way",
+  "id": 420287677,
+  "center": {
+    "lat": 37.8046135,
+    "lon": -122.4771718
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Boutelle",
+    "start_date": "1901"
+  }
+},
+{
+  "type": "way",
+  "id": 420287682,
+  "center": {
+    "lat": 37.8072077,
+    "lon": -122.4767852
+  },
+  "tags": {
+    "building": "bunker",
+    "defensive_works": "battery",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Cranston",
+    "start_date": "1898"
+  }
+},
+{
+  "type": "way",
+  "id": 420287686,
+  "center": {
+    "lat": 37.8036721,
+    "lon": -122.4773762
+  },
+  "tags": {
+    "building": "bunker",
+    "defensive_works": "battery",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Godfrey",
+    "start_date": "1896"
+  }
+},
+{
+  "type": "way",
+  "id": 422270508,
+  "center": {
+    "lat": 37.8267190,
+    "lon": -122.5180503
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "layer": "-1",
+    "name": "Battery Rathbone/McIndoe"
+  }
+},
+{
+  "type": "way",
+  "id": 448855412,
+  "center": {
+    "lat": 44.9164282,
+    "lon": -75.8372895
+  },
+  "tags": {
+    "addr:housenumber": "105",
+    "addr:street": "Main Street West",
+    "building": "yes",
+    "building:levels": "3",
+    "historic": "fort",
+    "museum": "history",
+    "name": "Merrickville Blockhouse",
+    "note": "A relatively large, British-designed blockhouse, considered an excellent example of the structures erected for the defence of the Rideau Canal in the 19th-century",
+    "start_date": "1833",
+    "website": "https://www.merrickvillehistory.org/museum.html",
+    "wikidata": "Q23504844"
+  }
+},
+{
+  "type": "way",
+  "id": 449024651,
+  "center": {
+    "lat": 37.8691241,
+    "lon": -122.4261950
+  },
+  "tags": {
+    "alt_name": "Immigration Station (North Garrison)",
+    "boundary": "protected_area",
+    "check_date": "2025-03-02",
+    "fee": "no",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/nr/",
+    "historic": "fort",
+    "name": "Angel Island Immigration Station",
+    "note": "Boundary is my own guess.",
+    "nrhp:inscription_date": "1971-10-14",
+    "opening_hours": "We-Fr 10:45-14:30; Sa,Su 11:00-15:30",
+    "ref:nrhp": "71000164",
+    "tourism": "museum",
+    "website": "https://www.aiisf.org/",
+    "wikidata": "Q7890688",
+    "wikipedia": "en:Angel Island Immigration Station"
+  }
+},
+{
+  "type": "way",
+  "id": 456046735,
+  "center": {
+    "lat": 32.0247228,
+    "lon": -80.8481491
+  },
+  "tags": {
+    "building": "residential",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Gant",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 456486141,
+  "center": {
+    "lat": 32.0214707,
+    "lon": -80.8439542
+  },
+  "tags": {
+    "building": "fort",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Garland",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1897"
+  }
+},
+{
+  "type": "way",
+  "id": 461995181,
+  "center": {
+    "lat": 40.2353522,
+    "lon": -111.6940906
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Utah"
+  }
+},
+{
+  "type": "way",
+  "id": 469483726,
+  "center": {
+    "lat": 28.5622788,
+    "lon": -81.0215392
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Christmas",
+    "wikidata": "Q5470927"
+  }
+},
+{
+  "type": "way",
+  "id": 469608643,
+  "center": {
+    "lat": 37.2908612,
+    "lon": -89.5261408
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "leisure": "park",
+    "name": "Fort D",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "2019/08/01",
+    "operator": "Cape Girardeau Parks and Recreation",
+    "operator:type": "government",
+    "protect_class": "22",
+    "protected_area": "historic_district",
+    "protection_title": "Cape Girardeau Parks & Recreation",
+    "ref:nrhp": "100004219",
+    "source_ref": "https://npgallery.nps.gov/NRHP/AssetDetail/62bce27a-047e-4090-b838-db181a04d8d9",
+    "start_date": "1861",
+    "website": "https://www.cityofcapegirardeau.org/departments/parks___recreation/parks___trails/fort_d"
+  }
+},
+{
+  "type": "way",
+  "id": 471241115,
+  "center": {
+    "lat": 49.5741785,
+    "lon": -109.8755465
+  },
+  "tags": {
+    "building": "government",
+    "historic": "fort",
+    "name": "Fort Walsh National Historic Site",
+    "wikidata": "Q3078102",
+    "wikipedia": "en:Fort Walsh"
+  }
+},
+{
+  "type": "way",
+  "id": 474931781,
+  "center": {
+    "lat": 34.5988383,
+    "lon": -86.9821726
+  },
+  "tags": {
+    "addr:state": "AL",
+    "building": "yes",
+    "ele": "180",
+    "gnis:feature_id": "157436",
+    "historic": "fort",
+    "leisure": "sports_centre",
+    "name": "Fort Decatur Recreation Center",
+    "source": "USGS Geonames"
+  }
+},
+{
+  "type": "way",
+  "id": 478457773,
+  "center": {
+    "lat": 34.8464358,
+    "lon": -83.0708441
+  },
+  "tags": {
+    "alt_name:1": "Salem Blockhouse",
+    "building": "yes",
+    "historic": "fort",
+    "inscription": "Oconee Station Historical Site",
+    "name": "Oconee Station"
+  }
+},
+{
+  "type": "way",
+  "id": 484502869,
+  "center": {
+    "lat": 33.5811185,
+    "lon": -97.1087472
+  },
+  "tags": {
+    "ele": "223",
+    "gnis:feature_id": "2029274",
+    "historic": "fort",
+    "name": "Site of Fort Fitzhugh"
+  }
+},
+{
+  "type": "way",
+  "id": 488899072,
+  "center": {
+    "lat": 45.2728305,
+    "lon": -66.0723091
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort La Tour",
+    "place": "locality",
+    "wikidata": "Q3077906"
+  }
+},
+{
+  "type": "way",
+  "id": 493758697,
+  "center": {
+    "lat": 49.7266657,
+    "lon": -113.4074919
+  },
+  "tags": {
+    "historic": "fort",
+    "material": "wood",
+    "name": "Fort Macleod",
+    "wikidata": "Q2128700",
+    "wikimedia_commons": "File:Fort Macleod.JPG",
+    "wikipedia": "en:Fort Macleod"
+  }
+},
+{
+  "type": "way",
+  "id": 496235097,
+  "center": {
+    "lat": 46.4450033,
+    "lon": -96.7189832
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "ele": "286",
+    "gnis:feature_id": "1029008",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Abercrombie State Park",
+    "name:dak": "C̣áƞiƞkpa Akic̣ita Ṭípi",
+    "name:en": "Fort Abercrombie State Park",
+    "name:lkt": "Čháŋiŋkpa Akíčhita Thípi",
+    "phone": "+1-701-553-8513",
+    "protect_class": "4",
+    "protection_title": "State Park",
+    "ref:nrhp": "08001367",
+    "url": "http://www.history.nd.gov/historicsites/abercrombie/",
+    "website": "https://www.history.nd.gov/historicsites/abercrombie/",
+    "wikidata": "Q825070",
+    "wikipedia": "en:Fort Abercrombie"
+  }
+},
+{
+  "type": "way",
+  "id": 500232208,
+  "center": {
+    "lat": 47.9863429,
+    "lon": -104.0019767
+  },
+  "tags": {
+    "alt_name:dak": "Mniṡoṡeożate",
+    "alt_name:lkt": "Mnišóšeožate",
+    "boundary": "protected_area",
+    "ele": "581",
+    "gnis:feature_id": "1029009",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Buford State Historic Site",
+    "name:dak": "Heḣaka Wakpa Akic̣ita Ṭípi",
+    "name:en": "Fort Buford State Historic Site",
+    "name:lkt": "Heȟáka Wakpá Akíčhita Thípi",
+    "protect_class": "4",
+    "protection_title": "State Park",
+    "ref:nrhp": "75001308",
+    "wikidata": "Q13634816",
+    "wikipedia": "en:Fort Buford"
+  }
+},
+{
+  "type": "way",
+  "id": 504845887,
+  "center": {
+    "lat": 49.1677490,
+    "lon": -122.5721257
+  },
+  "tags": {
+    "addr:housenumber": "23433",
+    "addr:postcode": "V1M 2R5",
+    "addr:street": "Mavis Avenue",
+    "historic": "fort",
+    "name": "Fort Langley",
+    "opening_hours": "Su-Sa 10:00-17:00; Dec 25-Dec 26,Jan 01 off",
+    "phone": "+1-604-513-4777",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 512994843,
+  "center": {
+    "lat": 43.8772420,
+    "lon": -69.5233363
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort William Henry",
+    "ref:nrhp": "69000021",
+    "wikidata": "Q5472349",
+    "wikipedia": "en:Fort William Henry (Maine)"
+  }
+},
+{
+  "type": "way",
+  "id": 521090692,
+  "center": {
+    "lat": 35.8609191,
+    "lon": -84.5288952
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Southwest Point",
+    "note": "Restoration on original foundation in progress",
+    "website": "http://www.southwestpoint.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 524088621,
+  "center": {
+    "lat": 24.5479160,
+    "lon": -81.8100177
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "layer": "-1",
+    "location": "surface",
+    "name": "Fort Zachary Taylor"
+  }
+},
+{
+  "type": "way",
+  "id": 544813608,
+  "center": {
+    "lat": 28.7022387,
+    "lon": -100.5057122
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Duncan Infantry Barracks"
+  }
+},
+{
+  "type": "way",
+  "id": 553110579,
+  "center": {
+    "lat": 45.2827407,
+    "lon": -106.1485851
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Howes",
+    "wikidata": "Q17510858",
+    "wikipedia": "en:Fort Howes"
+  }
+},
+{
+  "type": "way",
+  "id": 557047676,
+  "center": {
+    "lat": 40.3436188,
+    "lon": -79.5066708
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 577980673,
+  "center": {
+    "lat": 38.8625703,
+    "lon": -99.3421225
+  },
+  "tags": {
+    "fee": "yes",
+    "gnis:feature_id": "475284",
+    "historic": "fort",
+    "name": "Fort Hays Historic Site",
+    "opening_hours": "We-Sa 09:00-17:00",
+    "start_date": "1865",
+    "tourism": "attraction",
+    "tourism_1": "museum",
+    "website": "https://www.kshs.org/fort_hays",
+    "wikidata": "Q5471315",
+    "wikipedia": "en:Fort Hays"
+  }
+},
+{
+  "type": "way",
+  "id": 583742197,
+  "center": {
+    "lat": 38.0847096,
+    "lon": -90.1580670
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 594292752,
+  "center": {
+    "lat": 48.4632575,
+    "lon": -123.0160362
+  },
+  "tags": {
+    "building": "no",
+    "defensive_works": "redoubt",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 604682349,
+  "center": {
+    "lat": 42.9391237,
+    "lon": -74.6322072
+  },
+  "tags": {
+    "alt_name": "Fort Rensselaer",
+    "comment": "approx location not exact boundary",
+    "historic": "fort",
+    "name": "Fort Plain"
+  }
+},
+{
+  "type": "way",
+  "id": 608450345,
+  "center": {
+    "lat": 41.3439465,
+    "lon": -72.0937884
+  },
+  "tags": {
+    "alt_name": "Building 32",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Old Fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1972-09-22",
+    "protection_title": "Fort Trumbull State Park",
+    "ref:nrhp": "72001333",
+    "source_ref": "https://catalog.archives.gov/id/132355746",
+    "start_date": "1839",
+    "type": "fortification",
+    "website": "https://portal.ct.gov/DEEP/State-Parks/Parks/Fort-Trumbull-State-Park"
+  }
+},
+{
+  "type": "way",
+  "id": 608450350,
+  "center": {
+    "lat": 41.3446582,
+    "lon": -72.0931005
+  },
+  "tags": {
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "North Battery",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1972-09-22",
+    "old_name:xxxx-xxxx": "Add Old Name",
+    "protection_title": "Fort Trumbull State Park",
+    "ref:nrhp": "72001333",
+    "source_ref": "https://catalog.archives.gov/id/132355746",
+    "start_date": "1839",
+    "type": "fortification",
+    "website": "https://portal.ct.gov/DEEP/State-Parks/Parks/Fort-Trumbull-State-Park"
+  }
+},
+{
+  "type": "way",
+  "id": 608450370,
+  "center": {
+    "lat": 41.3438492,
+    "lon": -72.0945015
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "museum": "military",
+    "name": "Fort Trumbull Visitor Center",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1972-09-22",
+    "operator": "Connecticut State Parks",
+    "operator:type": "government",
+    "protection_title": "Fort Trumbull State Park",
+    "ref:nrhp": "72001333",
+    "source_ref": "https://catalog.archives.gov/id/132355746",
+    "tourism": "museum",
+    "website": "https://portal.ct.gov/DEEP/State-Parks/Parks/Fort-Trumbull-State-Park"
+  }
+},
+{
+  "type": "way",
+  "id": 608450372,
+  "center": {
+    "lat": 41.3429993,
+    "lon": -72.0942243
+  },
+  "tags": {
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "South Battery",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1972-09-22",
+    "protection_title": "Fort Trumbull State Park",
+    "ref:nrhp": "72001333",
+    "source_ref": "https://catalog.archives.gov/id/132355746",
+    "type": "fortification",
+    "website": "https://portal.ct.gov/DEEP/State-Parks/Parks/Fort-Trumbull-State-Park"
+  }
+},
+{
+  "type": "way",
+  "id": 620198798,
+  "center": {
+    "lat": 43.2418254,
+    "lon": -76.1413510
+  },
+  "tags": {
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Brewerton Historic Site",
+    "wikidata": "Q5470850",
+    "wikipedia": "en:Fort Brewerton"
+  }
+},
+{
+  "type": "way",
+  "id": 633728805,
+  "center": {
+    "lat": 41.6242752,
+    "lon": -70.9022569
+  },
+  "tags": {
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "fort",
+    "image": "https://commons.wikimedia.org/wiki/File:Fort_Phoenix_State_reservation_Massachusetts.jpg",
+    "name": "Fort Phoenix",
+    "wikidata": "Q5471820",
+    "wikimedia_commons": "File:Fort_Phoenix_State_reservation_Massachusetts.jpg",
+    "wikipedia": "en:Fort Phoenix"
+  }
+},
+{
+  "type": "way",
+  "id": 643161271,
+  "center": {
+    "lat": 36.3230055,
+    "lon": -86.6905586
+  },
+  "tags": {
+    "historic": "fort",
+    "inscription": "Mansker's Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 650715528,
+  "center": {
+    "lat": 46.2780398,
+    "lon": -124.0533015
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Harvey Allen",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "1975-08-15",
+    "protection_title": "Washington State Parks",
+    "ref:nrhp": "75001864",
+    "source_ref": "https://catalog.archives.gov/id/75612869",
+    "start_date": "1906"
+  }
+},
+{
+  "type": "way",
+  "id": 650715530,
+  "center": {
+    "lat": 46.2769853,
+    "lon": -124.0473170
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery O'Flyng",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "1975-08-15",
+    "protection_title": "U.S. Coast Guard",
+    "ref:nrhp": "75001864",
+    "source_ref": "https://catalog.archives.gov/id/75612869",
+    "start_date": "1906"
+  }
+},
+{
+  "type": "way",
+  "id": 660356093,
+  "center": {
+    "lat": 43.5596261,
+    "lon": -70.2049537
+  },
+  "tags": {
+    "historic": "fort",
+    "source": "Mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 682588118,
+  "center": {
+    "lat": 33.7126872,
+    "lon": -118.2933604
+  },
+  "tags": {
+    "building": "bunker",
+    "bunker_type": "pillbox",
+    "ele": "082",
+    "gnis:feature_id": "1953848",
+    "historic": "fort",
+    "name": "Battery Merriam"
+  }
+},
+{
+  "type": "way",
+  "id": 701726565,
+  "center": {
+    "lat": 37.3900354,
+    "lon": -79.1733071
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Early",
+    "wikidata": "Q5471111",
+    "wikipedia": "en:Fort Early and Jubal Early Monument"
+  }
+},
+{
+  "type": "way",
+  "id": 720329650,
+  "center": {
+    "lat": 47.9993331,
+    "lon": -104.0406532
+  },
+  "tags": {
+    "access": "yes",
+    "barrier": "wall",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Union Trading Post",
+    "nrhp:criteria": "A;D",
+    "nrhp:inscription_date": "July 4, 1961",
+    "nrhp:nhl": "yes",
+    "protection_title": "*",
+    "ref:nrhp": "66000103",
+    "start_date": "1828",
+    "wikidata": "Q2362959",
+    "wikipedia": "en:Fort Union Trading Post National Historic Site"
+  }
+},
+{
+  "type": "way",
+  "id": 721298703,
+  "center": {
+    "lat": 44.5469150,
+    "lon": -76.2384809
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Lockmaster's House"
+  }
+},
+{
+  "type": "way",
+  "id": 722026605,
+  "center": {
+    "lat": 41.4528467,
+    "lon": -96.0120821
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Atkinson",
+    "wikidata": "Q3748471",
+    "wikipedia": "en:Fort Atkinson (Nebraska)"
+  }
+},
+{
+  "type": "way",
+  "id": 722074752,
+  "center": {
+    "lat": 34.1022337,
+    "lon": -96.5468890
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Washita",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "June 23, 1965",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000626",
+    "wikidata": "Q5472267",
+    "wikipedia": "en:Fort Washita"
+  }
+},
+{
+  "type": "way",
+  "id": 733101258,
+  "center": {
+    "lat": 45.8526007,
+    "lon": -66.4772247
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "fort",
+    "loc_name": "The Blockhouse",
+    "name": "Fort Hughes",
+    "note": "Replica"
+  }
+},
+{
+  "type": "way",
+  "id": 741678119,
+  "center": {
+    "lat": 47.3636188,
+    "lon": -68.3220736
+  },
+  "tags": {
+    "building": "yes",
+    "building:facade:colour": "brown",
+    "building:levels": "3",
+    "height": "9",
+    "historic": "fort",
+    "name": "Fortin du Petit-Sault Blockhouse",
+    "name:en": "Blockhouse at Little Falls",
+    "name:fr": "Fortin du Petit-Sault",
+    "roof:colour": "grey",
+    "roof:shape": "pyramidal",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "way",
+  "id": 741772366,
+  "center": {
+    "lat": 35.9628953,
+    "lon": -83.9122640
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "James White Fort",
+    "wikidata": "Q7994243"
+  }
+},
+{
+  "type": "way",
+  "id": 747451098,
+  "center": {
+    "lat": 37.8564433,
+    "lon": -122.4375789
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Batteries",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 747451099,
+  "center": {
+    "lat": 37.8663325,
+    "lon": -122.4351261
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Ayala Cove",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 747451100,
+  "center": {
+    "lat": 37.8621167,
+    "lon": -122.4215221
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort McDowell (East Garrison)",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 755510298,
+  "center": {
+    "lat": 45.3197239,
+    "lon": -123.9541014
+  },
+  "tags": {
+    "building": "yes",
+    "description": "Replica of Fort Clatsop",
+    "historic": "fort",
+    "name": "Fort Clatsop"
+  }
+},
+{
+  "type": "way",
+  "id": 759470368,
+  "center": {
+    "lat": 35.5964889,
+    "lon": -84.2030486
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "building": "yes",
+    "ele": "249",
+    "gnis:feature_id": "1308293",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Loudoun",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "10/15/1966",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000729",
+    "wikidata": "Q5471547",
+    "wikipedia": "en:Fort Loudoun (Tennessee)"
+  }
+},
+{
+  "type": "way",
+  "id": 778640478,
+  "center": {
+    "lat": 36.3441628,
+    "lon": -82.2541365
+  },
+  "tags": {
+    "access": "permissive",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Watauga",
+    "wikidata": "Q5472268",
+    "wikipedia": "en:Fort Watauga"
+  }
+},
+{
+  "type": "way",
+  "id": 789704163,
+  "center": {
+    "lat": 45.4245722,
+    "lon": -75.6827914
+  },
+  "tags": {
+    "highway": "footway",
+    "historic": "fort",
+    "surface": "asphalt",
+    "width": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 789741161,
+  "center": {
+    "lat": 46.2786859,
+    "lon": -103.7762748
+  },
+  "tags": {
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Dilts",
+    "ref:nrhp": "80002907",
+    "ruins": "yes",
+    "start_date": "1864",
+    "tourism": "attraction",
+    "wikidata": "Q5471071",
+    "wikipedia": "en:Fort Dilts"
+  }
+},
+{
+  "type": "way",
+  "id": 801842162,
+  "center": {
+    "lat": 31.2238412,
+    "lon": -81.3932462
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Frederica",
+    "wikipedia": "en:Fort Frederica National Monument"
+  }
+},
+{
+  "type": "way",
+  "id": 806669918,
+  "center": {
+    "lat": 40.9860104,
+    "lon": -76.4586927
+  },
+  "tags": {
+    "access": "permissive",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort McClure House"
+  }
+},
+{
+  "type": "way",
+  "id": 824424070,
+  "center": {
+    "lat": 48.1022817,
+    "lon": -122.6959061
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Revere",
+    "start_date": "1899"
+  }
+},
+{
+  "type": "way",
+  "id": 824612186,
+  "center": {
+    "lat": 48.1021975,
+    "lon": -122.6944052
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Wilhelm",
+    "start_date": "1899"
+  }
+},
+{
+  "type": "way",
+  "id": 824689421,
+  "center": {
+    "lat": 34.6177005,
+    "lon": -98.3968518
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 825472582,
+  "center": {
+    "lat": 48.1424827,
+    "lon": -122.7597382
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Vicars",
+    "start_date": "1901"
+  }
+},
+{
+  "type": "way",
+  "id": 825695868,
+  "center": {
+    "lat": 48.1367432,
+    "lon": -122.7637443
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Stoddard",
+    "start_date": "1906"
+  }
+},
+{
+  "type": "way",
+  "id": 827051085,
+  "center": {
+    "lat": 48.1397652,
+    "lon": -122.7651976
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Randol",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 827105243,
+  "center": {
+    "lat": 48.1415338,
+    "lon": -122.7666153
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Ash",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 832692199,
+  "center": {
+    "lat": 44.5633324,
+    "lon": -76.2913408
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Davis Lockmaster's House"
+  }
+},
+{
+  "type": "way",
+  "id": 837415311,
+  "center": {
+    "lat": 48.1425704,
+    "lon": -122.7608541
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Kinzie",
+    "start_date": "1910"
+  }
+},
+{
+  "type": "way",
+  "id": 837428523,
+  "center": {
+    "lat": 48.1017866,
+    "lon": -122.7007156
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Downes",
+    "start_date": "1905"
+  }
+},
+{
+  "type": "way",
+  "id": 837428529,
+  "center": {
+    "lat": 48.1000929,
+    "lon": -122.6923342
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Grattan",
+    "start_date": "1906"
+  }
+},
+{
+  "type": "way",
+  "id": 837428533,
+  "center": {
+    "lat": 48.1005384,
+    "lon": -122.7044574
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Calwell",
+    "start_date": "1905"
+  }
+},
+{
+  "type": "way",
+  "id": 837428535,
+  "center": {
+    "lat": 48.1025340,
+    "lon": -122.6915100
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Lee",
+    "start_date": "1900"
+  }
+},
+{
+  "type": "way",
+  "id": 845225604,
+  "center": {
+    "lat": 29.8674281,
+    "lon": -89.6781489
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Proctor",
+    "start_date": "1856",
+    "wikidata": "Q5471876",
+    "wikipedia": "en:Fort Proctor"
+  }
+},
+{
+  "type": "way",
+  "id": 845631804,
+  "center": {
+    "lat": 29.2731421,
+    "lon": -89.9452409
+  },
+  "tags": {
+    "abandoned:date": "1889",
+    "building": "ruins",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/74000925",
+    "historic": "fort",
+    "name": "Fort Livingston",
+    "nrhp:criteria": "B;C",
+    "nrhp:inscription_date": "1974-08-30",
+    "ref:nrhp": "74000925",
+    "start_date": "1841",
+    "wikidata": "Q5471532",
+    "wikipedia": "en:Fort Livingston, Louisiana"
+  }
+},
+{
+  "type": "way",
+  "id": 872799180,
+  "center": {
+    "lat": 40.6288387,
+    "lon": -91.3112398
+  },
+  "tags": {
+    "ele": "160",
+    "gnis:feature_id": "1981124",
+    "historic": "fort",
+    "name": "Old Fort Madison",
+    "tourism": "attraction",
+    "website": "https://www.oldfortmadison.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 874729876,
+  "center": {
+    "lat": 38.7677696,
+    "lon": -77.0289796
+  },
+  "tags": {
+    "access": "yes",
+    "addr:country": "US",
+    "building": "yes",
+    "ele": "28",
+    "gnis:feature_id": "597415",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Fort Foote",
+    "name:etymology:wikidata": "Q505219",
+    "ruins": "yes",
+    "start_date": "1863-08-12",
+    "wikidata": "Q14691922",
+    "wikipedia": "en:Fort Foote"
+  }
+},
+{
+  "type": "way",
+  "id": 874955898,
+  "center": {
+    "lat": 39.5988230,
+    "lon": -77.8254419
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Doubleday Hill Monument"
+  }
+},
+{
+  "type": "way",
+  "id": 886611859,
+  "center": {
+    "lat": 37.8274098,
+    "lon": -122.4860347
+  },
+  "tags": {
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Battery Wagner",
+    "tourism": "ruins"
+  }
+},
+{
+  "type": "way",
+  "id": 886611861,
+  "center": {
+    "lat": 37.8304206,
+    "lon": -122.4857926
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 886611862,
+  "center": {
+    "lat": 37.8281916,
+    "lon": -122.4861187
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 886611864,
+  "center": {
+    "lat": 37.8384655,
+    "lon": -122.4757611
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Duncan"
+  }
+},
+{
+  "type": "way",
+  "id": 891095562,
+  "center": {
+    "lat": 48.5867536,
+    "lon": -123.1509642
+  },
+  "tags": {
+    "building": "warehouse",
+    "description": "English camp storehouse historically held boot polish, suspenders, buckets, axes, candles, ramrodding, sugar, flour, and salt.",
+    "historic": "fort",
+    "name": "Historic Storeshouse",
+    "operator": "San Juan Island National Historic Park",
+    "source": "Park interpretive sign",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 907092443,
+  "center": {
+    "lat": 35.1149003,
+    "lon": -114.9851731
+  },
+  "tags": {
+    "alt_name": "Fort Pah-Ute",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "fort",
+    "name": "Fort Piute",
+    "old_name": "Fort Beale",
+    "ruins": "yes",
+    "wikidata": "Q24063775"
+  }
+},
+{
+  "type": "way",
+  "id": 908503292,
+  "center": {
+    "lat": 43.6404022,
+    "lon": -70.2005269
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Cushing Island",
+    "addr:housenumber": "286",
+    "addr:postcode": "04109",
+    "addr:state": "ME",
+    "addr:street": "Jackson Boulevard",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Bowdoin",
+    "source:name": "http://www.fortwiki.com/images/0/06/Fort_Levett_Plan.jpg",
+    "wikipedia": "en:Fort Levett"
+  }
+},
+{
+  "type": "way",
+  "id": 909979075,
+  "center": {
+    "lat": 31.9520972,
+    "lon": -81.0817350
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 922847922,
+  "center": {
+    "lat": 32.7597175,
+    "lon": -79.8403839
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272"
+  }
+},
+{
+  "type": "way",
+  "id": 922847925,
+  "center": {
+    "lat": 32.7591865,
+    "lon": -79.8412665
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272"
+  }
+},
+{
+  "type": "way",
+  "id": 922847926,
+  "center": {
+    "lat": 32.7595304,
+    "lon": -79.8407218
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272"
+  }
+},
+{
+  "type": "way",
+  "id": 922847927,
+  "center": {
+    "lat": 32.7593936,
+    "lon": -79.8409426
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272"
+  }
+},
+{
+  "type": "way",
+  "id": 922847928,
+  "center": {
+    "lat": 32.7593248,
+    "lon": -79.8411246
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272"
+  }
+},
+{
+  "type": "way",
+  "id": 922847929,
+  "center": {
+    "lat": 32.7595020,
+    "lon": -79.8408625
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272"
+  }
+},
+{
+  "type": "way",
+  "id": 922847936,
+  "center": {
+    "lat": 32.7602352,
+    "lon": -79.8395633
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "02",
+    "gnis:feature_id": "1955512",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Thomson",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001843",
+    "source_ref": "https://catalog.archives.gov/id/118997274",
+    "wikidata": "Q17515397",
+    "wikipedia": "en:Battery Thomson"
+  }
+},
+{
+  "type": "way",
+  "id": 922853119,
+  "center": {
+    "lat": 32.7590670,
+    "lon": -79.8575001
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 941035262,
+  "center": {
+    "lat": 39.8152061,
+    "lon": -79.5894092
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "gnis:feature_id": "1193713",
+    "historic": "fort",
+    "name": "Fort Necessity"
+  }
+},
+{
+  "type": "way",
+  "id": 949867075,
+  "center": {
+    "lat": 42.9855025,
+    "lon": -74.6488337
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Klock",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "way",
+  "id": 950210283,
+  "center": {
+    "lat": 43.2420872,
+    "lon": -76.1413429
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Brewerton",
+    "wikipedia": "en:Fort Brewerton"
+  }
+},
+{
+  "type": "way",
+  "id": 958476873,
+  "center": {
+    "lat": 36.0655744,
+    "lon": -83.6968594
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "fort",
+    "name": "Strawberry Plains Fortification",
+    "source": "https://archive.knoxmpc.org/northeastcounty/necounty.pdf;local knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 962306582,
+  "center": {
+    "lat": 40.0199039,
+    "lon": -78.5037250
+  },
+  "tags": {
+    "addr:city": "Bedford",
+    "addr:housenumber": "110",
+    "addr:postcode": "15522",
+    "addr:state": "PA",
+    "addr:street": "Fort Bedford Drive",
+    "building": "yes",
+    "charge": "10.00 USD",
+    "check_date:opening_hours": "2023-03-10",
+    "contact:facebook": "https://www.facebook.com/FortBedford",
+    "fee": "yes",
+    "historic": "fort",
+    "name": "Fort Bedford Museum",
+    "opening_hours": "Sa,Su 10:00-16:00",
+    "phone": "+1 814 623 8891",
+    "seasonal": "yes",
+    "tourism": "museum",
+    "website": "https://www.fortbedfordmuseum.org/",
+    "wheelchair": "limited",
+    "wikidata": "Q5470789",
+    "wikipedia": "en:Fort Bedford"
+  }
+},
+{
+  "type": "way",
+  "id": 962416300,
+  "center": {
+    "lat": 43.0575871,
+    "lon": -70.7130179
+  },
+  "tags": {
+    "alt_name": "Fort Stark State Historical Site",
+    "boundary": "protected_area",
+    "dog": "no",
+    "ele": "4",
+    "gnis:feature_id": "871354",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Stark State Historic Site",
+    "opening_hours": "05:00-20:00",
+    "protection_title": "State Historic Site",
+    "website": "https://www.nhstateparks.org/find-parks-trails/fort-stark-state-historic-site",
+    "wikidata": "Q1438726",
+    "wikipedia": "en:Fort Stark"
+  }
+},
+{
+  "type": "way",
+  "id": 965954628,
+  "center": {
+    "lat": 32.0301184,
+    "lon": -80.8924832
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Hambright",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 966241967,
+  "center": {
+    "lat": 32.0241424,
+    "lon": -80.8491603
+  },
+  "tags": {
+    "building": "fort",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Habersham",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1897"
+  }
+},
+{
+  "type": "way",
+  "id": 967913142,
+  "center": {
+    "lat": 35.2373215,
+    "lon": -84.5505436
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Marr Blockhouse"
+  }
+},
+{
+  "type": "way",
+  "id": 968875048,
+  "center": {
+    "lat": 37.8282284,
+    "lon": -122.5325344
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery O'Rourke"
+  }
+},
+{
+  "type": "way",
+  "id": 968885030,
+  "center": {
+    "lat": 37.8271440,
+    "lon": -122.5319229
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Smith-Guthrie"
+  }
+},
+{
+  "type": "way",
+  "id": 968885033,
+  "center": {
+    "lat": 37.8260773,
+    "lon": -122.5295051
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Alexander"
+  }
+},
+{
+  "type": "way",
+  "id": 971186191,
+  "center": {
+    "lat": 43.0817508,
+    "lon": -70.7092347
+  },
+  "tags": {
+    "addr:state": "ME",
+    "building": "yes",
+    "ele": "4",
+    "gnis:feature_id": "1910891",
+    "historic": "fort",
+    "layer": "1",
+    "name": "Fort McClary Blockhouse",
+    "source": "USGS Geonames"
+  }
+},
+{
+  "type": "way",
+  "id": 975096724,
+  "center": {
+    "lat": 43.6384811,
+    "lon": -70.1999178
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Cushing Island",
+    "addr:housenumber": "286",
+    "addr:postcode": "04109",
+    "addr:state": "ME",
+    "addr:street": "Fort Levett Road",
+    "historic": "fort",
+    "name": "Battery Daniels",
+    "source": "EsriWorldImageryClarity",
+    "source:name": "http://www.fortwiki.com/images/0/06/Fort_Levett_Plan.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 975096793,
+  "center": {
+    "lat": 43.6383914,
+    "lon": -70.2026025
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Cushing Island",
+    "addr:housenumber": "286",
+    "addr:postcode": "04109",
+    "addr:state": "ME",
+    "addr:street": "Fort Levett Road",
+    "historic": "fort",
+    "name": "Battery Ferguson",
+    "source": "EsriWorldImageryClarity",
+    "source:name": "http://www.fortwiki.com/images/0/06/Fort_Levett_Plan.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 975096805,
+  "center": {
+    "lat": 43.6387581,
+    "lon": -70.2020377
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Cushing Island",
+    "addr:housenumber": "286",
+    "addr:postcode": "04109",
+    "addr:state": "ME",
+    "addr:street": "Fort Levett Road",
+    "historic": "fort",
+    "name": "Battery Kendrick",
+    "source": "EsriWorldImageryClarity",
+    "source:name": "http://www.fortwiki.com/images/0/06/Fort_Levett_Plan.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 978578084,
+  "center": {
+    "lat": 43.6420120,
+    "lon": -70.1972122
+  },
+  "tags": {
+    "access": "private",
+    "gnis:feature_id": "579318",
+    "historic": "fort",
+    "name": "Fort Levett",
+    "source": "EsriWorldImageryClarity",
+    "source:name": "http://www.fortwiki.com/images/0/06/Fort_Levett_Plan.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 978872372,
+  "center": {
+    "lat": 43.6506050,
+    "lon": -70.2125104
+  },
+  "tags": {
+    "access": "private",
+    "alt_name": "Fort Scammel",
+    "ele": "21",
+    "gnis:feature_id": "579322",
+    "historic": "fort",
+    "name": "Fort Scammell"
+  }
+},
+{
+  "type": "way",
+  "id": 982092570,
+  "center": {
+    "lat": 44.7790059,
+    "lon": -73.1833790
+  },
+  "tags": {
+    "addr:city": "Saint Albans",
+    "addr:housenumber": "2714",
+    "addr:postcode": "05478",
+    "addr:state": "VT",
+    "addr:street": "Hathaway Point Road",
+    "building": "yes",
+    "historic": "fort",
+    "ref:vcgi:esiteid": "243313",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1000456286,
+  "center": {
+    "lat": 45.2483096,
+    "lon": -66.0628221
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Dufferin"
+  }
+},
+{
+  "type": "way",
+  "id": 1006145698,
+  "center": {
+    "lat": 40.4709911,
+    "lon": -74.0088171
+  },
+  "tags": {
+    "building": "yes",
+    "description": "Six three-inch rapid-fire gun emplacements.",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Urmston",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1982-12-17",
+    "nrhp:nhl": "yes",
+    "protection_title": "U.S. Coast Guard",
+    "ref:nrhp": "80002505",
+    "source_ref": "https://npgallery.nps.gov/pdfhost/docs/NHLS/Text/80002505.pdf",
+    "start_date": "1904"
+  }
+},
+{
+  "type": "way",
+  "id": 1006169218,
+  "center": {
+    "lat": 40.4692077,
+    "lon": -74.0073398
+  },
+  "tags": {
+    "access": "private",
+    "alt_name": "HS 523",
+    "building": "yes",
+    "description": "The structure is the salient angle of the SW Bastion of a five-bastion granite fort constructed by Corps of Engineers between 1859 and 1868. Because of technological advances during The Civil War this fort was obsolete before completion.",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Southwest Bastion Fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1982-12-17",
+    "nrhp:nhl": "yes",
+    "protection_title": "U.S. Coast Guard",
+    "ref:nrhp": "80002505",
+    "source_ref": "https://npgallery.nps.gov/pdfhost/docs/NHLS/Text/80002505.pdf",
+    "start_date": "1868"
+  }
+},
+{
+  "type": "way",
+  "id": 1010224022,
+  "center": {
+    "lat": 30.3270066,
+    "lon": -87.2904605
+  },
+  "tags": {
+    "addr:full": "1400 Fort Pickens Rd,Pensacola Beach,FL,32561",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Fort Pickens",
+    "start_date": "1834",
+    "tourism": "museum",
+    "website": "https://www.nps.gov/guis/learn/historyculture/fort-pickens.htm",
+    "wikidata": "Q1438650",
+    "wikipedia": "en:Fort Pickens"
+  }
+},
+{
+  "type": "way",
+  "id": 1023031196,
+  "center": {
+    "lat": 47.9777242,
+    "lon": -98.9932700
+  },
+  "tags": {
+    "access": "yes",
+    "addr:city": "Fort Totten",
+    "addr:housenumber": "816",
+    "addr:postcode": "58335",
+    "addr:state": "ND",
+    "addr:street": "3rd Avenue North",
+    "historic": "fort",
+    "name": "Fort Totten State Historic Site",
+    "start_date": "1960",
+    "wikidata": "Q5472191",
+    "wikipedia": "en:Fort Totten State Historic Site"
+  }
+},
+{
+  "type": "way",
+  "id": 1044574979,
+  "center": {
+    "lat": 32.0225123,
+    "lon": -80.8444410
+  },
+  "tags": {
+    "building": "fort",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Brumby",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1899"
+  }
+},
+{
+  "type": "way",
+  "id": 1044574984,
+  "center": {
+    "lat": 32.0244111,
+    "lon": -80.8471499
+  },
+  "tags": {
+    "access": "private",
+    "building": "fort",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Backus",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1898"
+  }
+},
+{
+  "type": "way",
+  "id": 1060107254,
+  "center": {
+    "lat": 35.6316181,
+    "lon": -82.1697915
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Davidson's Fort Historic Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1061851565,
+  "center": {
+    "lat": 35.9476812,
+    "lon": -83.9159558
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1064532645,
+  "center": {
+    "lat": 41.2564741,
+    "lon": -72.0227720
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "ele": "07",
+    "gnis:feature_id": "2090451",
+    "historic": "fort",
+    "name": "Battery Clinton (historical)"
+  }
+},
+{
+  "type": "way",
+  "id": 1064532646,
+  "center": {
+    "lat": 41.2543474,
+    "lon": -72.0283004
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "ele": "05",
+    "gnis:feature_id": "2090462",
+    "historic": "fort",
+    "name": "Battery Marcy (historical)"
+  }
+},
+{
+  "type": "way",
+  "id": 1064532647,
+  "center": {
+    "lat": 41.2541348,
+    "lon": -72.0336737
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "ele": "08",
+    "gnis:feature_id": "2090450",
+    "historic": "fort",
+    "name": "Battery Butterfield (historical)"
+  }
+},
+{
+  "type": "way",
+  "id": 1064532648,
+  "center": {
+    "lat": 41.2545352,
+    "lon": -72.0343510
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "ele": "07",
+    "gnis:feature_id": "2090446",
+    "historic": "fort",
+    "name": "Battery Barlow (historical)"
+  }
+},
+{
+  "type": "way",
+  "id": 1064532649,
+  "center": {
+    "lat": 41.2553175,
+    "lon": -72.0348767
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "ele": "07",
+    "gnis:feature_id": "2090454",
+    "historic": "fort",
+    "name": "Battery Hamilton (historical)"
+  }
+},
+{
+  "type": "way",
+  "id": 1064532650,
+  "center": {
+    "lat": 41.2559426,
+    "lon": -72.0349531
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "ele": "03",
+    "gnis:feature_id": "2090456",
+    "historic": "fort",
+    "name": "Battery Hoffman (historical)"
+  }
+},
+{
+  "type": "way",
+  "id": 1070597230,
+  "center": {
+    "lat": 45.2372870,
+    "lon": -66.0549545
+  },
+  "tags": {
+    "building": "fort",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1080853544,
+  "center": {
+    "lat": 43.7698508,
+    "lon": -103.5308059
+  },
+  "tags": {
+    "building": "wall",
+    "historic": "fort",
+    "name": "Gordon Stockade"
+  }
+},
+{
+  "type": "way",
+  "id": 1097029517,
+  "center": {
+    "lat": 43.6910757,
+    "lon": -70.1867141
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Battery Abbot",
+    "source": "EsriWorldImageryClarity"
+  }
+},
+{
+  "type": "way",
+  "id": 1102813402,
+  "center": {
+    "lat": 41.4784645,
+    "lon": -71.3381757
+  },
+  "tags": {
+    "access": "customers",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Fort Adams",
+    "website": "https://www.fortadams.org/",
+    "wikidata": "Q5470704",
+    "wikipedia": "en:Fort Adams"
+  }
+},
+{
+  "type": "way",
+  "id": 1107384053,
+  "center": {
+    "lat": 40.2803679,
+    "lon": -76.8743085
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Harrisburg Military Post",
+    "wikidata": "Q5665266",
+    "wikipedia": "en:Harrisburg Military Post"
+  }
+},
+{
+  "type": "way",
+  "id": 1110636082,
+  "center": {
+    "lat": 32.3449012,
+    "lon": -85.0200290
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Mitchell"
+  }
+},
+{
+  "type": "way",
+  "id": 1119079249,
+  "center": {
+    "lat": 40.0800615,
+    "lon": -80.7227170
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1119485176,
+  "center": {
+    "lat": 43.9935497,
+    "lon": -69.6566004
+  },
+  "tags": {
+    "building": "yes",
+    "gnis:feature_id": "1909799",
+    "historic": "fort",
+    "name": "Fort Edgecomb",
+    "wikidata": "Q5471112",
+    "wikipedia": "en:Fort Edgecomb"
+  }
+},
+{
+  "type": "way",
+  "id": 1143412738,
+  "center": {
+    "lat": 34.0282271,
+    "lon": -95.2586875
+  },
+  "tags": {
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Old Fort Towson State Historic Site",
+    "operator": "Oklahoma Historical Society",
+    "tourism": "museum",
+    "website": "https://www.okhistory.org/sites/forttowson"
+  }
+},
+{
+  "type": "way",
+  "id": 1143748508,
+  "center": {
+    "lat": 36.6332565,
+    "lon": -83.5281171
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Martin's Station",
+    "start_date": "1775",
+    "website": "https://www.martinsstation.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1149015343,
+  "center": {
+    "lat": 42.6773671,
+    "lon": -74.3019092
+  },
+  "tags": {
+    "addr:city": "Schoharie",
+    "addr:housenumber": "145",
+    "addr:postcode": "12157",
+    "addr:state": "NY",
+    "addr:street": "Fort Road",
+    "building": "yes",
+    "ele": "196",
+    "historic": "fort",
+    "name": "Old Stone Fort Museum",
+    "nysgissam:nysaddresspointid": "SCHO016461",
+    "ohm:name": "Lower Fort",
+    "source": "USGS Geonames",
+    "tourism": "museum",
+    "website": "https://theoldstonefort.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 1160452384,
+  "center": {
+    "lat": 41.5163019,
+    "lon": -90.5656048
+  },
+  "tags": {
+    "access": "permissive",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Armstrong"
+  }
+},
+{
+  "type": "way",
+  "id": 1160452386,
+  "center": {
+    "lat": 41.5164899,
+    "lon": -90.5655904
+  },
+  "tags": {
+    "area": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "name": "Fort Armstrong",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1988-06-07",
+    "nrhp:nhl": "yes",
+    "protection_title": "U.S. Army",
+    "ref:nrhp": "69000057",
+    "source_ref": "https://catalog.archives.gov/id/28893955",
+    "start_date": "1816",
+    "wikidata": "Q1438434",
+    "wikipedia": "en:Fort Armstrong (Illinois)"
+  }
+},
+{
+  "type": "way",
+  "id": 1162662092,
+  "center": {
+    "lat": 47.5755696,
+    "lon": -122.5190829
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Nash",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1978-01-12",
+    "operator": "Bainbridge Island Metro Park and Recreation District",
+    "ref:nrhp": "78002759",
+    "source_ref": "https://catalog.archives.gov/id/75612723",
+    "start_date": "1901",
+    "website": "https://fortwiki.com/Battery_Nash"
+  }
+},
+{
+  "type": "way",
+  "id": 1162958327,
+  "center": {
+    "lat": 47.5895941,
+    "lon": -122.5313645
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "level": "-1",
+    "name": "Battery Thornburgh",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1978-01-12",
+    "operator": "Bainbridge Island Metro Park and Recreation District",
+    "ref:nrhp": "78002759",
+    "source_ref": "https://catalog.archives.gov/id/75612723",
+    "start_date": "1901",
+    "website": "https://fortwiki.com/Battery_Thornburgh"
+  }
+},
+{
+  "type": "way",
+  "id": 1162958572,
+  "center": {
+    "lat": 47.5813280,
+    "lon": -122.5261186
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "level": "-1",
+    "name": "Battery Vinton",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1978-01-12",
+    "operator": "Bainbridge Island Metro Park and Recreation District",
+    "ref:nrhp": "78002759",
+    "source_ref": "https://catalog.archives.gov/id/75612723",
+    "start_date": "1901",
+    "website": "https://fortwiki.com/Battery_Vinton"
+  }
+},
+{
+  "type": "way",
+  "id": 1164076677,
+  "center": {
+    "lat": 47.5749748,
+    "lon": -122.5214602
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Warner",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1978-01-12",
+    "operator": "Bainbridge Island Metro Park and Recreation District",
+    "ref:nrhp": "78002759",
+    "source_ref": "https://catalog.archives.gov/id/75612723",
+    "start_date": "1900",
+    "website": "https://fortwiki.com/Battery_Warner"
+  }
+},
+{
+  "type": "way",
+  "id": 1164327079,
+  "center": {
+    "lat": 27.0451119,
+    "lon": -99.4437263
+  },
+  "tags": {
+    "building": "no",
+    "historic": "fort",
+    "name": "Jesùs Treviño Fort",
+    "start_date": "1830"
+  }
+},
+{
+  "type": "way",
+  "id": 1164643731,
+  "center": {
+    "lat": 30.3556063,
+    "lon": -87.2973350
+  },
+  "tags": {
+    "alt_name": "Advanced Redoubt",
+    "building": "yes",
+    "ele": "9",
+    "gnis:feature_id": "295296",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Redoubt",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1960-10-09",
+    "nrhp:nhl": "yes",
+    "protection_title": "U.S. Navy",
+    "ref:nrhp": "66000263",
+    "source_ref": "https://catalog.archives.gov/id/77842368",
+    "start_date": "1845",
+    "website": "https://www.nps.gov/guis/planyourvisit/fort-barrancas-area.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 1167637654,
+  "center": {
+    "lat": 41.9716950,
+    "lon": -117.6215333
+  },
+  "tags": {
+    "access": "yes",
+    "building": "no",
+    "historic": "fort",
+    "name": "Quinn River Camp #33",
+    "start_date": "Established 1865"
+  }
+},
+{
+  "type": "way",
+  "id": 1172685837,
+  "center": {
+    "lat": 33.7119888,
+    "lon": -118.2941795
+  },
+  "tags": {
+    "building": "bunker",
+    "bunker_type": "pillbox",
+    "ele": "082",
+    "gnis:feature_id": "1953750",
+    "historic": "fort",
+    "name": "Battery Leary"
+  }
+},
+{
+  "type": "way",
+  "id": 1183166401,
+  "center": {
+    "lat": 27.6001947,
+    "lon": -82.7629338
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "defensive_works": "battery",
+    "description": "Artillery Battery \"McIntosh\"",
+    "historic": "fort",
+    "name": "Battery McIntosh",
+    "ruins": "yes",
+    "wikipedia": "en:Egmont Key Light"
+  }
+},
+{
+  "type": "way",
+  "id": 1183166405,
+  "center": {
+    "lat": 27.6023931,
+    "lon": -82.7619655
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "defensive_works": "battery",
+    "description": "Artillery Battery \"Mellon\"",
+    "historic": "fort",
+    "name": "Battery Mellon",
+    "ruins": "yes",
+    "wikipedia": "en:Egmont Key Light"
+  }
+},
+{
+  "type": "way",
+  "id": 1183166413,
+  "center": {
+    "lat": 27.5813432,
+    "lon": -82.7652681
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Burchsted",
+    "ruins": "yes",
+    "wikipedia": "en:Egmont Key Light#Fort Dade"
+  }
+},
+{
+  "type": "way",
+  "id": 1183166414,
+  "center": {
+    "lat": 27.5807257,
+    "lon": -82.7644044
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery John Page",
+    "ruins": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1200911439,
+  "center": {
+    "lat": 40.5827146,
+    "lon": -78.2737561
+  },
+  "tags": {
+    "addr:city": "Tyrone Township",
+    "addr:postcode": "16601",
+    "addr:state": "PA",
+    "addr:street": "Fort Roberdeau Road",
+    "fixme": "add nrhp tagging",
+    "historic": "fort",
+    "name": "Fort Roberdeau",
+    "phone": "+1-814-946-0048",
+    "ruins": "no",
+    "tourism": "attraction",
+    "website": "https://fortroberdeau.org/",
+    "wikipedia": "en:Fort Roberdeau"
+  }
+},
+{
+  "type": "way",
+  "id": 1220301007,
+  "center": {
+    "lat": 39.2632390,
+    "lon": -76.5798755
+  },
+  "tags": {
+    "access": "customers",
+    "addr:city": "Baltimore",
+    "addr:housenumber": "2400",
+    "addr:postcode": "21230",
+    "addr:state": "MD",
+    "addr:street": "East Fort Avenue",
+    "historic": "fort",
+    "name": "Fort McHenry",
+    "note": "The outworks are not (yet?) included in this outline of the fort.",
+    "start_date": "1776",
+    "wikidata": "Q1438634",
+    "wikimedia_commons": "File:FortMcHenryAerialView.jpg"
+  }
+},
+{
+  "type": "way",
+  "id": 1227376590,
+  "center": {
+    "lat": 39.2062303,
+    "lon": -78.1635045
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1254390499,
+  "center": {
+    "lat": 37.6196483,
+    "lon": -90.6399303
+  },
+  "tags": {
+    "access": "yes",
+    "description": "Union Civil War fort - famous for the Battle of Pilot Knob.",
+    "historic": "fort",
+    "man_made": "embankment",
+    "name": "Fort Davidson",
+    "wikipedia": "en:Fort Davidson"
+  }
+},
+{
+  "type": "way",
+  "id": 1268722890,
+  "center": {
+    "lat": 43.6491250,
+    "lon": -70.2259135
+  },
+  "tags": {
+    "building": "yes",
+    "gnis:feature_id": "579321",
+    "historic": "fort",
+    "name": "Fort Preble"
+  }
+},
+{
+  "type": "way",
+  "id": 1305861468,
+  "center": {
+    "lat": 46.7265322,
+    "lon": -122.9784453
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Borst Block House",
+    "website": "https://www.cityofcentralia.com/271/Block-House-Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1319892735,
+  "center": {
+    "lat": 46.8429048,
+    "lon": -114.0619763
+  },
+  "tags": {
+    "access": "yes",
+    "addr:state": "MT",
+    "ele": "960",
+    "gnis:feature_id": "2512211",
+    "historic": "fort",
+    "landuse": "military",
+    "name": "Fort Missoula",
+    "source_ref": "geonames.usgs.gov",
+    "wikidata": "Q5471688",
+    "wikipedia": "en:Fort Missoula"
+  }
+},
+{
+  "type": "way",
+  "id": 1321250971,
+  "center": {
+    "lat": 44.5862846,
+    "lon": -117.7870165
+  },
+  "tags": {
+    "access": "yes",
+    "building": "industrial",
+    "description": "Established 1959 and fully operational in 1962 as Baker Air Force Station manned by the 821st AC&W Squadron. Initial equipment included FPS-35 search radar and an FPS-6 height-finder radar. The site was equipped with a concrete tower to house an FPS-3.",
+    "historic": "fort",
+    "image": "http://www.fortwiki.com/images/6/61/Baker_AFS_FPS-35_Foundation-1.jpg",
+    "name": "Baker Air Force Station",
+    "source": "http://www.fortwiki.com/Baker_Air_Force_Station;https://military-history.fandom.com/wiki/Baker_Air_Force_Station;https://www.radomes.org/museum/parsehtml.php?key=BakerAFSOR.html&type=recent_html",
+    "start_date": "1959"
+  }
+},
+{
+  "type": "way",
+  "id": 1342180779,
+  "center": {
+    "lat": 44.6446030,
+    "lon": -84.6723773
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1343880637,
+  "center": {
+    "lat": 48.4310837,
+    "lon": -123.4388311
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1347126138,
+  "center": {
+    "lat": 46.5789610,
+    "lon": -72.9086071
+  },
+  "tags": {
+    "access": "customers",
+    "building": "no",
+    "historic": "fort",
+    "name": "Fort du Bicolline"
+  }
+},
+{
+  "type": "way",
+  "id": 1359256927,
+  "center": {
+    "lat": 37.7508273,
+    "lon": -83.0690628
+  },
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Prater's Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1379013611,
+  "center": {
+    "lat": 34.4220549,
+    "lon": -119.6987522
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "El Cuartel",
+    "roof:shape": "gabled"
+  }
+},
+{
+  "type": "way",
+  "id": 1388461669,
+  "center": {
+    "lat": 40.6914175,
+    "lon": -74.0160006
+  },
+  "tags": {
+    "historic": "fort",
+    "layer": "1",
+    "name": "Fort Jay",
+    "ref:nrhp": "74001268",
+    "start_date": "1794",
+    "tourism": "attraction",
+    "wikidata": "Q5470967",
+    "wikipedia": "en:Fort Jay"
+  }
+},
+{
+  "type": "way",
+  "id": 1411380617,
+  "center": {
+    "lat": 39.8964966,
+    "lon": -77.8866291
+  },
+  "tags": {
+    "access": "permissive",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Loudoun",
+    "opening_hours": "sunrise-sunset",
+    "source": "PEMA orthos 2021-23",
+    "website": "https://www.fortloudounpa.com",
+    "wikidata": "Q5471552",
+    "wikipedia": "en:Fort Loudoun (Pennsylvania)"
+  }
+},
+{
+  "type": "way",
+  "id": 1415783050,
+  "center": {
+    "lat": 37.8020992,
+    "lon": -122.4629340
+  },
+  "tags": {
+    "access": "private",
+    "historic": "fort",
+    "name": "Battery Slaughter",
+    "tourism": "ruins",
+    "url": "https://www.nps.gov/prsf/learn/historyculture/fort-scott-battery-slaughter.htm"
+  }
+},
+{
+  "type": "way",
+  "id": 1416813033,
+  "center": {
+    "lat": 43.6388767,
+    "lon": -79.4032821
+  },
+  "tags": {
+    "access": "yes",
+    "building": "no",
+    "historic": "fort",
+    "layer": "-1",
+    "name": "Fort York National Historic Site",
+    "name:fr": "Lieu historique national Fort-York"
+  }
+},
+{
+  "type": "way",
+  "id": 1429075006,
+  "center": {
+    "lat": 34.5253780,
+    "lon": -90.5918576
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Curtis"
+  }
+},
+{
+  "type": "way",
+  "id": 1432942458,
+  "center": {
+    "lat": 38.8723588,
+    "lon": -89.3754177
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Hills Fort",
+    "website": "http://www.americanfarmheritagemuseum.com/hills-fort.html"
+  }
+},
+{
+  "type": "way",
+  "id": 1444768300,
+  "center": {
+    "lat": 37.8276932,
+    "lon": -122.4859727
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1449300805,
+  "center": {
+    "lat": 33.1961873,
+    "lon": -116.6479272
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Blackfoot Fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1449934024,
+  "center": {
+    "lat": 39.0655387,
+    "lon": -84.4730114
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Shaler Battery"
+  }
+},
+{
+  "type": "way",
+  "id": 1465406560,
+  "center": {
+    "lat": 37.1340120,
+    "lon": -88.4016780
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Smith"
+  }
+},
+{
+  "type": "way",
+  "id": 1467369376,
+  "center": {
+    "lat": 32.7595582,
+    "lon": -117.1949885
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "San Diego Presidio"
+  }
+},
+{
+  "type": "way",
+  "id": 1473334065,
+  "center": {
+    "lat": 29.3362506,
+    "lon": -94.7568072
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "material": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1498767828,
+  "center": {
+    "lat": 32.0220972,
+    "lon": -80.8470404
+  },
+  "tags": {
+    "area": "yes",
+    "boundary": "protected_area",
+    "ele": "2",
+    "gnis:feature_id": "355880",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "military",
+    "name": "Fort Screven Historic District",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protect_class": "22",
+    "protected_area": "historic_district",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1897"
+  }
+},
+{
+  "type": "way",
+  "id": 1500214508,
+  "center": {
+    "lat": 32.0238619,
+    "lon": -80.8461311
+  },
+  "tags": {
+    "building": "fort",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Fenwick",
+    "nrhp:criteria": "A;B;C",
+    "nrhp:inscription_date": "1982-05-25",
+    "protection_title": "private",
+    "ref:nrhp": "82002393",
+    "source_ref": "https://catalog.archives.gov/id/93207306",
+    "start_date": "1897"
+  }
+},
+{
+  "type": "way",
+  "id": 1505185072,
+  "center": {
+    "lat": 32.5066074,
+    "lon": -86.2515979
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Toulouse III Replica"
+  }
+},
+{
+  "type": "way",
+  "id": 1508615911,
+  "center": {
+    "lat": 32.0141360,
+    "lon": -80.8704519
+  },
+  "tags": {
+    "access": "yes",
+    "building": "no",
+    "fortification_type": "battery",
+    "historic": "fort",
+    "name": "Battery Halleck",
+    "start_date": "1862"
+  }
+},
+{
+  "type": "way",
+  "id": 1529868033,
+  "center": {
+    "lat": 48.4246241,
+    "lon": -123.3700543
+  },
+  "tags": {
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Victoria National Historic Site of Canada",
+    "start_date": "1924-06-04",
+    "tourism": "attraction",
+    "website": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=100"
+  }
+},
+{
+  "type": "way",
+  "id": 1530163352,
+  "center": {
+    "lat": 47.2985074,
+    "lon": -101.0873337
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1545296246,
+  "center": {
+    "lat": 42.8436468,
+    "lon": -105.4851152
+  },
+  "tags": {
+    "access": "yes",
+    "building": "historic",
+    "historic": "fort",
+    "layer": "-1",
+    "name": "Fort Fetterman State Historic Site",
+    "name:dak": "Paha Akaƞ Wic̣oṭi",
+    "name:en": "Fort Fetterman State Historic Site",
+    "name:lkt": "Pahá-Akaŋ-Wičhóthi",
+    "opening_hours": "May 22-Sep 05: Tu-Sa 09:00-17:00",
+    "operator": "Wyoming Parks",
+    "owner": "State of Wyoming",
+    "website": "https://wyoparks.wyo.gov/index.php/places-to-go/fort-fetterman",
+    "wikidata": "Q5471141",
+    "wikipedia": "en:Fort Fetterman"
+  }
+},
+{
+  "type": "way",
+  "id": 1547731379,
+  "center": {
+    "lat": 34.4230681,
+    "lon": -119.6985926
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1550899269,
+  "center": {
+    "lat": 36.0578551,
+    "lon": -87.9635248
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1554344499,
+  "center": {
+    "lat": 37.1430624,
+    "lon": -88.7118471
+  },
+  "tags": {
+    "addr:city": "Metropolis",
+    "addr:housenumber": "1308",
+    "addr:postcode": "62960",
+    "addr:state": "IL",
+    "addr:street": "E. 5th Street",
+    "historic": "fort",
+    "name": "Fort Massac",
+    "phone": "+1-618-524-4712",
+    "start_date": "1908",
+    "tourism": "attraction",
+    "website": "http://dnr.state.il.us/Lands/Landmgt/parks/R5/frmindex.htm",
+    "wikidata": "Q3077937",
+    "wikipedia": "en:Fort Massac"
+  }
+},
+{
+  "type": "way",
+  "id": 1554344503,
+  "center": {
+    "lat": 37.1424499,
+    "lon": -88.7125619
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1555190260,
+  "center": {
+    "lat": 32.3362207,
+    "lon": -90.8628599
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Garrott"
+  }
+},
+{
+  "type": "way",
+  "id": 1556722937,
+  "center": {
+    "lat": 47.5778271,
+    "lon": -122.5450930
+  },
+  "tags": {
+    "building": "yes",
+    "defensive_works": "battery",
+    "historic": "fort",
+    "name": "Battery Mitchell",
+    "start_date": "1903",
+    "website": "https://en.wikipedia.org/wiki/Manchester_State_Park_(Washington)"
+  }
+},
+{
+  "type": "way",
+  "id": 1560306148,
+  "center": {
+    "lat": 37.8245863,
+    "lon": -122.5283165
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Wallace"
+  }
+},
+{
+  "type": "way",
+  "id": 1561390506,
+  "center": {
+    "lat": 32.7596972,
+    "lon": -79.8409455
+  },
+  "tags": {
+    "access": "yes",
+    "building": "no",
+    "ele": "2",
+    "gnis:feature_id": "1955505",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Gadsden",
+    "nrhp:criteria": "A, C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001842",
+    "source_ref": "https://catalog.archives.gov/id/118997272",
+    "wikidata": "Q17515366",
+    "wikipedia": "en:Battery Gadsden"
+  }
+},
+{
+  "type": "way",
+  "id": 1561390507,
+  "center": {
+    "lat": 32.7603378,
+    "lon": -79.8396646
+  },
+  "tags": {
+    "access": "yes",
+    "building": "no",
+    "ele": "2",
+    "gnis:feature_id": "1955512",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Battery Thomson",
+    "nrhp:criteria": "A, C",
+    "nrhp:inscription_date": "1974-06-25",
+    "protection_title": "Sullivan's Island Township Commission",
+    "ref:nrhp": "74001843",
+    "source_ref": "https://catalog.archives.gov/id/118997274",
+    "wikidata": "Q17515397",
+    "wikipedia": "en:Battery Thomson"
+  }
+},
+{
+  "type": "way",
+  "id": 1563601681,
+  "center": {
+    "lat": 32.3700998,
+    "lon": -90.8691520
+  },
+  "tags": {
+    "historic": "fort"
+  }
+},
+{
+  "type": "way",
+  "id": 1566680761,
+  "center": {
+    "lat": 46.8918349,
+    "lon": -71.1442743
+  },
+  "tags": {
+    "historic": "fort",
+    "layer": "-1",
+    "name": "Fort Beauport"
+  }
+},
+{
+  "type": "way",
+  "id": 1575615475,
+  "center": {
+    "lat": 30.3273496,
+    "lon": -87.2952314
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Van Swearingen"
+  }
+},
+{
+  "type": "relation",
+  "id": 64529,
+  "center": {
+    "lat": 30.2280034,
+    "lon": -88.0229592
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 64881,
+  "center": {
+    "lat": 42.3383104,
+    "lon": -71.0110941
+  },
+  "tags": {
+    "addr:city": "South Boston",
+    "addr:housenumber": "2100",
+    "addr:postcode": "02127",
+    "addr:state": "MA",
+    "addr:street": "William J. Day Boulevard;William J Day Boulevard",
+    "building": "yes",
+    "building:colour": "#BBBBAA",
+    "ele": "11",
+    "gnis:feature_id": "612917",
+    "height": "10",
+    "historic": "fort",
+    "material": "stone",
+    "name": "Fort Independence",
+    "roof:material": "grass",
+    "source": "esri/Boston_MA_Addresses",
+    "type": "multipolygon",
+    "wikidata": "Q1438579"
+  }
+},
+{
+  "type": "relation",
+  "id": 177386,
+  "center": {
+    "lat": 39.5894384,
+    "lon": -75.5674082
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Delaware",
+    "type": "multipolygon",
+    "wikidata": "Q5471049",
+    "wikipedia": "en:Fort Delaware"
+  }
+},
+{
+  "type": "relation",
+  "id": 333501,
+  "center": {
+    "lat": 41.4788606,
+    "lon": -71.3379148
+  },
+  "tags": {
+    "building": "fort",
+    "building:material": "brick",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1976-12-08",
+    "nrhp:nhl": "yes",
+    "protection_title": "State of Rhode Island",
+    "ref:nrhp": "70000014",
+    "source_ref": "https://preservation.ri.gov/sites/g/files/xkgbur406/files/pdfs_zips_downloads/national_pdfs/newport/newp_fort-adams-hd-nhl.pdf",
+    "start_date": "1824",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 1462322,
+  "center": {
+    "lat": 35.9037567,
+    "lon": -105.0149588
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Union National Monument - Second Fort",
+    "type": "site"
+  }
+},
+{
+  "type": "relation",
+  "id": 1554213,
+  "center": {
+    "lat": 45.4494866,
+    "lon": -73.2769430
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Chambly",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 1654930,
+  "center": {
+    "lat": 38.5723187,
+    "lon": -121.4712114
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Sutter's Fort",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2080589,
+  "center": {
+    "lat": 24.6285978,
+    "lon": -82.8732256
+  },
+  "tags": {
+    "building": "yes",
+    "dog": "no",
+    "ele": "32",
+    "fee": "yes",
+    "historic": "fort",
+    "name": "Fort Jefferson",
+    "opening_hours": "sunrise-sunset",
+    "smoking": "no",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/drto/learn/historyculture/fort-jefferson.htm",
+    "wikidata": "Q88428",
+    "wikipedia": "en:Fort Jefferson (Florida)"
+  }
+},
+{
+  "type": "relation",
+  "id": 2557502,
+  "center": {
+    "lat": 31.7507066,
+    "lon": -93.0871155
+  },
+  "tags": {
+    "area": "yes",
+    "historic": "fort",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 2577929,
+  "center": {
+    "lat": 31.7513740,
+    "lon": -93.0875086
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Saint Jean Baptiste",
+    "operator": "Louisiana Office of State Parks",
+    "tourism": "attraction",
+    "type": "site"
+  }
+},
+{
+  "type": "relation",
+  "id": 2644328,
+  "center": {
+    "lat": 30.2296338,
+    "lon": -88.0175440
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Morgan State Historic Site",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "10/15/1966",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000146",
+    "type": "multipolygon",
+    "wikidata": "Q1234144",
+    "wikipedia": "en:Fort Morgan (Alabama)"
+  }
+},
+{
+  "type": "relation",
+  "id": 2852909,
+  "center": {
+    "lat": 41.5929984,
+    "lon": -70.9014179
+  },
+  "tags": {
+    "addr:housenumber": "1000",
+    "addr:street": "Rodney French Boulevard",
+    "addr:unit": "C",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Taber",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1973-02-08",
+    "protection_title": "City of New Bedford",
+    "ref:nrhp": "73001954",
+    "source_ref": "https://catalog.archives.gov/id/63794576",
+    "type": "multipolygon",
+    "website": "https://forttaber.org/"
+  }
+},
+{
+  "type": "relation",
+  "id": 2924959,
+  "center": {
+    "lat": 48.4329528,
+    "lon": -123.4527347
+  },
+  "tags": {
+    "communication:amateur_radio:pota": "CA-4789",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Rodd Hill and Fisgard Lighthouse National Historic Sites",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q185393",
+    "wikipedia": "en:Fort Rodd Hill National Historic Site"
+  }
+},
+{
+  "type": "relation",
+  "id": 3172249,
+  "center": {
+    "lat": 32.0270587,
+    "lon": -80.8902470
+  },
+  "tags": {
+    "addr:city": "Savannah",
+    "addr:postcode": "31410",
+    "addr:state": "GA",
+    "addr:street": "P.O. Box 30757",
+    "building": "yes",
+    "building:levels": "3",
+    "description": "Brick Fort",
+    "height": "9.144",
+    "historic": "fort",
+    "name": "Fort Pulaski National Monument",
+    "roof:shape": "flat",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 3263196,
+  "center": {
+    "lat": 40.6050632,
+    "lon": -74.0564949
+  },
+  "tags": {
+    "barrier": "city_wall",
+    "building": "military",
+    "description": "also known as Fort Wadsworth",
+    "height": "15.5",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "material": "stone",
+    "name": "Fort Tompkins",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1974-07-30",
+    "nycdoitt:bin": "5157556",
+    "protection_title": "Gateway National Recreation Area",
+    "ref:nrhp": "74001300",
+    "source_ref": "https://catalog.archives.gov/id/75321347",
+    "start_date": "1861",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/places/fort-tompkins.htm",
+    "wikidata": "Q1438763",
+    "wikipedia": "en:Fort Tompkins"
+  }
+},
+{
+  "type": "relation",
+  "id": 3695755,
+  "center": {
+    "lat": 40.7034606,
+    "lon": -74.0167714
+  },
+  "tags": {
+    "access": "yes",
+    "addr:housenumber": "10",
+    "addr:postcode": "10004",
+    "addr:street": "Battery Place",
+    "alt_name": "Castle Clinton National Monument",
+    "building": "yes",
+    "building:colour": "#d65757",
+    "height": "7.8",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Castle Clinton",
+    "nycdoitt:bin": "1077335",
+    "operator": "United States National Park Service",
+    "ref:nrhp": "66000537",
+    "roof:colour": "#898681",
+    "start_date": "1811",
+    "type": "multipolygon",
+    "wikidata": "Q1049423",
+    "wikipedia": "en:Castle Clinton"
+  }
+},
+{
+  "type": "relation",
+  "id": 3700068,
+  "center": {
+    "lat": 40.6928322,
+    "lon": -74.0193415
+  },
+  "tags": {
+    "addr:housenumber": "501",
+    "addr:postcode": "10004",
+    "addr:street": "Hay Road",
+    "building": "yes",
+    "height": "14.9",
+    "historic": "fort",
+    "name": "Castle Williams",
+    "nycdoitt:bin": "1086428",
+    "operator": "US National Park Service",
+    "start_date": "1807",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/gois/planyourvisit/explore-castle-williams.htm",
+    "wikidata": "Q1049532",
+    "wikipedia": "en:Castle Williams"
+  }
+},
+{
+  "type": "relation",
+  "id": 4730785,
+  "center": {
+    "lat": 30.3270864,
+    "lon": -87.2905945
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Battery Pensacola",
+    "start_date": "1899",
+    "tourism": "attraction",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 4730787,
+  "center": {
+    "lat": 30.3204011,
+    "lon": -87.2826453
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Barbette 2",
+    "tourism": "attraction",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 4730788,
+  "center": {
+    "lat": 30.3209687,
+    "lon": -87.2833656
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Barbette 1",
+    "ruins": "yes",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 4730789,
+  "center": {
+    "lat": 30.3203798,
+    "lon": -87.2809844
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Barbette 4",
+    "tourism": "yes",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 4730790,
+  "center": {
+    "lat": 30.3201818,
+    "lon": -87.2820027
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Barbette 3",
+    "tourism": "attraction",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5141613,
+  "center": {
+    "lat": 37.0177061,
+    "lon": -76.3036340
+  },
+  "tags": {
+    "boundary": "national_park",
+    "historic": "fort",
+    "leisure": "park",
+    "name": "Fort Monroe National Monument",
+    "ownership": "national",
+    "protect_class": "22",
+    "protected": "perpetuity",
+    "protection_title": "National Monument",
+    "type": "boundary",
+    "website": "https://www.nps.gov/fomr/index.htm",
+    "wikidata": "Q1438639",
+    "wikipedia": "en:Fort Monroe"
+  }
+},
+{
+  "type": "relation",
+  "id": 5504536,
+  "center": {
+    "lat": 37.8105085,
+    "lon": -122.4771042
+  },
+  "tags": {
+    "access": "yes",
+    "building": "fort",
+    "building:levels": "3",
+    "building:material": "brick",
+    "communication:amateur_radio:pota": "US-0819",
+    "defensive_works": "battery",
+    "ele": "3",
+    "fee": "no",
+    "gnis:feature_id": "1655639",
+    "height": "15",
+    "heritage": "2",
+    "historic": "fort",
+    "name": "Fort Point",
+    "old_name": "Castillo de San Joaquín",
+    "opening_hours": "Fr-Su 10:00-17:00; Mo-Th off",
+    "operator": "National Park Service",
+    "operator:wikidata": "Q308439",
+    "start_date": "1861",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "limited",
+    "wikidata": "Q141680814"
+  }
+},
+{
+  "type": "relation",
+  "id": 5739284,
+  "center": {
+    "lat": 31.3408070,
+    "lon": -109.9516655
+  },
+  "tags": {
+    "alt_name": "Fort Naco; Fort Newell",
+    "disused:landuse": "military",
+    "historic": "fort",
+    "name": "Camp Naco",
+    "start_date": "1917",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5860746,
+  "center": {
+    "lat": 34.6961616,
+    "lon": -76.6789031
+  },
+  "tags": {
+    "building": "yes",
+    "building:condition": "preserved",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Macon",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1970-02-26",
+    "protection_title": "North Carolina State Parks",
+    "ref:nrhp": "70000445",
+    "source_ref": "https://catalog.archives.gov/id/47719418",
+    "start_date": "1834",
+    "type": "multipolygon",
+    "website": "https://www.ncparks.gov/state-parks/fort-macon-state-park",
+    "wheelchair": "limited",
+    "wikidata": "Q3364042",
+    "wikipedia": "en:Fort Macon State Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 6247445,
+  "center": {
+    "lat": 37.8061273,
+    "lon": -122.4768758
+  },
+  "tags": {
+    "building": "bunker",
+    "defensive_works": "battery",
+    "disused": "yes",
+    "historic": "fort",
+    "military": "bunker",
+    "name": "Battery Marcus Miller",
+    "start_date": "1898",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 6587884,
+  "center": {
+    "lat": 43.4202336,
+    "lon": -73.7109394
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort William Henry",
+    "ohm:name": "Fort William Henry",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://www.fwhmuseum.com/",
+    "wikidata": "Q519254",
+    "wikimedia_commons": "File:Fort William Henry 2026.jpg",
+    "wikipedia": "en:Fort William Henry"
+  }
+},
+{
+  "type": "relation",
+  "id": 8141172,
+  "center": {
+    "lat": 32.0820690,
+    "lon": -81.0361080
+  },
+  "tags": {
+    "addr:city": "Savannah",
+    "addr:country": "US",
+    "addr:housenumber": "1",
+    "addr:state": "GA",
+    "addr:street": "Fort Jackson Road",
+    "historic": "fort",
+    "name": "Fort Jackson",
+    "opening_hours": "Mo-Su 09:00-17:00; Jan 1 off; Dec 25 off",
+    "phone": "+1-912-232-3945",
+    "type": "multipolygon",
+    "website": "https://www.chsgeorgia.org/Old-Fort-Jackson.html"
+  }
+},
+{
+  "type": "relation",
+  "id": 9091588,
+  "center": {
+    "lat": 48.4181621,
+    "lon": -123.4093786
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Macaulay Point Battery",
+    "type": "site",
+    "wikipedia": "en:Macaulay Point Battery"
+  }
+},
+{
+  "type": "relation",
+  "id": 10001446,
+  "center": {
+    "lat": 35.8038111,
+    "lon": -95.2574105
+  },
+  "tags": {
+    "boundary": "protected_area",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "name": "Fort Gibson",
+    "nrhp:criteria": "A",
+    "nrhp:inscription_date": "December 12, 1960",
+    "nrhp:nhl": "yes",
+    "protection_title": "protected_site",
+    "ref:nrhp": "66000631",
+    "type": "multipolygon",
+    "wikidata": "Q5471221",
+    "wikipedia": "en:Fort Gibson"
+  }
+},
+{
+  "type": "relation",
+  "id": 11285781,
+  "center": {
+    "lat": 48.1016132,
+    "lon": -122.6931484
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Rawlins",
+    "start_date": "1899",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11303458,
+  "center": {
+    "lat": 48.1389501,
+    "lon": -122.7686846
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Brannan",
+    "start_date": "1901",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11303459,
+  "center": {
+    "lat": 48.1395699,
+    "lon": -122.7699503
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Powell",
+    "start_date": "1901",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11315554,
+  "center": {
+    "lat": 48.1413385,
+    "lon": -122.7680929
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Benson",
+    "start_date": "1907",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11315555,
+  "center": {
+    "lat": 48.1408471,
+    "lon": -122.7658666
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Quarles",
+    "start_date": "1900",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11505199,
+  "center": {
+    "lat": 48.1423420,
+    "lon": -122.7702988
+  },
+  "tags": {
+    "building": "yes",
+    "disused": "yes",
+    "historic": "fort",
+    "name": "Battery Tolles",
+    "start_date": "1906",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11613345,
+  "center": {
+    "lat": 43.4658995,
+    "lon": -76.5080665
+  },
+  "tags": {
+    "barrier": "wall",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "historic": "fort",
+    "layer": "-1",
+    "name": "Fort Ontario",
+    "operator": "New York State Office of Parks, Recreation and Historic Preservation",
+    "operator:type": "government",
+    "operator:wikidata": "Q1706660",
+    "ref": "20",
+    "ref:nrhp": "70000426",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://parks.ny.gov/historic-sites/fortontario/details.aspx",
+    "wikidata": "Q3077968",
+    "wikipedia": "en:Fort Ontario"
+  }
+},
+{
+  "type": "relation",
+  "id": 12098390,
+  "center": {
+    "lat": 33.6347921,
+    "lon": -107.0123737
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Fort Craig",
+    "ruins": "fort",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 12216147,
+  "center": {
+    "lat": 29.3570398,
+    "lon": -89.4554584
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Jackson",
+    "type": "multipolygon",
+    "wikidata": "Q5471393",
+    "wikipedia": "en:Fort Jackson, Louisiana"
+  }
+},
+{
+  "type": "relation",
+  "id": 12280438,
+  "center": {
+    "lat": 41.3437094,
+    "lon": -72.0933878
+  },
+  "tags": {
+    "alt_name": "Building 33",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Trumbull",
+    "name:etymology": "Jonathan Trumbull",
+    "name:etymology:wikidata": "Q880734",
+    "name:etymology:wikipedia": "en:Jonathan Trumbull",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1972-09-22",
+    "protection_title": "Fort Trumbull State Park",
+    "ref:nrhp": "72001333",
+    "source_ref": "https://catalog.archives.gov/id/132355746",
+    "start_date": "1852",
+    "type": "multipolygon",
+    "website": "https://portal.ct.gov/DEEP/State-Parks/Parks/Fort-Trumbull-State-Park",
+    "wikidata": "Q5472197",
+    "wikipedia": "en:Fort Trumbull"
+  }
+},
+{
+  "type": "relation",
+  "id": 12951351,
+  "center": {
+    "lat": 44.5660697,
+    "lon": -68.8022850
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Knox",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13111463,
+  "center": {
+    "lat": 43.6380590,
+    "lon": -70.1993126
+  },
+  "tags": {
+    "access": "private",
+    "addr:city": "Portland",
+    "addr:housenumber": "286",
+    "addr:postcode": "04109",
+    "addr:state": "ME",
+    "addr:street": "Fort Levett Road",
+    "historic": "fort",
+    "name": "Battery AMTB 962",
+    "source": "Mapbox",
+    "source:name": "http://www.fortwiki.com/images/0/06/Fort_Levett_Plan.jpg",
+    "start_date": "1943",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 14403024,
+  "center": {
+    "lat": 39.3595644,
+    "lon": -94.9167468
+  },
+  "tags": {
+    "height": "8",
+    "historic": "fort",
+    "name": "Historic United States Disciplinary Barracks (prison)",
+    "start_date": "1877",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 14544164,
+  "center": {
+    "lat": 29.1871861,
+    "lon": -82.0828541
+  },
+  "tags": {
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://npgallery.nps.gov/AssetDetail/NRIS/04000320",
+    "historic": "fort",
+    "name": "Fort King",
+    "nrhp:criteria": "A;B;D",
+    "nrhp:inscription_date": "2004-02-24",
+    "nrhp:nhl": "yes",
+    "ref:nrhp": "04000320",
+    "type": "multipolygon",
+    "wikidata": "Q3077900",
+    "wikipedia": "en:Fort King"
+  }
+},
+{
+  "type": "relation",
+  "id": 14590996,
+  "center": {
+    "lat": 24.6285978,
+    "lon": -82.8732256
+  },
+  "tags": {
+    "barrier": "wall",
+    "ele": "0",
+    "gnis:feature_id": "295294",
+    "historic": "fort",
+    "name": "Fort Jefferson",
+    "place": "locality",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/drto/learn/historyculture/fort-jefferson.htm",
+    "wikidata": "Q88428",
+    "wikipedia": "en:Fort Jefferson (Florida)"
+  }
+},
+{
+  "type": "relation",
+  "id": 14610691,
+  "center": {
+    "lat": 43.6913590,
+    "lon": -70.1858998
+  },
+  "tags": {
+    "access": "private",
+    "castle_type": "fortress",
+    "ele": "6",
+    "gnis:feature_id": "579319",
+    "historic": "fort",
+    "is_in": "Cumberland,Maine,Maine,ME,USA",
+    "name": "Fort Lyon",
+    "type": "multipolygon",
+    "wikidata": "Q22059370"
+  }
+},
+{
+  "type": "relation",
+  "id": 14610693,
+  "center": {
+    "lat": 43.6915188,
+    "lon": -70.1840279
+  },
+  "tags": {
+    "access": "private",
+    "alt_name": "Battery George Bayard",
+    "historic": "fort",
+    "name": "Battery Bayard",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 15018039,
+  "center": {
+    "lat": 48.4330080,
+    "lon": -123.4538112
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "fort",
+    "name": "Upper Battery Guardhouse",
+    "type": "multipolygon",
+    "wikidata": "Q104907888"
+  }
+},
+{
+  "type": "relation",
+  "id": 15753100,
+  "center": {
+    "lat": 30.3478618,
+    "lon": -87.2974923
+  },
+  "tags": {
+    "access": "yes",
+    "building": "yes",
+    "ele": "16",
+    "gnis:feature_id": "295287",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort Barrancas",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1960-10-09",
+    "nrhp:nhl": "yes",
+    "operator": "National Park Service",
+    "protection_title": "U.S. Navy",
+    "ref:nrhp": "66000263",
+    "source_ref": "https://catalog.archives.gov/id/77842368",
+    "start_date": "1829",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/guis/planyourvisit/fort-barrancas-area.htm",
+    "wikidata": "Q824960",
+    "wikipedia": "en:Fort Barrancas"
+  }
+},
+{
+  "type": "relation",
+  "id": 15753101,
+  "center": {
+    "lat": 30.3472956,
+    "lon": -87.2973400
+  },
+  "tags": {
+    "access": "yes",
+    "alt_name": "Battery San Antonio",
+    "building": "yes",
+    "description": "A semi-circular brick fortification, this fort was an important element in the defenses of Spanish Pensacola until Andrew Jackson captured it in 1814 in response to British-Spanish collaboration in the War of 1812.",
+    "ele": "4",
+    "gnis:feature_id": "295297",
+    "heritage": "2",
+    "heritage:operator": "nrhp",
+    "heritage:website": "https://www.nps.gov/subjects/nationalregister/index.htm",
+    "historic": "fort",
+    "name": "Fort San Carlos",
+    "nrhp:criteria": "A;C",
+    "nrhp:inscription_date": "1960-10-09",
+    "nrhp:nhl": "yes",
+    "protection_title": "U.S. Navy",
+    "ref:nrhp": "66000263",
+    "source_ref": "https://catalog.archives.gov/id/77842368",
+    "start_date": "1796",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/guis/planyourvisit/fort-barrancas-area.htm"
+  }
+},
+{
+  "type": "relation",
+  "id": 15948513,
+  "center": {
+    "lat": 38.0405269,
+    "lon": -103.4295951
+  },
+  "tags": {
+    "addr:city": "La Junta",
+    "addr:housenumber": "35110",
+    "addr:postcode": "81050",
+    "addr:state": "CO",
+    "addr:street": "State Highway 194",
+    "building": "yes",
+    "historic": "fort",
+    "name": "Bent's Old Fort Historic Site",
+    "phone": "+17193835010",
+    "type": "multipolygon",
+    "website": "https://www.nps.gov/beol/index.htm"
+  }
+},
+{
+  "type": "relation",
+  "id": 16407815,
+  "center": {
+    "lat": 45.6225954,
+    "lon": -122.6624455
+  },
+  "tags": {
+    "area": "yes",
+    "barrier": "city_wall",
+    "ele": "20",
+    "gnis:feature_id": "1504974",
+    "historic": "fort",
+    "name": "Fort Vancouver",
+    "name:chn": "skichutxwa",
+    "name:en": "Fort Vancouver",
+    "note": "Reconstruction",
+    "type": "multipolygon",
+    "wikidata": "Q1438804",
+    "wikipedia": "en:Fort Vancouver"
+  }
+},
+{
+  "type": "relation",
+  "id": 17688787,
+  "center": {
+    "lat": 47.8213091,
+    "lon": -110.6636027
+  },
+  "tags": {
+    "addr:city": "Fort Benton",
+    "addr:country": "US",
+    "addr:housenumber": "1900",
+    "addr:postcode": "59442",
+    "addr:state": "MT",
+    "addr:street": "River Street",
+    "charge": "15.00 USD",
+    "email": "office@fortbentonmuseums.com",
+    "fee": "yes",
+    "heritage": "yes",
+    "historic": "fort",
+    "name": "Old Fort Benton",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "ref": "Old Fort Benton",
+    "reservation": "no",
+    "start_date": "1846",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.fortbentonmuseums.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 17917319,
+  "center": {
+    "lat": 42.0794454,
+    "lon": -87.8873492
+  },
+  "tags": {
+    "access": "yes",
+    "area": "yes",
+    "description": "Historic POW camp",
+    "historic": "fort",
+    "name": "Camp Pine",
+    "start_date": "1943",
+    "type": "multipolygon",
+    "wikidata": "Q124683349",
+    "wikipedia": "en:Camp Pine (Illinois)"
+  }
+},
+{
+  "type": "relation",
+  "id": 19180875,
+  "center": {
+    "lat": 39.5173847,
+    "lon": -80.0939851
+  },
+  "tags": {
+    "historic": "fort",
+    "name": "Prickett's Fort",
+    "type": "multipolygon",
+    "wikidata": "Q3364086"
+  }
+},
+{
+  "type": "relation",
+  "id": 19947925,
+  "center": {
+    "lat": 32.7523235,
+    "lon": -79.8746706
+  },
+  "tags": {
+    "access": "yes",
+    "building": "fort",
+    "building:colour": "#beb5b7",
+    "building:material": "brick",
+    "height": "5",
+    "historic": "fort",
+    "layer": "1",
+    "name": "Fort Sumter",
+    "roof:colour": "#dcd9d2",
+    "roof:shape": "flat",
+    "start_date": "1829",
+    "type": "multipolygon",
+    "wikidata": "Q737517",
+    "wikipedia": "en:Fort Sumter"
+  }
+},
+{
+  "type": "relation",
+  "id": 20010702,
+  "center": {
+    "lat": 41.3538373,
+    "lon": -72.0805836
+  },
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Fort Griswold",
+    "name:en": "Fort Griswold",
+    "nat_name": "Fort Griswold",
+    "official_name": "Fort Griswold",
+    "ruins": "yes",
+    "start_date": "1778",
+    "type": "multipolygon",
+    "website": "https://www.fortgriswold.org/",
+    "wikidata": "Q5471260",
+    "wikimedia_commons": "File:Fort_Griswold.jpg",
+    "wikipedia": "en:Fort Griswold"
+  }
+},
+{
+  "type": "relation",
+  "id": 20228132,
+  "center": {
+    "lat": 42.3295592,
+    "lon": -70.9280202
+  },
+  "tags": {
+    "comment": "please update to make more accurate",
+    "historic": "fort",
+    "name": "Fort Standish",
+    "source": "bing",
+    "type": "site",
+    "wikidata": "Q15218159",
+    "wikipedia": "en:Fort Standish (Boston, Massachusetts)"
+  }
+},
+{
+  "type": "relation",
+  "id": 21812118,
+  "center": {
+    "lat": 30.7047081,
+    "lon": -81.4542255
+  },
+  "tags": {
+    "building": "yes",
+    "historic": "fort",
+    "name": "Fort Clinch",
+    "type": "multipolygon",
+    "wikidata": "Q5470932",
+    "wikipedia": "en:Fort Clinch"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,32 @@
+# External inputs, downloaded from Google Drive (see data_manifest_external.csv)
+data/gnis/
+data/natural_earth/
+data/railroads/
+data/raw/
+data/terrain/
+data/taylor2012/
+data/sources/
+*.pdf
+*.tif
+*.jpg
+*.png
+*.zip
+data/cessions/land_status.gpkg
+data/indian_wars/wikipedia_candidate_articles.csv
+
+# Generated
+figures/*
+!figures/.gitkeep
+tables/*
+!tables/.gitkeep
+data/engagements_merged.json
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+
+__pycache__/
+.Rhistory
+.RData

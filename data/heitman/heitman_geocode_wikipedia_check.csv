@@ -1,0 +1,30 @@
+row_id,date,place,matched_name,precision,event_title,latitude,longitude,latitude_wiki,longitude_wiki,km
+1774,1881-09-01,"Ft Apache, Ariz",Fort Apache,site,Battle of Fort Apache,33.7906068,-109.98871,33.791,-109.989,0.05128156783030645
+4,1794-06-30,"Ft Recovery, near AVabash River, Ohio",Fort Recovery (historical),site,Battle of Fort Recovery,40.4141667,-84.7808333,40.415,-84.7813889,0.10391426046750482
+1469,1873-04-26,"Lava Beds, Cal",Lava Beds National Monument,area_feature,Battle of Sand Butte,41.7593561,-121.5168614,41.76,-121.524,0.5964263620741908
+278,1855-09-03,"Blue Water or Ash Hollow, Nebr",Ash Hollow,site,Battle of Ash Hollow,41.3080892,-102.1232064,41.29861,-102.12278,1.0546405855271097
+352,1858-09-01,"Four Lakes and Spokane Plains, Wash T",Four Lakes,site,Battle of Four Lakes,47.5612777,-117.5941009,47.550664,-117.609874,1.6714861441453441
+1485,1873-08-11,"Yellowstone River, near Big Horn, Mont",Big Horn,site,Battle of Pease Bottom,46.1616535,-107.4486813,46.17,-107.47,1.8859341922139756
+9,1812-08-15,"Ft Dearborn, Chicago, 111",Fort Dearborn (historical),site,Battle of Fort Dearborn,41.8880556,-87.6238889,41.85778,-87.61917,3.3890909267167983
+1043,1867-08-01,"Near Ft C F Smith, Mont",Fort C F Smith (historical),site,Hayfield Fight,45.3144444,-107.9083333,45.335153,-107.867645,3.9269763393485424
+1641,1877-06-17,"White Bird Canyon, Idaho",White Bird Canyon,area_feature,Battle of White Bird Canyon,45.7513438,-116.3220126,45.79167,-116.27972,5.555799951163003
+1484,1873-08-04,"Tongue River, Mont",Tongue River,stream_long,Battle of Honsinger Bluff,46.4091695,-105.8666703,46.48972,-105.91806,9.78392326452465
+263,1854-08-19,"Near Ft Laramie, Nebr",Fort Laramie,site,Grattan massacre,42.2127448,-104.5171788,42.13222,-104.40583,12.820917615456072
+1821,1890-12-29,"Pine Ridge Agency, S Dak",Pine Ridge Agency,site,Wounded Knee Massacre,43.0255408,-102.5562743,43.1425,-102.365,20.25911606664911
+109,1837-12-25,"Lake Okeechobee, Fla",Lake Okeechobee,site,Battle of Lake Okeechobee,26.9486889,-80.7965797,27.2126222,-80.7851194,29.36996829034517
+1627,1876-11-25,"Bates Creek, near North Fork of Powder River, Wyo",Powder River,stream_short,Dull Knife Fight,43.6999735,-106.5589298,43.75417,-106.95028,32.01874692541383
+1822,1890-12-29,"Wounded Knee Creek, S Dak",Wounded Knee Creek,stream_short,Wounded Knee Massacre,43.4363773,-102.5457285,43.1425,-102.365,35.80229428532074
+1450,1872-12-28,"Salt River Canyon, Ariz",Salt River Canyon,area_feature,Skeleton Cave massacre,33.6194948,-110.9228926,33.5826,-111.3659,41.23390985372605
+1630,1877-01-08,"Wolf Mountains, Mont",Wolf Mountains,area_feature,Battle of Wolf Mountain,45.1960813,-107.1409139,45.285867,-106.5806,44.99152720221243
+1642,1877-07-01,"Clearwater River, Idaho",Clearwater River,stream_short,Attack on Looking Glass camp,46.4248838,-117.0371024,46.1325,-115.94806,89.78746674831744
+1307,1870-01-23,"Piegan Camp, Marias River, Mont",Marias River,stream_long,Marias Massacre,47.9294167,-110.4724334,48.39472,-111.65528,101.85010484907237
+1603,1876-06-09,"Tongue River, Wyo",Tongue River,stream_long,Battle of Prairie Dog Creek,46.4091695,-105.8666703,45.2694,-106.6242,139.66166505168778
+1558,1874-11-01,"| Sunset Pass, Little Colorado River, Ariz",Little Colorado River,stream_long,Battle of Sunset Pass,36.1910972,-111.8037701,34.8527995,-110.9245809,168.7458790448047
+1604,1876-06-17,"Rosebud River, Mont",Rosebud River,stream_short,Battle of the Rosebud,45.6379964,-109.2821069,45.22306,-106.99778,184.12146655756297
+1610,1876-07-17,"Near Hat Creek, Wyo",Hat Creek,stream_short,Battle of Warbonnet Creek,41.6288509,-106.7103087,42.92778,-103.72972,284.5660895270812
+1209,1868-11-27,"Black Kettle's Village, on Washita River, Ind T",Washita River,stream_long,Battle of the Washita River,33.9117669,-96.5780504,35.616611,-99.686556,341.38747142840424
+1451,1872-12-28,"Red Rock Springs and Red Rock Valley, Ariz",Red Rock Valley,area_feature,Skeleton Cave massacre,36.6869445,-109.0573201,33.5826,-111.3659,403.97612335619385
+82,1817-12-15,"Apalachicola River, Fla (30 miles below Ft Scott, Ga)",Apalachicola River,offset_from_reference,Battle of Ocheesee,30.7088028,-84.8638097,30.967,-89.933,484.7859285059337
+1444,1872-11-29,"Near Lost River, Oreg",Lost River,stream_short,Battle of Lost River,44.3340817,-113.3564069,41.996,-121.524,711.2159157031911
+1046,1867-08-02,"Saline River, Kans",Saline River,stream_long,Wagon Box Fight,38.8577792,-97.5061425,44.55889,-106.89833,1003.7145869211266
+404,1860-05-07,"Near Ft Lancaster, Tex",Fort Lancaster,site,Williams Station massacre,30.6668365,-101.6959558,39.452583,-119.069639,1853.7785850629266

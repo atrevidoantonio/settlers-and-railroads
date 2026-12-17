@@ -1,0 +1,151 @@
+road,path_mode,leg_number,leg_start,leg_end,start_gap_miles,end_gap_miles,path_miles
+Illinois Central main line,blind,1,la_salle,ohio_mouth,0.3318727793052778,1.2677293298241765,421.1365898658426
+Illinois Central main line,informed,1,la_salle,ohio_mouth,0.3318727793052778,1.2677293298241765,421.1365898658426
+Illinois Central Chicago branch,blind,1,ic_junction_chicago,chicago,0.3318727793052778,0.5125622328177268,97.40515319627984
+Illinois Central Chicago branch,informed,1,ic_junction_chicago,chicago,0.36304556277129063,0.6603313128120998,113.51561736163981
+Illinois Central Galena branch,blind,1,ic_junction_galena,galena,0.3318727793052778,2.821486824786735,127.19238287870037
+Illinois Central Galena branch,blind,2,galena,dubuque,2.821486824786735,0.2500411201574982,74.14645008772864
+Illinois Central Galena branch,informed,1,ic_junction_galena,galena,0.36304556277129063,2.821486824786735,196.14814658975254
+Illinois Central Galena branch,informed,2,galena,dubuque,2.821486824786735,2.0998923548401938,71.94236540436779
+Mobile and Ohio,blind,1,mobile,ohio_mouth,0.303336965262538,1.2677293298241765,608.6749582225984
+Mobile and Ohio,informed,1,mobile,ohio_mouth,0.303336965262538,1.2677293298241765,608.7770438475768
+Hannibal and St. Joseph,blind,1,hannibal,st_joseph_mo,0.24838531200117933,0.7822192789016801,205.7238993097838
+Hannibal and St. Joseph,informed,1,hannibal,st_joseph_mo,0.24838531200117933,0.7822192789016801,234.25838517304706
+Mississippi opposite the Ohio to Texas line near Fulton,blind,1,ohio_mouth,little_rock,1.2677293298241765,0.21503380195084187,257.3329145248321
+Mississippi opposite the Ohio to Texas line near Fulton,blind,2,little_rock,texas_line_near_fulton,0.21503380195084187,0.08992383363515234,153.25090943460984
+Mississippi opposite the Ohio to Texas line near Fulton,informed,1,ohio_mouth,little_rock,1.2677293298241765,0.21503380195084187,332.51502261896724
+Mississippi opposite the Ohio to Texas line near Fulton,informed,2,little_rock,texas_line_near_fulton,0.21503380195084187,0.08992383363515234,153.25090943460984
+Little Rock to Fort Smith,blind,1,little_rock,fort_smith,0.21503380195084187,1.4129666919102077,164.3798600847934
+Little Rock to Fort Smith,informed,1,little_rock,fort_smith,0.21503380195084187,1.4129666919102077,171.43426010767146
+Burlington to the Missouri near the Platte,blind,1,burlington_ia,platte_mouth,0.5648269439681247,2.0669589170092375,277.4234143891087
+Burlington to the Missouri near the Platte,informed,1,burlington_ia,platte_mouth,0.5648269439681247,2.0669589170092375,296.3996603838274
+Davenport to Council Bluffs,blind,1,davenport,iowa_city,0.42262992794407417,0.36133317073335297,54.711958088321964
+Davenport to Council Bluffs,blind,2,iowa_city,fort_des_moines,0.36133317073335297,3.0829204070503,126.38305521313228
+Davenport to Council Bluffs,blind,3,fort_des_moines,council_bluffs,3.0829204070503,0.11614655286841569,141.5652595431509
+Davenport to Council Bluffs,informed,1,davenport,iowa_city,0.42262992794407417,0.36133317073335297,54.711958088321964
+Davenport to Council Bluffs,informed,2,iowa_city,fort_des_moines,0.36133317073335297,3.0829204070503,126.38305521313228
+Davenport to Council Bluffs,informed,3,fort_des_moines,council_bluffs,3.0829204070503,0.11614655286841569,141.5652595431509
+Lyons to the Missouri on the 42nd parallel,blind,1,lyons_ia,maquoketa,1.20423373121394,0.35492463448089456,42.78565804913602
+Lyons to the Missouri on the 42nd parallel,blind,2,maquoketa,iowa_west_boundary_42n,0.35492463448089456,4.610278185847537,319.2782128316862
+Lyons to the Missouri on the 42nd parallel,informed,1,lyons_ia,maquoketa,1.20423373121394,0.35492463448089456,42.78565804913602
+Lyons to the Missouri on the 42nd parallel,informed,2,maquoketa,iowa_west_boundary_42n,0.35492463448089456,4.610278185847537,336.1379410418808
+Dubuque to Sioux City,blind,1,dubuque,sioux_city,0.2500411201574982,0.42633700849261896,324.0711168277919
+Dubuque to Sioux City,informed,1,dubuque,sioux_city,0.2500411201574982,0.42633700849261896,324.0711168277919
+Tete des Morts branch,blind,1,tete_des_morts_mouth,tete_des_morts_junction,1.951085354225418,0.2500411201574982,74.14645008772864
+Tete des Morts branch,informed,1,tete_des_morts_mouth,tete_des_morts_junction,2.5269343357844916,2.0998923548401938,71.25507877802359
+Jacksonville to Pensacola,blind,1,jacksonville,pensacola,0.6469103490191462,18.152281028520196,365.7312418732735
+Jacksonville to Pensacola,informed,1,jacksonville,pensacola,0.6469103490191462,18.152281028520196,365.7312418732735
+Amelia Island to Tampa Bay,blind,1,amelia_island,tampa,3.730888660047935,0.39806052429012867,237.66760741445353
+Amelia Island to Tampa Bay,informed,1,amelia_island,tampa,3.730888660047935,0.39806052429012867,246.46647499587834
+Cedar Key branch,blind,1,cedar_key_junction,cedar_key,4.033319757808239,1.9899242484960544,124.93286943218575
+Cedar Key branch,informed,1,cedar_key_junction,cedar_key,4.033319757808239,1.9899242484960544,125.18687687420191
+Pensacola to Montgomery,blind,1,pensacola,montgomery,0.23921481735912997,1.2808563226367835,189.2124043513434
+Pensacola to Montgomery,informed,1,pensacola,montgomery,0.23921481735912997,1.2808563226367835,189.2124043513434
+Gunter's Landing to Gadsden,blind,1,guntersville,gadsden,0.6404028565473032,0.1007855128577007,36.316098025904964
+Gunter's Landing to Gadsden,informed,1,guntersville,gadsden,0.6404028565473032,0.1007855128577007,36.316098025904964
+Texas line to Vicksburg,blind,1,texas_line_west_of_greenwood,greenwood_la,1.9094296384624265,1.5877583423804418,6.0571998375625835
+Texas line to Vicksburg,blind,2,greenwood_la,shreveport,1.5877583423804418,0.4725002427139189,14.03269825120576
+Texas line to Vicksburg,blind,3,shreveport,monroe_la,0.4725002427139189,0.5103762354285301,95.85043120823207
+Texas line to Vicksburg,blind,4,monroe_la,vicksburg,0.5103762354285301,18.4973880546505,54.76777657754944
+Texas line to Vicksburg,informed,1,texas_line_west_of_greenwood,greenwood_la,1.9094296384624265,1.5877583423804418,6.0571998375625835
+Texas line to Vicksburg,informed,2,greenwood_la,shreveport,1.5877583423804418,0.4725002427139189,14.03269825120576
+Texas line to Vicksburg,informed,3,shreveport,monroe_la,0.4725002427139189,0.5103762354285301,95.85043120823207
+Texas line to Vicksburg,informed,4,monroe_la,vicksburg,0.5103762354285301,18.4973880546505,54.76777657754944
+New Orleans toward Jackson,blind,1,new_orleans,mississippi_line_toward_jackson,23.524623258719043,3.2960792829631993,70.14342432162454
+New Orleans toward Jackson,informed,1,new_orleans,mississippi_line_toward_jackson,23.524623258719043,3.2960792829631993,70.14342432162454
+Madison to Portage,blind,1,madison,portage_wi,0.2014569783285107,0.6910084132512131,36.41229523546705
+Madison to Portage,informed,1,madison,portage_wi,0.24095664735755748,0.9679452779382927,35.74828155948911
+Fond du Lac north to the State line,blind,1,fond_du_lac,wisconsin_north_line_from_fond_du_lac,0.3892278730427775,2.180569663356207,207.86393248366383
+Fond du Lac north to the State line,informed,1,fond_du_lac,wisconsin_north_line_from_fond_du_lac,0.3892278730427775,2.180569663356207,220.64734948553954
+Little Bay de Noquet to Ontonagon,blind,1,little_bay_de_noc,marquette,2.386037624659539,0.23175458879286048,73.00512014470901
+Little Bay de Noquet to Ontonagon,blind,2,marquette,ontonagon,0.23175458879286048,0.1688662984471376,115.74137003141043
+Little Bay de Noquet to Ontonagon,informed,1,little_bay_de_noc,marquette,2.386037624659539,0.23175458879286048,73.00512014470901
+Little Bay de Noquet to Ontonagon,informed,2,marquette,ontonagon,0.23175458879286048,0.1688662984471376,115.74137003141043
+Amboy to Traverse Bay,blind,1,amboy_township,hillsdale,8.231671565388156,0.24384361900011164,52.40584954813089
+Amboy to Traverse Bay,blind,2,hillsdale,lansing,0.24384361900011164,0.6462110867524522,119.2899892497354
+Amboy to Traverse Bay,blind,3,lansing,grand_traverse_bay,0.6462110867524522,7.858735310134765,243.59667784416337
+Amboy to Traverse Bay,informed,1,amboy_township,hillsdale,8.231671565388156,0.24384361900011164,52.40584954813089
+Amboy to Traverse Bay,informed,2,hillsdale,lansing,0.24384361900011164,0.6462110867524522,152.59920795418498
+Amboy to Traverse Bay,informed,3,lansing,grand_traverse_bay,0.6462110867524522,7.858735310134765,280.1870615835671
+Grand Rapids to Traverse Bay,blind,1,grand_rapids,grand_traverse_bay,0.19327494545620977,7.858735310134765,201.21799733941816
+Grand Rapids to Traverse Bay,informed,1,grand_rapids,grand_traverse_bay,0.19327494545620977,7.858735310134765,201.07980530518876
+Grand Haven to Port Huron,blind,1,grand_haven,flint,0.392939744623605,0.4101015801077345,137.3848453554772
+Grand Haven to Port Huron,blind,2,flint,port_huron,0.4101015801077345,0.22073508987221782,64.95725114526974
+Grand Haven to Port Huron,informed,1,grand_haven,flint,0.392939744623605,0.4101015801077345,157.88134170887406
+Grand Haven to Port Huron,informed,2,flint,port_huron,0.4101015801077345,0.22073508987221782,64.95725114526974
+Pere Marquette to Flint,blind,1,pere_marquette_mouth,flint,0.43557055967109487,0.4101015801077345,194.71993486244241
+Pere Marquette to Flint,informed,1,pere_marquette_mouth,flint,0.43557055967109487,0.4101015801077345,170.45237549390762
+Stillwater to Big Stone Lake,blind,1,stillwater,st_paul,0.2972225960797925,0.06591212673561657,20.762185000051325
+Stillwater to Big Stone Lake,blind,2,st_paul,st_anthony,0.06591212673561657,0.864188919085699,12.025999626765472
+Stillwater to Big Stone Lake,blind,3,st_anthony,big_stone_sioux_wood_midpoint,0.864188919085699,3.773275027762864,240.4660367256507
+Stillwater to Big Stone Lake,informed,1,stillwater,st_paul,0.2972225960797925,0.06591212673561657,20.762185000051325
+Stillwater to Big Stone Lake,informed,2,st_paul,st_anthony,0.06591212673561657,0.864188919085699,12.025999626765472
+Stillwater to Big Stone Lake,informed,3,st_anthony,big_stone_sioux_wood_midpoint,0.864188919085699,3.773275027762864,240.62459520718193
+Minneapolis toward the Big Sioux,blind,1,minneapolis,minnesota_south_line_toward_big_sioux,0.18254605071384963,4.6380181177855055,194.99275751712796
+Minneapolis toward the Big Sioux,informed,1,minneapolis,minnesota_south_line_toward_big_sioux,0.18254605071384963,4.6380181177855055,194.99275751712796
+Eufaula to Montgomery,blind,1,eufaula,montgomery,0.1296167721246676,1.2808563226367835,177.25062524701923
+Eufaula to Montgomery,informed,1,eufaula,montgomery,0.1296167721246676,1.4770772265572567,295.02454178805186
+Leavenworth toward Galveston Bay,blind,1,leavenworth,lawrence,0.2434218094959518,0.278748248288065,45.4624908400328
+Leavenworth toward Galveston Bay,blind,2,lawrence,ohio_city,0.278748248288065,0.21005236440056468,37.10829820186334
+Leavenworth toward Galveston Bay,blind,3,ohio_city,kansas_south_line_toward_galveston,0.21005236440056468,3.899117512575192,115.57286084758134
+Leavenworth toward Galveston Bay,informed,1,leavenworth,lawrence,0.2434218094959518,0.278748248288065,45.4624908400328
+Leavenworth toward Galveston Bay,informed,2,lawrence,ohio_city,0.278748248288065,0.21005236440056468,37.10829820186334
+Leavenworth toward Galveston Bay,informed,3,ohio_city,kansas_south_line_toward_galveston,0.21005236440056468,3.899117512575192,115.57286084758134
+Elyton to the Tennessee River at or near Beard's Bluff,blind,1,elyton,beards_bluff,0.5460792590558081,0.5193707706103707,127.45076675475293
+Elyton to the Tennessee River at or near Beard's Bluff,informed,1,elyton,beards_bluff,0.5460792590558081,18.252962950399507,87.91555359605913
+St. Paul to Lake Superior,blind,1,st_paul,lake_superior_west_end,0.06591212673561657,0.024938891176247268,170.01667508950314
+St. Paul to Lake Superior,informed,1,st_paul,lake_superior_west_end,0.06591212673561657,0.024938891176247268,167.08647164363944
+Kansas and Neosho Valley to Preston,blind,1,kansas_mouth,preston_tx,0.23027775764035524,6.153636847896971,428.23727302746045
+Kansas and Neosho Valley to Preston,informed,1,kansas_mouth,preston_tx,0.23027775764035524,6.153636847896971,428.23727302746045
+Fort Riley to Fort Smith,blind,1,fort_riley,fort_smith,0.7933387798707742,1.4129666919102077,347.73087769318295
+Fort Riley to Fort Smith,informed,1,fort_riley,fort_smith,0.7933387798707742,1.4129666919102077,347.73087769318295
+Portland to Astoria,blind,1,portland,astoria,0.36539805147362575,2.244707815137308,98.06834669482124
+Portland to Astoria,informed,1,portland,astoria,0.36539805147362575,2.244707815137308,98.06834669482124
+Forest Grove to McMinnville,blind,1,forest_grove,mcminnville,1.2636438348927392,0.3893178669094397,23.178178249059616
+Forest Grove to McMinnville,informed,1,forest_grove,mcminnville,1.2636438348927392,0.3893178669094397,23.178178249059616
+Southern Pacific branch,blind,1,tehachapi_pass,los_angeles,15.597313035694828,0.4324148011741468,135.8930398415518
+Southern Pacific branch,blind,2,los_angeles,colorado_river_se_california,0.4324148011741468,6.083100881070062,254.96882899651382
+Southern Pacific branch,informed,1,tehachapi_pass,los_angeles,15.597313035694828,0.4324148011741468,135.8930398415518
+Southern Pacific branch,informed,2,los_angeles,colorado_river_se_california,0.4324148011741468,6.083100881070062,254.96882899651382
+Atchison via Topeka to the western line toward Fort Union,blind,1,Atchison via Topeka to the western line toward Fort Union__start,Atchison via Topeka to the western line toward Fort Union__end,0.33438247996909415,0.2553721182266634,467.7642052484706
+Atchison via Topeka to the western line toward Fort Union,informed,1,Atchison via Topeka to the western line toward Fort Union__start,Atchison via Topeka to the western line toward Fort Union__end,0.33438247996909415,0.2553721182266634,467.7642052484706
+Winona and St. Peter: Winona to Big Sioux River (Watertown),blind,1,Winona and St. Peter: Winona to Big Sioux River (Watertown)__start,Winona and St. Peter: Winona to Big Sioux River (Watertown)__end,0.35862727970027897,0.16998864715804266,321.0713282560987
+Winona and St. Peter: Winona to Big Sioux River (Watertown),informed,1,Winona and St. Peter: Winona to Big Sioux River (Watertown)__start,Winona and St. Peter: Winona to Big Sioux River (Watertown)__end,0.35862727970027897,0.16998864715804266,321.0713282560987
+St. Paul and Pacific St. Vincent Extension,blind,1,St. Paul and Pacific St. Vincent Extension__start,St. Paul and Pacific St. Vincent Extension__end,0.34881360601724304,1.6148341215353048,314.8025324837774
+St. Paul and Pacific St. Vincent Extension,informed,1,St. Paul and Pacific St. Vincent Extension__start,St. Paul and Pacific St. Vincent Extension__end,0.34881360601724304,1.6148341215353048,314.8025324837774
+Hastings and Dakota: Hastings to Big Stone Lake,blind,1,Hastings and Dakota: Hastings to Big Stone Lake__start,Hastings and Dakota: Hastings to Big Stone Lake__end,0.271798758746625,0.6198591267511605,197.85990285606337
+Hastings and Dakota: Hastings to Big Stone Lake,informed,1,Hastings and Dakota: Hastings to Big Stone Lake__start,Hastings and Dakota: Hastings to Big Stone Lake__end,0.271798758746625,0.6198591267511605,221.64533196243266
+Southern Minnesota: Houston to western line of Minnesota,blind,1,Southern Minnesota: Houston to western line of Minnesota__start,Southern Minnesota: Houston to western line of Minnesota__end,9.65957722824461,1.4409727374238508,288.12882122502504
+Southern Minnesota: Houston to western line of Minnesota,informed,1,Southern Minnesota: Houston to western line of Minnesota__start,Southern Minnesota: Houston to western line of Minnesota__end,9.65957722824461,1.4409727374238508,288.12882122502504
+St. Joseph and Denver City: Elwood via Marysville to Union Pacific junction,blind,1,St. Joseph and Denver City: Elwood via Marysville to Union Pacific junction__start,St. Joseph and Denver City: Elwood via Marysville to Union Pacific junction__end,0.3538776703623401,0.4103570796618159,248.06106219814032
+St. Joseph and Denver City: Elwood via Marysville to Union Pacific junction,informed,1,St. Joseph and Denver City: Elwood via Marysville to Union Pacific junction__start,St. Joseph and Denver City: Elwood via Marysville to Union Pacific junction__end,0.3538776703623401,0.4103570796618159,267.7559274831595
+Central Branch Union Pacific: Atchison 100 miles west,blind,1,Central Branch Union Pacific: Atchison 100 miles west__start,Central Branch Union Pacific: Atchison 100 miles west__end,0.33438247996909415,0.11344710387831616,96.55243277789475
+Central Branch Union Pacific: Atchison 100 miles west,informed,1,Central Branch Union Pacific: Atchison 100 miles west__start,Central Branch Union Pacific: Atchison 100 miles west__end,0.33438247996909415,0.11344710387831616,96.55243277789475
+California and Oregon line through the named valleys,blind,1,California and Oregon line through the named valleys__start,California and Oregon line through the named valleys__end,0.36304308072876906,11.225287309331218,726.6984836400685
+California and Oregon line through the named valleys,informed,1,California and Oregon line through the named valleys__start,California and Oregon line through the named valleys__end,0.36304308072876906,11.225287309331218,726.6984836400685
+Central Pacific Western Division (Western Pacific): Sacramento to San Jose,blind,1,Central Pacific Western Division (Western Pacific): Sacramento to San Jose__start,Central Pacific Western Division (Western Pacific): Sacramento to San Jose__end,0.5728582340637693,0.5302241740297415,173.84101396698063
+Central Pacific Western Division (Western Pacific): Sacramento to San Jose,informed,1,Central Pacific Western Division (Western Pacific): Sacramento to San Jose__start,Central Pacific Western Division (Western Pacific): Sacramento to San Jose__end,0.5728582340637693,0.5302241740297415,161.7783823577702
+Central Pacific: Sacramento to the common terminus,blind,1,Central Pacific: Sacramento to the common terminus__start,Central Pacific: Sacramento to the common terminus__end,0.5728582340637693,0.7535162640704969,827.326467591644
+Central Pacific: Sacramento to the common terminus,informed,1,Central Pacific: Sacramento to the common terminus__start,Central Pacific: Sacramento to the common terminus__end,0.5728582340637693,38.915631866792246,762.6593622765804
+Denver Pacific: Denver to Cheyenne,blind,1,Denver Pacific: Denver to Cheyenne__start,Denver Pacific: Denver to Cheyenne__end,0.858888325718512,0.4783763232827477,106.62340704191055
+Denver Pacific: Denver to Cheyenne,informed,1,Denver Pacific: Denver to Cheyenne__start,Denver Pacific: Denver to Cheyenne__end,0.858888325718512,0.4783763232827477,106.62340704191055
+Kansas Pacific (UP Eastern Division): Kansas City via Smoky Hill to Denver,blind,1,Kansas Pacific (UP Eastern Division): Kansas City via Smoky Hill to Denver__start,Kansas Pacific (UP Eastern Division): Kansas City via Smoky Hill to Denver__end,0.5472954106311705,0.858888325718512,635.7362304793448
+Kansas Pacific (UP Eastern Division): Kansas City via Smoky Hill to Denver,informed,1,Kansas Pacific (UP Eastern Division): Kansas City via Smoky Hill to Denver__start,Kansas Pacific (UP Eastern Division): Kansas City via Smoky Hill to Denver__end,0.5472954106311705,0.858888325718512,635.7362304793448
+Sioux City branch,blind,1,Sioux City branch__start,Sioux City branch__end,0.6541388124083658,0.49701251336565533,100.40386022544315
+Sioux City branch,informed,1,Sioux City branch__start,Sioux City branch__end,0.6541388124083658,0.49701251336565533,100.40386022544315
+Union Pacific: Iowa point to the 100th meridian to the common terminus,blind,1,Union Pacific: Iowa point to the 100th meridian to the common terminus__start,Union Pacific: Iowa point to the 100th meridian to the common terminus__end,0.3547826395918153,3.4306997108584705,1066.72980769077
+Union Pacific: Iowa point to the 100th meridian to the common terminus,informed,1,Union Pacific: Iowa point to the 100th meridian to the common terminus__start,Union Pacific: Iowa point to the 100th meridian to the common terminus__end,0.3547826395918153,3.4306997108584705,1066.72980769077
+Burlington and Missouri River in Nebraska,blind,1,Burlington and Missouri River in Nebraska__start,Burlington and Missouri River in Nebraska__end,1.034225164706577,0.3714759044589631,190.32955037097324
+Burlington and Missouri River in Nebraska,informed,1,Burlington and Missouri River in Nebraska__start,Burlington and Missouri River in Nebraska__end,1.034225164706577,0.3714759044589631,190.32955037097324
+Northern Pacific Cascade branch: Lake Pend d'Oreille to Tacoma,blind,1,Northern Pacific Cascade branch: Lake Pend d'Oreille to Tacoma__start,Northern Pacific Cascade branch: Lake Pend d'Oreille to Tacoma__end,26.695562945913913,0.6337177138818689,213.13633846242422
+Northern Pacific Cascade branch: Lake Pend d'Oreille to Tacoma,informed,1,Northern Pacific Cascade branch: Lake Pend d'Oreille to Tacoma__start,Northern Pacific Cascade branch: Lake Pend d'Oreille to Tacoma__end,26.695562945913913,0.6337177138818689,213.13633846242422
+Northern Pacific Pacific Division: Portland via Kalama to Tacoma,blind,1,Northern Pacific Pacific Division: Portland via Kalama to Tacoma__start,Northern Pacific Pacific Division: Portland via Kalama to Tacoma__end,0.3279268150233477,0.5211652089508033,149.66868173752533
+Northern Pacific Pacific Division: Portland via Kalama to Tacoma,informed,1,Northern Pacific Pacific Division: Portland via Kalama to Tacoma__start,Northern Pacific Pacific Division: Portland via Kalama to Tacoma__end,0.3279268150233477,0.5211652089508033,149.66868173752533
+Northern Pacific main line,blind,1,Northern Pacific main line__start,Northern Pacific main line__end,0.2828675021577786,0.7085355975617207,1748.6653542096676
+Northern Pacific main line,informed,1,Northern Pacific main line__start,Northern Pacific main line__end,0.2828675021577786,0.7085355975617207,1765.6901466231288
+Atlantic and Pacific Central Division: Springfield to Sapulpa,blind,1,Atlantic and Pacific Central Division: Springfield to Sapulpa__start,Atlantic and Pacific Central Division: Springfield to Sapulpa__end,0.4132038123000311,0.2493979234722236,199.8833248404253
+Atlantic and Pacific Central Division: Springfield to Sapulpa,informed,1,Atlantic and Pacific Central Division: Springfield to Sapulpa__start,Atlantic and Pacific Central Division: Springfield to Sapulpa__end,0.4132038123000311,0.2493979234722236,199.8833248404253
+Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing,blind,1,Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing__start,Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing__end,0.2278922676929515,0.4847051018846585,576.478167486753
+Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing,informed,1,Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing__start,Atlantic and Pacific: Albuquerque along the thirty-fifth parallel to the Colorado crossing__end,0.2278922676929515,0.4847051018846585,576.478167486753
+Southern Pacific Main Line: San Francisco via Mojave to Needles,blind,1,Southern Pacific Main Line: San Francisco via Mojave to Needles__start,Southern Pacific Main Line: San Francisco via Mojave to Needles__end,0.012434144193174002,211.77049919149613,543.410750729199
+Southern Pacific Main Line: San Francisco via Mojave to Needles,informed,1,Southern Pacific Main Line: San Francisco via Mojave to Needles__start,Southern Pacific Main Line: San Francisco via Mojave to Needles__end,0.012434144193174002,211.77049919149613,543.410750729199

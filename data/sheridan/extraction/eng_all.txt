@@ -1,0 +1,456 @@
+1|a|1868|3|11|e|neighborhood of Tulerosa|New Mexico|civilian||Apache|||||13||1||||settlements raided; eleven men and two women killed, one child captured; pursuit by detachment of Troop H, 3d Cavalry did not overtake
+3|a|1868|4|17|e|Nesmith's Mills|New Mexico|regular|detachment Troop H 3d Cavalry||10|25|0|1||||||||
+4|a|1868|6|6|e|a ravine about a hundred miles along the trail from Fort Sumner|New Mexico|regular|detachments Troops G and I 3d Cavalry|Navajo|3|11|0|0||||Fort Sumner|||date is the start of the pursuit; fight date not stated
+5|a|1868|6|25|e|near Fort Hays|Kansas|regular|detachment||0||0|||||Fort Hays|||no casualties
+7|a|1868|8|10|e|settlements on the Saline River, north of Fort Harker|Kansas|civilian||Cheyenne; Arapaho; Sioux|||||||||Fort Harker||north|six houses plundered and burned, four women outraged
+8|a|1868|8|10|e|near the Cimmaron River|Kansas|regular|column of Lieut. Colonel Alfred Sully, 3d Infantry||10|12|1|0|||||||two attacks on the advance and rear guards; two Indians killed in the first
+9|a|1868|8|12|e|camp of General Sully's column||regular|column of General Sully||12|15|2|3|||||||
+10|a|1868|8|12|e|settlements on the Solomon River|Kansas|civilian|||||||15|2|2||||fifteen killed, two wounded, five women outraged (two also shot); two children named Bell captured
+10|b|1868|8|12|e|Republican River|Kansas|civilian|||||||2|||||||small band from the Solomon raid
+10|c|1868|8|12|e|settlements on the Saline River|Kansas|regular+civilian|Captain Benteen's troop 7th Cavalry from Fort Zarah||||||||||||settler Schermerhorn defending his house relieved by Benteen, who drove the Indians about ten miles; two captive women rescued
+11|a|1868|8|13|e|Southern Kansas|Kansas|regular|General Sully's command||10|12|1|4|||||||
+12|a|1868|8|14|e|Granny Creek, on the Republican|Kansas|civilian|||||||1|1|1||||house plundered and burned; one woman outraged and captured
+12|b|1868|8|14|e|near Fort Zarah|Kansas|regular|troops||1|5|||||||Fort Zarah|||twenty mules recaptured; one man wounded
+13|a|1868|8|18|e|Pawnee Fork|Kansas|civilian+regular|cavalry from Fort Dodge||5|10|||||||||train corralled two days; Indians dispersed and repulsed again that night; five men wounded; Indian loss estimated
+14|a|1868|8|19|e|Twin Butte Creek||civilian|||||||3||||||wood choppers attacked by about thirty Indians; nine cut off; reported by Lieut. G. Lewis, 5th Infantry
+16|a|1868|8|20|e|Comstock's ranch||civilian|||||||3||||||two killed, one mortally wounded who died at Fort Wallace on August 21
+18|a|1868|8|25|e|near Fort Dodge|Kansas|civilian|||||||1|||Fort Dodge|||a herder killed
+19|a|1868|8|27|r|between Fort Lyon and the town of Sheridan||civilian|||||||1||||||citizen named Woodworth killed by thirteen Indians
+19|b|1868|8|23|e|near Lake Station|Colorado|civilian|||||||1|||Lake Station|||citizen named Wm. McCarty killed
+19|c|1868|8|27|r|near Cheyenne Wells||regular+civilian|stage escort||||||||||||thirty Indians attacked the stage, beaten off by the escort
+19|d|1868|8|27|r|||regular|government scouts Comstock and Grover|||||1|1||||||Comstock killed, Grover wounded; Indians professed friendship; reported by Lieut. F. H. Beecher, 3d Infantry
+20|a|1868|8|28|e|near Kiowa Station||civilian|||||||3|||Kiowa Station|||
+20|b|1868|8|28|e|near Kiowa Station||civilian||||||||1||Kiowa Station|||Stickney, the station keeper, attacked in a wagon and wounded
+23|a|1868|9|1|e|near Lake Station||civilian|||||||2|||Lake Station|||a woman and a child killed and scalped
+23|b|1868|9|1|e|Reed's Springs||civilian|||||||3|3||||
+23|c|1868|9|1|e|Spanish Fort|Texas|civilian|||||||9||||||four persons murdered; three women outraged, one of whom was then killed with her four children
+24|a|1868|9|2|e|Little Coon Creek|Kansas|regular|Sergeant Dixon and four men, Company A 3d Infantry||3|1|0|3|||||||wagon attacked by about forty Indians; relief from Fort Dodge under Lieut. Wallace, 3d Infantry
+25|a|1868|9|3|e|near Colorado City||civilian|||||||4||||||reported by Major Tilford, 7th Cavalry, Fort Reynolds, Colorado
+25|b|1868|9|4|r|Hugo Springs station||unknown|station guards||||||||||||attack by a large body of Indians repulsed by the guards
+28|a|1868|9|8|r|near Sheridan||civilian|||||||2|||||||two citizens killed and scalped by about twenty-five Indians
+29|a|1868|9||e|Cimmaron crossing||civilian|wood train of thirty-five wagons and fifty men||||||2||||||train fought four days; Lieut. Wallingford, 7th Cavalry, sent to assist; day not stated
+29|b|1868|9||e|five miles west of Cimmaron crossing||civilian|||||||15||||||train of ten wagons captured and burned; fifteen men burned to death; day not stated
+30|a|1868|9|9|e|between Fort Wallace and Sheridan|Kansas|civilian|||||||6||||||ranch burned
+31|a|1868|9|10|e|Rule Creek|Colorado|regular|troops from Fort Lyon under Captain Penrose, 3d Infantry||4||2|1|||||||pursuit after raid on the Purgatoire settlements
+33|a|1868|9|12|e|on the road to Fort Reynolds||unknown|General Nichols's guard||||||||||||attack driven off by the guard
+34|a|1868|9|11|e|||regular|Troops A B C D E F G I K 7th Cavalry; Company F 3d Infantry||22|12|3|5|||||||series of fights between September 11 and 15 by Sully's column
+35|a|1868|9|15|e|Big Sandy Creek|Colorado|regular|Troop I 10th Cavalry||11|14|0|7|||||||attacked by about one hundred Indians
+36|a|1868|9|17|e|Ellis Station|Kansas|civilian|||||||1||||||station burned
+36|b|1868|9|17|e|settlements on the Saline River|Kansas|regular|detachment 7th Cavalry||3|5|0|3|||||||Indian loss estimated
+36|c|1868|9|17|e|three miles from Fort Bascom|New Mexico|civilian|||||||1|||Fort Bascom|3||a herder killed; pursuit of 125 miles did not overtake
+37|a|1868|9|17|e|Arickaree Fork of the Republican River||regular|Brevet Colonel G. A. Forsyth's company of fifty scouts||35||6|16|||||||Lieut. Beecher, Surgeon Moore and four scouts killed; Forsyth and fifteen scouts wounded; about seven hundred Indians; relieved September 25
+40|a|1868|9|29|e|Sharp's Creek||civilian|||||||1||2||||Mr. Bassett killed; Mrs. Bassett and her infant carried off and abandoned on the prairie
+41|a|1868|10|2|e|Fort Zarah||regular|garrison||||||||||||attack by about one hundred Indians driven off; reported by General Hazen
+41|b|1868|10|2|e|near Fort Zarah||civilian|provision train||||||1|||Fort Zarah|||a teamster killed
+41|c|1868|10|2|r|between Fort Larned and Fort Dodge||civilian|train||||||3|3||||||reported by General Sully
+42|a|1868|10|4|r|Lime-Kiln||civilian|||||||0|1||||||a Mexican wounded
+42|b|1868|10|4|r|on the road||civilian|train||||||2|2||||||reported by Major Douglass, Fort Dodge
+44|a|1868|10|7|e|on the Purgatoire||civilian|||||||1||||||a Mexican killed; reported by Captain Penrose on October 11
+45|a|1868|10|12|r|near Ellsworth|Kansas|civilian|||||||1||||||several missing; reported by Lieut. Belger, 3d Infantry
+48|a|1868|10|14|e|Prairie Dog Creek|Kansas|regular|camp of 5th Cavalry; Troop L 5th Cavalry||||1|1|||||||twenty-six cavalry horses run off
+48|b|1868|10|14|r|Sand Creek|Colorado|civilian|train|Kiowa|||||||2||||Mrs. Blinn and her child captured, later killed during the attack on Black Kettle's camp; led by Satanta
+49|a|1868|10|15|e|Fisher and Yocucy Creeks||civilian|||||||4|1|1||||house attacked; one woman captured
+50|a|1868|10|18|e|Beaver Creek|Kansas|regular|Troops H I M 10th Cavalry, Captain L. H. Carpenter||10||0|3|||||||
+51|a|1868|10|23|e|Fort Zarah||unknown|||2||||2||||||two persons killed by Indians, who lost two killed
+52|a|1868|10|25|e|Beaver Creek|Kansas|regular|Troops A B F H L M 5th Cavalry and a company of scouts under Major E. A. Carr||30||0|1|||||||October 25 and 26; about 130 ponies lost
+53|a|1868|10|26|e|near Central City|New Mexico|civilian|||||||3||||||three citizens killed
+54|a|1868|10|30|e|Grinnell Station|Kansas|unknown|||0|1|||||||||attack on the station
+56|a|1868|11|15|e|one hundred and forty miles from Fort Harker||regular|squadron 7th Cavalry|||5|||||||Fort Harker|140||Indian loss estimated; pursued ten miles
+58|a|1868|11|18|e|seven miles from Fort Hays|Kansas|regular|government scouts||||2||||||Fort Hays|7||two government scouts killed
+59|a|1868|11|19|e|Little Coon Creek|Kansas|unknown|||5||||1||||||one person murdered
+59|b|1868|11|19|e|near Fort Dodge||unknown|||2||||1|||Fort Dodge|||one white person killed
+59|c|1868|11|19|e|near Fort Dodge||regular|detachment Troop A 10th Cavalry under Sergeant Wilson||2||||||||Fort Dodge|||
+59|d|1868|11|19|e|half a mile from Fort Dodge|Kansas|regular|Lieut. Q. Campbell, Companies A and H 3d Infantry and a detachment of 5th Infantry||4|6|0|3|||||Fort Dodge|0.5||attempted stampede of the beef contractor's herd; pursuit of seven miles
+61|a|1868|11|20|e|Mulberry Creek, south of Fort Dodge||regular|government scouts Marshall and Davis||||2|||||Fort Dodge||south|
+62|a|1868|11|25|e|in the Indian Territory||unknown|||2|||||||||||twenty horses and mules stolen
+70|a|1868|11|27|e|Black Kettle's village on the Washita||regular|7th Cavalry under General Custer|Cheyenne; Arapaho; Comanche; Kiowa; Apache|103||21|14|||||||103 warriors killed, 53 women and children captured; Captain Hamilton and three men killed, three officers and eleven men wounded; Major Elliott, the Sergeant Major and fifteen men killed
+77|a|1868|12|25|e|headwaters of Red River, south of Monument Creek||regular|column from Fort Bascom under Brevet Lieut. Colonel A. W. Evans|Comanche|25|||||||||||village captured and burned; a large number wounded
+85|a|1869|1|28|e|settlements on the Solomon River||regular|scouting party 7th Cavalry||6|10|0|2|||||||
+86|a|1869|1|29|e|Mulberry Creek|Kansas|regular|detachment of cavalry under Captain Edward Byrne, 10th Cavalry||6||0|2|||||||
+88|a|1869|3|9|e|near Fort Harker|Kansas|regular|troops||||||||||Fort Harker|||five Indians captured, stolen stock recovered
+89|a|1869|3|17|e|village pursued from near Fort Bayard|New Mexico|regular|troops|Apache|0|5|0|0|||||Fort Bayard|||village burned after murders near the post
+90|a|1869|4|7|e|Musselshell River|Montana|regular|detachments Companies D F G 13th Infantry, Captain E. W. Clift||9||1|2|||||||
+91|a|1869|4|16|e|near Fort Wallace|Kansas|regular|an officer and his escort||0||0|||||Fort Wallace|||chased into the post
+92|a|1869|4|20|e|locality not stated||regular|troops||0|3|||||||||camp burned, fifty stolen stock recovered; Department of the Missouri
+93|a|1869|4|22|e|Sangre Canon|New Mexico|regular|cavalry scouting party||0|5|||||||||nineteen horses recovered
+94|a|1869|5|2|e|near San Augustine|New Mexico|regular|train guard||5|10|2|4|||||||train ambushed
+95|a|1869|5|10|e|Fort Hays|Kansas|regular|guard of Indian prisoners||||0|1|||||||prisoners attacked their guards with knives; the sergeant mortally wounded
+96|a|1869|5|13|e|Beaver Creek, about eight miles from Elephant Rock||regular|seven troops 5th Cavalry under General Carr|Cheyenne|25|50|3|4|||||||village attacked; Lieut. Ward's reconnaissance party earlier forced to charge through Indians
+96|b|1869|5|16|e|Spring Creek|Nebraska|regular|advance guard 5th Cavalry under Lieutenant Volkmar; Carr's column|Cheyenne|||0|3|||||||about four hundred warriors; pursuit of fifteen miles
+98|a|1869|5|25|e|settlements in Jewell County|Kansas|civilian|||||||6||||||three women outraged
+99|a|1869|5|26|e|near the town of Sheridan|Kansas|civilian|wagon train||||||0|2|||||two teamsters wounded; three hundred mules run off
+100|a|1869|5|29|e|Fossil Station|Kansas|civilian|||||||2|4||||||a train thrown from the Kansas Pacific track that night
+101|a|1869|5|30|e|Salt Creek|Kansas|civilian+regular|three couriers 7th Cavalry||||||1|||||||a settler killed; couriers chased ten miles
+102|a|1869|5|31|e|Rose Creek|Kansas|regular|government train||0|5|0|2|||||||
+103|a|1869|6|1|e|Solomon River|Kansas|regular|camp of a detachment 7th Cavalry||0|1|0|1|||||||three ponies captured
+103|b|1869|6|1|e|settlements on the Solomon River|Kansas|civilian|||||||13||||||houses burned, about 150 stock run off
+104|a|1869|6|4|e|Grinnell Station|Kansas|regular|military guard||||||||||||Indians tearing up the railroad track repulsed
+105|a|1869|6|10|e|camp of a scouting party on the Solomon River|Kansas|regular|sentinels||||||||||||attempt to stampede stock driven off
+105|b|1869|6|10|e|ten miles from the Asher Creek settlements|Kansas|regular|party of cavalry||||||||||||raiders attacked and stock recovered
+106|a|1869|6|11|e|Solomon River||regular|artillery command under Captain Graham, 1st Artillery||||||||||||attack on flankers routed
+107|a|1869|6|12|e|settlements on the Solomon||civilian|||||||10||||||about ten killed, 250 stock run off
+108|a|1869|6|19|e|near Sheridan|Kansas|regular|detachment 7th Cavalry escorting a surveying party||4|12|0|2|||||||
+108|b|1869|6|19|e|near Fort Wallace|Kansas|regular|garrison of Fort Wallace||0||0|||||Fort Wallace|||government train driven into the post; one pony captured
+109|a|1869|6|20|e|Scandinavia|Kansas|regular|detachment of cavalry||1|||||||||settlement raided
+110|a|1869|6|26|e|town of Sheridan|Kansas|civilian|||||||1||||||
+112|a|1869|7|5|e|not far north of the Republican||regular|three troops 5th Cavalry and one company of Pawnee scouts under Major W. B. Royall||3|||||||||wounded several
+113|a|1869|7|8|e|near General Carr's camp||regular|Corporal Kyle and three men, Troop M 5th Cavalry||0|2|0|0|||||||
+113|b|1869|7|8|e|General Carr's camp||regular|Pawnee sentinels|||||0|1|||||||night attempt to stampede the herd; a Pawnee sentinel wounded
+114|a|1869|7|11|e|Summit Springs, a tributary of the South Platte|Colorado|regular|seven troops 5th Cavalry and three companies of Pawnee scouts|Cheyenne|52|||0|1||1||||village captured and burned; seventeen Indians captured; Tall Bull killed; Mrs. Alderdice killed and Mrs. Wiechell wounded by the Indians
+116|a|1869|7|10|e|stage route in New Mexico|New Mexico|civilian|stage coaches||||||10||||||coaches attacked three times July 10 to 17; ten persons killed in all
+117|a|1869|7|25|e|village pursued from near Fort Stanton|New Mexico|regular|troops||0||0|||||Fort Stanton|||village destroyed, Indians escaped
+118|a|1869|7|27|e|||regular|troops||0|3|||||||||depredations in New Mexico; three ponies captured
+119|a|1869|8|2|e|one day's march south of Fort Sedgwick||regular|5th Cavalry and three companies of Pawnee scouts under Colonel Royall||||||||||Fort Sedgwick||south|Indians struck, escaped at nightfall; pursuit of 225 miles
+120|a|1869|8|3|e|Fort Stevenson|Dakota|regular|garrison||||0|||||Fort Stevenson|||attempt to stampede the herd defeated
+121|a|1869|8|9|e|Grinnell Station|Kansas|regular|military guard||||||||||||telegraph destroyed; Indians frightened off
+122|a|1869|8|15|e|near San Augustine Pass|New Mexico|regular|Troops F H 3d Cavalry under Captain F. Stanwood||||||||||||no details
+123|a|1869|8|19|r|Eagle Creek|Montana|civilian|government train from Camp Cooke|Piegan|4|2|||1||||||teamsters fought; twenty oxen lost; reported by Colonel De Trobriand
+123|b|1869|8|19|r|near Helena|Montana|civilian|||||||1|1||||||citizen named Clarke killed, his son wounded
+124|a|1869|8|21|e|Coyote Station|Kansas|regular|military guard||0||0|||||||||
+125|a|1869|9|5|e||New Mexico|regular|troops from Fort Stanton||3|7|0|2|||||Fort Stanton|||Indian loss estimated
+126|a|1869|9|12|e|near Laramie Peak|Wyoming|regular|train escort||||1|1|||||||
+127|a|1869|9|14|e|near Little Wind River, near the Snake Reservation|Wyoming|regular+civilian|Private John Holt, Company K 7th Infantry||||1||1||||||Mr. James Camp and Private Holt killed
+127|b|1869|9|14|e|Popoagie River|Wyoming|regular|detachment Troop D 2d Cavalry under Lieutenant Stambaugh||2|10|2|||||||one pony captured
+128|a|1869|9|15|e|near Whiskey Gap|Wyoming|regular|detachment Company B 4th Infantry under Lieutenant J. H. Spencer||||1||||||||about three hundred Indians; one soldier captured, presumed killed
+129|a|1869|9|17|e|Twin Creek|Wyoming|regular|United States mail escort||||||||||||
+129|b|1869|9|17|e|village pursued from near Fort Stanton|New Mexico|regular|troops||0|3|0|||||Fort Stanton|||village destroyed
+130|a|1869|9|17|e|Point of Rocks|Wyoming|civilian|stage||||||1||||||the driver killed; date from the preceding entry
+130|b|1869|9|17|e|Twin Creek|Wyoming|regular|mail escort||||||||||||second escort attacked and driven into the mountains; date from the preceding entry
+133|a|1869|9|24|e|village in the mountains near Fort Bayard|New Mexico|regular|troops||0|3|0|||||Fort Bayard|||after raids on Mexican ranches
+134|a|1869|9|26|e|San Francisco mountains|New Mexico|regular|troops||0|2|0|||||||village burned, stolen sheep recovered
+134|b|1869|9|26|e|Prairie Dog Creek|Kansas|regular|advance guard 5th Cavalry under Lieutenant Volkmar; column of Troops B C F L M 5th Cavalry, Troops B C M 2d Cavalry and two companies of Pawnee scouts under General Duncan|Sioux|1|||||||||||one captured; village of 56 lodges destroyed; Pawnee Killer's and Whistler's band
+134|c|1869|||e|not far from Prairie Dog Creek||civilian|Nelson Buck's surveying party||||||12||||||about twelve persons murdered recently; date not stated
+134|d|1869|8|27|e|about twenty miles south of the Platte||civilian|a surveying party|Sioux|||||||||||attack on another surveying party; no casualties stated
+135|a|1869|9|29|e|pursued from near Fort Bayard|New Mexico|regular|troops from Fort Bayard||3|3|0|1|||||Fort Bayard|||pursuit of a week; village destroyed
+137|a|1869|10|23|e|Miembres Mountains|New Mexico|regular|troops||3|3|0|1|||||||three ponies captured
+138|a|1869|11|2|e|near Fort Sill|Indian Territory|regular|troops||||||||||Fort Sill|||white captive recovered
+139|a|1869|11|18|e|Guadaloupe Mountains|New Mexico|regular|Lieut. H. B. Cushing, detachment Troop F 3d Cavalry||||0|2|||||||Indians killed and wounded, number not stated; pursuit of two hundred miles
+140|a|1869|12|2|e|near Horse-Shoe Creek|Wyoming|regular|mail escort of ten men under Sergeant Bahr, Company E 4th Infantry||||1||||||||several Indians reported killed and wounded; about 150 Indians; Fort Fetterman to Fort Laramie
+140|b|1869|12|2|e|near Horse-Shoe Creek|Wyoming|regular|mail escort of ten men, Fort Laramie to Fort Fetterman||||0|2|||||||
+141|a|1869|12||e|Bunker Hill Station|Kansas|regular|military guard||||||||||||attack repulsed; day misread in the scan
+142|a|1869|12|26|e|Guadaloupe Mountains|New Mexico|regular|detachment Troop F 3d Cavalry under Lieutenant Cushing||||1|0|||||||Lieut. Franklin Yeaton mortally wounded
+143|a|1869|12|30|e|Delaware Creek|New Mexico|regular|detachment Troop F 3d Cavalry under Lieutenant Cushing||||||||||||no details
+144|a|1869|9||e|near Helena|Montana|civilian||Blackfeet|||||1||||||citizen James Quail killed hunting stolen stock; reported September 27
+145|a|1870|1|23|e|camps of Bear Chief and Big Horn on the Marias River|Montana|regular|Troops F G H L 2d Cavalry and about fifty-five mounted infantry under Brevet Colonel E. M. Baker|Piegan|173|20|1||||||||140 women and children captured
+146|a|1870|3|21|e|Eagle Tail Station|Kansas|regular|military guards of a railroad working party||0||0|||||||||
+147|a|1870|4|6|e|Bluff Creek|Kansas|regular|escort of a government train||0|3|||||||||130 mules stampeded
+148|a|1870|4|23|e|railroad working party in Kansas|Kansas|regular|military guards||0||0|||||||||locality not stated
+149|a|1870|5|4|e|near Miner's Delight|Wyoming|regular|Troop D 2d Cavalry, Captain D. S. Gordon||7|1|2||||||||Lieut. Charles B. Stambaugh and one enlisted man killed
+150|a|1870|5|16|e|along the Kansas Pacific Railroad for thirty miles||civilian|||||||10||||||about three hundred animals run off; pursuit to the Republican River did not overtake
+151|a|1870|5|17|e|Spring Creek|Nebraska|regular|Sergeant Leonard and four men, Troop C 2d Cavalry||1|7|||||||||about fifty Indians
+153|a|1870|5|21|e|Hugo Station|Colorado|unknown|station||||||||||||attack repulsed
+154|a|1870|5|28|e|near Camp Supply|Indian Territory|civilian|train||||||1|||Camp Supply|||mules stampeded
+154|b|1870|5|28|e|near Camp Supply|Indian Territory|civilian|||||||1|||Camp Supply|||stock run off near the post
+155|a|1870|5|31|e|Carlysle Station|Kansas|regular|military guard||0|3|0|2|||||||Indian loss estimated
+155|b|1870|5|31|e|Beaver Creek|Kansas|regular|detachment Company B 3d Infantry under Sergeant Murray||||1|1|||||||
+156|a|1870|6|1|e|settlements on the Solomon River|Kansas|regular|troop 7th Cavalry||0|4|||||||||
+157|a|1870|6|3|e|mail station at Bear Creek|Kansas|regular|military guard||5|10|2|1|||||||
+157|b|1870|6|3|e|Department of the Missouri, place not stated||civilian|||||||1||||||a Mexican killed and scalped
+157|c|1870|6|3|e|Department of the Missouri, place not stated||civilian|train||||||1||||||a teamster killed, forty mules stampeded
+158|a|1870|6|6|e|near Camp Supply|Indian Territory|unknown|train||0|2|||||||Camp Supply|||attack repulsed, renewed at night and driven off; thirteen mules taken from a citizen train
+159|a|1870|6|8|e|near Camp Supply|Indian Territory|regular|United States mail escort||3|5|0|1|||||Camp Supply|||
+159|b|1870|6|8|e|road near Camp Supply|Indian Territory|regular|troop of cavalry guarding a government train||3|10|0|3|||||||Indian wounded estimated
+159|c|1870|6|8|e|between Fort Dodge and Camp Supply|Indian Territory|regular|Troops F H 10th Cavalry under Lieutenant Bodamer||0|3|0|2|||||||
+159|d|1870|6|8|e|near Fort McPherson|Nebraska|regular|Troop I 5th Cavalry under Lieutenant Thomas||||||||||Fort McPherson|||camp attacked and destroyed, Indians escaped
+160|a|1870|6|11|e|near Bunker Hill Station|Kansas|regular|cavalry couriers||||||||||||chased into the station
+160|b|1870|6|11|e|near Camp Supply|Indian Territory|regular|Troops A F H I K 10th Cavalry; Companies B E F 3d Infantry under Lieut. Colonel A. D. Nelson||6|10|0|3|||||Camp Supply|||attempt to stampede the cavalry horses
+160|c|1870|6|11|e|near Grinnell Station|Kansas|regular|cavalry escort of a train||0||0|||||||||fight of three hours
+161|a|1870|6|13|e|near Grinnell|Kansas|regular|detachment of cavalry guarding a railroad working party||3|10|||||||||
+162|a|1870|6|14|e|Republican River|Kansas|regular|battalion 7th Cavalry||0||||||||||one pony killed
+163|a|1870|6||e|near Fort Bascom|New Mexico|civilian+regular|post guard||||||1||||||ranch plundered, a woman outraged, killed and scalped; Indians fired on by the guard; day misread in the scan
+164|a|1870|6|16|e|Mulberry Creek|Kansas|civilian|||||||3||||||three wood choppers killed
+165|a|1870|6|21|e|near Carson|Colorado|civilian|Mexican train||||||5||||||five teamsters killed
+166|a|1870|6|25|e|near Medicine Bow|Wyoming|regular|detachment Troop I 2d Cavalry under Lieutenant C. T. Hall||||||||||||no details
+168|a|1870|6|27|e|Pine Grove Meadow|Wyoming|regular|detachment Troop A 2d Cavalry under Lieutenant R. H. Young, 4th Infantry||15||0|1|||||||about two hundred Indians
+169|a|1870|8||e|Washita River|Indian Territory|regular|detachment of cavalry||3|10|2|5|||||||day not stated
+170|a|1870|10|6|e|near Looking Glass Creek|Nebraska|regular|Troop K 2d Cavalry, Captain J. Egan||1|||||||||
+171|a|1870|10|16|e|Guadaloupe Mountains|New Mexico|regular|Troop B 8th Cavalry, Captain W. M. McCleave||1|||||||||eight Indians captured
+172|a|1870|10|30|e|village pursued from eighteen miles from Fort Stanton|New Mexico|regular|cavalry||||||||||Fort Stanton|18||village destroyed after a pursuit of 255 miles; mules recovered; three women captured
+174|a|1870|11|18|e|Lowell Station|Kansas|civilian|||||||1||||||
+175|a|1870|11||e|Guadaloupe Mountains|New Mexico|regular|detachment Troop A 8th Cavalry under Lieutenant Pendleton Hunter||||||||||||nine Indians captured; day not stated
+176|a|1871|2|17|e|ranches near Fort Bayard and the village in the mountains|New Mexico|regular+civilian|troops||14|20|1|2|||||Fort Bayard|||settlers murdered, number not stated; village burned
+178|a|1871|3|18|e|near Fort Dodge|Kansas|civilian|government train||0|5|||3||||||repeated attacks
+181|a|1871|5|3|e|near Cimmaron|New Mexico|civilian+regular|troops||||||3||||||about 950 stock run off; troops captured 22 Indians and recovered 757 animals
+182|a|1871|5|11|e||New Mexico|regular|squadron 8th Cavalry under Major Price|Navajo|||||||||||two chiefs captured, stolen animals recovered
+183|a|1871|5|12|e|near Red River|Texas|regular|troops from Fort Sill||3|4|0|0|||||||
+185|a|1871|5|17|e|Red River||civilian|train||||||7|1||||||41 mules run off; raid avowed at Fort Sill by Satanta and Satank
+185|b|1871|5||e|Fort Sill|Indian Territory|regular|troops||1||0|1|||||||followers resisted the arrest of Satanta and Satank; day not stated
+186|a|1871|5|24|e|Birdwood Creek|Nebraska|regular|detachment 5th Cavalry under Lieutenant E. M. Hayes||||||||||||six Indians captured
+189|a|1871|7|2|e|Fort Larned|Kansas|regular|garrison||0||0|||||||||
+190|a|1871|8|18|e|twelve miles from Fort Stanton|New Mexico|civilian|||||||1|||Fort Stanton|12||a settler killed; pursuit did not overtake
+191|a|1871|9|19|e|near Red River|Indian Territory|regular|small detachment||2|3|0|1|||||||
+192|a|1871|9|22|e|near Fort Sill|Indian Territory|civilian|||||||2|||Fort Sill|||two citizen herders killed
+193|a|1872|2|9|e|North Concho River|Texas|regular|three men of Troop B 4th Cavalry||||0|||||||||no casualties reported
+194|a|1872|3|27|e|near Fort Concho|Texas|regular|detachment Troop I 4th Cavalry under Sergeant Wilson||2|3|||||||Fort Concho|||one captured; nineteen horses
+195|a|1872|3|28|e|near Fort Concho|Texas|regular|detachment of cavalry||2|3|||||||Fort Concho|||band of Indian and Mexican thieves; one captured
+196|a|1872|4|20|e|near Howard's Wells|Texas|regular|Troops A H 9th Cavalry under Captain M. Cooney||6||1|||||||||Lieut. F. R. Vincent mortally wounded
+197|a|1872|4|21|e||Texas|regular|Troop C 4th Cavalry, Captain J. A. Wilcox||||||||||||fourteen horses and two mules lost
+198|a|1872|4|26|e|South Fork of Loup River|Nebraska|regular|Troop B 3d Cavalry, Captain C. Meinhold||3|||||||||
+199|a|1872|5|6|e|Tierra Amarilla|New Mexico|regular|detachment Troops E K 8th Cavalry under Lieutenant J. D. Stevenson|Ute|1|1|1|1|||||||
+200|a|1872|5|12|e|between Big and Little Wichita Rivers|Texas|regular|detachment 4th Cavalry under Captain J. A. Wilcox|Kiowa|2||0|1|||||||
+201|a|1872|5|19|e|twenty-five miles from Fort Belknap|Texas|civilian|party of citizens|Kiowa|2|2|||1|||Fort Belknap|25||
+202|a|1872|5|20|e|La Pendencia|Texas|regular|detachment 9th Cavalry and eight Indian scouts under Lieutenant G. Valois|Kickapoo|||||||||||no casualties stated
+203|a|1872|5|22|e|between Fort Dodge and Fort Supply||regular|detachment Troop E 6th Cavalry, couriers||||1|1|||||||
+204|a|1872|5|23|e|Lost Creek|Texas|regular|detachment 4th Cavalry under Captain E. M. Heyl|Comanche|||1||||||||
+205|a|1872|6||e|Johnson's Station|Texas|regular|detachment Company H 11th Infantry under Corporal Hickey||2|||||||||day misread in the scan
+206|a|1872|8|14|e|near Pryor's Fork|Montana|regular+civilian|Troops F G H L 2d Cavalry; Companies C E G I 7th Infantry under Major E. M. Baker|Sioux; Cheyenne|2|10|1|3||1|||||one citizen wounded; several hundred Indians
+207|a|1872|8||e|Palo Duro Creek|New Mexico|regular|Troop B 8th Cavalry, Captain W. M. McCleave||4|8|0|1|||||||day misread in the scan
+208|a|1872|8|16|e|near Yellowstone River|Montana|regular|expedition under Colonel D. S. Stanley, 22d Infantry||||||||||||no casualties stated
+209|a|1872|8|17|e|Yellowstone River|Montana|regular|Troop L 2d Cavalry, Captain L. Thompson||||0|1|||||||
+209|b|1872|8|18|e|mouth of Powder River|Montana|regular|Companies D F G 22d Infantry under Colonel D. S. Stanley||||||||||||
+209|c|1872|8|21|e|O'Fallon's Creek|Montana|regular|Colonel D. S. Stanley's command||||||||||||August 21 and 22
+210|a|1872|8|26|e|twelve miles from Fort McKeen|Dakota|regular|one sergeant and six privates 6th Infantry and two Ree scouts|Sioux|||2||||||Fort McKeen|12||about 125 Sioux; the two Ree scouts killed
+211|a|1872|9||e|between Beaver Creek and Sweetwater|Wyoming|regular|Troop B 2d Cavalry, Lieutenant Randolph Norwood||1|||||||||day not stated
+212|a|1872|9|19|e|Jones County|Texas|regular|one sergeant and seven men 4th Cavalry and two Tonkawa scouts|Comanche|1|||||||||||one Mexican thief killed; eleven horses recaptured
+213|a|1872|9|29|e|near North Fork of Red River|Texas|regular|Troops A D F I L 4th Cavalry under Colonel R. S. Mackenzie|Comanche|23||1|3|||||||village of about two hundred lodges destroyed; 120 to 130 prisoners
+214|a|1872|10|2|e|Fort McKeen|Dakota|regular|garrison|Sioux|||3|1|||||||about three hundred Sioux; three Ree scouts killed and one wounded
+215|a|1872|10|3|e|Jones County|Texas|regular|detachment of Tonkawa scouts|Comanche|||||||||||no details
+216|a|1872|10|3|e|near Heart River|Dakota|regular+civilian|Lieutenant E. Crosby, 17th Infantry and Lieutenant L. D. Adair, 22d Infantry|Sioux|||2|||1|||||October 3 and 4; killed while hunting
+217|a|1872|10|14|e|Fort McKeen|Dakota|regular|one company 6th Infantry and eight Ree scouts|Sioux|3||2||||||||
+222|a|1873|5|7|e|Fort A. Lincoln|Dakota|regular|Companies B C 6th Infantry; Company H 17th Infantry under Lieut. Colonel W. P. Carlin|Sioux|1|3|||||||||about one hundred Sioux
+223|a|1873|5|18|e|near Remolina|Mexico|regular|Troops A B C E I M 4th Cavalry and Seminole scouts under Colonel R. S. Mackenzie|Kickapoo; Lipan|19|||||||||||forty prisoners including Costilietos, principal chief of the Lipans
+224|a|1873|6|15|e|Fort A. Lincoln|Dakota|regular|garrison under Lieut. Colonel Carlin|Sioux|||||||||||attack of June 15; casualties for both attacks recorded on June 17
+224|b|1873|6|17|e|Fort A. Lincoln|Dakota|regular|garrison under Lieut. Colonel Carlin|Sioux|3|8|0|1|||||||casualties for both attacks; one Ree scout wounded
+225|a|1873|7|12|e|Live Oak Creek|Indian Territory|regular|Troop L 4th Cavalry, Captain T. J. Wint||||||||||||no casualties stated
+226|a|1873|7|13|e|near Canada Alamosa|New Mexico|regular|detachment Troop C 8th Cavalry under Captain C. W. Chilson from Fort McRae||3||0|1|||||||thirteen animals recaptured
+228|a|1873|8|4|e|near Tongue River|Dakota|regular|Troops A B 7th Cavalry under Captain M. Moylan||||1||||||||one soldier missing, presumed killed
+228|b|1873|8|4|e|Yellowstone River|Montana|regular|7th Cavalry under Lieut. Colonel G. A. Custer|Sioux|||4|4|||||||Lieut. C. Braden and three enlisted men wounded; several hundred Sioux
+229|a|1873|8|11|e|Yellowstone River|Montana|regular|ten troops 7th Cavalry under Lieut. Colonel G. A. Custer|Sioux|4|12|||||||||
+230|a|1873|8|31|e|near Pease River|Texas|regular|Troops E I 10th Cavalry, Captain T. A. Baldwin||0|1|||||||||
+231|a|1873|9|30|e|Mesquit Flats|Texas|regular|Troops E I 10th Cavalry, Captain T. A. Baldwin||||||||||||nine horses recaptured
+232|a|1873|9|18|e|north Laramie River||regular|Troops K E 2d Cavalry, Captain J. Egan|Sioux|||||||||||eighteen animals captured
+233|a|1873|9||e|Sierra San Mateo|New Mexico|regular|Troop H 8th Cavalry, Lieutenant H. J. Farnsworth||2|||||||||day not stated
+234|a|1873|10|1|e|Guadaloupe Mountains|New Mexico|regular|Troop C 8th Cavalry, Captain G. W. Chilson||3|1|||||||||
+234|b|1873|10|1|e|Central Station|Texas|regular|detachment Company K 25th Infantry under Sergeant Mew||||||||||||
+234|c|1873|10|1|e|Camp Colorado|Texas|regular|a sergeant and thirteen men|Comanche|0|1|||||||||
+237|a|1873|12|9|e|west Fork of the Nueces River|Texas|regular|Troop B 4th Cavalry, Lieutenant C. S. Hudson||||||||||||
+238|a|1873|12|10|e|near Kickapoo Springs|Texas|regular|41 men 4th Cavalry and nine Seminole scouts under Lieutenant C. L. Hudson||9||0|1|||||||81 horses recaptured; several wounded
+239|a|1873|12|27|e|Deep Red Creek|Indian Territory|regular|detachment 25th Infantry under Corporal Wright||0|1|||||||||
+240|a|1873|12|31|e|Eagle Springs|Texas|regular|a sergeant and three privates, Company B 25th Infantry||0|1|||||||||about fifteen Indians
+243|a|1874|2|5|e|Double Mountain Fork of the Brazos River|Texas|regular|Troops G D 10th Cavalry; Company F and detachments A G 11th Infantry under Lieut. Colonel G. P. Buell|Comanche|11||0|1|||||||65 horses captured
+244|a|1874|2|9|e|near Laramie Peak|Wyoming|regular|Lieutenant L. H. Robinson, 14th Infantry and Corporal Collins, lumber train from the government saw-mill||||2||||||||
+246|a|1874|5|2|e|between Red River and the Big Wichita|Texas|regular|detachment under Lieutenant Gilmore, 10th Cavalry||0||0|||||||||
+247|a|1874|5|18|e|western Texas|Texas|regular|detachment under Captain Bentzoni, 25th Infantry||0||0|||||||||
+248|a|1874|6|21|e|Buffalo Creek|Indian Territory|regular+civilian|escort of Major C. C. Compton, 6th Cavalry, Camp Supply to Fort Dodge||||0|1||1||||||one citizen wounded
+249|a|1874|6|24|e|Bear Creek redoubt|Indian Territory|regular|escort of Major C. C. Compton, 6th Cavalry||4|||||||||||several wounded
+250|a|1874|||e|Adobe Walls, on the main Canadian River, in the Pan Handle|Texas|civilian|buffalo hunters|Cheyenne; Kiowa; Comanche|||||||||||date not stated; attack lasted several days; heavy Indian loss
+253|a|1874|7|4|e|near Bad Water branch of the Wind River|Wyoming|regular|Troop B 2d Cavalry under Captain A. E. Bates and about 160 Shoshones|Cheyenne; Arapaho|26|20|4|6|||||||230 ponies captured; Lieut. R. H. Young wounded
+254|a|1874|7|13|e|near the Sweetwater|Wyoming|regular|Troop B 2d Cavalry, Captain Bates||1|||||||||seven horses captured
+255|a|1874|7|20|e|Palo Pinto County|Texas|regular|two officers, nine men and nine Tonkawa scouts under Lieut. Colonel G. P. Buell||||||||||||one horse captured
+257|a|1874|8|22|e|Wichita Agency|Indian Territory|regular|Troops E H L 10th Cavalry; Company I 25th Infantry under Lieut. Colonel J. W. Davidson|Comanche; Kiowa|||0|4|||||||Indians lost sixteen killed and wounded
+259|a|1874|8|30|e|hills about eight miles from Salt Fork of Red River, near the headwaters of the Washita||regular+civilian|column of Colonel N. A. Miles: eight troops 6th Cavalry, four companies 5th Infantry||3||0|1||1||||||running fight of several days; one civilian wounded
+260|a|1874|9|9|e|Washita River|Texas|regular+civilian|supply train escort of about sixty men under Captain Lyman, 5th Infantry||||1|2||1||||||wagon-master wounded; Lieut. G. Lewis wounded; corralled several days
+261|a|1874|9|11|e|near the Washita River||regular|two scouts and four soldiers from Colonel Miles's command||||1|3|||||||four of six wounded, one died; September 11 and 12
+262|a|1874|9|12|e|between Sweetwater and the Dry Fork of the Washita|Texas|regular|column under Major Price, 8th Cavalry||2|6|||||||||about twenty ponies captured
+263|a|1874|9|26|e|canon near Red River|Texas|regular|Troops A D E F H I K 4th Cavalry under Colonel R. S. Mackenzie|Cheyenne|4||0|1|||||||September 26 and 27; two attacks repelled, five camps destroyed, over 1,400 animals captured
+264|a|1874|10|9|e|Salt Fork of Red River|Texas|regular|scouts of the column of Companies A E F H I 11th Infantry under Lieut. Colonel Buell|Kiowa|1|||||||||||camp destroyed
+265|a|1874|10|13|e|near Gageby Creek|Indian Territory|regular|Navajo scouts with Major Price's column||||||||||||war party dispersed
+266|a|1874|10|17|e|about five miles north of the Washita|Indian Territory|regular|Troop I 6th Cavalry, Captain Chaffee||0||0|||||||||camp destroyed
+268|a|1874|10|24|e|Elk Creek|Indian Territory|regular|three troops 10th Cavalry under Major G. W. Schofield|Comanche|||||||||||camp charged and surrendered; 69 warriors and 250 women and children captured
+270|a|1874|10||e|near the Canadian River, in the Pan Handle|Texas|regular|Troops E K 9th Cavalry, Captain A. E. Hooker||1|||||||||day not stated
+271|a|1874|11|3|e|Las Lagunas Quatro|Texas|regular|Troops A D E F H I K L 4th Cavalry under Colonel R. S. Mackenzie||2|||||||||nineteen captured
+272|a|1874|11|6|e|McClellan Creek|Texas|regular|Lieut. H. J. Farnsworth and 28 men Troop H 8th Cavalry|Cheyenne|4|10|1|4|||||||four to seven Indians killed; about one hundred Southern Cheyennes
+273|a|1874|11|8|e|near McClellan Creek|Texas|regular|Lieut. F. D. Baldwin, Troop D 6th Cavalry and Company D 5th Infantry|Cheyenne|||||||||||camp routed; Adelaide and Julia Germaine rescued
+274|a|1874|11|8|e|pursuit of 96 miles from McClellan Creek|Texas|regular|Troops B C F H 10th Cavalry, detachments E I 11th Infantry and thirty Indian scouts under Captain C. D. Viele|Cheyenne|||||||||||several skirmishes with the rear guard
+275|a|1874|11|28|e|near Muster Creek|Texas|regular|Troops C H K L 8th Cavalry under Captain C. A. Hartwell|Cheyenne|2|2|||||||||
+276|a|1874|12|2|e|Gageby Creek|Indian Territory|regular|First Sergeant Dennis Ryan and twenty men, Troop I 6th Cavalry||||||||||||fifty ponies captured; casualties not stated
+277|a|1874|12|7|e|Kingfisher Creek|Texas|regular|Troop I 10th Cavalry, Captain A. B. Keyes|Cheyenne|||||||||||thirteen warriors and thirteen women captured
+278|a|1874|12|8|e|Muchaque|Texas|regular|Lieut. L. Warrington and ten men, Troop I 4th Cavalry||2|1|||||||||one captured; about fifteen Indians
+279|a|1874|12|28|e|North Fork of the Canadian River||regular|Troop I 10th Cavalry, Captain A. B. Keyes|Cheyenne|||||||||||band of 52 captured with seventy ponies
+282|a|1875|4|6|e|sand hills south of the Canadian, opposite the Cheyenne and Arapahoe Agency|Indian Territory|regular|Captain Bennett's company 5th Infantry, two troops 10th Cavalry and one troop 6th Cavalry under Lieut. Colonel T. H. Neill|Cheyenne|11||0|19|||||||outbreak began when Black Horse was shot escaping; shots wounded some persons in the Cheyenne camp
+283|a|1875|1|16|e|near the Smoky Hill River, south east of Fort Wallace|Kansas|regular|detachment under Lieutenant F. S. Hinkle, 5th Infantry|Cheyenne|||||||||Fort Wallace||south east|four captured
+288|a|1875|4|23|e|north Fork of Sappa Creek, south east of Fort Wallace|Kansas|regular|forty men under Lieutenant A. Henley, 6th Cavalry|Cheyenne|19||2||||||Fort Wallace||south east|camp burned; over 125 ponies captured
+289|a|1875|4|26|e|Pecos River|Texas|regular|Lieutenant Bullis and three men 24th Infantry|Comanche|3|1|||||||||about 25 Comanches
+290|a|1875|5|5|e|Battle Point|Texas|regular|Sergeant Marshall, detachment Troop A 10th Cavalry||0|1|||||||||
+291|a|1875|6|3|e|Hackberry Creek|Indian Territory|regular|detachment 4th Cavalry under Lieutenant J. A. McKinney|Osage|1|||||||||||
+292|a|1875|7|1|e|Little Popoagie|Wyoming|regular|First Sergeant Mitchell, detachment Troop D 2d Cavalry||2|||||||||
+293|a|1875|7|6|e|Ponca Agency|Dakota|regular|Sergeant Danvers and eleven men, Company G 1st Infantry|Sioux|||||||||||150 to 200 Sioux; three assaults driven off
+294|a|1875|7|7|e|near Camp Lewis|Montana|regular|detachment Company G 7th Infantry under Lieutenant G. H. Wright||||||||||||seven horses recovered
+295|a|1875|10|27|e|near the Smoky Hill River|Kansas|regular|Troop H 5th Cavalry, Captain J. M. Hamilton, from Fort Wallace||2||0|1|||||||
+296|a|1875|11|2|e|near the Pecos River|Texas|regular|Lieutenant A. Geddes, 25th Infantry with two troops 10th Cavalry||1|||||||||five captured
+297|a|1875|11|20|e|near Antelope Station|Nebraska|regular|detachment Troop G 3d Cavalry under Lieutenant E. Crawford||||||||||||
+307|a|1876|1|22|e|Cimmaron River|Indian Territory|regular|Lieutenant H. S. Bishop and seventeen men, Troop G 5th Cavalry||3|||||||||four captured
+308|a|1876|2|21|r|trading post at Fort Pease|Montana|civilian|party of forty-six citizens in a stockade||||||6|8||||||besieged until relieved March 4 by Major Brisbin's column from Fort Ellis
+320|a|1876|3|17|e|near the mouth of Little Powder River|Montana|regular|Troops A B E I K 2d Cavalry; detachment Troop A and Troops E F M 3d Cavalry under Colonel J. J. Reynolds|Sioux; Cheyenne|||4|6|||||||village of 105 lodges destroyed; Lieut. Rawolle wounded
+323|a|1876|4|28|e|near Grace Creek|Nebraska|regular|nine mounted men Company A 23d Infantry under Lieutenant C. H. Heyl||1||1|||||||||several Indians wounded
+325|a|1876|6|17|e|on the Rosebud||regular|General Crook's command: 2d and 3d Cavalry, 4th and 9th Infantry||11||9|21|||||||eleven dead Indians found; Captain G. V. Henry wounded
+335|a|1876|6|25|e|valley of the Little Big Horn|Montana|regular+civilian|7th Cavalry under Lieut. Colonel G. A. Custer|Sioux; Cheyenne|||||||||||June 25 and 26; Reno's command lost three officers and 29 men killed and seven wounded reaching the bluffs, then eighteen killed and 46 wounded; 204 bodies buried on Custer's field; Boston Custer and Mr. Reed killed; not less than 2,500 Indians
+351|a|1876|6|26|e|valley of the Little Big Horn||regular|scouts of Colonel Gibbon's column||||||||||||scouts driven back by parties of Indians
+364|a|1876|7|7|e|near where the Little Big Horn emerges from the Big Horn Mountains||regular+civilian|Lieutenant F. W. Sibley, 2d Cavalry, 25 men and several citizens||||||||||||detachment escaped on foot after abandoning its horses
+365|a|1876|7|17|e|near Hat Creek|Wyoming|regular|Troops A B D G I K M 5th Cavalry under Colonel Merritt||1|1|||||||||band of about eight hundred driven back to Red Cloud Agency
+366|a|1876|7|30|e|near Saragossa|Mexico|regular|Lieutenant J. L. Bullis, 24th Infantry and forty men|Lipan; Kickapoo|10|||||||||||four captured, about one hundred horses
+367|a|1876|8|2|e|near the mouth of the Rosebud|Montana|regular|Major O. H. Moore, two companies 6th Infantry and one company 17th Infantry||1||1|||||||||one white scout killed
+368|a|1876|8|14|e|near Fort Buford|Dakota|regular|troops aboard a steamer||0||0|||||Fort Buford|||steamer fired on; fire returned
+369|a|1876|8|23|e|Yellowstone River|Montana|regular|Company G 6th Infantry, Lieutenant Bronson||||0|1|||||||
+371|a|1876|9|9|e|Slim Buttes|Dakota|regular|150 men 3d Cavalry under Captain Anson Mills; then General Crook's column: 2d, 3d, 5th Cavalry; 4th, 9th, 14th Infantry|Sioux|5||3|14|||||||village of American Horse, about 37 lodges, captured; American Horse mortally wounded and four killed in the village, about a dozen captured; Carr's 5th Cavalry estimated seven or eight more killed; a white scout among the dead
+373|a|1876|9||e|on the Belle Fourche||regular|Major Upham's 150 men 5th Cavalry||||1||||||||one private killed between September 12 and 14
+375|a|1876|9|15|e|Florida Mountains|New Mexico|regular|Troop F 9th Cavalry, Captain Henry Carroll||1||0|1|||||||eleven head of stock captured
+377|a|1876|10|10|e|camp of the train at the mouth of Glendive Creek|Montana|regular|Companies H G K 22d Infantry and Company C 17th Infantry under Captain C. W. Miner||||||||||||train of 94 wagons attacked at night by 400 to 600 Indians; 47 mules captured; harassed next day
+379|a|1876|10|15|e|Spring Creek and Clear Creek|Montana|regular|five companies of infantry under Lieut. Colonel E. S. Otis, 22d Infantry|Sioux|||0|3|||||||three or four of the escort wounded; a scout of Colonel Miles's party killed nearby
+390|a|1876|10|21|e|Cedar Creek, north of the Yellowstone|Montana|regular|5th Infantry under Colonel N. A. Miles|Sioux|5|||||||||||pursued 42 miles to the Yellowstone; about one thousand warriors
+392|a|1876|10|14|e|Richard Creek|Wyoming|regular|detachment Troop K 2d Cavalry||||1||||||||
+397|a|1876|11|25|e|village near the north fork of Powder River|Wyoming|regular|cavalry of the Powder River Expedition under Colonel R. S. Mackenzie: 2d, 3d, 4th, 5th Cavalry and Indian scouts|Cheyenne|25||6|25|||||||village of 173 lodges destroyed; Lieut. John A. McKinney among the killed; about 500 ponies captured
+399|a|1876|12|7|e|near the mouth of Bark Creek, on the Missouri|Montana|regular|Lieut. F. D. Baldwin, Companies G H I 5th Infantry|Sioux|||||||||||Sitting Bull's camp of 190 lodges driven south of the Missouri
+399|b|1876|12|18|e|near the head of the Red water|Montana|regular|Lieut. F. D. Baldwin, Companies G H I 5th Infantry|Sioux|||||||||||Sitting Bull's camp of 122 lodges captured
+401|a|1877|1|1|e|valley of Tongue River||regular|Companies A C D E K 5th Infantry; E F 22d Infantry under Colonel N. A. Miles|Sioux; Cheyenne|||||||||||skirmish
+401|b|1877|1|3|e|valley of Tongue River||regular|Colonel N. A. Miles's column|Sioux; Cheyenne|||||||||||skirmish
+401|c|1877|1|7|e|valley of Tongue River||regular|advance of Colonel N. A. Miles's column|Cheyenne|||||||||||a warrior and seven women and children captured; attempt to rescue them
+401|d|1877|1|8|e|canon in a spur of the Wolf Mountains, Tongue River||regular|Colonel N. A. Miles's column|Sioux; Cheyenne|||3|8|||||||about six hundred warriors driven off with serious loss
+402|a|1877|1|9|e|mountains in the western part of New Mexico|New Mexico|regular|detachment Troops H L 6th Cavalry and Company C Indian scouts under Lieutenant J. A. Rucker, from the Department of Arizona||10||0|1|||||||one captured
+404|a|1877|1|12|e|Elkhorn Creek|Wyoming|regular|detachment Troop A 3d Cavalry||||0|3|||||||
+405|a|1877|2|23|e|near Deadwood|Dakota|regular|Troop C 3d Cavalry, Lieutenant J. F. Cummings||1|||||||||600 sheep, seventeen horses and seven cattle recaptured
+406|a|1877|5|4|e|near Lake Quemado|Texas|regular|Troop G 10th Cavalry, Captain P. L. Lee||4||1|||||||||six captured; twelve lodges destroyed
+408|a|1877|9||e|near Camp Robinson|Nebraska|regular|guard|Sioux|1|||||||||||Crazy Horse fatally wounded resisting arrest; died the night of September 7
+410|a|1877|5|7|e|near the mouth of Muddy Creek, an affluent of the Rosebud|Montana|regular|Troops F G H L 2d Cavalry; Companies E H 5th Infantry; E F G H 22d Infantry under Colonel N. A. Miles|Sioux|14||4|7|||||||Lame Deer and Iron Star killed; 51 lodges captured; Lieut. A. M. Fuller slightly wounded
+412|a|1877|||e|near Sentinel Buttes||regular|advance of Major H. M. Lazelle's detachment: 22d Infantry, 1st Infantry and a troop 7th Cavalry|Sioux|||||||||||skirmish with part of Lame Deer's band after June 16; date not stated
+418|a|1877|8|9|e|Big Hole Basin|Montana|regular+civilian|Companies A D F G I K 7th Infantry and about 35 citizen volunteers under Colonel J. Gibbon|Nez Perce|89||23|36|6|4|||||fighting from dawn August 9 until the Indians withdrew on the night of August 10; Captain Logan and Lieut. Bradley among the killed
+427|a|1877|8|20|e|Camas Meadows|Idaho|regular|Major Sanford with two troops 1st Cavalry and Troop L 2d Cavalry, Captain Norwood|Nez Perce|||1|7|||||||about one hundred mules captured from General Howard, fifty recaptured; Lieut. H. M. Benson wounded
+430|a|1877|9|13|e|Canon Creek|Montana|regular|Troops F G H I L M 7th Cavalry and part of Troops C K 1st Cavalry under Colonel Sturgis|Nez Perce|21||3|12|||||||Indian loss includes the pursuit of September 14; about nine hundred ponies lost; Captain T. H. French wounded
+432|a|1877|9|14|e|pursuit from Canon Creek|Montana|regular|Crow scouts with Colonel Sturgis|Nez Perce|5|||||||||||five of the rear guard killed, four hundred ponies captured
+433|a|1877|9|23|e|Cow Island, on the Missouri|Montana|regular+civilian|Sergeant Molchert and twelve men 7th Infantry and four citizens|Nez Perce|||0||0|2||||||public and private stores destroyed
+435|a|1877|9|26|e|near Fort Claggett|Montana|regular+civilian|a company of 7th Infantry and 36 citizen volunteers under Major Ilges|Nez Perce|||||1|||||||skirmish of two hours
+437|a|1877|9|30|e|valley of Snake Creek, Bear Paw range|Montana|regular|Troops F G H 2d Cavalry; A D K 7th Cavalry; Companies B F G I K 5th Infantry and scouts under Colonel N. A. Miles|Nez Perce|17|40|24|42|||||||siege until the surrender of October 5; 87 warriors, 184 women and 147 children surrendered
+444|a|1877|9|29|e|four miles from Saragossa|Mexico|regular|Lieutenant Bullis, 24th Infantry and a small detachment|Lipan|||||||||||four women and a boy captured; camp destroyed
+445|a|1877|11|1|e|near the Rio Grande||regular|Lieutenant Bullis and 37 Seminole scouts|Apache|||||||||||
+445|b|1877|11|29|e|near the Carmen Mountains|Mexico|regular|Troops A K 8th Cavalry, C 10th Cavalry and Seminole scouts under Captain S. B. M. Young|Apache|||0|1|||||||camp dispersed
+446|a|1877|12|13|e|Ralston Flat|New Mexico|regular|detachment Troops C G H L 6th Cavalry under Lieutenant J. A. Rucker, from the Department of Arizona||1|||||||||
+446|b|1877|12|18|e|Las Animas mountains|New Mexico|regular|detachment Troops C G H L 6th Cavalry under Lieutenant J. A. Rucker||15|||||||||
+448|a|1876|10|9|e|mail station at Eagle Springs|Texas|civilian|||||||1||||||Juan Marengo killed
+450|a|1877|2|22|e|near the Staked Plains||civilian|||||||1||||||buffalo hunter named Soule
+451|a|1877|3|7|e|four miles from Fort Davis||civilian|||||||2|||Fort Davis|4||Deroteo Cardinas and John Williams
+453|a|1877|5|30|e|about four miles from Fort Davis||civilian||Apache|||||1|||Fort Davis|4||Bescento Acosta
+454|a|1877|8|1|e|El Muerto|Texas|civilian|||||||1||||||Henry Dill, a stage driver
+454|b|1877|8|1|e|four miles from El Muerto|Texas|civilian|||||||1||||||Sandy Ball
+455|a|1877|11|16|e|near Uvalde||civilian|||||||1||||||a Mexican
+455|b|1877|11|18|e|near Fort Clark||civilian|||||||2|||Fort Clark|||two Mexican herders
+456|a|1877|12|23|e|Bass Canon, near Van Horn's Wells|Texas|civilian|||||||2||||||Gabriel Valdez and Horan Parsons
+457|a|1878|1||e|sixty miles northwest of Presidio del Norte|Texas|civilian||Apache|||||6|||Presidio del Norte|60|northwest|Mescalero Apaches from the Fort Stanton reservation; day misread in the scan
+458|a|1878|1|16|e|Ross Fork Agency|Idaho|regular|troops from Fort Hall under Colonel J. E. Smith, 14th Infantry|Bannock|||||||||||surprise; ten warriors disarmed, 250 horses captured
+459|a|1878|1|16|r|Russell's ranch, on the Rio Grande|Texas|civilian|||||||4|3||||||four Mexicans killed and three wounded; pursuit by Captain Courtney did not overtake
+459|b|1878|1|16|r|near Brady City|Texas|civilian|||||||1||||||Mr. Doty
+459|c|1878|1|16|r|Mason County|Texas|civilian|||||||1||||||name unknown
+460|a|1878|2|16|e|Point of Rocks, Limpia Canon|Texas|civilian|||||||2||||||Victorio Rios and Sevoriano Elivano
+461|a|1878|2|23|r|on the Laredo road, twenty-three miles below Fort Duncan|Texas|civilian|||||||2|||Fort Duncan|23||R. W. Barry and Juan Dias
+462|a|1878|4||r|near Escondido Station|Texas|civilian|||||||1||||||a mail rider; pursuit by Lieutenant Bigelow did not overtake
+463|a|1878|4|17|e|nine miles from Fort Quitman|Texas|civilian|||||||1|||Fort Quitman|9||W. M. McCall
+463|b|1878|4|17|e|San Ygnacio, McMullen County|Texas|civilian|||||||1||||||Frederick B. Moore
+463|c|1878|4|17|e|near Brown's ranch|Texas|civilian|||||||1||||||Vicenti Robledo
+463|d|1878|4|17|e|Mr. Steele's ranch, on the Nueces River|Texas|civilian||Lipan; Kickapoo|||||2||||||George and Dick Taylor
+464|a|1878|4|18|e|Rancho Soledad, Duval County|Texas|civilian|||||||1||||||Guadaloupe Basan
+464|b|1878|4|18|e|near Rancho Soledad, Duval County|Texas|civilian|||||||2||||||a Mexican shepherd and his wife
+464|c|1878|4|18|e|Charco Escondido, Duval County|Texas|civilian|||||||1||||||John Jordan
+465|a|1878|4|19|e|ten miles west of Charco Escondido|Texas|civilian|||||||1||||||Margarito Rodriguez
+465|b|1878|4|19|e|Quijotes Gordes|Texas|civilian|||||||1||||||Jose Maria Canales
+466|a|1878|4|20|e|near Point of Rocks, eighteen miles north east of Fort Davis|Texas|civilian||Apache|||||3|||Fort Davis|18|north east|Lonjinio Gonzales, mail rider, Florentino and one unknown; Mescaleros from the Fort Stanton reservation
+468|a|1878|6|1|r|Mr. Nicholas Colson's ranch, twelve miles west of Camp Wood|Texas|civilian|||||||2|||Camp Wood|12|west|two herders
+469|a|1878|6|28|e|Fort Sill|Indian Territory|regular|guard under Lieutenant Whitall, 16th Infantry, with a United States Marshal||2|1|||||||||Indians resisted arrest
+471|a|1878|7|21|e|near Middle Fork of the Clearwater|Idaho|regular|Lieut. T. S. Wallace, 3d Infantry and fifteen mounted men|Nez Perce|6|3|0|0|||||||31 animals captured
+472|a|1878|8|2|r|El Muerto|Texas|civilian|||||||1||||||a stage driver killed; pursuit by Sergeant Claggett to the Guadaloupe Mountains
+473|a|1878|8|27|e|toward Henry's Lake, up the Madison River||regular|Troop K 2d Cavalry, Captain J. Egan|Bannock|||||||||||camp struck, 56 head of stock captured
+474|a|1878|8|29|e||Montana|regular|party under Lieutenant Clark, 2d Cavalry|Bannock|||||||||||August 29 and 30; parties of Bannocks struck
+474|b|1878|9|4|e|Clark's Fork of the Yellowstone||regular|one hundred men 5th Infantry and 35 Crow scouts under Colonel N. A. Miles|Bannock|11||3|1|||||||31 captured; Captain Bennett, the interpreter and an Indian scout killed; prisoners later said 28 were killed
+475|a|1878|9|12|e|tributary of Snake River|Wyoming|regular|Lieut. H. S. Bishop, 5th Cavalry, thirty men and Shoshone scouts|Bannock|1|||||||||||seven captured
+482|a|1878|9|21|e|Sand Creek, south of the Arkansas||regular+civilian|Captain Rendlebrock's two troops 4th Cavalry and Captain Morse's company 16th Infantry, with about fifty citizens|Cheyenne|||||||||||skirmish, renewed September 22
+484|a|1878|9|28|e|Punished Woman's Fork of the Smoky Hill River|Kansas|regular|detachments under Lieut. Colonel Wm. H. Lewis, 19th Infantry|Cheyenne|1||1|3|||||||Colonel Lewis mortally wounded; 62 head of stock captured
+491|a|1878|10|15|r|Snake Creek||civilian|a party of cow boys|Cheyenne|||||||||||two Cheyennes captured; reported by the commanding officer of Fort Sidney
+493|a|1878|10|23|e|Sand Hills, near Camp Robinson||regular|Troops B D 3d Cavalry under Captain J. B. Johnson|Cheyenne|||||||||||149 captured with Dull Knife, Old Crow and Wild Hog; standoff of October 25 ended without a fight
+494|a|1878|10|5|r|ranch on Johnson's Fork of the Guadalupe|Texas|civilian|||||||4||||||a boy and three girls of the Dowdy family
+495|a|1878|10|22|e||Montana|regular|detachment from Fort Benton under Major G. Ilges, 7th Infantry|||||||||||camp of 35 half-breed Indians from the British Possessions captured
+495|b|1878|10|22|r|near Flat Rocks|Texas|civilian|||||||1||||||John Sanders, a stage driver
+498|a|1879|1|9|e|Fort Robinson|Nebraska|regular|garrison|Cheyenne|||0|1|||||||Wild Hog ironed after a struggle in which a soldier was stabbed
+499|a|1879|1|10|e|Fort Robinson|Nebraska|regular|guard and garrison|Cheyenne|32||5|7|||||||breakout at night; 71 recaptured
+499|b|1879|1|11|e|about twelve miles from Fort Robinson|Nebraska|regular|troops of the garrison|Cheyenne|||||||||Fort Robinson|12||skirmish all day against an entrenched position
+499|c|1879|1|13|e||Nebraska|regular|Lieutenant Simpson, 3d Cavalry|Cheyenne|||1||||||||a corporal killed
+499|d|1879|1|13|e|near the Hat Creek road|Nebraska|regular|Lieutenant Simpson, 3d Cavalry|Cheyenne|||0|1|||||||
+499|e|1879|1|14|e|about twenty miles from Fort Robinson|Nebraska|regular|troops with artillery|Cheyenne|||||||||Fort Robinson|20||entrenched position shelled; Dull Knife reported killed by a shell
+501|a|1879|1|20|e|cliffs||regular|Troops B D 3d Cavalry under Major Evans|Cheyenne|||||||||||Cheyennes intercepted, escaped at night
+501|b|1879|1|22|e|near the telegraph line from Fort Robinson to Hat Creek|Nebraska|regular|Troops A E F H 3d Cavalry under Captain Wessells|Cheyenne|23||3|3|||||||nine captured, three of them wounded; Captain Wessells wounded
+503|a|1879|3||e|about fifty miles from Fort Ewell|Texas|civilian|||||||1|||Fort Ewell|50||a Mexican herder; day misread in the scan
+505|a|1879|4|5|e|Mizpah Creek||regular|a signal sergeant and a private 2d Cavalry||||1|1|||||||horses captured
+505|b|1879|4|10|e||Montana|regular|Sergeant Glover, Troop B 2d Cavalry, ten men and three Indian scouts from Fort Keogh|||||||||||the party of eight captured
+506|a|1879|3|28|e|near the mouth of the Big Horn River|Montana|civilian|||||||1|1||||||H. D. Johnson killed, James Stearns wounded
+506|b|1879|3|28|e|near Buffalo Station, on the Yellowstone|Montana|civilian|||||||1||||||Dave Henderson
+507|a|1879|4|6|e|ranch of Sebezzo and Peterson, near Powder River||civilian||Gros Ventre|||||1|1||||||stock run off
+508|a|1879|4|22|r||Montana|regular|Crow scouts|Sioux|1|||||||||||Sioux horse thieves overtaken; reported by the commanding officer of Fort Ellis
+510|a|1879|4|17|e|near Careless Creek, at the head of the Musselshell Canon|Montana|regular|Lieut. L. H. Loder, 7th Infantry, fourteen mounted men 3d and 7th Infantry and six Indian scouts|Sioux|8||2|1|||||||two scouts killed, one wounded
+512|a|1879|5|1|e|between Fort Ewell and Corpus Christi|Texas|civilian|||||||1||||||a Mexican teamster
+513|a|1879|5|18|e|near Van Horn's Wells|Texas|civilian|||||||1||||||John Clarkson
+514|a|1879|5|29|e|Miembres Mountains|New Mexico|regular|Troop C and detachment Troop I 9th Cavalry, Captain Beyer|Apache|0|4|1|2|||||||Victorio's band; camp and animals captured; two of the wounded mortally
+514|b|1879|||e|near the San Francisco settlement|New Mexico|unknown||Apache|5|||||||||||five of Victorio's band killed in their flight; date not stated
+515|a|1879|6|1|r|near Camp Wood|Texas|civilian|||||||3||||||wife and two daughters of N. Colson
+517|a|1879|6|19|e|about eleven miles above Fort Benton|Montana|regular|Lieutenant Van Orsdale, 7th Infantry and eight men|Sioux|1|||||||||||
+518|a|1879|6|29|e|near the head of Alkali Creek, about twenty-five miles from Terry's Landing|Montana|regular|Crow scouts|Sioux|4||1|4|||||||33 ponies captured
+519|a|1879|6|30|e|near the head waters of the North Concho River|Texas|civilian|||||||1||||||a man named Anglin killed in a fight
+520|a|1879|7|14|e|about four miles northeast of Fort Clark|Texas|civilian|||||||1|||Fort Clark|4|northeast|a Mexican woman
+521|a|1879|7|27|e|salt lakes near the Carrizo Mountains|Texas|regular|Captain Courtney, 25th Infantry and ten men Troop H 10th Cavalry||0|3|0|2|||||||two of the wounded Indians mortally; ten ponies captured
+527|a|1879|7|17|e|between Beaver and Frenchmen's Creeks|Montana|regular|advance guard under Lieutenant Clark, 2d Cavalry: a troop 2d Cavalry, a company 5th Infantry and about fifty Indian scouts|Sioux|||3|3|||||||several Indians killed; Sitting Bull present; three scouts killed
+530|a|1879|8|14|e|near Poplar Creek, on the Missouri|Montana|regular|part of Colonel Miles's command under Lieut. Colonel Whistler, 5th Infantry|Sioux|||||||||||57 Indians captured crossing the Missouri
+531|a|1879|9||r|White River Agency|Colorado|civilian||Ute|||||0|1||||||an employee fired on while plowing; agent Meeker attacked and injured; reported September 10
+534|a|1879|9|29|e|Milk River|Colorado|regular+civilian|Troops D F 5th Cavalry and E 3d Cavalry under Major T. T. Thornburgh; Troop D 9th Cavalry from October 2|Ute|37||10|43|3|2|||||siege until relieved October 5; Major Thornburgh killed; the Utes admitted 37 killed
+541|a|1879|10|2|r|on the main road about five miles from the Milk River entrenchment|Colorado|civilian|train with annuity goods|Ute|||||3||||||three bodies found by Captain Dodge beside the burned train
+545|a|1879|9|29|e|White River Agency|Colorado|civilian|agency employees|Ute|||||7||||||agency burned; agent N. C. Meeker and the employees killed, the women carried off; date not printed, Merritt buried seven bodies
+547|a|1879|10|20|e|about twenty miles from White River|Colorado|regular|reconnoitering party under Lieutenant Hall, 5th Cavalry|Ute|2||2|||||||||Lieut. W. B. Weir and chief scout Humme killed
+549|a|1879|9|4|e|near Ojo Caliente|New Mexico|regular|herd guard of Troop E 9th Cavalry, Captain Hooker|Apache|||8||||||||46 horses captured
+550|a|1879|9|17|r|near Hillsboro|New Mexico|civilian|a party of citizens|Apache|||||10||||||about one hundred Apaches; stock captured
+551|a|1879|9|18|e|head of Las Animas River|New Mexico|regular+civilian|two troops 9th Cavalry under Captain Dawson and two under Captain Beyer, with Navajo scouts|Apache|||7|1|1|||||||Victorio's band of about 140; five soldiers, two Navajo scouts and one citizen killed
+552|a|1879|9|26|e|not far from Ojo Caliente|New Mexico|regular|Major Morrow, 9th Cavalry, six officers and 191 men|Apache|3|||||||||||two days of fighting; sixty animals captured
+552|b|1879|9|30|e||New Mexico|regular|Major Morrow's command|Apache|||1||||||||a vidette killed on post
+552|c|1879|10|1|e|Victorio's camp||regular|scouts and Major Morrow's command|Apache|||||||||||a woman and child captured; fortified camp taken by a night march, the Indians escaping
+553|a|1879|10|27|e|about twelve miles from the Corralitos River|Mexico|regular|about forty men under Major Morrow|Apache|||1|2|||||||breastworks charged by moonlight; one scout killed, two wounded
+554|a|1880|1|12|e|near the head of Puerco River|New Mexico|regular|force under Major Morrow, 9th Cavalry|Apache|||1|1|||||||several Indians killed and wounded; an Indian scout wounded
+554|b|1880|1|17|e|San Mateo Mountains|New Mexico|regular|force under Major Morrow, 9th Cavalry|Apache|||1|2|||||||Lieut. French killed, two scouts wounded
+555|a|1880|2|3|e|Powder River|Montana|civilian|citizens|Sioux|||||||||||war party of Uncapapas attacked citizens; no casualties stated
+555|b|1880|2||e|near Pumpkin Creek|Montana|regular|Sergeant Glover, Troop B 2d Cavalry, eight men and eleven Indian scouts; Captain Snyder's company 5th Infantry|Sioux|1|2|1|1|||||||pursuit of 65 miles from February 3; the remaining Indians surrendered; day not stated
+556|a|1880|2|6|e|near Porcupine Creek||regular|Crow Indian scouts|Sioux|||||||||||Sioux horse thieves overtaken; killed or recaptured all the stolen stock
+557|a|1880|3|8|e|north of the Yellowstone||regular|Company K 5th Infantry|||||||||||||Indians surrounded; thirteen ponies and sixteen mules captured
+558|a|1880|3|4|e|Alkali Creek|Montana|civilian|two citizens||||||0|1||||||
+559|a|1880|3|5|e|thirty miles west of the Rosebud|Montana|regular|Lieutenant Miller, 5th Infantry, nine soldiers and eight Indian scouts||3||2|||||||||camp destroyed; two Indian scouts killed
+560|a|1880|3|9|e|Little Porcupine Creek||regular|Captain Baldwin, 5th Infantry|||||||||||||chase of thirty miles; animals captured
+561|a|1880|3|13|r|near Russell's ranch|Texas|civilian|||||||1||||||a Mexican boy, a sheep herder
+562|a|1880|3|24|e|about sixty-five miles from Fort Custer||regular|Troop M 2d Cavalry, Captain J. Mix|Sioux|||||||||Fort Custer|65||sixteen ponies recaptured; date is that of the theft and pursuit
+562|b|1880|4|1|e||Montana|regular|Troop E 2d Cavalry, Captain Huggins, from Fort Keogh|Sioux|||||||||||camp surprised; five captured
+562|c|1880|4|1|e|a fork of O'Fallon's Creek|Montana|regular|Troop C 2d Cavalry, Lieutenant Coale, from Fort Custer|Sioux|||1||||||||
+564|a|1880|4|2|e|near Pecos Falls|Texas|regular|detachment Troops F L 10th Cavalry under Lieutenant Esterly||1|||||||||||overtaken on the third day after March 31; eight head recovered
+565|a|1880|4|9|e|Shakehand Spring, about forty miles south of the Penasco|Texas|regular|Troop K 10th Cavalry, Captain Lebo||1|||||||||||the chief killed; four women and a child captured; a Mexican boy, Coyetano Garcia, recovered
+566|a|1880|4|8|e|San Andreas Mountains|New Mexico|regular|Colonel Hatch's command, 9th Cavalry|Apache; Comanche|3||0|8|||||||Captain Carroll and seven men wounded
+567|a|1880|4|16|e|Mescalero Agency|New Mexico|regular|forces of Colonels Hatch and Grierson|Apache|10|||||||||||Indians resisted disarming; 250 taken into the agency
+567|b|1880|4||e|Dog Canon|New Mexico|regular|part of Colonel Hatch's force under Major Morrow|Apache|3|||||||||||25 head of stock captured; day not stated
+567|c|1880|4||e||New Mexico|regular|detachment Troop L 10th Cavalry under Lieutenant Maxon|Apache|1|||||||||||five horses captured; day not stated
+568|a|1880|5|13|r|Bass' Canon|Texas|civilian|||||||2|2||||||Jas. Grant and Mrs. H. Graham killed, H. Graham and D. Murphy wounded
+569|a|1880|5|24|e|head of Polomas River|New Mexico|regular|Colonel Hatch's forces|Apache|55|||||||||||
+569|b|1880|6|5|e|Cook's Canon|New Mexico|regular|four troops 9th Cavalry under Major Morrow|Apache|10|3|||||||||||a son of Victorio killed
+570|a|1880|6|11|e|Canon Viejo, southwest of Fort Davis|Texas|regular|Lieutenant Mills, 24th Infantry and Pueblo scouts||||1||||||||principal guide killed
+571|a|1880|7|31|r|eight miles west of Eagle Springs|Texas|civilian||Apache|||||2||||||E. C. Baker, stage driver, and Frank Wyant, a passenger; Victorio's band
+572|a|1880|7|31|e|between Quitman and Eagle Springs|Texas|regular|Colonel Grierson and six men; Lieut. Finley with fifteen men Troop G and two troops 10th Cavalry under Captains Viele and Nolan|Apache|7||1|1|||||||engagement of four hours; Lieut. Colladay wounded
+573|a|1880|8|3|e|near the Alamo|Texas|regular|detachment of cavalry and scouts|Apache|||0|1|||||||several Indians shot; one soldier missing
+573|b|1880|8|3|e|Sierra Diabolo|Texas|regular|Troop K 10th Cavalry, Captain Lebo|Apache|||||||||||Victorio's supply camp captured
+574|a|1880|8|4|e|near Bowen Springs, Guadaloupe Mountains|Texas|regular|Captain Kennedy's troop 10th Cavalry|Apache|2||1|||||||||
+575|a|1880|8|6|e|Rattlesnake Canon|Texas|regular|10th Cavalry; Company H 24th Infantry, Captain Gilmore, guarding a train|Apache|4|||||||||||train attacked and the attack repulsed; many wounded
+576|a|1880|8|9|r|near old Fort Quitman|Texas|civilian||Apache|||||1||||||General Byrne, of Fort Worth
+578|a|1880|8||e|toward the Missouri River from Willow Creek|Montana|regular|Troop E 2d Cavalry|Sioux|||||||||||24 lodges of Minneconjous, 140 persons, captured; day not stated
+579|a|1880|8|16|e|near the forks of the Box Elder Creek|Montana|regular|Sergeant Devlin, Troop F 7th Cavalry, eight men and three Indian scouts|Sioux|2|1|||||||||||
+580|a|1880|8|19|e|north of the mouth of O'Fallon Creek|Montana|regular|detachment of Indian scouts||||||||||||||eleven head recaptured
+584|a|1880|10|29|e|near Ojo Caliente|Texas|regular|picket of twelve men, Captain Baldwin's command 10th Cavalry|Apache|||4||||||||35 to 50 Indians
+585|a|1880|11|11|e|near the mouth of the Musselshell|Montana|regular|Lieutenant Kislingbury, 11th Infantry, twelve men 2d Cavalry and ten Crow scouts|Sioux|1|||||||||||
+589|a|1881|1|2|e|Sioux camps opposite Camp Poplar River, across the Missouri|Montana|regular|about three hundred men of the 5th and 7th Infantry and 7th Cavalry with artillery under Major G. Ilges|Sioux|8||0|0|||||||over three hundred surrendered
+598|a|1881|7|17|e|Alamo Canon|New Mexico|regular|chief packer Burgess and one man of Lieutenant Guilfoyle's detachment|Apache|||||0|1||||||Nana's band; Burgess wounded, three mules captured
+598|b|1881|7|19|e|near the Arena Blanca|New Mexico|regular|Lieutenant Guilfoyle, 9th Cavalry and Indian scouts|Apache|||||||||||skirmish
+598|c|1881|7|19|e|near the Arena Blanca|New Mexico|civilian||Apache|||||3||||||two Mexicans and a woman killed just before the skirmish
+598|d|1881|7|25|e|San Andreas Mountains|New Mexico|regular|Lieutenant Guilfoyle, 9th Cavalry|Apache|2|||||||||||camp struck, two believed killed
+598|e|1881|7|25|e|six miles below San Jose|New Mexico|civilian||Apache|||||3||||||two miners and a Mexican killed in the flight
+599|a|1881|7|30|r|foot hills of the San Mateo Mountains|New Mexico|civilian||Apache|||||4||||||four Mexicans
+599|b|1881|8|1|e|Red Canon of the San Mateo Mountains|New Mexico|civilian|36 citizens under Mr. Mitchell|Apache|||||2|7||||||one killed and seven wounded at the camp, another Mexican killed as the Indians escaped
+599|c|1881|8|3|e|Monica Springs|New Mexico|regular|Lieutenant Guilfoyle's detachment 9th Cavalry|Apache|0|2|||||||||||
+599|d|1881|8|8|e|La Savoya|New Mexico|civilian||Apache|||||2||2||||two Mexicans killed and two women carried off, found by Lieutenant Guilfoyle on August 11; the attack on Rancho Cebolla was on August 8 (Tracking Nana, chapter 4)
+600|a|1881|8|12|e|twenty-five miles west of Sabinal|New Mexico|regular|Captain Parker and nineteen men 9th Cavalry|Apache|||1|3|||||||one missing; an equal loss reported on the Indians
+600|b|1881|8|16|e|near Cuchillo Negro|New Mexico|regular|Troop I 9th Cavalry, Lieutenant Valois|Apache|||2|1|||||||about fifty Indians; Lieut. Burnett wounded twice; several Indians killed
+600|c|1881|8|16|e||New Mexico|regular|detachment 9th Cavalry under Lieutenant Taylor|Apache|||||||||||horses captured
+601|a|1881|8|18|e|about fifteen miles from McEver's ranch|New Mexico|regular+civilian|Lieutenant G. W. Smith and twenty men 9th Cavalry; citizens under George Daly|Apache|||5||1||||||Lieut. Smith and four men killed; George Daly killed
+604|a|1881|1|8|r|Quitman Canon|Texas|civilian|||||||2||||||the stage driver and James Kelso; by unknown parties supposed to be Indians
+605|a|1881|4|24|e|on the Rio Frio|Texas|civilian|||||||2||||||Allen Reiss and Mrs. McLauren; about April 24
+606|a|1881|7|8|e|water hole between Quitman and Eagle Springs|Texas|civilian|||||||2||||||railroad employees Bell and Smith, killed by unknown parties; about July 8
+607|a|1882|4|23|e|about twenty miles south of Stein's Pass|Arizona|regular|Lieutenant McDonald, 4th Cavalry, six men and six Indian scouts|Apache|||4||||||||four scouts killed
+607|b|1882|4|23|e|Horse Shoe Canon|Arizona|regular|Troops C F G H M 4th Cavalry under Lieut. Colonel G. A. Forsyth|Apache|13|||||||||||Chiricahua Apaches driven from entrenched positions
+608|a|1882|4|28|e|about twenty-five miles south of Cloverdale||regular|Troops G M 6th Cavalry and a company of Indian scouts under Captain Tupper|Apache|6|||||||||||72 head of stock captured
+610|a|1882|4|29|e|Fort Washakie|Wyoming|regular|Lieutenant Morgan and six men Troop K 3d Cavalry; Major Mason, 3d Cavalry|Ute|1||1||||||||Ute Jack killed resisting arrest; the sergeant killed
+611|a|1882|6|23|e|Mescalero Agency|New Mexico|civilian|agent Llewellyn, employees and Indian police|Apache|3||||0|1||||||agent wounded

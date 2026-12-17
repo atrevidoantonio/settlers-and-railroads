@@ -1,0 +1,8 @@
+stratum,ground_truth_rows,rows_with_geocode,rows_testable_for_polygon,share_same_polygon,rows_requiring_reference_review,median_error_km,p90_error_km
+all,227,191,174,0.943,16,0.0,17.4
+place_type=fort,128,127,115,0.991,11,0.0,0.0
+place_type=other,20,18,18,0.722,0,34.2,103.6
+place_type=stream,15,3,3,0.667,0,44.6,49.7
+place_type=unmatched,64,43,38,0.921,5,0.0,3.5
+independent stream,15,3,3,0.667,0,44.6,49.7
+independent other,18,16,16,0.75,0,23.4,82.8

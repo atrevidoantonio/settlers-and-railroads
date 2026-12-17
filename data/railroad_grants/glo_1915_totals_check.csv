@@ -1,0 +1,7 @@
+measure,transcribed_sum,printed_total,agrees,source
+certified_or_patented_acres_1914,34754.02,34754.02,True,"GLO 1915, printed p. 1413"
+road_miles,1853.34,1853.34,True,"GLO 1915, printed p. 1413"
+completed_within_time_miles,885.0,885,True,"GLO 1915, printed p. 1413"
+completed_after_time_miles,97.84,97.84,True,"GLO 1915, printed p. 1413"
+uncompleted_at_deadline_miles,968.34,968.34,True,"GLO 1915, printed p. 1413"
+uncompleted_1890_miles,870.5,870.5,True,"GLO 1915, printed p. 1413"

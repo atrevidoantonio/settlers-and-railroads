@@ -1,0 +1,2385 @@
+{
+"m-001": {
+"lat": 40.95,
+"lon": -122.35,
+"u": 120.0,
+"c": "Midpoint of Fr\u00e9mont's route from Lassen's Ranch (Vina, Tehama County) to the Oregon border along the Sacramento River corridor; Madley (2016), p. 534"
+},
+"m-002": {
+"lat": 36.8455,
+"lon": -121.538,
+"u": 25,
+"c": "GNIS feature 1659581, San Juan Bautista"
+},
+"m-003": null,
+"m-004": {
+"lat": 37.75,
+"lon": -120.2,
+"u": 80.0,
+"c": "Central Sierra Nevada foothills (Stanislaus/Tuolumne/Merced region), where Capt. Naglee's Sept 1847 expedition operated; Madley (2016), p. 535"
+},
+"m-005": {
+"lat": 37.9348,
+"lon": -121.2714,
+"u": 40,
+"c": "GNIS feature 277303, San Joaquin County"
+},
+"m-006": {
+"lat": 37.065,
+"lon": -121.105,
+"u": 15.0,
+"c": "Rancho San Luis Gonzaga / Pacheco Pass area (San Luis Creek, Merced County, CA); Madley (2016), p. 427"
+},
+"m-007": {
+"lat": 38.7999,
+"lon": -120.8902,
+"u": 3,
+"c": "GNIS feature 1655915, Coloma"
+},
+"m-008": {
+"lat": 38.7635,
+"lon": -121.0072,
+"u": 3,
+"c": "GNIS feature 268833, Weber Creek, mouth"
+},
+"m-009": {
+"lat": 38.7999,
+"lon": -120.8902,
+"u": 5,
+"c": "GNIS feature 1655915, Coloma"
+},
+"m-010": {
+"lat": 38.7999,
+"lon": -120.8902,
+"u": 10,
+"c": "GNIS feature 1655915, Coloma"
+},
+"m-011": {
+"lat": 38.4957,
+"lon": -121.1938,
+"u": 10,
+"c": "GNIS feature 1659683, Sloughhouse"
+},
+"m-012": null,
+"m-013": {
+"lat": 39.84,
+"lon": -121.85,
+"u": 15.0,
+"c": "East of the confluence of Rock Creek and the Sacramento River (Chico/Keefer foothills, Butte County, CA); Madley (2016), p. 429"
+},
+"m-014": {
+"lat": 37.96,
+"lon": -120.85,
+"u": 40.0,
+"c": "Foothills generally east of Stockton (San Joaquin/Calaveras County, CA); Madley (2016), p. 429"
+},
+"m-015": {
+"lat": 38.443,
+"lon": -120.6308,
+"u": 10,
+"c": "GNIS feature 237127, Volcano"
+},
+"m-016": {
+"lat": 40.6791,
+"lon": -122.3678,
+"u": 10,
+"c": "GNIS feature 258433, Clear Creek, mouth; 12 miles north"
+},
+"m-017": {
+"lat": 38.5354,
+"lon": -122.5797,
+"u": 3,
+"c": "GNIS feature 277482, Calistoga; 3 miles south"
+},
+"m-018": {
+"lat": 38.5788,
+"lon": -122.5797,
+"u": 8,
+"c": "GNIS feature 277482, Calistoga"
+},
+"m-019": {
+"lat": 38.98,
+"lon": -122.84,
+"u": 8.0,
+"c": "Correction: Big Valley Ranch near Clear Lake (Kelseyville, Lake County, CA), not Big Valley, OR; Madley (2016), pp. 377, 535"
+},
+"m-020": {
+"lat": 40.5861,
+"lon": -122.0868,
+"u": 10,
+"c": "GNIS feature 277582, Redding; 16 miles east"
+},
+"m-021": {
+"lat": 38.5788,
+"lon": -122.5797,
+"u": 5,
+"c": "GNIS feature 277482, Calistoga"
+},
+"m-022": {
+"lat": 38.2919,
+"lon": -122.458,
+"u": 15,
+"c": "GNIS feature 277617, Sonoma"
+},
+"m-023": {
+"lat": 38.5816,
+"lon": -121.4944,
+"u": 10,
+"c": "GNIS feature 1659564, Sacramento"
+},
+"m-024": {
+"lat": 38.58,
+"lon": -122.58,
+"u": 10.0,
+"c": "Ranch of Henry Fowler and William Hargrave in upper Napa Valley near Calistoga (Napa County, CA); Madley (2016), p. 430"
+},
+"m-025": {
+"lat": 38.65,
+"lon": -122.58,
+"u": 15.0,
+"c": "Six miles above Harbin's Mills (upper Napa Valley / Harbin Springs area, Napa/Lake County border, CA); Madley (2016), p. 430"
+},
+"m-026": {
+"lat": 39.26,
+"lon": -121.02,
+"u": 15.0,
+"c": "Deer Creek, Nevada County (Nevada City / Rough and Ready mining district, CA); Madley (2016), p. 430"
+},
+"m-027": {
+"lat": 39.26,
+"lon": -121.02,
+"u": 15.0,
+"c": "Deer Creek, Nevada County (Nevada City / Rough and Ready mining district, CA); Madley (2016), p. 430"
+},
+"m-028": {
+"lat": 39.1007,
+"lon": -120.9533,
+"u": 8,
+"c": "GNIS feature 1655912, Colfax"
+},
+"m-029": {
+"lat": 39.2302,
+"lon": -121.1361,
+"u": 8,
+"c": "GNIS feature 1659550, Rough and Ready"
+},
+"m-030": {
+"lat": 39.493,
+"lon": -120.8172,
+"u": 30.7,
+"c": "GNIS feature 264249, North Yuba River, midpoint of mouth and source"
+},
+"m-031": {
+"lat": 38.9646,
+"lon": -120.7099,
+"u": 47.0,
+"c": "GNIS feature 267066, North Fork American River, midpoint of mouth and source"
+},
+"m-032": {
+"lat": 39.1007,
+"lon": -120.9533,
+"u": 8,
+"c": "GNIS feature 1655912, Colfax"
+},
+"m-033": {
+"lat": 39.26,
+"lon": -121.08,
+"u": 15.0,
+"c": "Sierra foothills near Deer Creek, Nevada County (Nevada City / Grass Valley area, CA); Madley (2016), p. 535"
+},
+"m-034": {
+"lat": 39.0616,
+"lon": -122.8272,
+"u": 20,
+"c": "GNIS feature 258441, Clear Lake"
+},
+"m-035": {
+"lat": 39.0616,
+"lon": -122.8272,
+"u": 20,
+"c": "GNIS feature 258441, Clear Lake"
+},
+"m-036": {
+"lat": 39.1646,
+"lon": -122.9106,
+"u": 8,
+"c": "GNIS feature 236896, Upper Lake"
+},
+"m-037": {
+"lat": 39.25,
+"lon": -121.1,
+"u": 15.0,
+"c": "Deer Creek, Nevada County (Green's Expedition in Nisenan country); Madley (2016), p. 431"
+},
+"m-038": {
+"lat": 39.04,
+"lon": -121.25,
+"u": 25.0,
+"c": "Bear River (Yuba/Placer/Nevada County line, Nisenan country; Green's Expedition); Madley (2016), p. 431"
+},
+"m-039": {
+"lat": 39.1502,
+"lon": -123.2078,
+"u": 15,
+"c": "GNIS feature 277623, Ukiah"
+},
+"m-040": {
+"lat": 38.9168,
+"lon": -123.1839,
+"u": 52.1,
+"c": "GNIS feature 267200, Russian River, midpoint of mouth and source"
+},
+"m-041": {
+"lat": 38.9998,
+"lon": -123.1095,
+"u": 5,
+"c": "GNIS feature 232527, Sanel Valley"
+},
+"m-042": {
+"lat": 39.04,
+"lon": -121.25,
+"u": 25.0,
+"c": "Bear River (Yuba/Placer/Nevada County line, Nisenan country; Green's Expedition); Madley (2016), p. 432"
+},
+"m-043": {
+"lat": 38.63,
+"lon": -122.79,
+"u": 45.0,
+"c": "Midpoint between Feliz's Ranch (Rancho Sanel / Hopland, Mendocino County) and Sonoma (Sonoma County, CA); Madley (2016), p. 537"
+},
+"m-044": {
+"lat": 39.05,
+"lon": -120.92,
+"u": 20.0,
+"c": "North Fork of the American River (Placer County, near Auburn/Colfax); Madley (2016), p. 432"
+},
+"m-045": {
+"lat": 41.1604,
+"lon": -124.1337,
+"u": 3,
+"c": "GNIS feature 1658053, Big Lagoon"
+},
+"m-046": {
+"lat": 37.8227,
+"lon": -119.8003,
+"u": 20,
+"c": "GNIS feature 1658056, Big Oak Flat; 25 miles east"
+},
+"m-047": {
+"lat": 37.55,
+"lon": -120.15,
+"u": 15.0,
+"c": "Rattlesnake Creek / former Savage's Camp (Mariposa/Merced River foothills, Mariposa County, CA); Madley (2016), p. 432"
+},
+"m-048": {
+"lat": 41.8307,
+"lon": -122.5942,
+"u": 5,
+"c": "GNIS feature 267231, Shasta River, mouth"
+},
+"m-049": {
+"lat": 41.3732,
+"lon": -124.0717,
+"u": 10,
+"c": "GNIS feature 224264, Gold Bluffs"
+},
+"m-050": {
+"lat": 40.809,
+"lon": -123.4742,
+"u": 5,
+"c": "GNIS feature 257728, Burnt Ranch"
+},
+"m-051": {
+"lat": 41.3313,
+"lon": -122.5525,
+"u": 25,
+"c": "GNIS feature 236551, Trinity River, source"
+},
+"m-052": {
+"lat": 41.1882,
+"lon": -123.7084,
+"u": 3,
+"c": "GNIS feature 1660142, Weitchpec"
+},
+"m-053": {
+"lat": 41.3762,
+"lon": -123.4762,
+"u": 3,
+"c": "GNIS feature 1659814, Somes Bar"
+},
+"m-054": {
+"lat": 32.7319,
+"lon": -114.6161,
+"u": 5,
+"c": "Army posts gazetteer, Fort Yuma, at the Colorado River crossing"
+},
+"m-055": {
+"lat": 39.0961,
+"lon": -120.0334,
+"u": 40,
+"c": "GNIS feature 1654975, Lake Tahoe"
+},
+"m-056": {
+"lat": 39.8995,
+"lon": -121.4893,
+"u": 20.6,
+"c": "GNIS feature 268869, West Branch Feather River, midpoint of mouth and source"
+},
+"m-057": {
+"lat": 38.3005,
+"lon": -120.7063,
+"u": 5,
+"c": "GNIS feature 228901, Mokelumne Hill"
+},
+"m-058": {
+"lat": 40.6415,
+"lon": -124.3123,
+"u": 15,
+"c": "GNIS feature 251974, Eel River, mouth"
+},
+"m-059": {
+"lat": 37.26,
+"lon": -119.78,
+"u": 10.0,
+"c": "James Savage's trading post on the Fresno River (Fresno Crossing, near Coarsegold/Raymond, Madera County, CA); Madley (2016), p. 433"
+},
+"m-060": {
+"lat": 38.0363,
+"lon": -120.4013,
+"u": 40,
+"c": "GNIS feature 277490, Columbia"
+},
+"m-061": {
+"lat": 38.683,
+"lon": -120.663,
+"u": 5,
+"c": "GNIS feature 1659407, Pleasant Valley"
+},
+"m-062": {
+"lat": 37.4849,
+"lon": -120.0202,
+"u": 8,
+"c": "GNIS feature 1655792, Agua Fria"
+},
+"m-063": {
+"lat": 37.9841,
+"lon": -120.3821,
+"u": 10,
+"c": "GNIS feature 1659815, Sonora"
+},
+"m-064": {
+"lat": 37.6302,
+"lon": -119.2135,
+"u": 11.2,
+"c": "GNIS feature 264207, North Fork San Joaquin River, midpoint of mouth and source"
+},
+"m-065": {
+"lat": 38.581,
+"lon": -120.5398,
+"u": 26.9,
+"c": "GNIS feature 245861, Middle Fork Cosumnes River, midpoint of mouth and source"
+},
+"m-066": {
+"lat": 38.7723,
+"lon": -120.5676,
+"u": 46.7,
+"c": "GNIS feature 1654958, South Fork American River, midpoint of mouth and source"
+},
+"m-067": {
+"lat": 35.2883,
+"lon": -118.717,
+"u": 15,
+"c": "GNIS feature 241927, El Tejon"
+},
+"m-068": {
+"lat": 37.4849,
+"lon": -120.0202,
+"u": 8,
+"c": "GNIS feature 1655792, Agua Fria"
+},
+"m-069": {
+"lat": 38.8,
+"lon": -120.5,
+"u": 15.0,
+"c": "~15 miles above Mosquito Canyon (El Dorado County, east of Placerville, CA); Madley (2016), p. 434"
+},
+"m-070": {
+"lat": 37.48,
+"lon": -119.97,
+"u": 40.0,
+"c": "Mariposa Battalion operations (Mariposa/Madera foothills, Mariposa Indian War; exact site unreported); Madley (2016), p. 435"
+},
+"m-071": {
+"lat": 36.3302,
+"lon": -119.2921,
+"u": 25,
+"c": "GNIS feature 1652807, Visalia"
+},
+"m-072": {
+"lat": 37.7184,
+"lon": -119.682,
+"u": 25,
+"c": "GNIS feature 269366, Yosemite Valley"
+},
+"m-073": {
+"lat": 40.3857,
+"lon": -122.2808,
+"u": 10,
+"c": "GNIS feature 277493, Cottonwood"
+},
+"m-074": {
+"lat": 40.05,
+"lon": -122.8,
+"u": 25.0,
+"c": "Coast Range ~35 miles west of the Sacramento River and ~120 miles north of Sacramento (western Tehama / Trinity border, CA); Madley (2016), p. 435"
+},
+"m-075": {
+"lat": 41.9933,
+"lon": -121.9567,
+"u": 15,
+"c": "GNIS feature 257773, Butte Valley"
+},
+"m-076": {
+"lat": 40.66,
+"lon": -122.82,
+"u": 35.0,
+"c": "Midpoint between Big Bar on the Trinity River and the Sacramento River (Weaverville/Lewiston corridor, Trinity/Shasta County, CA); Madley (2016), p. 435"
+},
+"m-077": {
+"lat": 38.7723,
+"lon": -120.5676,
+"u": 46.7,
+"c": "GNIS feature 1654958, South Fork American River, midpoint of mouth and source"
+},
+"m-078": {
+"lat": 40.474,
+"lon": -122.3022,
+"u": 8,
+"c": "GNIS feature 258365, Churn Creek, mouth"
+},
+"m-079": {
+"lat": 39.75,
+"lon": -122.75,
+"u": 25.0,
+"c": "~30 miles west of Sears and Swift's ranch (Stony Creek / Orland area) in the Coast Range (western Glenn/Tehama County, CA); Madley (2016), p. 435"
+},
+"m-080": {
+"lat": 34.05,
+"lon": -118.2426,
+"u": 30,
+"c": "GNIS feature 1940053, Los Angeles Basin"
+},
+"m-081": {
+"lat": 40.5993,
+"lon": -122.492,
+"u": 32,
+"c": "GNIS feature 232871, Shasta"
+},
+"m-082": {
+"lat": 40.5993,
+"lon": -122.492,
+"u": 15,
+"c": "GNIS feature 232871, Shasta"
+},
+"m-083": {
+"lat": 40.5993,
+"lon": -122.492,
+"u": 10,
+"c": "GNIS feature 232871, Shasta"
+},
+"m-084": {
+"lat": 38.7213,
+"lon": -120.5846,
+"u": 15,
+"c": "GNIS feature 1744771, Sly Park"
+},
+"m-085": {
+"lat": 41.8901,
+"lon": -121.5058,
+"u": 20,
+"c": "GNIS feature 268456, Tule Lake"
+},
+"m-086": {
+"lat": 41.94,
+"lon": -121.5053,
+"u": 5,
+"c": "GNIS feature 1123515, Lost River, mouth"
+},
+"m-087": {
+"lat": 34.0522,
+"lon": -118.2437,
+"u": 5,
+"c": "GNIS feature 1662328, Los Angeles"
+},
+"m-088": {
+"lat": 32.73,
+"lon": -114.68,
+"u": 10.0,
+"c": "Four miles west of the Colorado River (Yuma Crossing / Fort Yuma area, Imperial County, CA); Madley (2016), p. 436"
+},
+"m-089": {
+"lat": 33.2977,
+"lon": -116.556,
+"u": 10,
+"c": "GNIS feature 272219, Los Coyotes Reservation"
+},
+"m-090": "EX",
+"m-091": {
+"lat": 39.42,
+"lon": -121.3,
+"u": 15.0,
+"c": "Vicinity of Natchez, Yuba County (historical mining camp near Brownsville/Forbestown, CA); Madley (2016), p. 436"
+},
+"m-092": {
+"lat": 41.7559,
+"lon": -124.2017,
+"u": 10,
+"c": "GNIS feature 277494, Crescent City"
+},
+"m-093": {
+"lat": 40.6415,
+"lon": -124.3123,
+"u": 10,
+"c": "GNIS feature 251974, Eel River, mouth"
+},
+"m-094": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-095": {
+"lat": 39.8582,
+"lon": -120.8658,
+"u": 10,
+"c": "GNIS feature 264043, Nelson Creek, mouth"
+},
+"m-096": {
+"lat": 40.386,
+"lon": -122.281,
+"u": 15.0,
+"c": "Cottonwood Creek area (Shasta/Tehama County border, CA); Madley (2016), p. 437"
+},
+"m-097": {
+"lat": 41.779,
+"lon": -123.035,
+"u": 10,
+"c": "GNIS feature 1654942, Scott River, mouth"
+},
+"m-098": {
+"lat": 41.4852,
+"lon": -123.2234,
+"u": 15,
+"c": "GNIS feature 1652661, Yreka; 35 miles toward GNIS feature 1659814, Somes Bar"
+},
+"m-099": {
+"lat": 40.6507,
+"lon": -123.1126,
+"u": 50,
+"c": "GNIS feature 277317, Trinity County"
+},
+"m-100": {
+"lat": 37.7184,
+"lon": -119.682,
+"u": 8,
+"c": "GNIS feature 269366, Yosemite Valley"
+},
+"m-101": {
+"lat": 41.8622,
+"lon": -122.932,
+"u": 102.0,
+"c": "GNIS feature 266887, Klamath River, midpoint of mouth and source"
+},
+"m-102": {
+"lat": 41.2581,
+"lon": -123.1306,
+"u": 49.0,
+"c": "GNIS feature 236551, Trinity River, midpoint of mouth and source"
+},
+"m-103": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-104": {
+"lat": 40.1235,
+"lon": -121.5089,
+"u": 5,
+"c": "GNIS feature 266445, Big Chico Creek, source"
+},
+"m-105": {
+"lat": 37.5249,
+"lon": -120.1614,
+"u": 74.4,
+"c": "GNIS feature 272412, Merced River, midpoint of mouth and source"
+},
+"m-106": {
+"lat": 41.6343,
+"lon": -122.9628,
+"u": 15,
+"c": "GNIS feature 265943, Scott Valley"
+},
+"m-107": {
+"lat": 41.9549,
+"lon": -121.3578,
+"u": 3,
+"c": "GNIS feature 257212, Bloody Point"
+},
+"m-108": {
+"lat": 40.6038,
+"lon": -122.4078,
+"u": 15,
+"c": "GNIS feature 258433, Clear Creek and GNIS feature 221637, Cottonwood Creek, midpoint of the mouths"
+},
+"m-109": {
+"lat": 41.9,
+"lon": -121.45,
+"u": 30.0,
+"c": "Modoc territory lake region (Tule Lake / Lower Klamath Lake / Clear Lake Reservoir, Modoc/Siskiyou County, CA); Madley (2016), p. 439"
+},
+"m-110": {
+"lat": 41.94,
+"lon": -121.5053,
+"u": 15,
+"c": "GNIS feature 1123515, Lost River, mouth"
+},
+"m-111": {
+"lat": 39.32,
+"lon": -121.3,
+"u": 15.0,
+"c": "Near Lyon's Ranch (near Frenchtown, Yuba County foothills, CA); Madley (2016), pp. 386, 439"
+},
+"m-112": null,
+"m-113": {
+"lat": 41.8901,
+"lon": -121.5058,
+"u": 15,
+"c": "GNIS feature 268456, Tule Lake"
+},
+"m-114": {
+"lat": 39.812,
+"lon": -121.578,
+"u": 10.0,
+"c": "Dogtown (modern Magalia), Butte County, CA; Madley (2016), p. 440"
+},
+"m-115": {
+"lat": 40.5543,
+"lon": -123.1831,
+"u": 5,
+"c": "GNIS feature 277529, Hayfork"
+},
+"m-116": {
+"lat": 37.2251,
+"lon": -120.1741,
+"u": 32.6,
+"c": "GNIS feature 255078, Chowchilla River, midpoint of mouth and source"
+},
+"m-117": {
+"lat": 39.4271,
+"lon": -121.6052,
+"u": 5,
+"c": "GNIS feature 1659267, Oak Grove"
+},
+"m-118": {
+"lat": 40.1074,
+"lon": -122.4694,
+"u": 23.0,
+"c": "GNIS feature 265253, Red Bank Creek, midpoint of mouth and source"
+},
+"m-119": {
+"lat": 41.2,
+"lon": -122.15,
+"u": 20.0,
+"c": "Near Squaw Valley Mountain / Squaw Valley Creek (McCloud/Pit River region, Siskiyou/Shasta County, CA); Madley (2016), p. 440"
+},
+"m-120": {
+"lat": 41.7465,
+"lon": -124.2045,
+"u": 1,
+"c": "GNIS feature 218735, Battery Point"
+},
+"m-121": {
+"lat": 40.3857,
+"lon": -122.2808,
+"u": 10,
+"c": "GNIS feature 277493, Cottonwood"
+},
+"m-122": {
+"lat": 38.8966,
+"lon": -121.0769,
+"u": 15,
+"c": "GNIS feature 1657964, Auburn"
+},
+"m-123": {
+"lat": 40.7702,
+"lon": -122.3036,
+"u": 30,
+"c": "GNIS feature 266985, McCloud River, mouth"
+},
+"m-124": {
+"lat": 41.6343,
+"lon": -122.9628,
+"u": 10,
+"c": "GNIS feature 265943, Scott Valley"
+},
+"m-125": null,
+"m-126": {
+"lat": 41.7354,
+"lon": -122.6345,
+"u": 6,
+"c": "GNIS feature 1652661, Yreka"
+},
+"m-127": {
+"lat": 40.8665,
+"lon": -124.0828,
+"u": 8,
+"c": "GNIS feature 277471, Arcata"
+},
+"m-128": {
+"lat": 41.9362,
+"lon": -124.2034,
+"u": 3,
+"c": "GNIS feature 253899, Smith River, mouth"
+},
+"m-129": {
+"lat": 39.8995,
+"lon": -121.4893,
+"u": 20.6,
+"c": "GNIS feature 268869, West Branch Feather River, midpoint of mouth and source"
+},
+"m-130": {
+"lat": 42.27,
+"lon": -123.62,
+"u": 15.0,
+"c": "Deer Creek, ~25 miles from Fort Lane (Illinois Valley / Selma area, Josephine County, OR); Madley (2016), p. 441"
+},
+"m-131": {
+"lat": 36.3302,
+"lon": -119.2921,
+"u": 20,
+"c": "GNIS feature 1652807, Visalia"
+},
+"m-132": {
+"lat": 41.7354,
+"lon": -122.6345,
+"u": 5,
+"c": "GNIS feature 1652661, Yreka"
+},
+"m-133": {
+"lat": 41.9362,
+"lon": -124.2034,
+"u": 16,
+"c": "GNIS feature 253899, Smith River, mouth"
+},
+"m-134": {
+"lat": 41.9362,
+"lon": -124.2034,
+"u": 5,
+"c": "GNIS feature 253899, Smith River, mouth"
+},
+"m-135": {
+"lat": 40.809,
+"lon": -123.4742,
+"u": 5,
+"c": "GNIS feature 257728, Burnt Ranch"
+},
+"m-136": {
+"lat": 41.8622,
+"lon": -122.932,
+"u": 102.0,
+"c": "GNIS feature 266887, Klamath River, midpoint of mouth and source"
+},
+"m-137": {
+"lat": 40.6852,
+"lon": -122.0247,
+"u": 8,
+"c": "GNIS feature 1659274, Oak Run"
+},
+"m-138": {
+"lat": 40.995,
+"lon": -122.0381,
+"u": 33.5,
+"c": "GNIS feature 266985, McCloud River, midpoint of mouth and source"
+},
+"m-139": {
+"lat": 40.995,
+"lon": -122.038,
+"u": 35.0,
+"c": "Shasta Expedition operating area (McCloud River Valley, Shasta County, CA; exact site unreported); Madley (2016), pp. 442, 533"
+},
+"m-140": {
+"lat": 40.0333,
+"lon": -122.9417,
+"u": 10,
+"c": "GNIS feature 255137, Thomes Creek, source"
+},
+"m-141": {
+"lat": 39.85,
+"lon": -122.65,
+"u": 25.0,
+"c": "Dry Creek Canyon (Coast Range foothills, Tehama/Glenn/Colusa County, CA; Madley notes may be same as Thomes/Stony Creek massacre); Madley (2016), p. 443"
+},
+"m-142": {
+"lat": 39.7062,
+"lon": -122.7944,
+"u": 38,
+"c": "GNIS feature 255137, Thomes Creek and GNIS feature 267782, Stony Creek, midpoint of the sources"
+},
+"m-143": {
+"lat": 40.92,
+"lon": -122.25,
+"u": 20.0,
+"c": "Between the Sacramento and McCloud rivers (Shasta County, CA); Madley (2016), p. 443"
+},
+"m-144": {
+"lat": 41.65,
+"lon": -122.65,
+"u": 25.0,
+"c": "Yreka Pass / Siskiyou trail near Yreka (Siskiyou County, CA); Madley (2016), pp. 443, 538"
+},
+"m-145": {
+"lat": 40.614,
+"lon": -123.4517,
+"u": 5,
+"c": "GNIS feature 266799, Hayfork Creek, mouth"
+},
+"m-146": {
+"lat": 42.0,
+"lon": -120.85,
+"u": 60.0,
+"c": "Midpoint between Lost River/Tule Lake and areas northeast of Goose Lake (Modoc County, CA / Lake County, OR border); Madley (2016), p. 443"
+},
+"m-147": {
+"lat": 40.8899,
+"lon": -123.6023,
+"u": 15,
+"c": "GNIS feature 249724, South Fork Trinity River, mouth"
+},
+"m-148": {
+"lat": 41.1116,
+"lon": -121.5647,
+"u": 8,
+"c": "GNIS feature 259035, Dana"
+},
+"m-149": {
+"lat": 41.2923,
+"lon": -124.092,
+"u": 8,
+"c": "GNIS feature 265348, Redwood Creek, mouth"
+},
+"m-150": {
+"lat": 41.8921,
+"lon": -124.0862,
+"u": 10.9,
+"c": "GNIS feature 253899, Smith River, midpoint of mouth and source"
+},
+"m-151": {
+"lat": 41.28,
+"lon": -123.85,
+"u": 8.0,
+"c": "Morro/Moreo Ranch (Morek, lower Klamath River near Cappell Flat, Humboldt County, CA); Madley (2016), p. 444"
+},
+"m-152": {
+"lat": 41.2782,
+"lon": -123.8251,
+"u": 8,
+"c": "GNIS feature 257961, Cappell Flat"
+},
+"m-153": {
+"lat": 40.504,
+"lon": -122.1813,
+"u": 6.1,
+"c": "GNIS feature 221697, Cow Creek, midpoint of mouth and source"
+},
+"m-154": {
+"lat": 39.6052,
+"lon": -122.5392,
+"u": 16,
+"c": "GNIS feature 1655993, Elk Creek"
+},
+"m-155": {
+"lat": 41.7829,
+"lon": -123.0603,
+"u": 5,
+"c": "GNIS feature 261041, Hamburg"
+},
+"m-156": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-157": {
+"lat": 41.79,
+"lon": -122.725,
+"u": 8.0,
+"c": "Humbug / Humbug Creek (northwest of Yreka, Siskiyou County, CA); Madley (2016), p. 445"
+},
+"m-158": null,
+"m-159": {
+"lat": 40.1785,
+"lon": -122.2358,
+"u": 40,
+"c": "GNIS feature 277581, Red Bluff"
+},
+"m-160": {
+"lat": 39.7285,
+"lon": -121.8375,
+"u": 3,
+"c": "GNIS feature 1655890, Chico"
+},
+"m-161": {
+"lat": 40.98,
+"lon": -122.7,
+"u": 15.0,
+"c": "Upper Trinity River on the Shasta\u2013Yreka road (near Trinity Center / Carrville, Trinity County, CA); Madley (2016), p. 446"
+},
+"m-162": {
+"lat": 40.4924,
+"lon": -121.8892,
+"u": 8,
+"c": "GNIS feature 1659646, Shingletown"
+},
+"m-163": {
+"lat": 40.1781,
+"lon": -121.9328,
+"u": 10,
+"c": "GNIS feature 277581, Red Bluff; 16 miles east"
+},
+"m-164": {
+"lat": 39.4,
+"lon": -123.0,
+"u": 50.0,
+"c": "Borders of Mendocino County (eastern Mendocino/Lake/Glenn border region, CA); Madley (2016), p. 446"
+},
+"m-165": {
+"lat": 40.5765,
+"lon": -123.9295,
+"u": 10,
+"c": "GNIS feature 238220, Yager Creek, source"
+},
+"m-166": {
+"lat": 40.504,
+"lon": -122.1813,
+"u": 6.1,
+"c": "GNIS feature 221697, Cow Creek, midpoint of mouth and source"
+},
+"m-167": {
+"lat": 40.6414,
+"lon": -121.9871,
+"u": 19.5,
+"c": "GNIS feature 258474, Clover Creek, midpoint of mouth and source"
+},
+"m-168": {
+"lat": 41.7932,
+"lon": -123.3795,
+"u": 8,
+"c": "GNIS feature 261072, Happy Camp"
+},
+"m-169": {
+"lat": 36.2334,
+"lon": -118.745,
+"u": 12.0,
+"c": "GNIS feature 246625, North Fork Tule River, midpoint of mouth and source"
+},
+"m-170": {
+"lat": 35.8448,
+"lon": -118.9359,
+"u": 31.7,
+"c": "GNIS feature 274479, White River, midpoint of mouth and source"
+},
+"m-171": {
+"lat": 36.1,
+"lon": -119.15,
+"u": 40.0,
+"c": "Yokuts territory (Tule River / Tulare County region; Tulare War, Livingston's soldiers and militiamen); Madley (2016), pp. 447, 538"
+},
+"m-172": {
+"lat": 41.8921,
+"lon": -124.0862,
+"u": 10.9,
+"c": "GNIS feature 253899, Smith River, midpoint of mouth and source"
+},
+"m-173": {
+"lat": 41.9549,
+"lon": -121.3578,
+"u": 8,
+"c": "GNIS feature 257212, Bloody Point"
+},
+"m-174": {
+"lat": 41.18,
+"lon": -123.76,
+"u": 10.0,
+"c": "Pine Creek (tributary of Klamath River near Bald Hills/Hoopa, ~27 miles northeast of Arcata, Humboldt County, CA); Madley (2016), p. 448"
+},
+"m-175": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-176": {
+"lat": 36.444,
+"lon": -119.3497,
+"u": 61.0,
+"c": "GNIS feature 255518, Kings River, midpoint of mouth and source"
+},
+"m-177": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-178": {
+"lat": 41.8673,
+"lon": -121.1525,
+"u": 20,
+"c": "GNIS feature 221199, Clear Lake Reservoir"
+},
+"m-179": {
+"lat": 40.88,
+"lon": -123.86,
+"u": 8.0,
+"c": "Near Bald Mountain and Redwood Creek (Humboldt County, CA); Madley (2016), p. 448"
+},
+"m-180": {
+"lat": 41.8901,
+"lon": -121.5058,
+"u": 15,
+"c": "GNIS feature 268456, Tule Lake"
+},
+"m-181": {
+"lat": 39.3,
+"lon": -123.35,
+"u": 40.0,
+"c": "Clinton Valley, Mendocino County, CA (exact valley not in GNIS; county-level placement); Madley (2016), p. 448"
+},
+"m-182": {
+"lat": 41.9908,
+"lon": -121.7432,
+"u": 10,
+"c": "GNIS feature 263023, Lower Klamath Lake"
+},
+"m-183": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-184": {
+"lat": 40.5625,
+"lon": -124.1714,
+"u": 8,
+"c": "GNIS feature 2783848, Grizzly Bluff (historical)"
+},
+"m-185": {
+"lat": 41.2581,
+"lon": -123.1306,
+"u": 49.0,
+"c": "GNIS feature 236551, Trinity River, midpoint of mouth and source"
+},
+"m-186": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-187": {
+"lat": 40.4536,
+"lon": -123.2623,
+"u": 24.0,
+"c": "GNIS feature 266799, Hayfork Creek, midpoint of mouth and source"
+},
+"m-188": {
+"lat": 40.881,
+"lon": -121.063,
+"u": 10,
+"c": "GNIS feature 259407, Dixie Valley"
+},
+"m-189": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-190": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-191": {
+"lat": 40.07,
+"lon": -121.95,
+"u": 10.0,
+"c": "Mill Creek Canyon, ~4 miles above Lassen's cabin (Vina/Los Molinos foothills, Tehama County, CA); Madley (2016), p. 449"
+},
+"m-192": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-193": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-194": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-195": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-196": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-197": {
+"lat": 41.25,
+"lon": -120.75,
+"u": 30.0,
+"c": "40\u201360 miles east/upriver from Fort Crook along Pit River (Canby/Alturas/Big Valley area, Modoc County, CA); Madley (2016), pp. 450, 539"
+},
+"m-198": {
+"lat": 40.7534,
+"lon": -121.5169,
+"u": 26.8,
+"c": "GNIS feature 261142, Hat Creek, midpoint of mouth and source"
+},
+"m-199": {
+"lat": 40.25,
+"lon": -120.3058,
+"u": 20,
+"c": "GNIS feature 266813, Honey Lake"
+},
+"m-200": {
+"lat": 41.5265,
+"lon": -124.0384,
+"u": 10,
+"c": "GNIS feature 277534, Klamath"
+},
+"m-201": {
+"lat": 36.0807,
+"lon": -119.5096,
+"u": 3,
+"c": "GNIS feature 251266, Waukena; 4 miles south"
+},
+"m-202": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 10,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-203": {
+"lat": 40.25,
+"lon": -122.1,
+"u": 20.0,
+"c": "Between Yreka road (Shasta County) and Antelope Creek (Tehama/Shasta foothills, CA); Madley (2016), p. 450"
+},
+"m-204": {
+"lat": 38.998,
+"lon": -120.8516,
+"u": 5,
+"c": "GNIS feature 1660009, Todd Valley"
+},
+"m-205": {
+"lat": 40.4881,
+"lon": -121.5052,
+"u": 15,
+"c": "GNIS feature 262324, Lassen Peak"
+},
+"m-206": {
+"lat": 40.389,
+"lon": -122.0864,
+"u": 8.5,
+"c": "GNIS feature 218740, Battle Creek, midpoint of mouth and source"
+},
+"m-207": {
+"lat": 41.9448,
+"lon": -120.4195,
+"u": 20,
+"c": "GNIS feature 224325, Goose Lake"
+},
+"m-208": {
+"lat": 40.1438,
+"lon": -124.163,
+"u": 24.0,
+"c": "GNIS feature 228238, Mattole River, midpoint of mouth and source"
+},
+"m-209": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-210": {
+"lat": 40.6796,
+"lon": -123.5885,
+"u": 7.0,
+"c": "GNIS feature 224657, Grouse Creek, midpoint of mouth and source"
+},
+"m-211": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-212": {
+"lat": 40.4,
+"lon": -122.3,
+"u": 45.0,
+"c": "Upper Sacramento River Valley and tributaries (Red Bluff to Redding/Shasta, Tehama/Shasta County, CA); Madley (2016), p. 451"
+},
+"m-213": {
+"lat": 41.1056,
+"lon": -123.6895,
+"u": 10,
+"c": "GNIS feature 261445, Hoopa Valley"
+},
+"m-214": {
+"lat": 41.1176,
+"lon": -124.038,
+"u": 7.3,
+"c": "GNIS feature 228058, Maple Creek, midpoint of mouth and source"
+},
+"m-215": {
+"lat": 40.5718,
+"lon": -123.7292,
+"u": 5,
+"c": "GNIS feature 233066, Showers Pass"
+},
+"m-216": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 10,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-217": {
+"lat": 39.6398,
+"lon": -123.1907,
+"u": 8,
+"c": "GNIS feature 266684, Eden Valley"
+},
+"m-218": {
+"lat": 39.6398,
+"lon": -123.1907,
+"u": 8,
+"c": "GNIS feature 266684, Eden Valley"
+},
+"m-219": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 8,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-220": {
+"lat": 39.8926,
+"lon": -123.3289,
+"u": 8,
+"c": "GNIS feature 267196, Round Valley Reservation"
+},
+"m-221": {
+"lat": 40.9738,
+"lon": -123.7754,
+"u": 10,
+"c": "GNIS feature 222575, Dows Prairie; 17 miles east"
+},
+"m-222": {
+"lat": 40.95,
+"lon": -123.85,
+"u": 25.0,
+"c": "Redwood Creek / Mad River area (Kibbe's Second Klamath and Humboldt Expedition, Humboldt County, CA); Madley (2016), p. 455"
+},
+"m-223": {
+"lat": 40.7638,
+"lon": -122.0405,
+"u": 50,
+"c": "GNIS feature 1682610, Shasta County"
+},
+"m-224": {
+"lat": 40.9743,
+"lon": -124.1012,
+"u": 5,
+"c": "GNIS feature 222575, Dows Prairie"
+},
+"m-225": {
+"lat": 39.3832,
+"lon": -123.2383,
+"u": 15,
+"c": "GNIS feature 267200, Russian River, source"
+},
+"m-226": {
+"lat": 40.05,
+"lon": -121.95,
+"u": 15.0,
+"c": "'Grapevine' on the edge of Mill Creek (Tehama County foothills, CA); Madley (2016), p. 455"
+},
+"m-227": {
+"lat": 39.6398,
+"lon": -123.1907,
+"u": 10,
+"c": "GNIS feature 266684, Eden Valley"
+},
+"m-228": {
+"lat": 40.2,
+"lon": -122.05,
+"u": 15.0,
+"c": "Near Antelope / Antelope Creek (east of Red Bluff, Tehama County, CA); Madley (2016), p. 456"
+},
+"m-229": {
+"lat": 40.551,
+"lon": -124.0024,
+"u": 6.8,
+"c": "GNIS feature 238220, Yager Creek, midpoint of mouth and source"
+},
+"m-230": {
+"lat": 40.551,
+"lon": -124.0024,
+"u": 6.8,
+"c": "GNIS feature 238220, Yager Creek, midpoint of mouth and source"
+},
+"m-231": {
+"lat": 39.9156,
+"lon": -121.7221,
+"u": 29.4,
+"c": "GNIS feature 266445, Big Chico Creek, midpoint of mouth and source"
+},
+"m-232": {
+"lat": 40.0791,
+"lon": -121.3739,
+"u": 20,
+"c": "GNIS feature 266522, Butte Creek, source"
+},
+"m-233": {
+"lat": 40.0791,
+"lon": -121.3739,
+"u": 20,
+"c": "GNIS feature 266522, Butte Creek, source"
+},
+"m-234": {
+"lat": 39.881,
+"lon": -121.589,
+"u": 5.0,
+"c": "~2 miles from Forks of Butte (near DeSabla/Magalia, Butte County, CA); Madley (2016), p. 457"
+},
+"m-235": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 10,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-236": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 15,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-237": {
+"lat": 40.28,
+"lon": -121.45,
+"u": 12.0,
+"c": "Headwaters of Deer Creek (Deer Creek Meadows / Childs Meadow, Tehama County, CA); Madley (2016), p. 458"
+},
+"m-238": {
+"lat": 41.089,
+"lon": -121.514,
+"u": 15.0,
+"c": "Fort Crook region (Fall River Valley, Shasta County, CA; California Historical Landmark No. 355); Madley (2016), pp. 458, 539"
+},
+"m-239": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-240": {
+"lat": 41.0496,
+"lon": -121.3519,
+"u": 10,
+"c": "GNIS feature 256764, Beaver Creek, mouth"
+},
+"m-241": {
+"lat": 41.0046,
+"lon": -121.4383,
+"u": 5,
+"c": "GNIS feature 260035, Fall River Mills"
+},
+"m-242": {
+"lat": 40.4014,
+"lon": -123.78,
+"u": 36.2,
+"c": "GNIS feature 268665, Van Duzen River, midpoint of mouth and source"
+},
+"m-243": {
+"lat": 40.9896,
+"lon": -121.5786,
+"u": 20,
+"c": "GNIS feature 261142, Hat Creek, mouth"
+},
+"m-244": {
+"lat": 40.3557,
+"lon": -123.9195,
+"u": 10,
+"c": "GNIS feature 253918, South Fork Eel River, mouth"
+},
+"m-245": {
+"lat": 40.6358,
+"lon": -120.7453,
+"u": 10,
+"c": "GNIS feature 222812, Eagle Lake"
+},
+"m-246": {
+"lat": 40.1414,
+"lon": -123.2278,
+"u": 15,
+"c": "GNIS feature 234591, Round Valley; 25 miles north"
+},
+"m-247": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-248": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 25,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-249": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-250": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 15,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-251": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 10,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-252": {
+"lat": 40.3024,
+"lon": -124.3539,
+"u": 20,
+"c": "GNIS feature 228238, Mattole River, mouth"
+},
+"m-253": {
+"lat": 39.5992,
+"lon": -123.4241,
+"u": 5.2,
+"c": "GNIS feature 227621, Long Valley Creek, midpoint of mouth and source"
+},
+"m-254": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 8,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-255": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-256": {
+"lat": 40.9992,
+"lon": -123.898,
+"u": 36.4,
+"c": "GNIS feature 265348, Redwood Creek, midpoint of mouth and source"
+},
+"m-257": {
+"lat": 34.0,
+"lon": -114.5,
+"u": 120.0,
+"c": "Lower Colorado River corridor (California/Arizona border); Madley (2016), p. 463"
+},
+"m-258": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 15,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-259": {
+"lat": 40.15,
+"lon": -121.75,
+"u": 10.0,
+"c": "Black Rock, Mill Creek Canyon (Tehama County, CA); Madley (2016), p. 464"
+},
+"m-260": {
+"lat": 40.4014,
+"lon": -123.78,
+"u": 36.2,
+"c": "GNIS feature 268665, Van Duzen River, midpoint of mouth and source"
+},
+"m-261": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-262": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-263": {
+"lat": 40.0304,
+"lon": -124.0731,
+"u": 5,
+"c": "GNIS feature 1659640, Shelter Cove"
+},
+"m-264": {
+"lat": 35.25,
+"lon": -116.2,
+"u": 50.0,
+"c": "Mojave Desert (Mojave Road / Soda Lake\u2013Resting Springs corridor, San Bernardino County, CA); Madley (2016), pp. 464\u2013465"
+},
+"m-265": {
+"lat": 41.9933,
+"lon": -121.9567,
+"u": 15,
+"c": "GNIS feature 257773, Butte Valley"
+},
+"m-266": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-267": {
+"lat": 35.8776,
+"lon": -116.1573,
+"u": 5,
+"c": "GNIS feature 248137, Resting Springs"
+},
+"m-268": {
+"lat": 38.005,
+"lon": -120.435,
+"u": 8.0,
+"c": "Jackass Gulch / Jackass Hill near Tuttletown (Tuolumne County, CA); Madley (2016), p. 465"
+},
+"m-269": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-270": {
+"lat": 40.4014,
+"lon": -123.78,
+"u": 36.2,
+"c": "GNIS feature 268665, Van Duzen River, midpoint of mouth and source"
+},
+"m-271": {
+"lat": 39.8926,
+"lon": -123.3289,
+"u": 10,
+"c": "GNIS feature 267196, Round Valley Reservation"
+},
+"m-272": {
+"lat": 40.669,
+"lon": -123.8825,
+"u": 8,
+"c": "GNIS feature 1658805, Iaqua Buttes"
+},
+"m-273": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-274": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-275": {
+"lat": 40.1438,
+"lon": -124.163,
+"u": 24.0,
+"c": "GNIS feature 228238, Mattole River, midpoint of mouth and source"
+},
+"m-276": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-277": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-278": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-279": {
+"lat": 40.9992,
+"lon": -123.898,
+"u": 36.4,
+"c": "GNIS feature 265348, Redwood Creek, midpoint of mouth and source"
+},
+"m-280": {
+"lat": 40.4135,
+"lon": -123.9256,
+"u": 10,
+"c": "GNIS feature 226868, Larabee Creek, mouth"
+},
+"m-281": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-282": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-283": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-284": {
+"lat": 40.3557,
+"lon": -123.9195,
+"u": 3,
+"c": "GNIS feature 253918, South Fork Eel River, mouth"
+},
+"m-285": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-286": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-287": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-288": {
+"lat": 39.9518,
+"lon": -123.5853,
+"u": 5,
+"c": "GNIS feature 1658026, Bell Springs"
+},
+"m-289": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-290": {
+"lat": 40.3557,
+"lon": -123.9195,
+"u": 8,
+"c": "GNIS feature 253918, South Fork Eel River, mouth"
+},
+"m-291": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-292": {
+"lat": 40.1387,
+"lon": -123.3889,
+"u": 8,
+"c": "GNIS feature 226544, Kettenpom Valley"
+},
+"m-293": {
+"lat": 39.9592,
+"lon": -123.3083,
+"u": 21,
+"c": "GNIS feature 226544, Kettenpom Valley and GNIS feature 234591, Round Valley, midpoint"
+},
+"m-294": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-295": {
+"lat": 39.9842,
+"lon": -123.7061,
+"u": 45.1,
+"c": "GNIS feature 253918, South Fork Eel River, midpoint of mouth and source"
+},
+"m-296": {
+"lat": 40.139,
+"lon": -123.389,
+"u": 10.0,
+"c": "Ketcupomene (Kettenpom Valley, Trinity County, CA); Madley (2016), p. 468"
+},
+"m-297": {
+"lat": 40.5543,
+"lon": -123.1831,
+"u": 10,
+"c": "GNIS feature 277529, Hayfork"
+},
+"m-298": {
+"lat": 39.8103,
+"lon": -123.2677,
+"u": 5,
+"c": "GNIS feature 234591, Round Valley; 3 miles northwest"
+},
+"m-299": {
+"lat": 39.8103,
+"lon": -123.2677,
+"u": 5,
+"c": "GNIS feature 234591, Round Valley; 3 miles northwest"
+},
+"m-300": {
+"lat": 40.705,
+"lon": -123.9158,
+"u": 60,
+"c": "GNIS feature 1681908, Humboldt County"
+},
+"m-301": {
+"lat": 40.705,
+"lon": -123.9158,
+"u": 60,
+"c": "GNIS feature 1681908, Humboldt County"
+},
+"m-302": {
+"lat": 37.8191,
+"lon": -118.4765,
+"u": 8,
+"c": "GNIS feature 256836, Benton"
+},
+"m-303": {
+"lat": 38.0091,
+"lon": -119.1536,
+"u": 15,
+"c": "GNIS feature 2790799, Mono Lake"
+},
+"m-304": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-305": {
+"lat": 36.606,
+"lon": -118.0629,
+"u": 5,
+"c": "GNIS feature 277545, Lone Pine"
+},
+"m-306": {
+"lat": 40.2229,
+"lon": -123.6434,
+"u": 8,
+"c": "GNIS feature 223709, Fort Seward"
+},
+"m-307": {
+"lat": 40.551,
+"lon": -124.0024,
+"u": 6.8,
+"c": "GNIS feature 238220, Yager Creek, midpoint of mouth and source"
+},
+"m-308": {
+"lat": 37.1197,
+"lon": -118.3719,
+"u": 5.4,
+"c": "GNIS feature 266924, Little Pine Creek, midpoint of mouth and source"
+},
+"m-309": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-310": {
+"lat": 39.9,
+"lon": -122.56,
+"u": 8.0,
+"c": "~6 miles west of Nome Lackee Reservation (western Tehama County, near Flournoy/Paskenta, CA); Madley (2016), p. 471"
+},
+"m-311": {
+"lat": 40.45,
+"lon": -123.75,
+"u": 10.0,
+"c": "South of Fort Baker (Van Duzen River near Bridgeville/Dinsmore, Humboldt County, CA); Madley (2016), p. 471"
+},
+"m-312": {
+"lat": 37.3635,
+"lon": -118.3951,
+"u": 10,
+"c": "GNIS feature 277475, Bishop"
+},
+"m-313": {
+"lat": 40.8704,
+"lon": -123.9584,
+"u": 5,
+"c": "GNIS feature 1658920, Korbel"
+},
+"m-314": {
+"lat": 40.1438,
+"lon": -124.163,
+"u": 24.0,
+"c": "GNIS feature 228238, Mattole River, midpoint of mouth and source"
+},
+"m-315": {
+"lat": 36.4329,
+"lon": -117.9479,
+"u": 10,
+"c": "GNIS feature 272820, Owens Lake"
+},
+"m-316": {
+"lat": 40.1785,
+"lon": -122.2358,
+"u": 30,
+"c": "GNIS feature 277581, Red Bluff"
+},
+"m-317": {
+"lat": 40.5806,
+"lon": -123.6419,
+"u": 58.5,
+"c": "GNIS feature 217920, Mad River, midpoint of mouth and source"
+},
+"m-318": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 8,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-319": {
+"lat": 39.5281,
+"lon": -122.3101,
+"u": 33.3,
+"c": "GNIS feature 267782, Stony Creek, midpoint of mouth and source"
+},
+"m-320": {
+"lat": 40.2399,
+"lon": -121.863,
+"u": 10,
+"c": "GNIS feature 256270, Antelope Creek, source"
+},
+"m-321": {
+"lat": 40.8665,
+"lon": -124.0828,
+"u": 8,
+"c": "GNIS feature 277471, Arcata"
+},
+"m-322": {
+"lat": 41.0271,
+"lon": -124.1112,
+"u": 8,
+"c": "GNIS feature 227344, Little River, mouth"
+},
+"m-323": {
+"lat": 40.753,
+"lon": -121.517,
+"u": 20.0,
+"c": "'Hot Creek' (Hat Creek, Shasta County, CA; Mellen's Second California Cavalry operating from Fort Crook); Madley (2016), pp. 415, 544"
+},
+"m-324": {
+"lat": 41.1146,
+"lon": -121.4641,
+"u": 85.8,
+"c": "GNIS feature 1654947, Pit River, midpoint of mouth and source"
+},
+"m-325": {
+"lat": 40.352,
+"lon": -124.01,
+"u": 10.0,
+"c": "Ball Creek / Bull Creek (South Fork Eel River tributary, Humboldt County, CA); Madley (2016), p. 473"
+},
+"m-326": {
+"lat": 40.2229,
+"lon": -123.6434,
+"u": 5,
+"c": "GNIS feature 223709, Fort Seward"
+},
+"m-327": {
+"lat": 40.2229,
+"lon": -123.6434,
+"u": 8,
+"c": "GNIS feature 223709, Fort Seward"
+},
+"m-328": {
+"lat": 37.1649,
+"lon": -118.2895,
+"u": 8,
+"c": "GNIS feature 277473, Big Pine"
+},
+"m-329": {
+"lat": 37.4087,
+"lon": -118.4826,
+"u": 30,
+"c": "GNIS feature 272823, Owens Valley"
+},
+"m-330": {
+"lat": 36.4329,
+"lon": -117.9479,
+"u": 10,
+"c": "GNIS feature 272820, Owens Lake"
+},
+"m-331": {
+"lat": 40.1387,
+"lon": -123.3889,
+"u": 10,
+"c": "GNIS feature 226544, Kettenpom Valley"
+},
+"m-332": {
+"lat": 40.085,
+"lon": -123.4122,
+"u": 14.4,
+"c": "GNIS feature 255113, North Fork Eel River, midpoint of mouth and source"
+},
+"m-333": {
+"lat": 39.8974,
+"lon": -123.1677,
+"u": 25.8,
+"c": "GNIS feature 263526, Middle Fork Eel River, midpoint of mouth and source"
+},
+"m-334": {
+"lat": 39.8974,
+"lon": -123.1677,
+"u": 25.8,
+"c": "GNIS feature 263526, Middle Fork Eel River, midpoint of mouth and source"
+},
+"m-335": {
+"lat": 39.8435,
+"lon": -123.1878,
+"u": 3,
+"c": "GNIS feature 237861, Williams Valley"
+},
+"m-336": {
+"lat": 37.1727,
+"lon": -118.2595,
+"u": 8,
+"c": "GNIS feature 256982, Big Pine Creek, mouth"
+},
+"m-337": {
+"lat": 40.085,
+"lon": -123.4122,
+"u": 14.4,
+"c": "GNIS feature 255113, North Fork Eel River, midpoint of mouth and source"
+},
+"m-338": {
+"lat": 37.146,
+"lon": -118.459,
+"u": 79.5,
+"c": "GNIS feature 272822, Owens River, midpoint of mouth and source"
+},
+"m-339": {
+"lat": 36.4329,
+"lon": -117.9479,
+"u": 10,
+"c": "GNIS feature 272820, Owens Lake"
+},
+"m-340": {
+"lat": 37.0214,
+"lon": -118.0078,
+"u": 30,
+"c": "GNIS feature 266850, Inyo Mountains"
+},
+"m-341": {
+"lat": 37.4087,
+"lon": -118.4826,
+"u": 30,
+"c": "GNIS feature 272823, Owens Valley"
+},
+"m-342": {
+"lat": 36.8027,
+"lon": -118.2001,
+"u": 5,
+"c": "GNIS feature 1658811, Independence"
+},
+"m-343": {
+"lat": 40.12,
+"lon": -121.85,
+"u": 15.0,
+"c": "Near 'the breaks of Mill Creek' (Mill Creek Canyon, Tehama County, CA); Madley (2016), p. 475"
+},
+"m-344": {
+"lat": 39.8116,
+"lon": -121.6597,
+"u": 5,
+"c": "GNIS feature 1658734, Helltown"
+},
+"m-345": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 10,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-346": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 8,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-347": {
+"lat": 40.9992,
+"lon": -123.898,
+"u": 36.4,
+"c": "GNIS feature 265348, Redwood Creek, midpoint of mouth and source"
+},
+"m-348": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 8,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-349": {
+"lat": 40.6796,
+"lon": -123.5885,
+"u": 7.0,
+"c": "GNIS feature 224657, Grouse Creek, midpoint of mouth and source"
+},
+"m-350": {
+"lat": 39.8346,
+"lon": -122.0583,
+"u": 5,
+"c": "GNIS feature 1666794, Missouri Bend"
+},
+"m-351": {
+"lat": 36.5677,
+"lon": -118.0898,
+"u": 10,
+"c": "GNIS feature 1667192, Alabama Hills"
+},
+"m-352": {
+"lat": 40.085,
+"lon": -123.4122,
+"u": 14.4,
+"c": "GNIS feature 255113, North Fork Eel River, midpoint of mouth and source"
+},
+"m-353": {
+"lat": 40.753,
+"lon": -121.517,
+"u": 25.0,
+"c": "'Hot Creek country' (Hat Creek country, Shasta County, CA; Mellen's Second California Cavalry); Madley (2016), pp. 418, 546"
+},
+"m-354": {
+"lat": 41.9524,
+"lon": -124.2064,
+"u": 8,
+"c": "GNIS feature 274833, Smith River Rancheria"
+},
+"m-355": {
+"lat": 40.9396,
+"lon": -123.6314,
+"u": 8,
+"c": "GNIS feature 1660182, Willow Creek"
+},
+"m-356": {
+"lat": 40.8743,
+"lon": -123.8212,
+"u": 5,
+"c": "GNIS feature 258355, Christmas Prairie"
+},
+"m-357": {
+"lat": 40.0238,
+"lon": -123.9431,
+"u": 8,
+"c": "GNIS feature 237697, Whitethorn"
+},
+"m-358": {
+"lat": 40.82,
+"lon": -123.78,
+"u": 10.0,
+"c": "Ridge between Mad River and Redwood Creek (Bald Mountain / Snow Camp ridge, Humboldt County, CA); Madley (2016), p. 547"
+},
+"m-359": {
+"lat": 41.545,
+"lon": -124.083,
+"u": 10.0,
+"c": "Mouth of the Klamath River (Del Norte County, CA; Mountaineer Battalion); Madley (2016), p. 547"
+},
+"m-360": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-361": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-362": {
+"lat": 40.085,
+"lon": -123.4122,
+"u": 14.4,
+"c": "GNIS feature 255113, North Fork Eel River, midpoint of mouth and source"
+},
+"m-363": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-364": {
+"lat": 40.6254,
+"lon": -123.9359,
+"u": 6.9,
+"c": "GNIS feature 244675, Lawrence Creek, midpoint of mouth and source"
+},
+"m-365": {
+"lat": 41.2581,
+"lon": -123.1306,
+"u": 49.0,
+"c": "GNIS feature 236551, Trinity River, midpoint of mouth and source"
+},
+"m-366": {
+"lat": 40.55,
+"lon": -123.52,
+"u": 25.0,
+"c": "Humboldt/Trinity County border (South Fork Mountain / Mad River\u2013Trinity divide, CA); Madley (2016), p. 476"
+},
+"m-367": {
+"lat": 40.1278,
+"lon": -123.6411,
+"u": 80.7,
+"c": "GNIS feature 251974, Eel River, midpoint of mouth and source"
+},
+"m-368": {
+"lat": 41.701,
+"lon": -120.2575,
+"u": 10,
+"c": "GNIS feature 1935332, Surprise Valley Division; 10 miles northwest"
+},
+"m-369": {
+"lat": 40.5493,
+"lon": -122.1753,
+"u": 10,
+"c": "GNIS feature 228775, Millville"
+},
+"m-370": {
+"lat": 40.2,
+"lon": -122.05,
+"u": 15.0,
+"c": "Antelope Creek (east of Red Bluff, Tehama County, CA); Madley (2016), p. 476"
+},
+"m-371": {
+"lat": 40.5493,
+"lon": -122.1753,
+"u": 8,
+"c": "GNIS feature 228775, Millville"
+},
+"m-372": {
+"lat": 40.3857,
+"lon": -122.2808,
+"u": 5,
+"c": "GNIS feature 277493, Cottonwood"
+},
+"m-373": {
+"lat": 40.35,
+"lon": -122.35,
+"u": 30.0,
+"c": "West side of the Sacramento River (Shasta/Tehama County, Redding\u2013Red Bluff corridor, CA); Madley (2016), p. 477"
+},
+"m-374": {
+"lat": 39.7796,
+"lon": -123.2278,
+"u": 8,
+"c": "GNIS feature 234591, Round Valley"
+},
+"m-375": {
+"lat": 36.9851,
+"lon": -118.3083,
+"u": 8.3,
+"c": "GNIS feature 268057, Taboose Creek, midpoint of mouth and source"
+},
+"m-376": {
+"lat": 36.606,
+"lon": -118.0629,
+"u": 8,
+"c": "GNIS feature 277545, Lone Pine"
+},
+"m-377": {
+"lat": 36.5419,
+"lon": -117.9793,
+"u": 5,
+"c": "GNIS feature 272822, Owens River, mouth"
+},
+"m-378": {
+"lat": 40.05,
+"lon": -121.85,
+"u": 15.0,
+"c": "Near Oak Grove in Yahi Yana territory (Mill Creek / Deer Creek foothills, Tehama County, CA); Madley (2016), p. 477"
+},
+"m-379": {
+"lat": 36.4329,
+"lon": -117.9479,
+"u": 10,
+"c": "GNIS feature 272820, Owens Lake"
+},
+"m-380": {
+"lat": 40.15,
+"lon": -121.75,
+"u": 8.0,
+"c": "Three Knolls, upper Mill Creek (Tehama County, CA; Three Knolls Massacre); Madley (2016), p. 477"
+},
+"m-381": {
+"lat": 40.05,
+"lon": -121.85,
+"u": 20.0,
+"c": "Deer Creek, Tehama County (Yahi Yana territory; Captain Hi Good); Madley (2016), p. 477"
+},
+"m-382": {
+"lat": 42.2865,
+"lon": -119.4984,
+"u": 15,
+"c": "GNIS feature 1121478, Guano Valley"
+},
+"m-383": {
+"lat": 40.1124,
+"lon": -122.0053,
+"u": 10.3,
+"c": "GNIS feature 222786, Dye Creek, midpoint of mouth and source"
+},
+"m-384": {
+"lat": 40.1785,
+"lon": -122.2358,
+"u": 10,
+"c": "GNIS feature 277581, Red Bluff"
+},
+"m-385": {
+"lat": 40.24,
+"lon": -121.863,
+"u": 10.0,
+"c": "Cave at the head of Antelope Creek (Tehama County, CA); Madley (2016), p. 478"
+},
+"m-386": {
+"lat": 41.5988,
+"lon": -120.1205,
+"u": 25,
+"c": "GNIS feature 1935332, Surprise Valley Division"
+},
+"m-387": {
+"lat": 41.5988,
+"lon": -120.1205,
+"u": 15,
+"c": "GNIS feature 1935332, Surprise Valley Division"
+},
+"m-388": {
+"lat": 34.3539,
+"lon": -116.8584,
+"u": 5,
+"c": "GNIS feature 1660528, Cushenbury"
+},
+"m-389": {
+"lat": 40.1636,
+"lon": -122.0004,
+"u": 11.4,
+"c": "GNIS feature 262504, Little Antelope Creek, midpoint of mouth and source"
+},
+"m-390": {
+"lat": 40.3521,
+"lon": -122.0878,
+"u": 6.0,
+"c": "GNIS feature 225938, Inks Creek, midpoint of mouth and source"
+},
+"m-391": {
+"lat": 40.18,
+"lon": -122.1,
+"u": 15.0,
+"c": "Antelope Valley / Antelope Creek area (Tehama County, CA; Shasta Courier); Madley (2016), p. 478"
+},
+"m-392": {
+"lat": 41.716,
+"lon": -120.481,
+"u": 30,
+"c": "GNIS feature 224325, Goose Lake and GNIS feature 277469, Alturas, midpoint"
+},
+"m-393": {
+"lat": 40.02,
+"lon": -120.1,
+"u": 15.0,
+"c": "Long Valley, Lassen County (southeast of Honey Lake, near Doyle/Herlong, CA; Fairfield's Pioneer History); Madley (2016), p. 479"
+},
+"m-394": {
+"lat": 40.112,
+"lon": -122.005,
+"u": 12.0,
+"c": "Campo Seco / Dye Creek cave area (Tehama County, CA; Yana territory, Waterman); Madley (2016), p. 479"
+},
+"m-395": {
+"lat": 36.8027,
+"lon": -118.2001,
+"u": 10,
+"c": "GNIS feature 1658811, Independence"
+},
+"m-396": {
+"lat": 38.6785,
+"lon": -121.7733,
+"u": 8,
+"c": "GNIS feature 1652659, Woodland"
+},
+"m-397": {
+"lat": 41.5988,
+"lon": -120.1205,
+"u": 15,
+"c": "GNIS feature 1935332, Surprise Valley Division"
+},
+"m-398": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-399": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-400": {
+"lat": 40.3447,
+"lon": -123.7827,
+"u": 14.3,
+"c": "GNIS feature 226868, Larabee Creek, midpoint of mouth and source"
+},
+"m-401": {
+"lat": 40.2,
+"lon": -121.68,
+"u": 12.0,
+"c": "Mill Creek headwaters / Kingsley Cave area (Tehama County, CA; Yana territory, Waterman); Madley (2016), p. 480"
+},
+"m-402": {
+"lat": 41.8,
+"lon": -121.82,
+"u": 8.0,
+"c": "Near John A. Fairchild's Ranch (Butte Creek / Hot Creek, west of Lava Beds, Siskiyou County, CA; Modoc War); Madley (2016), pp. 480, 550"
+},
+"m-403": "EX"
+}

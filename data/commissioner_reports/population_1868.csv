@@ -1,0 +1,732 @@
+report_year,table,table_number,state,agency,tribe,level,column,variable,value,footnote,raw,check_raw,ocr_agreement,source,consistency,page,agency_as_printed,tribe_as_printed,row_occurrence
+1868,population,105,WASHINGTON,Yakama,"Yakama, Klickitat, &c.",tribe,population,population,3400,,"3,400",,,manual_transcription,,352,Yakama,"Yakamas, Klikitats, &c.",1
+1868,population,105,WASHINGTON,Quinaielt,"Quinaielt, Quillehute, Queet, Hohs, &c.",tribe,population,population,650,,650,,,manual_transcription,,352,Quinaielts,"Quinaielts, Quillehutes, Queets, Hohs, &c.",1
+1868,population,105,WASHINGTON,S'Klallam,"S'Klallam, &c.",tribe,population,population,600,,600,,,manual_transcription,,352,Sklallams,"Sklallams, &c.",1
+1868,population,105,WASHINGTON,S'Kokomish,"S'Kokomish, Tonawanda, &c.",tribe,population,population,400,,400,,,manual_transcription,,352,Skokomish,"Skokomish, Tonanda, &c.",1
+1868,population,105,WASHINGTON,Makah,Makah,tribe,population,population,685,,685,,,manual_transcription,,352,Makahs,Makahs,1
+1868,population,105,WASHINGTON,Puyallup,"Puyallup, Nisqually, &c.",tribe,population,population,550,,550,,,manual_transcription,,352,Puyallups,"Puyallups, Nisquillis, &c.",1
+1868,population,105,WASHINGTON,Colville,"Colville, Spokane, Pend d'Oreilles",tribe,population,population,3000,,"3,000",,,manual_transcription,,352,Colville,"Colville, Spokanes, Pend d'Oreilles",1
+1868,population,105,CALIFORNIA,Round Valley,"Pitt River Wylackie, &c.",tribe,population,population,975,,975,,,manual_transcription,,352,Round Valley,"Pitt River Wylackies, &c.",1
+1868,population,105,CALIFORNIA,Hoopa Valley,Various bands,tribe,population,population,725,,725,,,manual_transcription,,352,Hoopa Valley,Various bands,1
+1868,population,105,CALIFORNIA,Smith River,Humboldt Wylackie,tribe,population,population,374,,374,,,manual_transcription,,352,Smith River,Humboldt Wylackies,1
+1868,population,105,CALIFORNIA,Tule River,Owen River and Tule River,tribe,population,population,551,,551,,,manual_transcription,,352,Tule River,Owen River and Tule River,1
+1868,population,105,CALIFORNIA,Mission Indians,Various bands,tribe,population,population,3300,report_of_1867,"*3,300",,,manual_transcription,,352,Mission Indians,Various bands,1
+1868,population,105,CALIFORNIA,Coahuila,Coahuila,tribe,population,population,4000,report_of_1867,"*4,000",,,manual_transcription,,352,Coahuilas,,1
+1868,population,105,CALIFORNIA,King's River and other bands,King's River and other bands,tribe,population,population,14900,report_of_1867,"*14,900",,,manual_transcription,,352,King's River and other bands,,1
+1868,population,105,ARIZONA,Papago,"Papago, Pima, Maricopa, &c.",tribe,population,population,12000,,"12,000",,,manual_transcription,,352,Papagos,"Papagos, Pimas, Maricopas, &c.",1
+1868,population,105,ARIZONA,River tribes,"Apache, Yuma, Mohave, Hualapai, &c.",tribe,population,population,19570,,"19,570",,,manual_transcription,,352,River tribes,"Apaches, Yumas, Mohaves, Hualipais, &c.",1
+1868,population,105,OREGON,Umatilla Reserve,"Walla-Walla, Cayuse, &c.",tribe,population,population,847,,847,,,manual_transcription,,352,Umatilla Reserve,"Walla-Wallas, Cayuses, &c.",1
+1868,population,105,OREGON,Warm Spring Reserve,Waco Deschutes,tribe,population,population,975,,975,,,manual_transcription,,352,Warm Spring Reserve,Wacoes Deschutes,1
+1868,population,105,OREGON,Grande Ronde Reserve,Fifteen tribes,tribe,population,population,1407,report_of_1867,"*1,407",,,manual_transcription,,352,Grand Ronde Reesrve,Fifteen tribes,1
+1868,population,105,OREGON,Alsea,"Cooses, Umpqua",tribe,population,population,525,report_of_1867,*525,,,manual_transcription,,352,Alsea,"Cooses, Umpquas",1
+1868,population,105,OREGON,Siletz,Fourteen bands and tribes,tribe,population,population,2288,report_of_1867,"*2,288",,,manual_transcription,,352,Siletz,Fourteen bands and tribes,1
+1868,population,105,OREGON,Klamath Snake,"Klamath, Modoc, and four bands of Snake",tribe,population,population,4000,report_of_1867,"*4,000",,,manual_transcription,,352,Klamath Snakes,"Klamath, Modoc, and four bands of Snakes",1
+1868,population,105,OREGON,Tribes not under supervision of any agent,Tribes not under supervision of any agent,tribe,population,population,900,report_of_1867,*900,,,manual_transcription,,352,Tribes not under supervision of any agent,,1
+1868,population,105,UTAH,Eastern Shoshone,Eastern Shoshone,tribe,population,population,2000,,"2,000",,,manual_transcription,,352,Eastern Shoshones,Utahs and Utes,1
+1868,population,105,UTAH,Northwestern Shoshone,Northwestern Shoshone,tribe,population,population,1800,,"1,800",,,manual_transcription,,352,Northwestern Shoshones,do,1
+1868,population,105,UTAH,Western Shoshone,Western Shoshone,tribe,population,population,2000,,"2,000",,,manual_transcription,,352,Western Shoshones,do,1
+1868,population,105,UTAH,Goship and Weber Utes,Goship and Weber Utes,tribe,population,population,1750,,"1,750",,,manual_transcription,,352,Goship and Weber Utes,do,1
+1868,population,105,UTAH,Utahs,Utahs,tribe,population,population,15300,,"15,300",,,manual_transcription,,352,Utahs,do,1
+1868,population,105,UTAH,"Mixed Shoshone, Bannock, &c.","Mixed Shoshone, Bannock, &c.",tribe,population,population,2400,,"2,400",,,manual_transcription,,352,"Mixed Shoshones, Bannacks, &c.",do,1
+1868,population,105,NEVADA,Bannock,Bannock,tribe,population,population,1500,report_of_1867,"*1,500",,,manual_transcription,,352,Bannacks,Pi-Utes,1
+1868,population,105,NEVADA,Shoshone,Shoshone,tribe,population,population,2000,report_of_1867,"*2,000",,,manual_transcription,,352,Shoshones,do,1
+1868,population,105,NEVADA,Paiute,Paiute,tribe,population,population,4200,report_of_1867,"*4,200",,,manual_transcription,,352,Pi-Utes,do,1
+1868,population,105,NEVADA,Washoes,Washoes,tribe,population,population,500,report_of_1867,*500,,,manual_transcription,,352,Washoes,do,1
+1868,population,105,NEW MEXICO,Bosque Redondo,Navajo at reservation and Navajo at large,tribe,population,population,8000,,"8,000",,,manual_transcription,,352,Bosque Redondo,Navajoes at reservation and Navajoes at large,1
+1868,population,105,NEW MEXICO,Cimarron,Moache Utes,tribe,population,population,1418,,"1,418",,,manual_transcription,,352,Cimarron,Maquache Utes,1
+1868,population,105,NEW MEXICO,Abiquiu,Jicarilla Apache,tribe,population,population,878,,878,,,manual_transcription,,352,Abiquiu,Jicarilla Apaches,1
+1868,population,105,NEW MEXICO,Pueblo,Pueblo,tribe,population,population,7000,report_of_1867,"*7,000",,,manual_transcription,,352,Pueblos,Pueblos,1
+1868,population,105,NEW MEXICO,Mescalero Apache,Mescalero Apache,tribe,population,population,750,report_of_1867,*750,,,manual_transcription,,352,Mescalero Apaches,Mescalero Apaches,1
+1868,population,105,NEW MEXICO,Mescalero Apache,Captives held in peonage,tribe,population,population,2000,report_of_1867,"*2,000",,,manual_transcription,,352,Mescalero Apaches,Captives held in peonage,1
+1868,population,105,COLORADO,Denver,Grand River and Uintah Utes,tribe,population,population,2500,,"2,500",,,manual_transcription,,352,Denver,Grand River and Uintah Utes,1
+1868,population,105,COLORADO,Conejos,Tabequache Utes,tribe,population,population,2500,,"2,500",,,manual_transcription,,352,Conejos,Tabequache Utes,1
+1868,population,105,DAKOTA,Yankton,Yankton Sioux,tribe,population,population,2500,,"2,500",,,manual_transcription,,352,Yancton,Yancton Sioux,1
+1868,population,105,DAKOTA,Ponca,Ponca,tribe,population,population,979,,979,,,manual_transcription,,352,Ponca,Poncas,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Lower Brulé,tribe,population,population,1600,,"1,600",,,manual_transcription,,352,Upper Missouri Sioux,Lower Brulés,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Lower Yanktonai,tribe,population,population,2250,,"2,250",,,manual_transcription,,352,Upper Missouri Sioux,Lower Yanctonais,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Two Kettle Sioux,tribe,population,population,750,,750,,,manual_transcription,,352,Upper Missouri Sioux,Two Kettle Sioux,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Blackfeet,tribe,population,population,1200,,"1,200",,,manual_transcription,,352,Upper Missouri Sioux,Blackfeet,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Miniconjou,tribe,population,population,3060,,"3,060",,,manual_transcription,,352,Upper Missouri Sioux,Minneconjous,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Hunkpapa,tribe,population,population,3000,,"3,000",,,manual_transcription,,352,Upper Missouri Sioux,Uncpapas,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Oglala,tribe,population,population,3000,,"3,000",,,manual_transcription,,352,Upper Missouri Sioux,Ogallallas,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Upper Yanktonai,tribe,population,population,2400,,"2,400",,,manual_transcription,,352,Upper Missouri Sioux,Upper Yanctonais,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,Sans Arc,tribe,population,population,720,,720,,,manual_transcription,,352,Upper Missouri Sioux,Sans Arc,1
+1868,population,105,DAKOTA,Upper Missouri Sioux,"Wahpeton Sioux, &c.",tribe,population,population,1637,,"1,637",,,manual_transcription,,352,Upper Missouri Sioux,"Wahpeton Sioux, &c.",1
+1868,population,105,DAKOTA,Fort Berthold,Arickaree,tribe,population,population,1500,report_of_1867,"*1,500",,,manual_transcription,,352,Fort Berthold,Arickarees,1
+1868,population,105,DAKOTA,Fort Berthold,Gros Ventre,tribe,population,population,400,report_of_1867,*400,,,manual_transcription,,352,Fort Berthold,Gros Ventres,1
+1868,population,105,DAKOTA,Fort Berthold,Mandan,tribe,population,population,400,report_of_1867,*400,,,manual_transcription,,352,Fort Berthold,Mandans,1
+1868,population,105,DAKOTA,Fort Berthold,Assiniboine,tribe,population,population,2640,report_of_1867,"*2,640",,,manual_transcription,,352,Fort Berthold,Assinaboines,1
+1868,population,105,DAKOTA,Fort Berthold,Sisseton and other Sioux,tribe,population,population,3500,report_of_1867,"*3,500",,,manual_transcription,,352,Fort Berthold,Sissetons and other Sioux,1
+1868,population,105,MONTANA,Flathead,Flathead,tribe,population,population,500,,500,,,manual_transcription,,352,Flatheads,Flatheads,1
+1868,population,105,MONTANA,Flathead,Upper Pend d'Oreilles and Kootenays,tribe,population,population,1500,,"1,500",,,manual_transcription,,352,Flatheads,Upper Pend d'Oreilles and Kootenays,1
+1868,population,105,MONTANA,Blackfeet,Blackfeet,tribe,population,population,2980,,"2,980",,,manual_transcription,,352,Blackfeet,Blackfeet,1
+1868,population,105,MONTANA,Blackfeet,Piegan,tribe,population,population,4200,,"4,200",,,manual_transcription,,352,Blackfeet,Piegans,1
+1868,population,105,MONTANA,Blackfeet,Bloods,tribe,population,population,2380,,"2,380",,,manual_transcription,,352,Blackfeet,Bloods,1
+1868,population,105,MONTANA,Blackfeet,Gros Ventre,tribe,population,population,3000,,"3,000",,,manual_transcription,,352,Blackfeet,Gros Ventres,1
+1868,population,105,MONTANA,Blackfeet,River Crow,tribe,population,population,2500,,"2,500",,,manual_transcription,,353,Blackfeet,River Crows,1
+1868,population,105,MONTANA,Blackfeet,Mountain Crow,tribe,population,population,2500,,"2,500",,,manual_transcription,,353,Blackfeet,Mountain Crows,1
+1868,population,105,NORTHERN,Winnebago,Winnebago,tribe,population,population,1512,,"1,512",,,manual_transcription,,353,Winnebago,Winnebagoes,1
+1868,population,105,NORTHERN,Omaha,Omaha,tribe,population,population,1002,,"1,002",,,manual_transcription,,353,Omaha,Omahas,1
+1868,population,105,NORTHERN,Otoe,Ottoes and Missouria,tribe,population,population,471,,471,,,manual_transcription,,353,Ottoe,Ottoes and Missourias,1
+1868,population,105,NORTHERN,Pawnee,Pawnee,tribe,population,population,2831,,"2,831",,,manual_transcription,,353,Pawnee,Pawnees,1
+1868,population,105,NORTHERN,Great Nemaha,Sacs and Foxes of Missouri,tribe,population,population,82,,82,,,manual_transcription,,353,Great Nemaha,Sacs and Foxes of Missouri,1
+1868,population,105,NORTHERN,Great Nemaha,Iowas,tribe,population,population,246,,246,,,manual_transcription,,353,Great Nemaha,Iowas,1
+1868,population,105,NORTHERN,Upper Platte,Brulé and Oglala Sioux,tribe,population,population,7885,report_of_1867,"*7,885",,,manual_transcription,,353,Upper Platte,Brulé and Ogallallah Sioux,1
+1868,population,105,NORTHERN,Upper Platte,Cheyenne,tribe,population,population,1800,report_of_1867,"*1,800",,,manual_transcription,,353,Upper Platte,Cheyennes,1
+1868,population,105,NORTHERN,Upper Platte,Arapaho,tribe,population,population,750,report_of_1867,*750,,,manual_transcription,,353,Upper Platte,Arapahoes,1
+1868,population,105,NORTHERN,Upper Platte,Santee Sioux,tribe,population,population,1340,report_of_1867,"*1,340",,,manual_transcription,,353,Upper Platte,Santee Sioux,1
+1868,population,105,CENTRAL,Pottawatomie,Pottawatomie,tribe,population,population,1995,,"1,995",,,manual_transcription,,353,Pottawatomies,Pottawatomies,1
+1868,population,105,CENTRAL,Sacs and Foxes,Sacs and Foxes of the Mississippi,tribe,population,population,693,,693,,,manual_transcription,,353,Sacs and Foxes,Sacs and Foxes of the Mississippi,1
+1868,population,105,CENTRAL,Chippewa and Munsee,Chippewa and Christian,tribe,population,population,84,,84,,,manual_transcription,,353,Chippewas and Munsees,Chippewas and Christian,1
+1868,population,105,CENTRAL,Osage River Agency Indians,"Miamies, Piankeshaw, Kaskaskia, and Weas",tribe,population,population,284,,284,,,manual_transcription,,353,Osage River Agency Indians,"Miamies, Piankeshaws, Kaskaskias, and Weas",1
+1868,population,105,CENTRAL,Shawnee,Shawnee,tribe,population,population,649,,649,,,manual_transcription,,353,Shawnees,Shawnees,1
+1868,population,105,CENTRAL,Delaware,Delaware,tribe,population,population,1052,report_of_1867,"*1,052",,,manual_transcription,,353,Delawares,Delawares,1
+1868,population,105,CENTRAL,Neosho,Osage,tribe,population,population,3490,,"3,490",,,manual_transcription,,353,Neosho,Osages,1
+1868,population,105,CENTRAL,Neosho,Quapaw,tribe,population,population,281,,281,,,manual_transcription,,353,Neosho,Quapaws,1
+1868,population,105,CENTRAL,Neosho,Seneca and Shawnee,tribe,population,population,205,,205,,,manual_transcription,,353,Neosho,Senecas and Shawnees,1
+1868,population,105,CENTRAL,Neosho,Seneca,tribe,population,population,101,,101,,,manual_transcription,,353,Neosho,Senecas,1
+1868,population,105,CENTRAL,Kansas,Kansas or Kaws,tribe,population,population,539,,539,,,manual_transcription,,353,Kansas,Kansas or Kaws,1
+1868,population,105,CENTRAL,Kickapoo,Kickapoo,tribe,population,population,269,,269,,,manual_transcription,,353,Kickapoos,Kickapoos,1
+1868,population,105,CENTRAL,Ottawa,Ottawa,tribe,population,population,200,report_of_1867,*200,,,manual_transcription,,353,Ottowas,Ottowas,1
+1868,population,105,CENTRAL,Kiowa and Comanche,Kiowa and Comanche,tribe,population,population,4000,report_of_1867,"*4,000",,,manual_transcription,,353,Kiowas and Comanches,Kiowas and Comanches,1
+1868,population,105,CENTRAL,"Arapaho, Cheyenne, &c.","Arapaho, Cheyenne, and Apache",tribe,population,population,3600,report_of_1867,"*3,600",,,manual_transcription,,353,"Arapahoes, Cheyennes, &c.","Arapahoes, Cheyennes, and Apaches",1
+1868,population,105,SOUTHERN,Creek,Creeks,tribe,population,population,12294,report_of_1867,"*12,294",,,manual_transcription,,353,Creek,Creeks,1
+1868,population,105,SOUTHERN,Cherokee,Cherokee,tribe,population,population,14000,report_of_1867,"*14,000",,,manual_transcription,,353,Cherokee,Cherokees,1
+1868,population,105,SOUTHERN,Choctaw and Chickasaw,Choctaw,tribe,population,population,12500,report_of_1867,"*12,500",,,manual_transcription,,353,Choctaw and Chickasaw,Choctaws,1
+1868,population,105,SOUTHERN,Choctaw and Chickasaw,Chickasaw,tribe,population,population,4500,report_of_1867,"*4,500",,,manual_transcription,,353,Choctaw and Chickasaw,Chickasaws,1
+1868,population,105,SOUTHERN,Choctaw and Chickasaw,Seminole,tribe,population,population,1950,,"1,950",,,manual_transcription,,353,Choctaw and Chickasaw,Seminoles,1
+1868,population,105,SOUTHERN,Wichita,Wichita,tribe,population,population,280,,280,,,manual_transcription,,353,Wichita,Wichitas,1
+1868,population,105,SOUTHERN,Wichita,Keechie,tribe,population,population,123,,123,,,manual_transcription,,353,Wichita,Keechies,1
+1868,population,105,SOUTHERN,Wichita,Waco,tribe,population,population,135,,135,,,manual_transcription,,353,Wichita,Wacoes,1
+1868,population,105,SOUTHERN,Wichita,Tawaccara,tribe,population,population,157,,157,,,manual_transcription,,353,Wichita,Tawaccaras,1
+1868,population,105,SOUTHERN,Wichita,Caddoes and Ionies,tribe,population,population,480,,480,,,manual_transcription,,353,Wichita,Caddoes and Ionies,1
+1868,population,105,SOUTHERN,Wichita,Shawnee,tribe,population,population,650,,650,,,manual_transcription,,353,Wichita,Shawnees,1
+1868,population,105,SOUTHERN,Wichita,Delaware,tribe,population,population,76,,76,,,manual_transcription,,353,Wichita,Delawares,1
+1868,population,105,SOUTHERN,Wichita,Other Indians belonging to some of these tribes not at their agencies.,tribe,population,population,1000,,"1,000",,,manual_transcription,,353,Wichita,Other Indians belonging to some of these tribes not at their agencies.,1
+1868,population,105,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,population,population,400,,400,,,manual_transcription,,353,Green Bay,Stockbridges and Munsees,1
+1868,population,105,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,population,population,1218,,"1,218",,,manual_transcription,,353,Green Bay,Oneidas,1
+1868,population,105,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,population,population,1418,,"1,418",,,manual_transcription,,353,Green Bay,Menomonees,1
+1868,population,105,INDEPENDENT AGENCIES,Chippewa of the Mississippi,Mississippi bands,tribe,population,population,2166,,"2,166",,,manual_transcription,,353,Chippewas of the Mississippi,Mississippi bands,1
+1868,population,105,INDEPENDENT AGENCIES,Chippewa of the Mississippi,Pillager and Winnebagoshish,tribe,population,population,1899,,"1,899",,,manual_transcription,,353,Chippewas of the Mississippi,Pillager and Winnebagoshish,1
+1868,population,105,INDEPENDENT AGENCIES,Chippewa of the Mississippi,Red Lake bands,tribe,population,population,1183,,"1,183",,,manual_transcription,,353,Chippewas of the Mississippi,Red Lake bands,1
+1868,population,105,INDEPENDENT AGENCIES,Chippewa of the Mississippi,Pembina bands,tribe,population,population,931,,931,,,manual_transcription,,353,Chippewas of the Mississippi,Pembina bands,1
+1868,population,105,INDEPENDENT AGENCIES,Chippewa of Lake Superior,Various bands,tribe,population,population,4500,report_of_1867,"*4,500",,,manual_transcription,,353,Chippewas of Lake Superior,Various bands,1
+1868,population,105,INDEPENDENT AGENCIES,Wandering bands in Iowa,Sacs and Foxes,tribe,population,population,264,report_of_1867,*264,,,manual_transcription,,353,Wandering bands in Iowa,Sacs and Foxes,1
+1868,population,105,INDEPENDENT AGENCIES,Wandering bands in Wisconsin,Winnebago,tribe,population,population,700,report_of_1867,*700,,,manual_transcription,,353,Wandering bands in Wisconsin,Winnebagoes,1
+1868,population,105,INDEPENDENT AGENCIES,Wandering bands in Wisconsin,Pottawatomie,tribe,population,population,650,report_of_1867,*650,,,manual_transcription,,353,Wandering bands in Wisconsin,Pottawatomies,1
+1868,population,105,INDEPENDENT AGENCIES,Mackinac,Chippewa of Lake Superior,tribe,population,population,1060,,"1,060",,,manual_transcription,,353,Mackinac,Chippewas of Lake Superior,1
+1868,population,105,INDEPENDENT AGENCIES,Mackinac,Ottawa and Chippewa,tribe,population,population,5252,,"5,252",,,manual_transcription,,353,Mackinac,Ottawas and Chippewas,1
+1868,population,105,INDEPENDENT AGENCIES,Mackinac,Chippewa of Saginaw,tribe,population,population,1555,,"1,555",,,manual_transcription,,353,Mackinac,Chippewas of Saginaw,1
+1868,population,105,INDEPENDENT AGENCIES,Mackinac,Pottawatomie of Huron,tribe,population,population,232,,232,,,manual_transcription,,353,Mackinac,Pottawatomies of Huron,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Cattaraugus,tribe,population,population,1374,report_of_1867,"*1,374",,,manual_transcription,,353,New York,Cattaraugus,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Cayuga,tribe,population,population,159,report_of_1867,*159,,,manual_transcription,,353,New York,Cayugas,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Onondaga with Senacas,tribe,population,population,143,report_of_1867,*143,,,manual_transcription,,353,New York,Onondagas with Senacas,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Allegany,tribe,population,population,897,report_of_1867,*897,,,manual_transcription,,353,New York,Allegany,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Tonawanda,tribe,population,population,581,report_of_1867,*581,,,manual_transcription,,353,New York,Tonawandas,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Tuscarora,tribe,population,population,367,report_of_1867,*367,,,manual_transcription,,353,New York,Tuscaroras,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Oneida,tribe,population,population,192,report_of_1867,*192,,,manual_transcription,,353,New York,Oneidas,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Oneida with Onondaga,tribe,population,population,98,report_of_1867,*98,,,manual_transcription,,353,New York,Oneidas with Onondagas,1
+1868,population,105,INDEPENDENT AGENCIES,New York,Onondaga,tribe,population,population,325,report_of_1867,*325,,,manual_transcription,,353,New York,Onondagas,1
+1868,education,106,NORTHERN,,Winnebago,tribe,male,male,700,,700,,,manual_transcription,sex_sum_ok,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,female,female,812,,812,,,manual_transcription,sex_sum_ok,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,population,population,1512,,"1,512",,,manual_transcription,sex_sum_ok,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,wealth_individual_property,wealth_individual_property,24860,,"$24,860",,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,schools,schools,2,,2,,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,school_location,school_location,,,Winnebago agency,,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,scholars_male,scholars_male,175,,175,,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,scholars_female,scholars_female,70,,70,,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Winnebago,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,354,,Winnebagoes,1
+1868,education,106,NORTHERN,,Omaha,tribe,male,male,480,,480,,,manual_transcription,sex_sum_ok,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,female,female,522,,522,,,manual_transcription,sex_sum_ok,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,population,population,1002,,"1,002",,,manual_transcription,sex_sum_ok,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,wealth_individual_property,wealth_individual_property,60000,,"60,000",,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,scholars_male,scholars_male,30,,30,,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,scholars_female,scholars_female,30,,30,,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,denomination,denomination,,,O. S. Presbyterian,,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Omaha,tribe,missionaries,missionaries,,,"Rev. Jas. Wilson, Presbyterian.",,,manual_transcription,,354,,Omahas,1
+1868,education,106,NORTHERN,,Ottoes and Missouria,tribe,male,male,237,,237,,,manual_transcription,sex_sum_ok,354,,Ottoes and Missourias,1
+1868,education,106,NORTHERN,,Ottoes and Missouria,tribe,female,female,234,,234,,,manual_transcription,sex_sum_ok,354,,Ottoes and Missourias,1
+1868,education,106,NORTHERN,,Ottoes and Missouria,tribe,population,population,471,,471,,,manual_transcription,sex_sum_ok,354,,Ottoes and Missourias,1
+1868,education,106,NORTHERN,,Ottoes and Missouria,tribe,wealth_individual_property,wealth_individual_property,3000,,"3,000",,,manual_transcription,,354,,Ottoes and Missourias,1
+1868,education,106,NORTHERN,,Pawnee,tribe,male,male,1218,,"1,218",,,manual_transcription,sex_sum_ok,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,female,female,1613,,"1,613",,,manual_transcription,sex_sum_ok,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,population,population,2831,,"2,831",,,manual_transcription,sex_sum_ok,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,wealth_individual_property,wealth_individual_property,75000,,"75,000",,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,schools,schools,2,,2,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,school_location,school_location,,,Pawnee reserve,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,scholars_male,scholars_male,39,,39,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,scholars_female,scholars_female,26,,26,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Pawnee,tribe,denomination,denomination,,,Episcopal,,,manual_transcription,,354,,Pawnees,1
+1868,education,106,NORTHERN,,Sac and Foxes of Missouri,tribe,male,male,40,,40,,,manual_transcription,sex_sum_ok,354,,Sac and Foxes of Missouri,1
+1868,education,106,NORTHERN,,Sac and Foxes of Missouri,tribe,female,female,42,,42,,,manual_transcription,sex_sum_ok,354,,Sac and Foxes of Missouri,1
+1868,education,106,NORTHERN,,Sac and Foxes of Missouri,tribe,population,population,82,,82,,,manual_transcription,sex_sum_ok,354,,Sac and Foxes of Missouri,1
+1868,education,106,NORTHERN,,Sac and Foxes of Missouri,tribe,wealth_individual_property,wealth_individual_property,3000,,"3,000",,,manual_transcription,,354,,Sac and Foxes of Missouri,1
+1868,education,106,NORTHERN,,Iowas,tribe,male,male,121,,121,,,manual_transcription,sex_sum_ok,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,female,female,125,,125,,,manual_transcription,sex_sum_ok,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,population,population,246,,246,,,manual_transcription,sex_sum_ok,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,wealth_individual_property,wealth_individual_property,10500,,"10,500",,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,school_location,school_location,,,Gt. Nemaha agency,,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,scholars_male,scholars_male,37,,37,,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,scholars_female,scholars_female,33,,33,,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Iowas,tribe,missionaries,missionaries,,,"Rev. Blackburn, Methodist.",,,manual_transcription,,354,,Iowas,1
+1868,education,106,NORTHERN,,Brulé and Oglala Sioux,tribe,population,population,7885,,"7,885",,,manual_transcription,,354,,Brulé and Ogallalla Sioux,1
+1868,education,106,NORTHERN,,Cheyenne,tribe,population,population,1800,,"1,800",,,manual_transcription,,354,,Cheyennes,1
+1868,education,106,NORTHERN,,Arapaho,tribe,population,population,750,,750,,,manual_transcription,,354,,Arapahoes,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,male,male,597,,597,,,manual_transcription,sex_sum_mismatch(male+female=1394),354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,female,female,797,,797,,,manual_transcription,sex_sum_mismatch(male+female=1394),354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,population,population,1376,,"1,376",,,manual_transcription,sex_sum_mismatch(male+female=1394),354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,wealth_individual_property,wealth_individual_property,20400,,"20,400",,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,schools,schools,2,,2,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,scholars_male,scholars_male,166,,166,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,scholars_female,scholars_female,114,,114,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,teachers_male,teachers_male,3,,3,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,teachers_female,teachers_female,3,,3,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,denomination,denomination,,,A. B. C. F. M,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,religious_contributions_society,religious_contributions_society,1400,,"$1,400",,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,50,,$50,,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,NORTHERN,,Santee Sioux,tribe,missionaries,missionaries,,,"Rev. John P. Williamson, E. R. Pond, Mrs. Sarah J. Hopkins, Presbyterian. Saml. D. Hinman, Mrs. Mary E. Hinman, Miss Emily J. West, W. H. H. Ross, Prot. Episc'l.",,,manual_transcription,,354,,Santee Sioux,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,male,male,1002,,"1,002",,,manual_transcription,sex_sum_ok,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,female,female,993,,993,,,manual_transcription,sex_sum_ok,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,population,population,1995,,"1,995",,,manual_transcription,sex_sum_ok,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,wealth_individual_property,wealth_individual_property,219000,,"$219,000",,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,schools,schools,2,,2,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,school_location,school_location,,,St. Mary's,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,scholars_male,scholars_male,137,,137,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,scholars_female,scholars_female,93,,93,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,teachers_male,teachers_male,5,,5,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,teachers_female,teachers_female,7,,7,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Pottawatomie,tribe,denomination,denomination,,,Catholic and Baptist mission.,,,manual_transcription,,354,,Pottowatomies,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,male,male,318,,318,,,manual_transcription,sex_sum_ok,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,female,female,375,,375,,,manual_transcription,sex_sum_ok,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,population,population,693,*,693,,,manual_transcription,sex_sum_ok,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,wealth_individual_property,wealth_individual_property,29800,,"29,800",,,manual_transcription,,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,school_location,school_location,,,Sac and Fox agency,,,manual_transcription,,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,scholars_male,scholars_male,10,,10,,,manual_transcription,,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,scholars_female,scholars_female,3,,3,,,manual_transcription,,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Sac and Foxes of the Mississippi,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,354,,Sac and Foxes of the Mississippi*,1
+1868,education,106,CENTRAL,,Chippewa and Munsee,tribe,male,male,32,,32,,,manual_transcription,sex_sum_ok,354,,Chippewas and Munsees†,1
+1868,education,106,CENTRAL,,Chippewa and Munsee,tribe,female,female,52,,52,,,manual_transcription,sex_sum_ok,354,,Chippewas and Munsees†,1
+1868,education,106,CENTRAL,,Chippewa and Munsee,tribe,population,population,84,†,84,,,manual_transcription,sex_sum_ok,354,,Chippewas and Munsees†,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,male,male,98,,98,,,manual_transcription,sex_sum_ok,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,female,female,186,,186,,,manual_transcription,sex_sum_ok,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,population,population,284,,284,,,manual_transcription,sex_sum_ok,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,wealth_individual_property,wealth_individual_property,37150,,"37,150",,,manual_transcription,,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,school_location,school_location,,,Miamiville,,,manual_transcription,,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,scholars_male,scholars_male,18,,18,,,manual_transcription,,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,scholars_female,scholars_female,10,,10,,,manual_transcription,,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Osage River Agency Indians,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Osage River Agency Indians,1
+1868,education,106,CENTRAL,,Shawnee,tribe,male,male,320,,320,,,manual_transcription,sex_sum_ok,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,female,female,329,,329,,,manual_transcription,sex_sum_ok,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,population,population,649,,649,,,manual_transcription,sex_sum_ok,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,wealth_individual_property,wealth_individual_property,832197,,"832,197",,,manual_transcription,,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,school_location,school_location,,,Shawnee mission,,,manual_transcription,,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,scholars_male,scholars_male,39,,39,,,manual_transcription,,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,scholars_female,scholars_female,31,,31,,,manual_transcription,,354,,Shawnees,1
+1868,education,106,CENTRAL,,Shawnee,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Shawnees,1
+1868,education,106,CENTRAL,,Delaware,tribe,population,population,1052,,"1,052",,,manual_transcription,,354,,Delawares,1
+1868,education,106,CENTRAL,,Osage,tribe,male,male,1874,,"1,874",,,manual_transcription,sex_sum_ok,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,female,female,1616,,"1,616",,,manual_transcription,sex_sum_ok,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,population,population,3490,,"3,490",,,manual_transcription,sex_sum_ok,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,wealth_individual_property,wealth_individual_property,34445,,"34,445",,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,school_location,school_location,,,Kansas,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,scholars_male,scholars_male,35,,35,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,scholars_female,scholars_female,36,,36,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,denomination,denomination,,,Catholic,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Osage,tribe,missionaries,missionaries,,,3 Catholic missionaries.,,,manual_transcription,,354,,Osages,1
+1868,education,106,CENTRAL,,Quapaw,tribe,male,male,140,,140,,,manual_transcription,sex_sum_ok,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,female,female,141,,141,,,manual_transcription,sex_sum_ok,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,population,population,281,,281,,,manual_transcription,sex_sum_ok,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,wealth_individual_property,wealth_individual_property,15000,,"15,000",,,manual_transcription,,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,school_location,school_location,,,do,,,manual_transcription,,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,scholars_male,scholars_male,10,,10,,,manual_transcription,,354,,Quapaws,1
+1868,education,106,CENTRAL,,Quapaw,tribe,scholars_female,scholars_female,1,,1,,,manual_transcription,,354,,Quapaws,1
+1868,education,106,CENTRAL,,Seneca and Shawnee,tribe,male,male,101,,101,,,manual_transcription,sex_sum_ok,354,,Senecas and Shawnees,1
+1868,education,106,CENTRAL,,Seneca and Shawnee,tribe,female,female,104,,104,,,manual_transcription,sex_sum_ok,354,,Senecas and Shawnees,1
+1868,education,106,CENTRAL,,Seneca and Shawnee,tribe,population,population,205,,205,,,manual_transcription,sex_sum_ok,354,,Senecas and Shawnees,1
+1868,education,106,CENTRAL,,Seneca and Shawnee,tribe,wealth_individual_property,wealth_individual_property,11000,,"11,000",,,manual_transcription,,354,,Senecas and Shawnees,1
+1868,education,106,CENTRAL,,Seneca,tribe,male,male,46,,46,,,manual_transcription,sex_sum_ok,354,,Senecas,1
+1868,education,106,CENTRAL,,Seneca,tribe,female,female,55,,55,,,manual_transcription,sex_sum_ok,354,,Senecas,1
+1868,education,106,CENTRAL,,Seneca,tribe,population,population,101,,101,,,manual_transcription,sex_sum_ok,354,,Senecas,1
+1868,education,106,CENTRAL,,Seneca,tribe,wealth_individual_property,wealth_individual_property,7000,,"7,000",,,manual_transcription,,354,,Senecas,1
+1868,education,106,CENTRAL,,Kansas,tribe,male,male,275,,275,,,manual_transcription,sex_sum_ok,354,,Kansas,1
+1868,education,106,CENTRAL,,Kansas,tribe,female,female,264,,264,,,manual_transcription,sex_sum_ok,354,,Kansas,1
+1868,education,106,CENTRAL,,Kansas,tribe,population,population,539,,539,,,manual_transcription,sex_sum_ok,354,,Kansas,1
+1868,education,106,CENTRAL,,Kansas,tribe,wealth_individual_property,wealth_individual_property,8000,,"8,000",,,manual_transcription,,354,,Kansas,1
+1868,education,106,CENTRAL,,Kansas,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Kansas,1
+1868,education,106,CENTRAL,,Kansas,tribe,scholars_male,scholars_male,48,,48,,,manual_transcription,,354,,Kansas,1
+1868,education,106,CENTRAL,,Kansas,tribe,scholars_female,scholars_female,33,,33,,,manual_transcription,,354,,Kansas,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,male,male,144,,144,,,manual_transcription,sex_sum_ok,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,female,female,125,,125,,,manual_transcription,sex_sum_ok,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,population,population,269,‡,269,,,manual_transcription,sex_sum_ok,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,wealth_individual_property,wealth_individual_property,31489,,"31,489",,,manual_transcription,,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,schools,schools,1,,1,,,manual_transcription,,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,school_location,school_location,,,"Near Kennebec, in charge of gov't.",,,manual_transcription,,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,scholars_male,scholars_male,13,,13,,,manual_transcription,,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,scholars_female,scholars_female,8,,8,,,manual_transcription,,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Kickapoo,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,354,,Kickapoos‡,1
+1868,education,106,CENTRAL,,Ottawa,tribe,population,population,200,†,200,,,manual_transcription,,354,,Ottowas†,1
+1868,education,106,CENTRAL,,Kiowa and Comanche,tribe,population,population,4000,†,"4,000",,,manual_transcription,,354,,Kiowas and Comanches†,1
+1868,education,106,CENTRAL,,Arapaho,tribe,population,population,2800,†,"2,800",,,manual_transcription,,354,,Arapahoes†,1
+1868,education,106,CENTRAL,,Apache,tribe,population,population,800,†,800,,,manual_transcription,,354,,Apaches†,1
+1868,education,106,SOUTHERN,,Creeks,tribe,male,male,5908,,"5,908",,,manual_transcription,sex_sum_ok,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,female,female,6095,,"6,095",,,manual_transcription,sex_sum_ok,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,population,population,12003,,"12,003",,,manual_transcription,sex_sum_ok,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,wealth_individual_property,wealth_individual_property,1200000,,"$1,200,000",,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,schools,schools,27,,27,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,school_location,school_location,,,Common schools,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,scholars_male,scholars_male,300,,300,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,scholars_female,scholars_female,340,,340,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,teachers_male,teachers_male,10,,10,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks,tribe,teachers_female,teachers_female,17,,17,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,schools,schools,2,,2,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,school_location,school_location,,,Mission schools,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,scholars_male,scholars_male,45,,45,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,teachers_female,teachers_female,4,,4,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,denomination,denomination,,,Presbyterian and Methodist.,,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,religious_contributions_society,religious_contributions_society,2000,,"$2,000",,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Creeks (mission schools),tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,6000,,"$6,000",,,manual_transcription,,355,,Creeks,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,population,population,14000,§,"14,000",,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,schools,schools,32,,32,,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,school_location,school_location,,,Common schools,,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,scholars_male,scholars_male,734,,734,,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,scholars_female,scholars_female,720,,720,,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,teachers_male,teachers_male,16,,16,,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Cherokee,tribe,teachers_female,teachers_female,16,,16,,,manual_transcription,,355,,Cherokees §,1
+1868,education,106,SOUTHERN,,Choctaw,tribe,population,population,12500,†,"12,500",,,manual_transcription,,355,,Choctaws†,1
+1868,education,106,SOUTHERN,,Chickasaw,tribe,population,population,4500,†,"4,500",,,manual_transcription,,355,,Chickasaws†,1
+1868,education,106,SOUTHERN,,Seminole,tribe,male,male,900,,900,,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,female,female,1000,,"1,000",,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,population,population,1950,,"1,950",,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,wealth_individual_property,wealth_individual_property,50000,,"50,000",,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,schools,schools,4,,4,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,school_location,school_location,,,Seminole reservat'n,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,scholars_male,scholars_male,60,,60,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,scholars_female,scholars_female,57,,57,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,denomination,denomination,,,Presbyterian,,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Seminole,tribe,missionaries,missionaries,,,"Rev. I. R. Ramsey, Presbyterian.",,,manual_transcription,,355,,Seminoles,1
+1868,education,106,SOUTHERN,,Wichita,tribe,male,male,127,,127,,,manual_transcription,sex_sum_ok,355,,Wichitas,1
+1868,education,106,SOUTHERN,,Wichita,tribe,female,female,153,,153,,,manual_transcription,sex_sum_ok,355,,Wichitas,1
+1868,education,106,SOUTHERN,,Wichita,tribe,population,population,280,,280,,,manual_transcription,sex_sum_ok,355,,Wichitas,1
+1868,education,106,SOUTHERN,,Keechie,tribe,male,male,56,,56,,,manual_transcription,sex_sum_ok,355,,Keechies,1
+1868,education,106,SOUTHERN,,Keechie,tribe,female,female,67,,67,,,manual_transcription,sex_sum_ok,355,,Keechies,1
+1868,education,106,SOUTHERN,,Keechie,tribe,population,population,123,,123,,,manual_transcription,sex_sum_ok,355,,Keechies,1
+1868,education,106,SOUTHERN,,Waco,tribe,male,male,61,,61,,,manual_transcription,sex_sum_ok,355,,Wacoes,1
+1868,education,106,SOUTHERN,,Waco,tribe,female,female,74,,74,,,manual_transcription,sex_sum_ok,355,,Wacoes,1
+1868,education,106,SOUTHERN,,Waco,tribe,population,population,135,,135,,,manual_transcription,sex_sum_ok,355,,Wacoes,1
+1868,education,106,SOUTHERN,,Tawaccara,tribe,male,male,72,,72,,,manual_transcription,sex_sum_ok,355,,Towaccaras,1
+1868,education,106,SOUTHERN,,Tawaccara,tribe,female,female,85,,85,,,manual_transcription,sex_sum_ok,355,,Towaccaras,1
+1868,education,106,SOUTHERN,,Tawaccara,tribe,population,population,157,,157,,,manual_transcription,sex_sum_ok,355,,Towaccaras,1
+1868,education,106,SOUTHERN,,Caddoes and Ionies,tribe,male,male,216,,216,,,manual_transcription,sex_sum_ok,355,,Caddoes and Ionies,1
+1868,education,106,SOUTHERN,,Caddoes and Ionies,tribe,female,female,264,,264,,,manual_transcription,sex_sum_ok,355,,Caddoes and Ionies,1
+1868,education,106,SOUTHERN,,Caddoes and Ionies,tribe,population,population,480,,480,,,manual_transcription,sex_sum_ok,355,,Caddoes and Ionies,1
+1868,education,106,SOUTHERN,,Shawnee,tribe,male,male,307,,307,,,manual_transcription,sex_sum_ok,355,,Shawnees,1
+1868,education,106,SOUTHERN,,Shawnee,tribe,female,female,343,,343,,,manual_transcription,sex_sum_ok,355,,Shawnees,1
+1868,education,106,SOUTHERN,,Shawnee,tribe,population,population,650,,650,,,manual_transcription,sex_sum_ok,355,,Shawnees,1
+1868,education,106,SOUTHERN,,Delaware,tribe,male,male,34,,34,,,manual_transcription,sex_sum_ok,355,,Delawares,1
+1868,education,106,SOUTHERN,,Delaware,tribe,female,female,42,,42,,,manual_transcription,sex_sum_ok,355,,Delawares,1
+1868,education,106,SOUTHERN,,Delaware,tribe,population,population,76,,76,,,manual_transcription,sex_sum_ok,355,,Delawares,1
+1868,education,106,SOUTHERN,,Indians belonging to some of these tribes and not at their agencies,tribe,population,population,1000,†,"1,000",,,manual_transcription,,355,,Indians belonging to some of these tribes and not at their agencies†,1
+1868,education,106,NEW MEXICO,,Navajo,tribe,population,population,8000,,"8,000",,,manual_transcription,,355,,Navajo,1
+1868,education,106,NEW MEXICO,,Navajo,tribe,wealth_individual_property,wealth_individual_property,35931,,"$35,931",,,manual_transcription,,355,,Navajo,1
+1868,education,106,NEW MEXICO,,Moache Utes,tribe,male,male,239,,239,,,manual_transcription,sex_sum_mismatch(male+female=550),355,,Mouache Utes,1
+1868,education,106,NEW MEXICO,,Moache Utes,tribe,female,female,311,,311,,,manual_transcription,sex_sum_mismatch(male+female=550),355,,Mouache Utes,1
+1868,education,106,NEW MEXICO,,Moache Utes,tribe,population,population,540,,540,,,manual_transcription,sex_sum_mismatch(male+female=550),355,,Mouache Utes,1
+1868,education,106,NEW MEXICO,,Moache Utes,tribe,wealth_individual_property,wealth_individual_property,18135,,"18,135",,,manual_transcription,,355,,Mouache Utes,1
+1868,education,106,NEW MEXICO,,Jicarilla Apache,tribe,male,male,441,,441,,,manual_transcription,sex_sum_ok,355,,Jicarilla Apaches,1
+1868,education,106,NEW MEXICO,,Jicarilla Apache,tribe,female,female,437,,437,,,manual_transcription,sex_sum_ok,355,,Jicarilla Apaches,1
+1868,education,106,NEW MEXICO,,Jicarilla Apache,tribe,population,population,878,,878,,,manual_transcription,sex_sum_ok,355,,Jicarilla Apaches,1
+1868,education,106,NEW MEXICO,,Jicarilla Apache,tribe,wealth_individual_property,wealth_individual_property,16965,,"16,965",,,manual_transcription,,355,,Jicarilla Apaches,1
+1868,education,106,NEW MEXICO,,Capote Utes,tribe,population,population,373,,373,,,manual_transcription,,355,,Capote Utes,1
+1868,education,106,NEW MEXICO,,Weeminuche Utes,tribe,population,population,508,,508,,,manual_transcription,,355,,Wemenuche Utes,1
+1868,education,106,NEW MEXICO,,Pueblo,tribe,population,population,7000,†,"7,000",,,manual_transcription,,355,,Pueblos†,1
+1868,education,106,NEW MEXICO,,Mescalero Apache and Mimbres,tribe,population,population,750,†,750,,,manual_transcription,,355,,Mescalero Apaches and Mimbres†,1
+1868,education,106,NEW MEXICO,,Captives in peonage,tribe,population,population,2000,†,"2,000",,,manual_transcription,,355,,Captives in peonage†,1
+1868,education,106,COLORADO,,Tabequache Utes† and Grand River Uintah Utes,tribe,male,male,2500,,"2,500",,,manual_transcription,sex_sum_ok,355,,Tabequache Utes† and Grand River Uintah Utes†,1
+1868,education,106,COLORADO,,Tabequache Utes† and Grand River Uintah Utes,tribe,female,female,2500,,"2,500",,,manual_transcription,sex_sum_ok,355,,Tabequache Utes† and Grand River Uintah Utes†,1
+1868,education,106,COLORADO,,Tabequache Utes† and Grand River Uintah Utes,tribe,population,population,5000,††,"5,000",,,manual_transcription,sex_sum_ok,355,,Tabequache Utes† and Grand River Uintah Utes†,1
+1868,education,106,DAKOTA,,Lower Brulé Sioux,tribe,male,male,800,,800,,,manual_transcription,sex_sum_ok,356,,Lower Brulé Sioux*,1
+1868,education,106,DAKOTA,,Lower Brulé Sioux,tribe,female,female,800,,800,,,manual_transcription,sex_sum_ok,356,,Lower Brulé Sioux*,1
+1868,education,106,DAKOTA,,Lower Brulé Sioux,tribe,population,population,1600,*,"1,600",,,manual_transcription,sex_sum_ok,356,,Lower Brulé Sioux*,1
+1868,education,106,DAKOTA,,Lower Yanktonai Sioux,tribe,male,male,1125,,"1,125",,,manual_transcription,sex_sum_ok,356,,Lower Yanctonais Sioux*,1
+1868,education,106,DAKOTA,,Lower Yanktonai Sioux,tribe,female,female,1125,,"1,125",,,manual_transcription,sex_sum_ok,356,,Lower Yanctonais Sioux*,1
+1868,education,106,DAKOTA,,Lower Yanktonai Sioux,tribe,population,population,2250,*,"2,250",,,manual_transcription,sex_sum_ok,356,,Lower Yanctonais Sioux*,1
+1868,education,106,DAKOTA,,Two Kettle Sioux,tribe,male,male,375,,375,,,manual_transcription,sex_sum_ok,356,,Two-Kettle Sioux*,1
+1868,education,106,DAKOTA,,Two Kettle Sioux,tribe,female,female,375,,375,,,manual_transcription,sex_sum_ok,356,,Two-Kettle Sioux*,1
+1868,education,106,DAKOTA,,Two Kettle Sioux,tribe,population,population,750,*,750,,,manual_transcription,sex_sum_ok,356,,Two-Kettle Sioux*,1
+1868,education,106,DAKOTA,,Blackfeet Sioux,tribe,male,male,600,,600,,,manual_transcription,sex_sum_ok,356,,Blackfeet Sioux*,1
+1868,education,106,DAKOTA,,Blackfeet Sioux,tribe,female,female,600,,600,,,manual_transcription,sex_sum_ok,356,,Blackfeet Sioux*,1
+1868,education,106,DAKOTA,,Blackfeet Sioux,tribe,population,population,1200,*,"1,200",,,manual_transcription,sex_sum_ok,356,,Blackfeet Sioux*,1
+1868,education,106,DAKOTA,,Miniconjou Sioux,tribe,male,male,1530,,"1,530",,,manual_transcription,sex_sum_ok,356,,Minneconjou Sioux*,1
+1868,education,106,DAKOTA,,Miniconjou Sioux,tribe,female,female,1530,,"1,530",,,manual_transcription,sex_sum_ok,356,,Minneconjou Sioux*,1
+1868,education,106,DAKOTA,,Miniconjou Sioux,tribe,population,population,3060,*,"3,060",,,manual_transcription,sex_sum_ok,356,,Minneconjou Sioux*,1
+1868,education,106,DAKOTA,,Sans Arc Sioux,tribe,male,male,360,,360,,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,356,,Sans Arc Sioux*,1
+1868,education,106,DAKOTA,,Sans Arc Sioux,tribe,female,female,366,,366,,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,356,,Sans Arc Sioux*,1
+1868,education,106,DAKOTA,,Sans Arc Sioux,tribe,population,population,720,*,720,,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,356,,Sans Arc Sioux*,1
+1868,education,106,DAKOTA,,Upper Yanktonai Sioux,tribe,male,male,1200,,"1,200",,,manual_transcription,sex_sum_ok,356,,Upper Yanctonais Sioux*,1
+1868,education,106,DAKOTA,,Upper Yanktonai Sioux,tribe,female,female,1200,,"1,200",,,manual_transcription,sex_sum_ok,356,,Upper Yanctonais Sioux*,1
+1868,education,106,DAKOTA,,Upper Yanktonai Sioux,tribe,population,population,2400,*,"2,400",,,manual_transcription,sex_sum_ok,356,,Upper Yanctonais Sioux*,1
+1868,education,106,DAKOTA,,Ponca Sioux,tribe,male,male,490,,490,,,manual_transcription,sex_sum_ok,356,,Ponca Sioux*,1
+1868,education,106,DAKOTA,,Ponca Sioux,tribe,female,female,487,,487,,,manual_transcription,sex_sum_ok,356,,Ponca Sioux*,1
+1868,education,106,DAKOTA,,Ponca Sioux,tribe,population,population,977,*,977,,,manual_transcription,sex_sum_ok,356,,Ponca Sioux*,1
+1868,education,106,DAKOTA,,Hunkpapa Sioux,tribe,male,male,1500,,"1,500",,,manual_transcription,sex_sum_ok,356,,Oncpapas Sioux*,1
+1868,education,106,DAKOTA,,Hunkpapa Sioux,tribe,female,female,1500,,"1,500",,,manual_transcription,sex_sum_ok,356,,Oncpapas Sioux*,1
+1868,education,106,DAKOTA,,Hunkpapa Sioux,tribe,population,population,3000,*,"3,000",,,manual_transcription,sex_sum_ok,356,,Oncpapas Sioux*,1
+1868,education,106,DAKOTA,,Oglala Sioux,tribe,male,male,1500,,"1,500",,,manual_transcription,sex_sum_ok,356,,Ogallalla Sioux*,1
+1868,education,106,DAKOTA,,Oglala Sioux,tribe,female,female,1500,,"1,500",,,manual_transcription,sex_sum_ok,356,,Ogallalla Sioux*,1
+1868,education,106,DAKOTA,,Oglala Sioux,tribe,population,population,3000,*,"3,000",,,manual_transcription,sex_sum_ok,356,,Ogallalla Sioux*,1
+1868,education,106,DAKOTA,,Yankton Sioux,tribe,male,male,1204,,"1,204",,,manual_transcription,sex_sum_ok,356,,Yancton Sioux*,1
+1868,education,106,DAKOTA,,Yankton Sioux,tribe,female,female,1296,,"1,296",,,manual_transcription,sex_sum_ok,356,,Yancton Sioux*,1
+1868,education,106,DAKOTA,,Yankton Sioux,tribe,population,population,2500,*,"2,500",,,manual_transcription,sex_sum_ok,356,,Yancton Sioux*,1
+1868,education,106,DAKOTA,,Wahpeton and Sisseton Sioux,tribe,population,population,1637,†,"1,637",,,manual_transcription,,356,,Wahpeton and Sisseton Sioux†,1
+1868,education,106,DAKOTA,,Arickaree,tribe,population,population,1500,‡,"1,500",,,manual_transcription,,356,,Arickarees‡,1
+1868,education,106,DAKOTA,,Gros Ventre,tribe,population,population,400,‡,400,,,manual_transcription,,356,,Gros Ventres‡,1
+1868,education,106,DAKOTA,,Mandan,tribe,population,population,400,‡,400,,,manual_transcription,,356,,Mandans‡,1
+1868,education,106,DAKOTA,,Assiniboine,tribe,population,population,2640,‡,"2,640",,,manual_transcription,,356,,Assinaboines‡,1
+1868,education,106,IDAHO,,Nez Percé,tribe,population,population,3000,‡,"3,000",,,manual_transcription,,356,,Nez Percés‡,1
+1868,education,106,IDAHO,,Cœur de Alenes,tribe,population,population,700,‡,700,,,manual_transcription,,356,,Cœur de Alenes‡,1
+1868,education,106,IDAHO,,Boise and Bruneau Shoshone,tribe,population,population,400,‡,400,,,manual_transcription,,356,,Boise and Bruneau Shoshones‡,1
+1868,education,106,IDAHO,,Kammas and Prairie Shoshone,tribe,population,population,2000,‡,"2,000",,,manual_transcription,,356,,Kammas and Prairie Shoshones‡,1
+1868,education,106,MONTANA,,Flathead,tribe,population,population,500,,300,"corrected: Printed 300; table 105 and this table's printed Montana total (19,560) both imply 500",,manual_transcription,,356,,Flatheads,1
+1868,education,106,MONTANA,,Upper Pend d'Oreilles and Kootenays,tribe,population,population,1500,,"1,500",,,manual_transcription,,356,,Upper Pend d'Oreilles and Kootenays,1
+1868,education,106,MONTANA,,Blackfeet,tribe,population,population,2980,,"2,980",,,manual_transcription,,356,,Blackfeet,1
+1868,education,106,MONTANA,,Piegan,tribe,population,population,4200,,"4,200",,,manual_transcription,,357,,Piegans,1
+1868,education,106,MONTANA,,Bloods,tribe,population,population,2380,,"2,380",,,manual_transcription,,357,,Bloods,1
+1868,education,106,MONTANA,,Gros Ventre,tribe,population,population,3000,,"3,000",,,manual_transcription,,357,,Gros Ventres,1
+1868,education,106,MONTANA,,"Crow, River and Mountain",tribe,population,population,5000,,"5,000",,,manual_transcription,,357,,"Crows, River and Mountain",1
+1868,education,106,WASHINGTON,,Yakama,tribe,male,male,1400,,"1,400",,,manual_transcription,sex_sum_ok,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,female,female,2000,,"2,000",,,manual_transcription,sex_sum_ok,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,population,population,3400,,"3,400",,,manual_transcription,sex_sum_ok,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,wealth_individual_property,wealth_individual_property,200,,$200,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,schools,schools,2,,2,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,school_location,school_location,,,Fort Simcoe,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,scholars_male,scholars_male,20,,20,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,denomination,denomination,,,Methodist,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,religious_contributions_society,religious_contributions_society,200,,200,,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Yakama,tribe,missionaries,missionaries,,,"J. H. Wilbur, M. E. ch.",,,manual_transcription,,357,,Yakamas,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,male,male,75,,75,,,manual_transcription,sex_sum_ok,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,female,female,85,,85,,,manual_transcription,sex_sum_ok,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,population,population,160,,160,,,manual_transcription,sex_sum_ok,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,wealth_individual_property,wealth_individual_property,3000,,"3,000",,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,school_location,school_location,,,Quinaielt agency,,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,scholars_male,scholars_male,16,,16,,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,scholars_female,scholars_female,4,,4,,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Quinaielt,tribe,denomination,denomination,,,do,,,manual_transcription,,357,,Quinaielts,1
+1868,education,106,WASHINGTON,,Queet,tribe,male,male,40,,40,,,manual_transcription,sex_sum_ok,357,,Queets,1
+1868,education,106,WASHINGTON,,Queet,tribe,female,female,45,,45,,,manual_transcription,sex_sum_ok,357,,Queets,1
+1868,education,106,WASHINGTON,,Queet,tribe,population,population,85,,85,,,manual_transcription,sex_sum_ok,357,,Queets,1
+1868,education,106,WASHINGTON,,Queet,tribe,wealth_individual_property,wealth_individual_property,1000,,"1,000",,,manual_transcription,,357,,Queets,1
+1868,education,106,WASHINGTON,,Hohs,tribe,male,male,40,,40,,,manual_transcription,sex_sum_ok,357,,Hohs,1
+1868,education,106,WASHINGTON,,Hohs,tribe,female,female,45,,45,,,manual_transcription,sex_sum_ok,357,,Hohs,1
+1868,education,106,WASHINGTON,,Hohs,tribe,population,population,85,,85,,,manual_transcription,sex_sum_ok,357,,Hohs,1
+1868,education,106,WASHINGTON,,Hohs,tribe,wealth_individual_property,wealth_individual_property,1000,,"1,000",,,manual_transcription,,357,,Hohs,1
+1868,education,106,WASHINGTON,,Quillehute,tribe,male,male,160,,160,,,manual_transcription,sex_sum_ok,357,,Quillehutes,1
+1868,education,106,WASHINGTON,,Quillehute,tribe,female,female,160,,160,,,manual_transcription,sex_sum_ok,357,,Quillehutes,1
+1868,education,106,WASHINGTON,,Quillehute,tribe,population,population,320,,320,,,manual_transcription,sex_sum_ok,357,,Quillehutes,1
+1868,education,106,WASHINGTON,,Quillehute,tribe,wealth_individual_property,wealth_individual_property,5000,,"5,000",,,manual_transcription,,357,,Quillehutes,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,male,male,400,,400,,,manual_transcription,sex_sum_ok,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,female,female,200,,200,,,manual_transcription,sex_sum_ok,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,population,population,600,,600,,,manual_transcription,sex_sum_ok,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,wealth_individual_property,wealth_individual_property,53000,,"53,000",,,manual_transcription,,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,schools,schools,1,,1,,,manual_transcription,,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,school_location,school_location,,,Skokoma reserve,,,manual_transcription,,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,scholars_male,scholars_male,16,,16,,,manual_transcription,,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,scholars_female,scholars_female,4,,4,,,manual_transcription,,357,,Sklallams,1
+1868,education,106,WASHINGTON,,S'Klallam,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,357,,Sklallams,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,male,male,50,,50,,,manual_transcription,sex_sum_ok,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,female,female,50,,50,,,manual_transcription,sex_sum_ok,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,population,population,100,,100,,,manual_transcription,sex_sum_ok,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,wealth_individual_property,wealth_individual_property,7500,,"7,500",,,manual_transcription,,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,schools,schools,1,,1,,,manual_transcription,,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,school_location,school_location,,,Skokoma reserve,,,manual_transcription,,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Tonawanda,tribe,scholars_male,scholars_male,3,,3,,,manual_transcription,,357,,Tonanda,1
+1868,education,106,WASHINGTON,,Chemakum,tribe,male,male,100,,100,,,manual_transcription,,357,,Chemakum,1
+1868,education,106,WASHINGTON,,Chemakum,tribe,population,population,100,,100,,,manual_transcription,,357,,Chemakum,1
+1868,education,106,WASHINGTON,,Chemakum,tribe,wealth_individual_property,wealth_individual_property,10000,,"10,000",,,manual_transcription,,357,,Chemakum,1
+1868,education,106,WASHINGTON,,S'Kokomish,tribe,male,male,100,,100,,,manual_transcription,sex_sum_ok,357,,Skokomish,1
+1868,education,106,WASHINGTON,,S'Kokomish,tribe,female,female,100,,100,,,manual_transcription,sex_sum_ok,357,,Skokomish,1
+1868,education,106,WASHINGTON,,S'Kokomish,tribe,population,population,200,,200,,,manual_transcription,sex_sum_ok,357,,Skokomish,1
+1868,education,106,WASHINGTON,,S'Kokomish,tribe,wealth_individual_property,wealth_individual_property,25000,,"25,000",,,manual_transcription,,357,,Skokomish,1
+1868,education,106,WASHINGTON,,Makah,tribe,male,male,340,,340,,,manual_transcription,sex_sum_ok,357,,Makahs,1
+1868,education,106,WASHINGTON,,Makah,tribe,female,female,345,,345,,,manual_transcription,sex_sum_ok,357,,Makahs,1
+1868,education,106,WASHINGTON,,Makah,tribe,population,population,685,,685,,,manual_transcription,sex_sum_ok,357,,Makahs,1
+1868,education,106,WASHINGTON,,Makah,tribe,wealth_individual_property,wealth_individual_property,46000,,"46,000",,,manual_transcription,,357,,Makahs,1
+1868,education,106,WASHINGTON,,Puyallup,tribe,population,population,550,,550,,,manual_transcription,,357,,Puyallups,1
+1868,education,106,WASHINGTON,,Puyallup,tribe,wealth_individual_property,wealth_individual_property,6000,,"6,000",,,manual_transcription,,357,,Puyallups,1
+1868,education,106,WASHINGTON,,"Colville, Spokane, Pend d'Oreilles",tribe,population,population,3000,‡,"3,000",,,manual_transcription,,357,,"Colville, Spokane, Pend d'Oreilles‡",1
+1868,education,106,CALIFORNIA,,Round Valley,tribe,male,male,464,,464,,,manual_transcription,sex_sum_ok,357,,Round Valley,1
+1868,education,106,CALIFORNIA,,Round Valley,tribe,female,female,511,,511,,,manual_transcription,sex_sum_ok,357,,Round Valley,1
+1868,education,106,CALIFORNIA,,Round Valley,tribe,population,population,975,,975,,,manual_transcription,sex_sum_ok,357,,Round Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,male,male,375,,375,,,manual_transcription,sex_sum_ok,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,female,female,350,,350,,,manual_transcription,sex_sum_ok,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,population,population,725,,725,,,manual_transcription,sex_sum_ok,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,schools,schools,1,,1,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,school_location,school_location,,,Hoopa valley,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,scholars_male,scholars_male,13,,13,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,denomination,denomination,,,Congregational,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Hoopa Valley,tribe,religious_contributions_society,religious_contributions_society,,,Unk'n.,,,manual_transcription,,357,,Hoopa Valley,1
+1868,education,106,CALIFORNIA,,Smith River,tribe,male,male,174,,174,,,manual_transcription,sex_sum_ok,357,,Smith River§,1
+1868,education,106,CALIFORNIA,,Smith River,tribe,female,female,200,,200,,,manual_transcription,sex_sum_ok,357,,Smith River§,1
+1868,education,106,CALIFORNIA,,Smith River,tribe,population,population,374,§,374,,,manual_transcription,sex_sum_ok,357,,Smith River§,1
+1868,education,106,CALIFORNIA,,Smith River,tribe,wealth_individual_property,wealth_individual_property,1500,,"1,500",,,manual_transcription,,357,,Smith River§,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,male,male,245,,245,,,manual_transcription,sex_sum_ok,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,female,female,306,,306,,,manual_transcription,sex_sum_ok,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,population,population,551,‖,551,,,manual_transcription,sex_sum_ok,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,wealth_individual_property,wealth_individual_property,1225,,"1,225",,,manual_transcription,,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,schools,schools,1,,1,,,manual_transcription,,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,school_location,school_location,,,Agent's residence,,,manual_transcription,,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,scholars_female,scholars_female,25,,25,,,manual_transcription,,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Tule River,tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,357,,Tule River‖,1
+1868,education,106,CALIFORNIA,,Mission Indians,tribe,population,population,3300,‡,"3,300",,,manual_transcription,,357,,Mission Indians‡,1
+1868,education,106,CALIFORNIA,,Coahuila,tribe,population,population,4400,‡,"4,400",,,manual_transcription,,357,,Coahuilas‡,1
+1868,education,106,CALIFORNIA,,King's River,tribe,population,population,14900,‡,"14,900",,,manual_transcription,,357,,King's River‡,1
+1868,education,106,OREGON,,Umatilla,tribe,male,male,363,,363,,,manual_transcription,sex_sum_ok,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,female,female,484,,484,,,manual_transcription,sex_sum_ok,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,population,population,847,,847,,,manual_transcription,sex_sum_ok,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,wealth_individual_property,wealth_individual_property,212000,,"212,000",,,manual_transcription,,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,schools,schools,1,,1,,,manual_transcription,,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,scholars_male,scholars_male,11,,11,,,manual_transcription,,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,357,,Umatilla,1
+1868,education,106,OREGON,,Umatilla,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,357,,Umatilla,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,male,male,426,,426,,,manual_transcription,sex_sum_ok,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,female,female,549,,549,,,manual_transcription,sex_sum_ok,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,population,population,975,,975,,,manual_transcription,sex_sum_ok,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,wealth_individual_property,wealth_individual_property,86242,,"86,242",,,manual_transcription,,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,schools,schools,1,,1,,,manual_transcription,,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,scholars_male,scholars_male,18,,18,,,manual_transcription,,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,scholars_female,scholars_female,9,,9,,,manual_transcription,,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Warm Springs Reserve,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,357,,Warm Springs reserve,1
+1868,education,106,OREGON,,Grande Ronde Reserve,tribe,male,male,709,,709,,,manual_transcription,sex_sum_ok,357,,Grande Ronde reserve‡,1
+1868,education,106,OREGON,,Grande Ronde Reserve,tribe,female,female,698,,698,,,manual_transcription,sex_sum_ok,357,,Grande Ronde reserve‡,1
+1868,education,106,OREGON,,Grande Ronde Reserve,tribe,population,population,1407,‡,"1,407",,,manual_transcription,sex_sum_ok,357,,Grande Ronde reserve‡,1
+1868,education,106,OREGON,,Alsea Agency,tribe,population,population,525,‡,525,,,manual_transcription,,357,,Alsea agency‡,1
+1868,education,106,OREGON,,Siletz Agency,tribe,male,male,1078,,"1,078",,,manual_transcription,sex_sum_ok,357,,Siletz agency‡,1
+1868,education,106,OREGON,,Siletz Agency,tribe,female,female,1210,,"1,210",,,manual_transcription,sex_sum_ok,357,,Siletz agency‡,1
+1868,education,106,OREGON,,Siletz Agency,tribe,population,population,2288,‡,"2,288",,,manual_transcription,sex_sum_ok,357,,Siletz agency‡,1
+1868,education,106,OREGON,,"Klamath, Snake, &c.",tribe,population,population,4000,‡,"4,000",,,manual_transcription,,357,,"Klamath, Snakes, &c.‡",1
+1868,education,106,OREGON,,Tribes not under the supervision of any Agency,tribe,population,population,900,,900,,,manual_transcription,,357,,Tribes not under the supervision of any agency,1
+1868,education,106,UTAH,,Eastern Shoshone,tribe,population,population,2000,,"2,000",,,manual_transcription,,358,,Eastern Shoshones,1
+1868,education,106,UTAH,,Northwestern Shoshone,tribe,population,population,1800,,"1,800",,,manual_transcription,,358,,Northwestern Shoshones,1
+1868,education,106,UTAH,,Western Shoshone,tribe,population,population,2000,,"2,000",,,manual_transcription,,358,,Western Shoshones,1
+1868,education,106,UTAH,,Goship and Weber Utes,tribe,population,population,1750,,"1,750",,,manual_transcription,,358,,Goship and Weber Utes,1
+1868,education,106,UTAH,,Utahs,tribe,population,population,15300,,"15,300",,,manual_transcription,,358,,Utahs,1
+1868,education,106,UTAH,,Mixed Shoshone and Bannock,tribe,population,population,2400,,"2,400",,,manual_transcription,,358,,Mixed Shoshones and Bannacks,1
+1868,education,106,NEVADA,,Bannock,tribe,population,population,1500,*,"1,500",,,manual_transcription,,358,,Bannacks*,1
+1868,education,106,NEVADA,,Shoshone,tribe,population,population,2000,*,"2,000",,,manual_transcription,,358,,Shoshones*,1
+1868,education,106,NEVADA,,Paiute,tribe,population,population,4200,*,"4,200",,,manual_transcription,,358,,Pi-Utes*,1
+1868,education,106,NEVADA,,Washoes,tribe,population,population,500,*,500,,,manual_transcription,,358,,Washoes*,1
+1868,education,106,ARIZONA,,Pakagos,tribe,male,male,3000,,"3,000",,,manual_transcription,sex_sum_ok,358,,Pakagos,1
+1868,education,106,ARIZONA,,Pakagos,tribe,female,female,3000,,"3,000",,,manual_transcription,sex_sum_ok,358,,Pakagos,1
+1868,education,106,ARIZONA,,Pakagos,tribe,population,population,6000,,"6,000",,,manual_transcription,sex_sum_ok,358,,Pakagos,1
+1868,education,106,ARIZONA,,Pima,tribe,male,male,1938,,"1,938",,,manual_transcription,sex_sum_ok,358,,Pima,1
+1868,education,106,ARIZONA,,Pima,tribe,female,female,1976,,"1,976",,,manual_transcription,sex_sum_ok,358,,Pima,1
+1868,education,106,ARIZONA,,Pima,tribe,population,population,3914,,"3,914",,,manual_transcription,sex_sum_ok,358,,Pima,1
+1868,education,106,ARIZONA,,Maricopa,tribe,male,male,192,,192,,,manual_transcription,sex_sum_ok,358,,Maricopa,1
+1868,education,106,ARIZONA,,Maricopa,tribe,female,female,171,,171,,,manual_transcription,sex_sum_ok,358,,Maricopa,1
+1868,education,106,ARIZONA,,Maricopa,tribe,population,population,363,,363,,,manual_transcription,sex_sum_ok,358,,Maricopa,1
+1868,education,106,ARIZONA,,Tame Apache,tribe,male,male,32,,32,,,manual_transcription,sex_sum_ok,358,,Tame Apaches,1
+1868,education,106,ARIZONA,,Tame Apache,tribe,female,female,45,,45,,,manual_transcription,sex_sum_ok,358,,Tame Apaches,1
+1868,education,106,ARIZONA,,Tame Apache,tribe,population,population,77,,77,,,manual_transcription,sex_sum_ok,358,,Tame Apaches,1
+1868,education,106,ARIZONA,,Yuma,tribe,population,population,2000,,"2,000",,,manual_transcription,,358,,Yumas,1
+1868,education,106,ARIZONA,,Yavapais,tribe,population,population,2000,,"2,000",,,manual_transcription,,358,,Yavapais,1
+1868,education,106,ARIZONA,,Mohave,tribe,population,population,4000,,"4,000",,,manual_transcription,,358,,Mohaves,1
+1868,education,106,ARIZONA,,Hualapai,tribe,population,population,1500,,"1,500",,,manual_transcription,,358,,Hualapais,1
+1868,education,106,ARIZONA,,Apache,tribe,population,population,10000,*,"10,000",,,manual_transcription,,358,,Apaches*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Cattaraugus,tribe,population,population,1374,*,"1,374",,,manual_transcription,,359,New York,Cattaraugus*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Cayuga with Seneca,tribe,population,population,159,*,159,,,manual_transcription,,359,New York,Cayugas with Senecas*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Onondaga with Seneca,tribe,population,population,143,*,143,,,manual_transcription,,359,New York,Onondagas with Senecas*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Allegany,tribe,population,population,897,*,897,,,manual_transcription,,359,New York,Alleghany*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Tonawanda,tribe,population,population,581,*,581,,,manual_transcription,,359,New York,Tonawanda*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Tuscarora,tribe,population,population,367,*,367,,,manual_transcription,,359,New York,Tuscaroras*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Oneida,tribe,population,population,192,*,192,,,manual_transcription,,359,New York,Oneidas*,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Oneida with Onondaga,tribe,population,population,98,,98,,,manual_transcription,,359,New York,Oneidas with Onondagas,1
+1868,education,106,INDEPENDENT AGENCIES,New York,Onondaga,tribe,population,population,325,,325,,,manual_transcription,,359,New York,Onondagas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa,tribe,male,male,2482,,"2,482",,,manual_transcription,sex_sum_ok,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa,tribe,female,female,2770,,"2,770",,,manual_transcription,sex_sum_ok,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa,tribe,population,population,5252,,"5,252",,,manual_transcription,sex_sum_ok,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa,tribe,wealth_individual_property,wealth_individual_property,402287,,"$402,287",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River",tribe,male,male,757,,757,,,manual_transcription,sex_sum_ok,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River",tribe,female,female,798,,798,,,manual_transcription,sex_sum_ok,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River",tribe,population,population,1555,,"1,555",,,manual_transcription,sex_sum_ok,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River",tribe,wealth_individual_property,wealth_individual_property,57728,,"57,728",,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Chippewa of Lake Superior,tribe,male,male,509,,509,,,manual_transcription,sex_sum_ok,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Chippewa of Lake Superior,tribe,female,female,551,,551,,,manual_transcription,sex_sum_ok,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Chippewa of Lake Superior,tribe,population,population,1060,,"1,060",,,manual_transcription,sex_sum_ok,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Chippewa of Lake Superior,tribe,wealth_individual_property,wealth_individual_property,7400,,"7,400",,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa, Ottawa, and Pottawatomie",tribe,male,male,117,,117,,,manual_transcription,sex_sum_ok,359,Michigan,"Chippewas, Ottowas, and Pottawattomies",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa, Ottawa, and Pottawatomie",tribe,female,female,115,,115,,,manual_transcription,sex_sum_ok,359,Michigan,"Chippewas, Ottowas, and Pottawattomies",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa, Ottawa, and Pottawatomie",tribe,population,population,232,,232,,,manual_transcription,sex_sum_ok,359,Michigan,"Chippewas, Ottowas, and Pottawattomies",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa, Ottawa, and Pottawatomie",tribe,wealth_individual_property,wealth_individual_property,10000,,"10,000",,,manual_transcription,,359,Michigan,"Chippewas, Ottowas, and Pottawattomies",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,school_location,school_location,,,Sugar island,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,scholars_male,scholars_male,15,,15,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,scholars_female,scholars_female,8,,8,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,denomination,denomination,,,Methodist,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,religious_contributions_society,religious_contributions_society,400,,$400,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,95,,$95,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Sugar island),tribe,missionaries,missionaries,,,"1. Rev. P. Marksman, Meth.†",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,school_location,school_location,,,Eagle Town,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,scholars_male,scholars_male,24,,24,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,scholars_female,scholars_female,20,,20,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,denomination,denomination,,,Catholic,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,53,,53,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Eagle Town),tribe,missionaries,missionaries,,,"1. Name unknown, Cath.",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,school_location,school_location,,,Grove Hill,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,scholars_male,scholars_male,10,,10,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,scholars_female,scholars_female,10,,10,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,denomination,denomination,,,Presbyterian,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,religious_contributions_society,religious_contributions_society,800,,800,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,72,,72,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Grove Hill),tribe,missionaries,missionaries,,,"1. Rev. P. Dougherty, Pres.",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,school_location,school_location,,,Onaumawneercev'le,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,scholars_male,scholars_male,14,,14,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,scholars_female,scholars_female,14,,14,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,denomination,denomination,,,Congregational,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,religious_contributions_society,religious_contributions_society,416,,416,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,35,,35,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Onaumawneercev'le),tribe,missionaries,missionaries,,,"1. Rev. G. N. Smith, Cong'l.",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,school_location,school_location,,,Bear River,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,scholars_male,scholars_male,21,,21,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,scholars_female,scholars_female,16,,16,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,denomination,denomination,,,Presbyterian,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,religious_contributions_society,religious_contributions_society,180,,180,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Bear River),tribe,missionaries,missionaries,,,"1. Rev. A. Porter, Pres.",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,school_location,school_location,,,Little Traverse,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,scholars_male,scholars_male,10,,10,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,scholars_female,scholars_female,5,,5,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,denomination,denomination,,,Catholic,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Little Traverse),tribe,missionaries,missionaries,,,"1. Rev. S. Zorn, Cath.†",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,school_location,school_location,,,Middle Village,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,scholars_male,scholars_male,23,,23,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,scholars_female,scholars_female,5,,5,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,denomination,denomination,,,do,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Middle Village),tribe,missionaries,missionaries,,,"1. Rev. N. L. Ziffreth, Cath.",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,school_location,school_location,,,Cross Village,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,scholars_male,scholars_male,84,,84,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,scholars_female,scholars_female,72,,72,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,denomination,denomination,,,do,,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,Ottawa and Chippewa (school: Cross Village),tribe,missionaries,missionaries,,,"1. Rev. J. B. Wercamp, Cath.",,,manual_transcription,,359,Michigan,Ottowas and Chippewas,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,school_location,school_location,,,Saganing,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,scholars_male,scholars_male,22,,22,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,scholars_female,scholars_female,11,,11,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,denomination,denomination,,,Methodist,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,religious_contributions_society,religious_contributions_society,30,,30,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,6,,6,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Saganing)",tribe,missionaries,missionaries,,,"1. Rev. W. Holt, Meth.",,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,school_location,school_location,,,Mission,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,scholars_male,scholars_male,29,,29,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,scholars_female,scholars_female,23,,23,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,denomination,denomination,,,do,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Mission)",tribe,missionaries,missionaries,,,"1. Rev. D. Hall, Meth.",,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,school_location,school_location,,,Neb. E. Sing,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,scholars_male,scholars_male,21,,21,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,scholars_female,scholars_female,15,,15,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,denomination,denomination,,,do,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,religious_contributions_society,religious_contributions_society,400,,400,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,44,,44,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Neb. E. Sing)",tribe,missionaries,missionaries,,,"1. Rev. —— Sheldon, Meth.",,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,school_location,school_location,,,Meissler's,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,scholars_male,scholars_male,10,,10,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,scholars_female,scholars_female,5,,5,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,denomination,denomination,,,do,,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Saginaw, Swan Creek, and Black River (school: Meissler's)",tribe,missionaries,missionaries,,,"1. Rev. E. G. H. Meissler, M.†",,,manual_transcription,,359,Michigan,"Chippewas of Saginaw, Swan Creek, and Black River",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,school_location,school_location,,,"L'Anse bay, W. side",,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,scholars_male,scholars_male,29,,29,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,scholars_female,scholars_female,43,,43,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,teachers_female,teachers_female,1,,1,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,denomination,denomination,,,Catholic,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,religious_contributions_society,religious_contributions_society,200,,200,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,100,,100,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, W. side)",tribe,missionaries,missionaries,,,"1. Rev. G. Yerhost, Cath.",,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,school_location,school_location,,,"L'Anse bay, E. side",,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,scholars_male,scholars_male,22,,22,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,scholars_female,scholars_female,6,,6,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,denomination,denomination,,,Methodist,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,religious_contributions_society,religious_contributions_society,600,,600,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,religious_contributions_individual_indians,religious_contributions_individual_indians,150,,150,,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa of Lake Superior (school: L'Anse bay, E. side)",tribe,missionaries,missionaries,,,"1. Rev. Y. Blaker, Meth.",,,manual_transcription,,359,Michigan,Chippewas of Lake Superior,1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa, Ottawa, and Pottawatomie (school: Silver Creek)",tribe,schools,schools,1,,1,,,manual_transcription,,359,Michigan,"Chippewas, Ottowas, and Pottawattomies",1
+1868,education,106,INDEPENDENT AGENCIES,Michigan,"Chippewa, Ottawa, and Pottawatomie (school: Silver Creek)",tribe,school_location,school_location,,,Silver Creek,,,manual_transcription,,359,Michigan,"Chippewas, Ottowas, and Pottawattomies",1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,population,population,400,,400,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,wealth_individual_property,wealth_individual_property,3000,,"3,000",,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,schools,schools,1,,1,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,school_location,school_location,,,Reserve,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,scholars_male,scholars_male,12,,12,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,scholars_female,scholars_female,13,,13,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,teachers_male,teachers_male,1,,1,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,denomination,denomination,,,Presbyterian,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Stockbridge and Munsee,tribe,missionaries,missionaries,,,1. Rev. Jer'h. Slingerland.,,,manual_transcription,,359,Green Bay,Stockbridges and Munsees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,male,male,594,,594,,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,female,female,621,,621,,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,population,population,1218,,"1,218",,,manual_transcription,sex_split_uncertain_total_confirmed_by_table_105,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,wealth_individual_property,wealth_individual_property,75000,,"75,000",,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,schools,schools,2,,2,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,school_location,school_location,,,do,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,scholars_male,scholars_male,111,,111,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,scholars_female,scholars_female,117,,117,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,teachers_male,teachers_male,2,,2,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,denomination,denomination,,,Prot. Episcopal; Methodist,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Oneida,tribe,missionaries,missionaries,,,1. Rev. E. Goodnough. 1. Rev. J. Howd.,,,manual_transcription,,359,Green Bay,Oneidas,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,male,male,650,,650,,,manual_transcription,sex_sum_ok,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,female,female,768,,768,,,manual_transcription,sex_sum_ok,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,population,population,1418,,"1,418",,,manual_transcription,sex_sum_ok,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,wealth_individual_property,wealth_individual_property,25000,,"25,000",,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,schools,schools,2,,2,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,school_location,school_location,,,do,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,scholars_male,scholars_male,60,,60,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,scholars_female,scholars_female,48,,48,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,teachers_female,teachers_female,2,,2,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,denomination,denomination,,,Catholic,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Green Bay,Menomonee,tribe,missionaries,missionaries,,,1. Father Cajetam.,,,manual_transcription,,359,Green Bay,Menomonees,1
+1868,education,106,INDEPENDENT AGENCIES,Chippewa Of Lake Superior,Various bands,tribe,population,population,4500,‡,"4,500",,,manual_transcription,,359,Chippewas Of Lake Superior,Various bands‡,1

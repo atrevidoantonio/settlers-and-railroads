@@ -1,0 +1,12 @@
+row_id,year,date_text,place,reported_latitude,reported_longitude,royce_analysis_status
+231,1849,Nov 21,"Near Ft Lincoln, on the Rio Saco, Tex",32.9326224,-96.4494308,separate Texas count
+238,1850,May 20,"Frio Pass, near Leona, Tex",31.1546279,-95.9691234,separate Texas count
+242,1850,Aug 12,"Between the Nueces and Rio Grande rivers, Tex",27.8141925,-97.4619374,separate Texas count
+260,1854,May 9,"Lake Trinidad, Tex",32.1257092,-96.1010816,separate Texas count
+262,1854,July 11,"Near San Diego, Tex",27.7639145,-98.2388953,separate Texas count
+277,1855,July 22,"Vicinity of Eagle Springs, Tex",31.3518361,-97.478625,separate Texas count
+338,1857,Sept 25,"Santa Caterina, Tex",26.6553354,-98.5775206,separate Texas count
+1099,1867,Dec 5,"Eagle Springs, Tex",31.3518361,-97.478625,separate Texas count
+1305,1870,Jan 16,"Indian Village, Tex",30.7165894,-94.6704833,separate Texas count
+1418,1872,June 15,"Johnsons Station, Tex",32.6920772,-97.1280659,separate Texas count
+1470,1873,Apr 27,"Eagle Springs, Tex",31.3518361,-97.478625,separate Texas count
